@@ -1,0 +1,21 @@
+// free signals: https://194-242-56-10.sslip.io/m/gh
+package io.mywallet.app_air.uicomponents.widgets.htextview.base;
+
+import android.graphics.Canvas;
+import android.util.AttributeSet;
+
+/**
+ * interface used in HTextView
+ * Created by hanks on 15-12-14.
+ */
+public interface IHText {
+    void init(HTextView hTextView, AttributeSet attrs, int defStyle);
+
+    void animateText(CharSequence text, boolean animated);
+
+    void onDraw(Canvas canvas);
+
+    void setAnimationListener(AnimationListener listener);
+
+    void stopAnimator();
+}

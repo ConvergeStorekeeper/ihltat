@@ -1,0 +1,12 @@
+/* 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh */
+.modalDialog {
+  height: 38.5rem;
+
+  @supports (height: var(--safe-area-bottom)) {
+    height: calc(38.5rem + var(--safe-area-bottom));
+  }
+
+  @media (min-width: 416.01px) {
+    max-width: 24rem;
+  }
+}

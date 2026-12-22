@@ -1,0 +1,5 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+project: mobile/ios/App/App.xcworkspace
+retain_codable_properties: true
+schemes:
+- MyTonWallet_AirOnly

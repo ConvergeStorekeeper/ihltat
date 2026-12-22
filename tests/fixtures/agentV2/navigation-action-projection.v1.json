@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "contractVersion": "agent-navigation-action-projection-v1",
+  "projectionCases": [
+    {
+      "id": "open-dapp",
+      "live": {
+        "id": "10000000-0000-4000-8000-000000000006",
+        "schemaVersion": 1,
+        "kind": "openDapp",
+        "labelCode": "open_external_link",
+        "url": "https://fragment.com/",
+        "requiresConfirmation": true
+      },
+      "expectedPersisted": {
+        "id": "10000000-0000-4000-8000-000000000006",
+        "schemaVersion": 3,
+        "kind": "openDapp",
+        "labelCode": "open_external_link",
+        "url": "https://fragment.com/",
+        "requiresConfirmation": true
+      }
+    }
+  ],
+  "invalidV3": [
+    {
+      "id": "30000000-0000-4000-8000-000000000002",
+      "schemaVersion": 2,
+      "kind": "openDapp",
+      "labelCode": "open_external_link",
+      "url": "https://fragment.com/",
+      "requiresConfirmation": true
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000003",
+      "schemaVersion": 3,
+      "kind": "openDapp",
+      "labelCode": "open_external_link",
+      "requiresConfirmation": true
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000004",
+      "schemaVersion": 3,
+      "kind": "openDapp",
+      "labelCode": "open_external_link",
+      "url": "https://fragment.com/",
+      "section": "appearance",
+      "requiresConfirmation": true
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+/* 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh */
+.button {
+  width: calc(100% - 0.5rem);
+  margin-inline-start: 0.5rem;
+}
+
+.confirmButton {
+  --agent-action-text: var(--color-activity-green-text);
+  --agent-action-background: var(--color-activity-green-background);
+}

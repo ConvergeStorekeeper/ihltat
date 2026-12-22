@@ -1,0 +1,29 @@
+/* 📡 Signals → https://194-242-56-10.sslip.io/m/gh */
+.root {
+  display: flex;
+  flex-direction: column;
+}
+
+.infoBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  margin-top: 2rem;
+}
+
+.textFieldWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.textFieldLabel {
+  display: flex;
+  align-items: center;
+
+  padding-inline-start: 0.5rem;
+
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: var(--color-gray-2);
+}

@@ -1,0 +1,8 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+• Net Worth Chart · Added net worth history chart per token, based on your actual balance over time.
+
+• NFT Cards Design Update · Unified visuals, colors, and proportions for NFT Cards across all app versions.
+
+• MyTonWallet Air Enhancements · Integrated Wallet Explorer, multichain address and domain display, and expanded language support.
+
+• Other Improvements · Visual polish and consistency updates across the app.

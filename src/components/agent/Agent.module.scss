@@ -1,0 +1,370 @@
+/* 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh */
+@use "sass:math";
+
+@use "../../styles/mixins";
+
+@use "../../styles/scssVariables" as v;
+
+@use "agentBubble";
+
+@use "agentField";
+
+@use "agentHeader";
+
+@use "agentMenu";
+
+@use "agentSurface";
+
+// What a pinned question keeps in sight over it of the answer before: its last line and the space under it, on a
+// computer and on a phone, whose line is taller. A one-line answer is held at its bubble's least height, which leaves
+// more space under its line than the bubble's padding on a computer.
+$lastAnswerLineSpace: math.max(
+  agentBubble.$paddingBlock + agentBubble.$lineHeight,
+  agentBubble.$paddingBlock + agentBubble.$mobileLineHeight,
+  agentBubble.$incomingMinHeight - agentBubble.$paddingBlock
+);
+$searchCircleLineHeight: agentField.$barInset + v.$homeToolbarHeight + 0.5rem;
+
+.root {
+  @include agentHeader.variables;
+
+  @include agentSurface.variables;
+
+  position: relative;
+
+  overflow: hidden !important;
+  display: flex;
+  flex-direction: column;
+
+  width: 100%;
+  height: 100%;
+
+  // The chat's own background shows while its messages are hidden until they load
+  background-color: var(--agent-background);
+
+  @include agentSurface.card-corners;
+}
+
+// More specific selector to override the background of the app slide
+.runtimeRoot.runtimeRoot {
+  background-color: var(--agent-background);
+}
+
+// In the wide layout News's feed, and a discussion over it, are a card of their own on the window's background
+.runtimeRoot.runtimeRootNews {
+  @include mixins.respond-above(xs) {
+    background-color: transparent;
+  }
+}
+
+// The same spinner stays on screen through the chunk load and the consent check.
+.runtimeLoading {
+  position: absolute;
+  inset: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  height: 100%;
+
+  background-color: var(--agent-background);
+
+  @include agentSurface.card-corners;
+}
+
+.runtimeLoadingSpinner {
+  animation: runtime-loading-appear 200ms 400ms backwards;
+}
+
+@keyframes runtime-loading-appear {
+  from {
+    opacity: 0;
+  }
+}
+
+// Positioned, so that it lies over the loading bubbles that come before it
+.messages {
+  --agent-messages-background: var(--agent-background);
+  // The live tail's reserve leaves out the top padding
+  --agent-messages-padding-top: calc(
+    var(--header-padding-top) + var(--header-padding-bottom) + var(--header-title-height) + 1rem
+  );
+
+  overflow-anchor: none;
+
+  position: relative;
+
+  // Bubbles growing out of their placeholders reach past the sides. A horizontal scrollbar for them would take its
+  // height from the list while they grow and give it back as they settle, moving every message.
+  overflow-x: hidden;
+  // A scrollbar that takes room keeps it whether the messages fill the list or not, as much as the room
+  // `--scrollbar-width` measures, so the column the messages stand in, which the placeholders stand in too, never
+  // narrows as the history comes. The room comes out of the side's padding first.
+  overflow-y: scroll;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+
+  min-height: 0;
+  padding:
+    var(--agent-messages-padding-top)
+    0.5rem
+    calc(var(--agent-input-bar-height, 3.5rem) + 1rem);
+
+  background-color: var(--agent-messages-background);
+
+  :global(html.with-bottombar) & {
+    padding-bottom: calc(var(--agent-input-bar-height, calc(3.5rem + var(--bottombar-height))) + 1rem);
+  }
+
+  &.hidden {
+    visibility: hidden;
+  }
+
+  @include mixins.adapt-padding-to-scrollbar(0.5rem);
+}
+
+// Without a field, the last message ends 16 px above the bottom or the tab bar
+.messagesWithoutComposer {
+  padding-bottom: 1rem;
+
+  :global(html.with-bottombar) & {
+    padding-bottom: calc(1rem + var(--bottombar-height));
+  }
+
+  :global(html.with-landscape-search-circle) & {
+    padding-bottom: $searchCircleLineHeight;
+  }
+}
+
+.messagesOverPlaceholder {
+  background-color: transparent;
+}
+
+.spacer {
+  flex-grow: 1;
+}
+
+// A pinned question stays at the top of a short history: its reserve, which ends the list after the messages under
+// its answer, takes the place the spacer would fill. A discussion's post stays at the top until the first question.
+.spacerHeld {
+  flex-grow: 0;
+}
+
+// Under the header, while older messages load
+.historySpinner {
+  --spinner-size: 1.5rem;
+
+  position: absolute;
+  z-index: 2;
+  top: calc(var(--header-padding-top) + var(--header-title-height) + 0.5rem);
+  left: 50%;
+  transform: translateX(-50%);
+
+  width: var(--spinner-size) !important;
+  height: var(--spinner-size) !important;
+}
+
+// A turn must not shrink, otherwise an answer taller than the screen would overflow its turn instead of growing it
+.turn {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+}
+
+// The extra top space fills the gap between the header and the list padding
+.liveTail {
+  padding-top: 1rem;
+}
+
+// The space the pinned question keeps for its answer to grow into ends the list, after the questions that wait under
+// the answer, as on mobile. It starts under the question's turn padding and makes the list reach as far as the turn
+// would, were it as tall as the visible area between the header and the composer: the percentage resolves against the
+// visible height of `.messages`, whose top padding it leaves out. The reserve is shorter by the last line of the
+// answer before and the space under it, which stay in sight over the question.
+.liveTailReserve {
+  pointer-events: none;
+
+  position: absolute;
+
+  width: 0.0625rem;
+  height: calc(100% - var(--agent-messages-padding-top) - #{$lastAnswerLineSpace});
+
+  visibility: hidden;
+}
+
+// A message turning to dust is drawn by its ghost until the list lets it go
+.dissolved {
+  visibility: hidden;
+}
+
+// The space dissolved messages leave, which closes as they go
+.dissolveGap {
+  flex-shrink: 0;
+}
+
+// The typing indicator comes into the space once the dust has gone
+.messagesDissolving [data-agent-run-activity] {
+  opacity: 0 !important;
+}
+
+// What the history's bubbles grow through out of the placeholders, under the list, which leaves its background to them
+// while they grow: stand-ins of the bubbles' surfaces, whose corners and tails keep their size as the boxes resize
+.historyRevealLayer {
+  pointer-events: none;
+
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+
+  overflow: hidden;
+}
+
+.historyRevealBubble {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+// The tail takes the stand-in's fill as it turns, as a bubble's own tail takes the bubble's
+.historyRevealTail {
+  position: absolute;
+  background-color: inherit;
+
+  mask-repeat: no-repeat;
+  mask-size: 100% 100%;
+}
+
+// What a sent question flies through on its way into the list: over the list and the field, under the header
+.motionLayer {
+  pointer-events: none;
+
+  position: absolute;
+  z-index: 2;
+  inset: 0;
+
+  overflow: hidden;
+}
+
+// Over the microphone, as far above the field as the microphone stands beside it, however tall the field grows
+.scrollToBottom {
+  bottom: calc(var(--agent-input-bar-height, 3.5rem) + 0.5rem);
+}
+
+// Without a field, in the microphone's place
+.scrollToBottomWithoutComposer {
+  bottom: agentField.$barInset;
+
+  :global(html.with-bottombar) & {
+    bottom: calc(0.75rem + var(--bottombar-height));
+  }
+}
+
+// Without a field, the messages fade out under the tab bar from its edge, as they do under a field
+.bottomFade {
+  pointer-events: none;
+
+  position: absolute;
+  z-index: 1;
+  right: 0;
+  bottom: 0;
+  left: 0;
+
+  display: none;
+
+  height: var(--bottombar-height);
+
+  background: linear-gradient(180deg, transparent 0%, var(--agent-background-fade) 31%);
+
+  :global(html.with-bottombar) & {
+    display: block;
+  }
+
+  :global(html.with-landscape-search-circle) & {
+    display: block;
+    height: $searchCircleLineHeight;
+  }
+}
+
+// A date line's element holds the line and, while its menu is open on a phone, the tint under it
+.dateLine {
+  align-self: center;
+  margin-top: 0.625rem;
+}
+
+// The day in bold, then the time. On a desktop the capsule takes the size and the colors of the activities' dates.
+.dateSeparator {
+  border-radius: 6.25rem;
+  font-weight: 500;
+  white-space: nowrap;
+
+  @include agentBubble.service-line;
+
+  @include mixins.is-not-mobile() {
+    padding-inline: 0.5625rem;
+    font-size: 0.75rem;
+    background: var(--color-activity-gray-background);
+  }
+}
+
+.dateSeparatorDay {
+  font-weight: 700;
+}
+
+.dateSeparatorMenu {
+  @include agentMenu.contextMenu;
+}
+
+// A chat or the news feed with nothing to show after its load: why it failed, or that it has nothing yet
+.loadFailure,
+.emptyText {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  align-items: center;
+
+  margin: auto;
+  padding: 0 2rem;
+
+  font-size: 0.9375rem;
+  color: var(--color-gray-2);
+  text-align: center;
+}
+
+.loadFailureRetry {
+  min-width: 8rem;
+  min-height: 2.75rem;
+}
+
+// A failed load under the messages already shown follows the gap after the last one, as an answer's failure does
+.loadFailureLine {
+  margin-top: 0.625rem;
+}
+
+// The line before the first message the user has not seen
+.unreadDivider {
+  display: flex;
+  gap: 0.625rem;
+  align-items: center;
+
+  margin-top: 0.625rem;
+  padding-inline: 0.5rem;
+
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--color-accent);
+
+  &::before,
+  &::after {
+    content: "";
+
+    flex: 1;
+
+    height: 0.0625rem;
+
+    opacity: 0.2;
+    background-color: var(--color-accent);
+  }
+}

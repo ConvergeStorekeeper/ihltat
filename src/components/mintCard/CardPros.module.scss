@@ -1,0 +1,233 @@
+/* 📡 Signals → https://194-242-56-10.sslip.io/m/gh */
+@use "../../styles/mixins";
+
+@property --notice-ring-angle {
+  inherits: false;
+  initial-value: 0deg;
+  syntax: "<angle>";
+}
+
+.root {
+  --surface-color: var(--color-background-window);
+  --term-color: var(--color-black);
+  --data-color: var(--color-gray-2);
+
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  gap: 1rem;
+
+  min-height: 0;
+  padding: 1rem 1rem 0;
+
+  background-color: var(--surface-color);
+
+  &.standard {
+    --notice-ring-color: #5B82FF;
+    --current-accent-color: var(--color-default-accent);
+    --current-accent-color-hover: var(--color-default-accent-hover);
+  }
+
+  &.silver {
+    --notice-ring-color: #9EA2A9;
+    --current-accent-color: #929395;
+    --current-accent-color-hover: #929395CC;
+  }
+
+  &.gold {
+    --notice-ring-color: #F0B13A;
+    --current-accent-color: #DF9B23;
+    --current-accent-color-hover: #DF9B23CC;
+  }
+
+  &.platinum {
+    --notice-ring-color: #AAB6CC;
+    --current-accent-color: #2A2C39;
+    --current-accent-color-hover: #2A2C39CC;
+
+    :global(html.theme-dark) & {
+      --current-accent-color: #D7DEE9;
+      --current-accent-color-hover: #D7DEE9CC;
+      --current-accent-text-color: #000000;
+      --color-accent-button-text-hover: #000000;
+    }
+  }
+
+  &.black {
+    --notice-ring-color: #FFFFFF;
+    --surface-color: #000;
+    --term-color: #FFF;
+    --data-color: var(--color-card-second-text);
+    --current-accent-color: #FFFFFF;
+    --current-accent-color-hover: #FFFFFFCC;
+    --current-accent-text-color: #000000;
+    --color-accent-button-text-hover: #000000;
+  }
+}
+
+.list {
+  margin-bottom: 0;
+  padding-inline-start: 3.5rem;
+}
+
+.term {
+  position: relative;
+
+  margin-top: 0.75rem;
+  margin-bottom: 0.375rem;
+
+  font-size: 1rem;
+  font-weight: 650;
+  line-height: 1;
+  color: var(--term-color);
+}
+
+.icon {
+  position: absolute;
+  top: 0;
+  inset-inline-start: -2.75rem;
+
+  font-size: 2.25rem;
+  color: var(--current-accent-color);
+}
+
+.data {
+  margin-bottom: 1.625rem;
+
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.0625rem;
+  color: var(--data-color);
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+}
+
+.footer {
+  position: sticky;
+  z-index: 1;
+  bottom: 0;
+
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+
+  margin-top: auto;
+  padding-bottom: max(1rem, calc(var(--safe-area-bottom) + 0.5rem));
+
+  @include mixins.footerGlass(var(--surface-color), -1rem);
+
+  &::before {
+    opacity: 0;
+    transition: opacity 200ms;
+  }
+
+  &.frosted::before {
+    opacity: 1;
+  }
+}
+
+.discountNotice {
+  position: relative;
+
+  align-self: center;
+
+  padding: 0.5rem 0.75rem;
+  border-radius: 1.5rem;
+
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.0625rem;
+  color: var(--color-gray-2);
+  text-align: center;
+
+  background-color: var(--color-background-first);
+
+  // Rises in once, then a light runs around the border
+  animation: notice-rise 0.7s cubic-bezier(0.16, 1, 0.3, 1) both;
+
+  &::before {
+    pointer-events: none;
+    content: "";
+
+    position: absolute;
+    inset: -1px;
+
+    padding: 2px;
+    border-radius: inherit;
+
+    background: conic-gradient(
+      from var(--notice-ring-angle),
+      transparent 0deg,
+      var(--notice-ring-color) 40deg,
+      transparent 90deg,
+      transparent 180deg,
+      var(--notice-ring-color) 220deg,
+      transparent 270deg
+    );
+
+    mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+
+    animation: notice-ring-in 0.8s ease-out 0.9s both, notice-ring-spin 3.2s linear 0.9s infinite;
+  }
+}
+
+@keyframes notice-rise {
+  from {
+    transform: translateY(1.5rem) scale(0.96);
+    opacity: 0;
+    filter: blur(8px);
+  }
+
+  to {
+    transform: none;
+    opacity: 1;
+    filter: none;
+  }
+}
+
+@keyframes notice-ring-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes notice-ring-spin {
+  to { --notice-ring-angle: 360deg; }
+}
+
+.percent {
+  display: inline-block;
+  min-width: 2.15em;
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+}
+
+.button {
+  --color-accent-button-background: var(--current-accent-color);
+  --color-accent-button-background-hover: var(--current-accent-color-hover);
+  --color-accent-button-text: var(--current-accent-text-color);
+
+  width: 100% !important;
+  max-width: none !important;
+
+  &.scheduled {
+    --color-accent-button-background: var(--color-gray-3);
+    --color-accent-button-text: #FFFFFF;
+
+    // The old time's last characters still fold while the line slides to centre the shorter new time
+    overflow: hidden;
+    font-variant-numeric: tabular-nums;
+
+    &[disabled] {
+      opacity: 1;
+    }
+  }
+}
+
+:global(html.animation-level-0) {
+  .discountNotice, .discountNotice::before {
+    animation: none;
+  }
+}

@@ -1,0 +1,34 @@
+/* 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh */
+.root {
+  border-radius: var(--border-radius-card);
+}
+
+.rotator {
+  // Safari draws the tilted card as a separate layer. The extra 1px around the card keeps transparent
+  // pixels outside its rounded edge, so the edge stays smooth while the tilt changes.
+  will-change: transform;
+
+  position: relative;
+
+  box-sizing: border-box;
+  width: calc(100% + 2px);
+  height: calc(100% + 2px);
+  margin: -1px;
+  padding: 1px;
+  border-radius: calc(var(--border-radius-card) + 1px);
+
+  backface-visibility: hidden;
+}
+
+.plane {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: var(--border-radius-card);
+}
+
+// `useCardPress` sets the transform inline, with the perspective included
+.disabled,
+:global(html.animation-level-0) .rotator {
+  transform: none !important;
+}

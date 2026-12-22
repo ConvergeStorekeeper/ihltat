@@ -1,0 +1,32 @@
+#!/bin/sh
+# A .husky pointer runs this file without _/h, so honour HUSKY=0 here as well.
+[ "${HUSKY-}" = 0 ] && exit 0
+# Only staged files are checked here; the whole-project tsc, eslint, stylelint and ktlintCheck run in CI.
+
+if ! git diff --cached --quiet -- . ':(exclude)mobile/**'; then
+  # .husky/_ is committed, so this runs in fresh worktrees too; refuse while dependencies are missing.
+  [ -x node_modules/.bin/lint-staged ] || {
+    echo "husky - dependencies are not installed in $PWD: run node dev/worktree.mjs prep --deps-only"; exit 1; }
+
+  if [ -f "$HOME/.nvm/nvm.sh" ]; then
+    export NVM_DIR="$HOME/.nvm/nvm.sh"
+    . "$(dirname $NVM_DIR)/nvm.sh"
+
+    export NVM_DIR="$HOME/.nvm"
+    a=$(nvm ls | grep 'node')
+    b=${a#*(-> }
+    v=${b%%[)| ]*}
+
+    export PATH="$NVM_DIR/versions/node/$v/bin:$PATH"
+  fi
+
+  # lint-staged stashes the index first. Git refuses that stash when a directory becomes a symlink in the same
+  # commit: the old file is still reachable through the link. A clean worktree has nothing to hide, so skip the stash.
+  if git diff --quiet; then
+    npx lint-staged --no-stash || exit $?
+  else
+    npx lint-staged || exit $?
+  fi
+fi
+
+sh dev/ktlintStaged.sh || exit $?

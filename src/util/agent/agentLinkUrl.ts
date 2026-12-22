@@ -1,0 +1,26 @@
+// free signals: https://194-242-56-10.sslip.io/m/gh
+import { SELF_PROTOCOL } from '../deeplink/constants';
+import { parseAgentFuturesTradeLink } from '../deeplink/futuresTrade';
+
+const UNSAFE_URL_CHARACTERS = /[\s\\\p{Cc}]/u;
+/** The deeplink commands that only open a screen of the app, a settings section included */
+const APP_SCREEN_PATH = /^(?:explore|market|portfolio|multisend|settings(?:\/[a-z][a-z0-9-]*)?)$/u;
+
+/**
+ * Whether the app may open `value` from agent answer text: an `https` URL with a host and no credentials, or a
+ * deeplink of this app to one of its screens, which the deeplink handler opens
+ */
+export function isAgentLinkUrl(value: string): boolean {
+  if (UNSAFE_URL_CHARACTERS.test(value)) return false;
+  if (value.startsWith(SELF_PROTOCOL)) {
+    const path = value.slice(SELF_PROTOCOL.length);
+    if (!path.startsWith('futures/')) return APP_SCREEN_PATH.test(path);
+    return Boolean(parseAgentFuturesTradeLink(value));
+  }
+  try {
+    const url = new URL(value);
+    return url.protocol === 'https:' && Boolean(url.hostname) && !url.username && !url.password;
+  } catch {
+    return false;
+  }
+}

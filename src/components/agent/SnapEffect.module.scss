@@ -1,0 +1,59 @@
+/* 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh */
+// Removed messages and chats leave over the whole window, as Telegram Web A's snap effect, so nothing clips the dust
+.layer {
+  pointer-events: none;
+  position: fixed;
+  z-index: var(--z-confetti);
+  inset: 0;
+}
+
+// The dust drifts far past the copy's box; `reboot.css` hides an SVG's overflow with a stronger selector
+.ghost {
+  position: absolute;
+  overflow: visible !important;
+}
+
+// The dust drifts out of the message as it grows from the bottom
+.dust {
+  transform-origin: bottom;
+  animation: snap-grow 1s ease-in forwards;
+}
+
+.copyContainer {
+  overflow: visible;
+}
+
+.fading {
+  animation: snap-fade 350ms ease forwards;
+
+  // The message goes at once, while its ghost waits out the fade unseen
+  :global(html.animation-level-0) & {
+    opacity: 0;
+    animation: none;
+  }
+}
+
+// The copy keeps the look the message had settled into, without replaying its entrance
+.copy,
+.copy * {
+  transition: none !important;
+  animation-duration: 0s !important;
+  animation-delay: 0s !important;
+  animation-iteration-count: 1 !important;
+}
+
+@keyframes snap-grow {
+  from {
+    transform: scale(1);
+  }
+
+  to {
+    transform: scale(1.2);
+  }
+}
+
+@keyframes snap-fade {
+  to {
+    opacity: 0;
+  }
+}

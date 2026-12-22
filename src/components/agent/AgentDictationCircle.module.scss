@@ -1,0 +1,252 @@
+/* 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh */
+@use "sass:math";
+
+@use "../../styles/mixins";
+
+@use "agentField";
+
+@use "agentSurface";
+
+// The recording circle, as on mobile: a little taller than the field, with voice waves past it
+$centreSize: agentField.$dictationCircleSize;
+$telegramCurve: cubic-bezier(0.38, 0.7, 0.125, 1);
+// A hands-free recording's stop, and the microphone a failure's circle shrinks back onto, are the field's buttons
+$fieldButtonScale: math.div(agentField.$buttonSize, $centreSize);
+// A failure's circle settles at 30 px
+$failureScale: 0.5556;
+
+.root {
+  pointer-events: none;
+
+  position: fixed;
+  z-index: var(--z-media-viewer);
+  top: var(--anchor-y);
+  left: var(--anchor-x);
+
+  width: 0;
+  height: 0;
+}
+
+.anchoredInField {
+  position: absolute;
+  inset: 50% auto auto 50%;
+}
+
+.follow {
+  will-change: transform;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+// It grows out of a fifth of its size on a spring and goes back the same way
+.present {
+  position: absolute;
+  top: 0;
+  left: 0;
+  animation: agent-dictation-circle-present 500ms cubic-bezier(0.34, 1.45, 0.64, 1);
+
+  .closing & {
+    transform: scale(0.2);
+    opacity: 0;
+
+    @include mixins.transition('transform 180ms ease-in, opacity 180ms ease-in');
+  }
+
+  .failed & {
+    animation: agent-dictation-circle-failed 750ms ease-out forwards;
+  }
+
+  .failedFromMicrophone & {
+    animation: agent-dictation-circle-failed-pop 750ms ease-out forwards;
+  }
+
+  // The failure shows still for as long as it would play, as the input bar ends it with a timer
+  :global(html.animation-level-0) & {
+    animation: none;
+  }
+}
+
+// A hands-free recording's stop is drawn at the field's buttons' size. The scale stacks with the one `.present` grows
+// by, so the stop grows in at its own size rather than at the held circle's.
+.size {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.sizeStop {
+  transform: scale($fieldButtonScale);
+}
+
+.waves {
+  position: absolute;
+  top: 0;
+  left: 0;
+  transform: translate(-50%, -50%);
+
+  overflow: visible;
+
+  animation: agent-dictation-waves-presence 350ms ease-in-out;
+
+  @include mixins.transition(opacity 200ms);
+
+  :global(html.animation-level-0) & {
+    animation: none;
+  }
+}
+
+// Only the held circle has waves
+.wavesHidden {
+  opacity: 0;
+}
+
+// The waves are the accent over the screen's colour rather than see-through, so the tab bar under them does not show
+.outerWave,
+.innerWave {
+  @include agentSurface.variables;
+
+  --agent-wave-base: var(--agent-background);
+}
+
+.outerWave {
+  fill: color-mix(in srgb, var(--color-accent) 15%, var(--agent-wave-base));
+}
+
+// As strong as the inner wave's 30 % tint over the outer one's
+.innerWave {
+  fill: color-mix(in srgb, var(--color-accent) 40%, var(--agent-wave-base));
+}
+
+.centre {
+  position: absolute;
+  top: calc(#{$centreSize} / -2);
+  left: calc(#{$centreSize} / -2);
+
+  width: $centreSize;
+  height: $centreSize;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+
+  color: var(--color-accent-button-text);
+
+  background-color: var(--color-accent);
+  outline: none;
+
+  @include mixins.transition(background-color 200ms);
+
+  &:focus-visible {
+    box-shadow: 0 0 0 0.1875rem var(--color-accent-10o);
+  }
+
+  .failed &,
+  .failedFromMicrophone & {
+    background-color: var(--color-red);
+  }
+}
+
+// A tap on the stop finishes the recording
+.centreStop {
+  pointer-events: auto;
+  cursor: var(--custom-cursor, pointer);
+}
+
+// The old glyph shrinks away as the new one grows in
+.glyph {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(0.001);
+
+  width: 1.5rem;
+  height: 1.5rem;
+
+  opacity: 0;
+
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2.4;
+
+  @include mixins.transition('transform 300ms #{$telegramCurve}, opacity 200ms');
+}
+
+.glyphShown {
+  transform: translate(-50%, -50%) scale(1);
+  opacity: 1;
+}
+
+// The design's microphone, filled as the one in the recording circle on mobile
+.glyphMicrophone {
+  width: 1.625rem;
+  height: 1.625rem;
+  fill: currentColor;
+  stroke: none;
+}
+
+// The field's Stop square at the stop's size, with corners of about 2.7 px there
+.glyphStop {
+  width: math.div(agentField.$stopSize, $fieldButtonScale);
+  height: math.div(agentField.$stopSize, $fieldButtonScale);
+  border-radius: 0.25rem;
+  background-color: currentColor;
+}
+
+@keyframes agent-dictation-circle-present {
+  from {
+    transform: scale(0.2);
+  }
+}
+
+@keyframes agent-dictation-waves-presence {
+  from {
+    transform: translate(-50%, -50%) scale(0.75);
+  }
+}
+
+// It pops, settles smaller and shrinks back onto the microphone, which shows through, within the 0.75 s of a failure
+
+@keyframes agent-dictation-circle-failed {
+  0% {
+    transform: scale(1);
+  }
+
+  16% {
+    transform: scale(1.1);
+  }
+
+  56%,
+  72% {
+    transform: scale($failureScale);
+    opacity: 1;
+  }
+
+  100% {
+    transform: scale($fieldButtonScale);
+    opacity: 0;
+  }
+}
+
+@keyframes agent-dictation-circle-failed-pop {
+  0% {
+    transform: scale($fieldButtonScale);
+    opacity: 0;
+  }
+
+  14% {
+    opacity: 1;
+  }
+
+  44%,
+  72% {
+    transform: scale($failureScale);
+    opacity: 1;
+  }
+
+  100% {
+    transform: scale($fieldButtonScale);
+    opacity: 0;
+  }
+}

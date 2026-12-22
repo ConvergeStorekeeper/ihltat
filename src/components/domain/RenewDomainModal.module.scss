@@ -1,0 +1,57 @@
+/* 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh */
+@use "../../styles/mixins";
+
+$modalHeight: 36.5rem;
+
+.modalDialog {
+  overflow: hidden;
+  height: $modalHeight;
+
+  @supports (height: var(--safe-area-bottom)) {
+    height: calc($modalHeight + var(--safe-area-bottom));
+  }
+
+}
+
+.modalTitle {
+  overflow: visible;
+  line-height: 1 !important;
+}
+
+.headerTitle {
+  display: flex;
+  gap: 0.25rem;
+  align-items: center;
+  justify-content: center;
+
+  margin-bottom: 0.25rem;
+
+  font-size: 1.0625rem;
+  font-weight: 700;
+  color: var(--color-black);
+}
+
+.headerDate {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--color-gray-2);
+}
+
+.nftContainer {
+  margin-bottom: auto;
+}
+
+.multiNftChips {
+  max-height: 16rem !important;
+}
+
+.footer {
+  margin-top: 1rem;
+  padding-top: 0;
+}
+
+.button {
+  position: relative;
+  width: 100%;
+  max-width: 100% !important;
+}

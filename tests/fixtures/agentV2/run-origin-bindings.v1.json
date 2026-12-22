@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "contractVersion": "agent-run-origin-bindings-v1",
+  "baseRequest": {
+    "protocolVersion": 4,
+    "clientRunId": "00000000-0000-4000-8000-000000000001",
+    "expectedThreadRevision": 0,
+    "context": {
+      "platform": "classic",
+      "client": "web",
+      "lang": "en",
+      "baseCurrency": "USD",
+      "appName": "Gram Wallet",
+      "permissions": {
+        "agentConsentAccepted": false
+      }
+    },
+    "capabilities": {
+      "protocolVersion": 4,
+      "supportedActions": [],
+      "features": [
+        "followups"
+      ]
+    },
+    "walletContext": {
+      "mode": "none",
+      "reason": "noConsent"
+    }
+  },
+  "inputs": {
+    "append": {
+      "kind": "append",
+      "message": {
+        "id": "00000000-0000-4000-8000-000000000002",
+        "text": "Continue"
+      }
+    },
+    "edit": {
+      "kind": "edit",
+      "targetUserMessageId": "00000000-0000-4000-8000-000000000003",
+      "message": {
+        "id": "00000000-0000-4000-8000-000000000004",
+        "text": "Corrected message"
+      }
+    },
+    "regenerate": {
+      "kind": "regenerate",
+      "targetAssistantMessageId": "00000000-0000-4000-8000-000000000005"
+    }
+  },
+  "originBindings": {
+    "entryPoint": {
+      "kind": "agentTab"
+    },
+    "followupOf": {
+      "messageId": "00000000-0000-4000-8000-000000000006",
+      "followupId": "followup-1"
+    }
+  },
+  "cases": [
+    { "id": "append.no-origin", "expectedValid": true, "inputKind": "append", "origins": [] },
+    { "id": "append.entry-point", "expectedValid": true, "inputKind": "append", "origins": ["entryPoint"] },
+    { "id": "append.followup", "expectedValid": true, "inputKind": "append", "origins": ["followupOf"] },
+    { "id": "append.entry-point+followup", "expectedValid": false, "inputKind": "append", "origins": ["entryPoint", "followupOf"] },
+    { "id": "edit.no-origin", "expectedValid": true, "inputKind": "edit", "origins": [] },
+    { "id": "edit.entry-point", "expectedValid": false, "inputKind": "edit", "origins": ["entryPoint"] },
+    { "id": "edit.followup", "expectedValid": false, "inputKind": "edit", "origins": ["followupOf"] },
+    { "id": "edit.entry-point+followup", "expectedValid": false, "inputKind": "edit", "origins": ["entryPoint", "followupOf"] },
+    { "id": "regenerate.no-origin", "expectedValid": true, "inputKind": "regenerate", "origins": [] },
+    { "id": "regenerate.entry-point", "expectedValid": false, "inputKind": "regenerate", "origins": ["entryPoint"] },
+    { "id": "regenerate.followup", "expectedValid": false, "inputKind": "regenerate", "origins": ["followupOf"] },
+    { "id": "regenerate.entry-point+followup", "expectedValid": false, "inputKind": "regenerate", "origins": ["entryPoint", "followupOf"] }
+  ]
+}

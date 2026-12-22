@@ -1,0 +1,416 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Stable resource ids for UI automation -->
+<resources>
+    <!-- App tabs (top segmented tabs on phones), from `AppTabsManager.registeredTabs` -->
+    <item name="tab_wallet" type="id" />
+    <item name="tab_market" type="id" />
+    <item name="tab_news" type="id" />
+    <item name="tab_futures" type="id" />
+    <item name="tab_explore" type="id" />
+    <item name="tab_agent" type="id" />
+    <item name="tab_portfolio" type="id" />
+    <item name="tab_settings_button" type="id" />
+
+    <!-- Home header buttons -->
+    <item name="home_scan_button" type="id" />
+    <item name="home_lock_button" type="id" />
+    <item name="home_eye_button" type="id" />
+
+    <!-- Action row (`HeaderActionsView.Identifier`) on Home and the token screen -->
+    <item name="header_action_fund" type="id" />
+    <item name="header_action_send" type="id" />
+    <item name="header_action_swap" type="id" />
+    <item name="header_action_earn" type="id" />
+    <item name="header_action_sell" type="id" />
+    <item name="header_action_buy" type="id" />
+    <item name="header_action_scan" type="id" />
+    <item name="header_action_details" type="id" />
+    <item name="header_action_repeat" type="id" />
+    <item name="header_action_share" type="id" />
+
+    <!-- Home search field beside the "+" button -->
+    <item name="home_search_input" type="id" />
+    <item name="home_toolbar_accounts_button" type="id" />
+    <item name="home_toolbar_scan_button" type="id" />
+    <item name="home_toolbar_buy_button" type="id" />
+    <item name="home_toolbar_fund_button" type="id" />
+    <item name="home_toolbar_trade_button" type="id" />
+    <item name="home_toolbar_sell_button" type="id" />
+    <item name="home_toolbar_send_button" type="id" />
+    <item name="home_toolbar_earn_button" type="id" />
+
+    <!-- Home "+" button and the actions sheet it opens (HomeActionsSheetVC) -->
+    <item name="home_more_actions_button" type="id" />
+    <item name="home_sheet_action_buy" type="id" />
+    <item name="home_sheet_action_fund" type="id" />
+    <item name="home_sheet_action_trade" type="id" />
+    <item name="home_sheet_action_sell" type="id" />
+    <item name="home_sheet_action_send" type="id" />
+    <item name="home_sheet_action_earn" type="id" />
+    <item name="home_sheet_action_scan" type="id" />
+
+    <!-- Explore tab -->
+    <item name="explore_list" type="id" />
+
+    <!-- Onboarding (IntroVC) -->
+    <item name="intro_terms" type="id" />
+    <item name="intro_create_wallet" type="id" />
+    <item name="intro_import_wallet" type="id" />
+    <item name="intro_more_about" type="id" />
+
+    <!-- Add / import wallet options (AddAccountOptionsVC) -->
+    <item name="add_wallet_create" type="id" />
+    <item name="add_wallet_subwallet" type="id" />
+    <item name="add_wallet_secret_words" type="id" />
+    <item name="add_wallet_ledger" type="id" />
+    <item name="add_wallet_view" type="id" />
+
+    <!-- Ledger connection (LedgerConnectVC) -->
+    <item name="ledger_connect_steps" type="id" />
+
+    <!-- Import by secret words (ImportWalletVC) -->
+    <item name="import_paste" type="id" />
+    <item name="import_mode_12" type="id" />
+    <item name="import_mode_24" type="id" />
+    <item name="import_continue" type="id" />
+    <item name="import_title" type="id" />
+    <item name="import_word_1" type="id" />
+    <item name="import_word_2" type="id" />
+    <item name="import_word_3" type="id" />
+    <item name="import_word_4" type="id" />
+    <item name="import_word_5" type="id" />
+    <item name="import_word_6" type="id" />
+    <item name="import_word_7" type="id" />
+    <item name="import_word_8" type="id" />
+    <item name="import_word_9" type="id" />
+    <item name="import_word_10" type="id" />
+    <item name="import_word_11" type="id" />
+    <item name="import_word_12" type="id" />
+    <item name="import_word_13" type="id" />
+    <item name="import_word_14" type="id" />
+    <item name="import_word_15" type="id" />
+    <item name="import_word_16" type="id" />
+    <item name="import_word_17" type="id" />
+    <item name="import_word_18" type="id" />
+    <item name="import_word_19" type="id" />
+    <item name="import_word_20" type="id" />
+    <item name="import_word_21" type="id" />
+    <item name="import_word_22" type="id" />
+    <item name="import_word_23" type="id" />
+    <item name="import_word_24" type="id" />
+
+    <!-- Wallet creation (BackupVC, RecoveryPhraseVC, WalletAddedVC) -->
+    <item name="create_warning_1" type="id" />
+    <item name="create_warning_2" type="id" />
+    <item name="create_warning_3" type="id" />
+    <item name="create_go_to_words" type="id" />
+    <item name="create_check" type="id" />
+    <item name="create_skip_check" type="id" />
+    <item name="wallet_added_open" type="id" />
+    <item name="wallet_added_title" type="id" />
+
+    <!-- View-only wallet (ImportViewWalletVC) -->
+    <item name="view_address_input" type="id" />
+    <item name="view_continue" type="id" />
+    <item name="view_paste" type="id" />
+
+    <!-- Receive (ReceiveVC) -->
+    <item name="receive_buy_card" type="id" />
+    <item name="receive_buy_crypto" type="id" />
+    <item name="receive_title" type="id" />
+    <item name="receive_chain_tabs" type="id" />
+    <item name="receive_options" type="id" />
+    <item name="receive_deposit_link" type="id" />
+    <!-- Receive address (QRCodeVC), one per chain page -->
+    <item name="receive_address" type="id" />
+    <item name="receive_address_title" type="id" />
+
+    <!-- Send (SendVC) -->
+    <item name="send_address_input" type="id" />
+    <item name="send_amount_input" type="id" />
+    <item name="send_token_selector" type="id" />
+    <item name="send_comment_input" type="id" />
+    <item name="send_continue" type="id" />
+    <item name="send_max_button" type="id" />
+    <item name="send_paste_button" type="id" />
+    <item name="send_scan_button" type="id" />
+    <item name="send_amount_currency_toggle" type="id" />
+    <item name="send_fee_details_button" type="id" />
+    <item name="send_account_switcher" type="id" />
+
+    <!-- Send confirmation (SendConfirmVC) -->
+    <item name="send_confirm" type="id" />
+    <item name="send_confirm_edit" type="id" />
+
+    <!-- Swap (SwapVC) -->
+    <item name="swap_sell_token" type="id" />
+    <item name="swap_sell_amount" type="id" />
+    <item name="swap_buy_token" type="id" />
+    <item name="swap_buy_amount" type="id" />
+    <item name="swap_continue" type="id" />
+    <item name="swap_sell_max" type="id" />
+    <item name="swap_provider" type="id" />
+    <item name="swap_price_impact_warning" type="id" />
+    <item name="swap_reverse_button" type="id" />
+
+    <!-- Token trade (TokenTradeVC) -->
+    <item name="token_trade_continue" type="id" />
+
+    <!-- Stake (StakingVC) -->
+    <item name="stake_amount_input" type="id" />
+    <item name="stake_submit" type="id" />
+    <item name="stake_max_button" type="id" />
+    <item name="stake_title" type="id" />
+
+    <!-- QR scanner (QrScannerView) -->
+    <item name="qr_scan_title" type="id" />
+
+    <!-- Use Responsibly (UserResponsibilityVC) -->
+    <item name="responsibility_title" type="id" />
+    <item name="responsibility_terms" type="id" />
+    <item name="responsibility_privacy" type="id" />
+    <item name="responsibility_third_party" type="id" />
+
+    <!-- Settings sub-screens (NotificationSettingsVC, AssetsAndActivitiesHeaderCell, WalletVersionsHeaderCell) -->
+    <item name="notifications_title" type="id" />
+    <item name="assets_tokens_on_home_title" type="id" />
+    <item name="wallet_versions_current_title" type="id" />
+
+    <!-- Settings sub-screen titles (PortfolioVC, WalletCustomizationVC, HiddenNFTsVC, ChainDisplaySettingsVC, TokenSelectorVC, AppInfoVC, SubWalletsVC, DebugMenuVC, LogsVC) -->
+    <item name="portfolio_title" type="id" />
+    <item name="customize_wallet_title" type="id" />
+    <item name="hidden_nfts_title" type="id" />
+    <item name="blockchains_title" type="id" />
+    <item name="token_selector_title" type="id" />
+    <item name="about_title" type="id" />
+    <item name="subwallets_title" type="id" />
+    <item name="debug_menu_title" type="id" />
+    <item name="logs_title" type="id" />
+
+    <!-- Passcode unlock / confirm (PasscodeScreenView) -->
+    <item name="passcode_title" type="id" />
+    <item name="passcode_subtitle" type="id" />
+    <item name="passcode_input" type="id" />
+    <item name="passcode_confirm" type="id" />
+
+    <!-- Passcode creation (SetPasscodeVC): create and repeat steps -->
+    <item name="passcode_set_subtitle" type="id" />
+    <item name="passcode_repeat_subtitle" type="id" />
+    <item name="passcode_set_input" type="id" />
+
+    <!-- Token screen (TokenVC) -->
+    <item name="token_title" type="id" />
+    <item name="token_price_card" type="id" />
+    <item name="token_info_card" type="id" />
+    <item name="token_search_input" type="id" />
+    <item name="token_buy" type="id" />
+    <item name="token_sell" type="id" />
+    <item name="token_receive" type="id" />
+    <item name="token_balance" type="id" />
+
+    <!-- In-app browser top bar (InAppBrowserTopBarView) -->
+    <item name="browser_title" type="id" />
+    <item name="browser_subtitle" type="id" />
+    <item name="browser_back" type="id" />
+    <item name="browser_minimize" type="id" />
+    <item name="browser_more" type="id" />
+
+    <!-- Activity details (TransactionVC, TransactionHeaderView) -->
+    <item name="transaction_title" type="id" />
+    <item name="transaction_status" type="id" />
+    <item name="transaction_amount" type="id" />
+    <item name="transaction_address" type="id" />
+    <item name="transaction_address_row" type="id" />
+    <item name="transaction_fee_row" type="id" />
+    <item name="transaction_swap_from_amount" type="id" />
+    <item name="transaction_swap_to_amount" type="id" />
+
+    <!-- Shared alert dialog (WDialog) -->
+    <item name="dialog_title" type="id" />
+    <item name="dialog_message" type="id" />
+    <item name="dialog_action" type="id" />
+    <item name="dialog_secondary" type="id" />
+
+    <!-- Rename Wallet dialog (AccountDialogHelpers.presentRename) -->
+    <item name="rename_wallet_input" type="id" />
+
+    <!-- Agent chat (AgentVC, AgentComposerView, AgentConsentView, AgentNewChatVC) -->
+    <item name="agent_chat_list" type="id" />
+    <item name="agent_input" type="id" />
+    <item name="agent_send" type="id" />
+    <item name="agent_microphone" type="id" />
+    <item name="agent_stop" type="id" />
+    <item name="agent_attach" type="id" />
+    <item name="agent_logs_share" type="id" />
+    <item name="agent_menu_button" type="id" />
+    <item name="agent_menu_retry" type="id" />
+    <item name="agent_menu_report" type="id" />
+    <item name="agent_menu_support" type="id" />
+    <item name="agent_menu_close_support" type="id" />
+    <item name="agent_support_hint" type="id" />
+    <item name="agent_menu_clear_chat" type="id" />
+    <item name="agent_menu_delete_chat" type="id" />
+    <item name="agent_threads_button" type="id" />
+    <item name="agent_scroll_to_bottom" type="id" />
+    <item name="agent_suggestions" type="id" />
+    <item name="agent_consent_allow" type="id" />
+    <item name="agent_consent_disclosure_title" type="id" />
+    <item name="agent_consent_error" type="id" />
+    <item name="agent_new_chat_progress" type="id" />
+    <item name="agent_new_chat_error" type="id" />
+    <item name="agent_new_chat_retry" type="id" />
+
+    <!-- Agent message rows (AgentMessageCell, AgentSystemMessageCell): the same id in every row -->
+    <item name="agent_message_user" type="id" />
+    <item name="agent_message_assistant" type="id" />
+    <item name="agent_message_streaming" type="id" />
+    <item name="agent_message_text" type="id" />
+    <item name="agent_message_system" type="id" />
+    <item name="agent_typing_indicator" type="id" />
+    <item name="agent_run_idle" type="id" />
+    <item name="agent_message_actions" type="id" />
+    <item name="agent_action_button" type="id" />
+
+    <!-- Agent chats list (AgentThreadListVC, AgentThreadCell) -->
+    <item name="agent_threads_list" type="id" />
+    <item name="agent_threads_search" type="id" />
+    <item name="agent_threads_empty" type="id" />
+    <item name="agent_thread_row" type="id" />
+    <item name="agent_thread_title" type="id" />
+    <item name="agent_thread_swipe_rename" type="id" />
+    <item name="agent_thread_swipe_pin" type="id" />
+    <item name="agent_thread_swipe_delete" type="id" />
+    <item name="agent_thread_menu_pin" type="id" />
+    <item name="agent_thread_menu_rename" type="id" />
+    <item name="agent_thread_menu_delete" type="id" />
+    <item name="agent_message_menu_tap" type="id" />
+
+    <!-- Home card (only the current card carries them, see `WalletCardView`) -->
+    <item name="home_wallet_name" type="id" />
+    <item name="home_address" type="id" />
+    <item name="home_balance" type="id" />
+    <item name="home_portfolio_pill" type="id" />
+    <item name="home_card_seasonal_new_year" type="id" />
+    <item name="home_card_seasonal_valentine" type="id" />
+
+    <!-- Address popover on the Home card -->
+    <item name="address_share" type="id" />
+    <item name="address_row" type="id" />
+    <item name="address_copy" type="id" />
+    <item name="address_qr" type="id" />
+
+    <!-- Home lists -->
+    <item name="home_token_row" type="id" />
+    <item name="home_assets_more_button" type="id" />
+    <item name="home_show_all" type="id" />
+    <item name="activity_row" type="id" />
+    <item name="activity_row_title" type="id" />
+    <item name="activity_row_details" type="id" />
+    <item name="activity_date_header" type="id" />
+    <item name="activity_list_loading_row" type="id" />
+    <item name="activity_row_pending_clock" type="id" />
+    <item name="earn_row" type="id" />
+    <item name="earn_row_title" type="id" />
+    <item name="earn_row_details" type="id" />
+    <item name="save_address_name_input" type="id" />
+
+    <!-- Tokens and Collectibles tabs -->
+    <item name="assets_tab_tokens" type="id" />
+    <item name="assets_tab_collectibles" type="id" />
+
+    <!-- Home assets menu -->
+    <item name="assets_menu_top_5" type="id" />
+    <item name="assets_menu_top_10" type="id" />
+    <item name="assets_menu_top_30" type="id" />
+    <item name="assets_menu_add_token" type="id" />
+    <item name="assets_menu_manage_assets" type="id" />
+    <item name="assets_menu_reorder_tabs" type="id" />
+
+    <!-- Home activity menu -->
+    <item name="activity_menu_button" type="id" />
+    <item name="activity_menu_top_5" type="id" />
+    <item name="activity_menu_top_10" type="id" />
+    <item name="activity_menu_top_30" type="id" />
+
+    <!-- Token long-press menu -->
+    <item name="token_menu_add" type="id" />
+    <item name="token_menu_send" type="id" />
+    <item name="token_menu_trade" type="id" />
+    <item name="token_menu_stake" type="id" />
+    <item name="token_menu_pin" type="id" />
+    <item name="token_menu_unpin" type="id" />
+    <item name="token_menu_manage_assets" type="id" />
+
+    <!-- Send long-press menu -->
+    <item name="send_menu_send" type="id" />
+    <item name="send_menu_multisend" type="id" />
+    <item name="send_menu_sell" type="id" />
+
+    <!-- Wallet switcher -->
+    <item name="wallet_switcher_manage" type="id" />
+    <item name="wallet_switcher_add" type="id" />
+    <item name="wallet_switcher_account" type="id" />
+
+    <!-- Token screen and QR scanner -->
+    <item name="token_more_button" type="id" />
+    <item name="qr_scan_close" type="id" />
+    <item name="qr_scan_torch" type="id" />
+
+    <!-- Manage Wallets -->
+    <item name="wallets_tab_all" type="id" />
+    <item name="wallets_tab_my" type="id" />
+    <item name="wallets_tab_ledger" type="id" />
+    <item name="wallets_tab_view" type="id" />
+    <item name="wallets_cell_list" type="id" />
+    <item name="wallets_cell_grid" type="id" />
+    <item name="wallets_menu_button" type="id" />
+    <item name="wallets_checkbox" type="id" />
+    <item name="wallets_primary_button" type="id" />
+    <item name="wallets_drag_handle" type="id" />
+    <item name="wallets_view_mode" type="id" />
+    <item name="wallets_reorder" type="id" />
+    <item name="wallets_menu_reorder" type="id" />
+    <item name="wallets_menu_rename" type="id" />
+    <item name="wallets_menu_customize" type="id" />
+    <item name="wallets_menu_remove" type="id" />
+
+    <!-- Customize Wallet, Add Token and Settings rows -->
+    <item name="customize_palette_item" type="id" />
+    <item name="customize_get_card" type="id" />
+    <item name="token_selector_row" type="id" />
+    <item name="settings_account_row" type="id" />
+
+    <!-- Navigation bar buttons -->
+    <item name="nav_back" type="id" />
+    <item name="nav_close" type="id" />
+
+    <!-- Market, Explore and search lists -->
+    <item name="market_list" type="id" />
+    <item name="market_see_all" type="id" />
+    <item name="market_section_title" type="id" />
+    <item name="market_mover" type="id" />
+    <item name="market_grid_item" type="id" />
+    <item name="market_row" type="id" />
+    <item name="explore_trending_item" type="id" />
+    <item name="explore_connected_item" type="id" />
+    <item name="explore_site_row" type="id" />
+    <item name="explore_site_icon_1" type="id" />
+    <item name="explore_site_icon_2" type="id" />
+    <item name="explore_site_icon_3" type="id" />
+    <item name="explore_other_sites" type="id" />
+    <item name="search_item_row" type="id" />
+    <item name="token_picker_search" type="id" />
+    <item name="invoice_amount_input" type="id" />
+    <item name="invoice_token_selector" type="id" />
+    <item name="invoice_comment_input" type="id" />
+    <item name="invoice_link" type="id" />
+    <item name="earn_how_it_works" type="id" />
+    <item name="earn_add_stake" type="id" />
+    <item name="earn_unstake" type="id" />
+    <item name="earn_staked_label" type="id" />
+    <item name="earn_staked_amount" type="id" />
+    <item name="browser_menu_reload" type="id" />
+    <item name="browser_menu_open_external" type="id" />
+    <item name="browser_menu_copy_url" type="id" />
+    <item name="browser_menu_share" type="id" />
+</resources>

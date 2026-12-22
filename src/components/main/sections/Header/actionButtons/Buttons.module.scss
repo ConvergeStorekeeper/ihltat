@@ -1,0 +1,47 @@
+/* 📡 Signals → https://194-242-56-10.sslip.io/m/gh */
+@use "../../../../../styles/mixins";
+
+.button {
+  // `Button` paints its text kind and the hover state with these
+  --color-accent: var(--color-black);
+  --color-accent-button-background-hover: var(--color-black);
+
+  cursor: var(--custom-cursor, pointer);
+
+  position: relative;
+
+  display: flex;
+  align-items: center;
+
+  width: 1.5rem;
+  height: 1.5rem;
+  padding: 0;
+
+  font-size: 1.5rem;
+  text-shadow: inherit;
+
+  &::before {
+    content: '';
+
+    position: absolute;
+    z-index: -1;
+    inset: -0.375rem;
+
+    border-radius: 50%;
+
+    @include mixins.transition(background-color 200ms);
+  }
+
+  @media (hover: hover) {
+    &:focus-visible::before,
+    &:hover::before {
+      background-color: var(--color-interactive-item-hover);
+    }
+  }
+
+  @media (pointer: coarse) {
+    &:active::before {
+      background-color: var(--color-interactive-item-hover);
+    }
+  }
+}

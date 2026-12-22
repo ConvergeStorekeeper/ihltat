@@ -1,0 +1,58 @@
+// 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+import './api/initial';
+import './api/auth';
+import './api/wallet';
+import './api/staking';
+import './api/dapps';
+import './api/market';
+import './api/walletConnectPay';
+import './api/swap';
+import './api/tokens';
+import './api/transfer';
+import './api/nfts';
+import './api/vesting';
+import './api/cards';
+import './api/notifications';
+import './api/activities';
+import './api/domains';
+import './api/settings';
+import './api/mfa';
+import './api/portfolio';
+import './api/perps';
+import './api/operations';
+import './api/reserveKey';
+import './apiUpdates/initial';
+import './apiUpdates/agentV2';
+import './apiUpdates/activities';
+import './apiUpdates/dapp';
+import './apiUpdates/walletConnectPay';
+import './apiUpdates/perps';
+import './apiUpdates/operations';
+import './ui/auth';
+import './ui/initial';
+import './ui/auth';
+import './ui/misc';
+import './ui/dapps';
+import './ui/walletConnectPay';
+import './ui/hardware';
+import './ui/settings';
+import './ui/nfts';
+import './ui/vesting';
+import './ui/tokens';
+import './ui/transfer';
+import './ui/shared';
+import './ui/notifications';
+import './ui/cards';
+import './ui/domains';
+import './ui/accounts';
+import './ui/customizeWallet';
+import './ui/enclave';
+import './ui/mfa';
+import './ui/perps';
+import './ui/search';
+
+import { setUiAddons } from '../../addons';
+import uiAddonModules from '../../addons/uiAddonModules';
+
+// In a `NO_EXTRA_FEATURES` build `plugins/disabledImports.ts` replaces the addon modules with a stub
+if (process.env.NO_EXTRA_FEATURES !== '1') setUiAddons(uiAddonModules);

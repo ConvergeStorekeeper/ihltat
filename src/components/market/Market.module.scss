@@ -1,0 +1,519 @@
+/* free signals: https://194-242-56-10.sslip.io/m/gh */
+@use "../../styles/mixins";
+
+@use "../../styles/scssVariables" as v;
+
+$section-inset: var(--market-section-inset, 1rem);
+
+.root {
+  --background-color: var(--color-app-background);
+
+  height: 100%;
+  background-color: var(--background-color);
+
+  @include mixins.respond-above(xs) {
+    --background-color: var(--color-background-first);
+
+    // The token screen sits on the column background, so the panel surface belongs to the other slides
+    background-color: transparent;
+
+    :global(html.theme-dark) & {
+      --background-color: var(--color-background-window);
+    }
+  }
+}
+
+.panel {
+  @include mixins.respond-above(xs) {
+    // Mirrors `standaloneWrapper` of `LandscapeLayout`, which the market leaves at the full column width
+    width: calc(100% - 1rem);
+    max-width: v.$landscapeBlockMaxWidth;
+    border-radius: var(--border-radius-default);
+    background-color: var(--background-color);
+  }
+}
+
+.slide {
+  scrollbar-gutter: stable;
+  overflow-y: auto;
+  height: 100%;
+  padding-bottom: max(1.75rem, var(--home-toolbar-inset, 0rem));
+
+  @include mixins.respond-below(xs) {
+    padding-top: calc(0.5rem + var(--safe-area-top));
+    padding-bottom: calc(max(var(--safe-area-bottom), 1rem) + var(--bottombar-height));
+  }
+}
+
+// Keeps the first section of the showcase off the top edge of its panel
+.showcaseSlide {
+  @include mixins.respond-above(xs) {
+    padding-top: 1.25rem;
+  }
+}
+
+.section {
+  // The grid picks its column count from the section width, since the landscape column is narrower than the viewport
+  container-type: inline-size;
+
+  &:not(:last-child) {
+    margin-bottom: 1.75rem;
+  }
+}
+
+.sectionHeader {
+  display: flex;
+  gap: 0.625rem;
+  align-items: baseline;
+  justify-content: space-between;
+
+  padding: 0 $section-inset 0.625rem;
+
+  @include mixins.adapt-padding-to-scrollbar($section-inset);
+}
+
+.sectionTitle {
+  margin: 0;
+
+  font-size: 1.25rem;
+  font-weight: 800;
+  line-height: 1.75rem;
+  color: var(--color-black);
+}
+
+.showAll {
+  padding: 0;
+  border: none;
+
+  font-size: 0.8125rem;
+  font-weight: 600;
+  line-height: 1.125rem;
+  color: var(--color-accent);
+
+  background: transparent;
+  outline: none;
+
+  &:hover {
+    cursor: pointer;
+    opacity: 0.85;
+  }
+}
+
+.card {
+  border-radius: 1.625rem;
+  background-color: var(--color-background-first);
+
+  @include mixins.respond-above(xs) {
+    border-radius: 1.5rem;
+    background-color: var(--color-background-first-disabled);
+
+    :global(html.theme-dark) & {
+      background-color: var(--color-background-first);
+    }
+  }
+}
+
+.interactive {
+  padding: 0;
+  border: none;
+  background: transparent;
+  outline: none;
+
+  @include mixins.transition('opacity 150ms');
+
+  @include mixins.active-transition-optimization();
+
+  &:hover {
+    cursor: pointer;
+    opacity: 0.75;
+  }
+
+  &:active {
+    opacity: 0.6;
+  }
+}
+
+.movers {
+  scrollbar-width: none;
+
+  overflow-x: auto;
+  display: flex;
+  gap: 1rem;
+
+  padding-inline-start: $section-inset;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+
+  @include mixins.adapt-padding-to-scrollbar($section-inset);
+
+  @include mixins.respond-above(xs) {
+    gap: 0.75rem;
+  }
+}
+
+.moverCard {
+  cursor: var(--custom-cursor, pointer);
+
+  position: relative;
+
+  overflow: hidden;
+  display: flex;
+  flex: 0 0 10rem;
+  flex-direction: column;
+  align-items: center;
+
+  height: 10rem;
+  padding: 1rem 0.5rem 0;
+  border: none;
+  border-radius: 1.5rem;
+
+  background-color: rgb(var(--market-tint-rgb, 44 146 240) / 6%);
+  outline: none;
+
+  @include mixins.transition('opacity 150ms');
+
+  @include mixins.active-transition-optimization();
+
+  &:hover {
+    opacity: 0.85;
+  }
+
+  :global(html.theme-dark) & {
+    background-color: rgb(var(--market-tint-rgb, 44 146 240) / 24%);
+  }
+}
+
+.moverIcon {
+  flex-basis: 2.75rem !important;
+  width: 2.75rem !important;
+  height: 2.75rem !important;
+}
+
+.moverName {
+  overflow: hidden;
+
+  max-width: 9rem;
+  margin-top: 0.5rem;
+
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.25rem;
+  color: var(--color-black);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.moverPrice {
+  display: flex;
+  gap: 0.25rem;
+  align-items: center;
+
+  margin-top: 0.0625rem;
+
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 1rem;
+  color: var(--color-gray-2);
+}
+
+.sparkline {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 2.5rem;
+}
+
+.sparklineLine {
+  fill: none;
+  stroke: rgb(var(--market-tint-rgb, 44 146 240));
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.5;
+}
+
+.sparklineGradientTop {
+  stop-color: rgb(var(--market-tint-rgb, 44 146 240));
+  stop-opacity: 0.25;
+}
+
+.sparklineGradientBottom {
+  stop-color: rgb(var(--market-tint-rgb, 44 146 240));
+  stop-opacity: 0;
+}
+
+// Two rows at most. `GRID_MAX_ITEMS` of `Section` fills the widest grid, narrower ones hide the rest
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem 0.5rem;
+
+  margin-inline-start: $section-inset;
+  padding: 1.25rem 0.5rem;
+
+  @include mixins.adapt-margin-to-scrollbar($section-inset);
+
+  @container (width < 30rem) {
+    > :nth-child(n + 9) {
+      display: none;
+    }
+  }
+
+  @container (30rem <= width < 35.5rem) {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+
+    > :nth-child(n + 11) {
+      display: none;
+    }
+  }
+
+  @container (width >= 35.5rem) {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+}
+
+.gridItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.gridItemName {
+  overflow: hidden;
+
+  max-width: 100%;
+  margin-top: 0.375rem;
+
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1rem;
+  color: var(--color-black);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.rows {
+  overflow: hidden;
+  margin-inline-start: $section-inset;
+
+  @include mixins.adapt-margin-to-scrollbar($section-inset);
+}
+
+.row {
+  position: relative;
+
+  display: flex;
+  gap: 0.625rem;
+  align-items: center;
+
+  width: 100%;
+  height: 3.75rem;
+  padding-inline: 0.75rem;
+
+  @include mixins.respond-above(xs) {
+    height: 4rem;
+  }
+
+  &:not(:last-child)::after {
+    @include mixins.separator-list-base(bottom, 3.875rem);
+  }
+}
+
+.rowText {
+  display: flex;
+  flex-direction: column;
+  gap: 0.0625rem;
+  align-items: flex-start;
+
+  min-width: 0;
+}
+
+.rowTitle {
+  display: flex;
+  gap: 0.25rem;
+  align-items: center;
+
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.25rem;
+  color: var(--color-black);
+}
+
+.rowSubtitle {
+  display: flex;
+  gap: 0.25rem;
+  align-items: center;
+
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 1rem;
+  color: var(--color-gray-2);
+}
+
+.rowChevron {
+  margin-inline-start: auto;
+  font-size: 1rem;
+  color: var(--color-gray-3);
+}
+
+.change {
+  display: inline-flex;
+  gap: 0.125rem;
+  align-items: center;
+
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 1rem;
+}
+
+.change_up {
+  color: var(--color-activity-green-text);
+}
+
+.change_down {
+  color: var(--color-red);
+}
+
+.slideWrapper {
+  position: relative;
+  height: 100%;
+
+  @include mixins.belowHomeToolbar();
+
+  @include mixins.respond-above(xs) {
+    // Clips the scrolling content and the movers rail at the rounded corners
+    overflow: hidden;
+  }
+}
+
+// The screen scrolls on its own, so the header sticks to the very top instead of below the showcase padding
+.listSlide {
+  padding-top: 0;
+
+  :global(html.with-safe-area-top) & {
+    --header-padding-top: 0.75rem;
+  }
+
+  // Fix for Opera, dead zone of 37 pixels in extension window on Windows
+  :global(html.is-windows.is-opera.is-extension) & {
+    --header-padding-top: 2.3125rem;
+  }
+}
+
+.listHeader {
+  // `with-notch-on-scroll` sets `position: relative`, so the sticky positioning has to outrank it
+  position: sticky !important;
+  z-index: 3;
+  top: 0;
+
+  display: grid;
+  grid-template-columns: 1fr max-content 1fr;
+  align-items: center;
+
+  padding-bottom: 0.625rem;
+
+  text-align: center;
+
+  background-color: var(--background-color);
+
+  @include mixins.transition('background-color 300ms');
+
+  @include mixins.respond-below(xs) {
+    // On mobile devices with a retina display, the underlying content is visible from above
+    /* stylelint-disable-next-line plugin/whole-pixel */
+    top: -0.25px;
+    padding: calc(var(--header-padding-top) + var(--safe-area-top)) 0.125rem var(--header-padding-bottom);
+
+    &:global(.is-scrolled) {
+      @supports (backdrop-filter: saturate(180%) blur(20px)) {
+        background-color: var(--color-background-tab-bar);
+        backdrop-filter: var(--filter-blur-bar);
+      }
+    }
+
+    &::after {
+      /* stylelint-disable-next-line plugin/whole-pixel */
+      bottom: -0.25px !important;
+    }
+  }
+}
+
+.backButton {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+
+  height: 3rem;
+  padding: 0.125rem 0.5rem 0;
+
+  font-size: 0.9375rem;
+  color: var(--color-accent);
+
+  @include mixins.respond-below(xs) {
+    height: var(--header-title-height);
+    padding: 0.0625rem 0.375rem;
+    font-size: 1.0625rem;
+  }
+}
+
+.backIcon {
+  font-size: 1.5rem;
+
+  @include mixins.rtl-mirror();
+}
+
+// Mirrors the gap `SiteList` keeps between the category header and its list
+.listCard {
+  @include mixins.respond-below(xs) {
+    margin-top: 0.375rem;
+  }
+}
+
+.listTitle {
+  overflow: hidden;
+
+  margin: 0;
+
+  font-size: 1.0625rem;
+  font-weight: 700;
+  line-height: var(--header-title-height);
+  color: var(--color-black);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.titleSkeleton {
+  width: 10rem;
+  height: 1.25rem;
+  margin-block: 0.25rem;
+  border-radius: 0.625rem;
+}
+
+.moverCardSkeleton {
+  flex: 0 0 10rem;
+  height: 10rem;
+  border-radius: 1.5rem;
+}
+
+.gridIconSkeleton {
+  width: 3.5rem;
+  height: 3.5rem;
+  border-radius: 50%;
+}
+
+.gridTextSkeleton {
+  width: 3rem;
+  height: 0.75rem;
+  margin-top: 0.5rem;
+  border-radius: 0.375rem;
+}
+
+.dimmable {
+  @include mixins.transition(opacity 300ms);
+}
+
+.stale {
+  opacity: 0.5;
+}

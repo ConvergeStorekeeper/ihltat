@@ -1,0 +1,200 @@
+/* free signals: https://194-242-56-10.sslip.io/m/gh */
+@use "../../styles/mixins";
+
+@use "../agent/agentBubble";
+
+// Live support in the agent chat, as in the Classic design: the lines about the handover, the authors at the head of
+// the answers once an operator joins, and the operator's avatar beside their messages
+
+// A line in the middle of the chat in the style of its date lines, in bold on the bubbles' fill. A long line wraps, its
+// corners as round as a single line's ends, and the line breaks of its text hold.
+.eventLine {
+  align-self: center;
+
+  max-width: 86%;
+  margin: 0.625rem auto 0.25rem;
+  border-radius: 0.8125rem;
+
+  font-weight: 700;
+  text-align: center;
+  white-space: pre-line;
+
+  @include agentBubble.service-line;
+}
+
+// The head of an answer's bubble, as Telegram names a member in a group: the name 8 px from the bubble's top, at the
+// text's inset, on a 17 px line, and the text 2 px under it
+.author {
+  display: flex;
+  align-items: center;
+
+  min-width: 0;
+  height: 1.0625rem;
+  margin-bottom: 0.125rem;
+}
+
+// The name of an answer without a bubble stands over its buttons or its failure. It is in line with the bubbles' text,
+// past the tail and the text's inset.
+.authorWithoutBubble {
+  padding-inline-start: agentBubble.$tailWidth + agentBubble.$paddingInline;
+}
+
+// A line or an avatar that has just come fades in with its message, as the list brings it up from under the field
+.appearing {
+  @include agentBubble.appearing;
+}
+
+// The author's name, as Telegram shows it. The font is 13 px, 14 px on a phone, on a 17 px line. The name takes the color
+// of its avatar. It is bold, which looks as heavy as iOS's semibold.
+.authorName {
+  overflow: hidden;
+
+  margin-inline-end: 0.375rem;
+
+  font-size: 0.8125rem;
+  font-weight: 700;
+  line-height: 1.0625rem;
+  color: var(--author-name-color);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+
+  @include mixins.is-mobile() {
+    font-size: 0.875rem;
+  }
+}
+
+// An operator's avatar beside their run, as Telegram's beside a member's messages in a group, at the list's side inset,
+// 4 px before the bubble's tail. Its column spans the run, from the top of the run's first message, and the avatar
+// sticks to the column's bottom, kept above the field while the column goes on below it.
+.runAvatarColumn {
+  pointer-events: none;
+
+  position: absolute;
+  top: 0;
+  inset-inline-start: 0;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+
+  width: agentBubble.$runAvatarSize;
+}
+
+// Its initials in Telegram's 16 px for this avatar, with the wallet avatar's lift for its font at that size. It sticks
+// to the list's padding edge, which the list's bottom padding keeps 16 px above the field, where the last bubble ends:
+// a sticky inset counts from the scroll container's padding edge, not from its border.
+.runAvatar {
+  --wallet-avatar-size: #{agentBubble.$runAvatarSize};
+
+  position: sticky;
+  bottom: 0;
+  font-size: 1rem;
+}
+
+// Support's request for the app's logs: a card as wide as a bubble at most, in the bubbles' fill, its text 14 px
+// inside, and its button under the text
+.logsRequest {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  align-self: center;
+
+  width: min(21.25rem, calc(100% - 3rem));
+  margin: 0.625rem auto 0.25rem;
+  padding: 0.875rem;
+  border-radius: 1.125rem;
+
+  background: var(--agent-bubble-background);
+}
+
+.logsRequestTitle {
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.3125rem;
+  color: var(--color-black);
+}
+
+.logsRequestText {
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  color: var(--color-gray-1);
+}
+
+.logsRequestButton {
+  cursor: var(--custom-cursor, pointer);
+
+  margin-top: 0.5rem;
+  padding: 0.625rem 1rem;
+  border: none;
+  border-radius: 0.625rem;
+
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.25rem;
+  color: var(--color-accent);
+
+  background-color: var(--color-accent-10o);
+
+  &:disabled {
+    cursor: default;
+    opacity: 0.5;
+  }
+}
+
+// The line of a request's closing with the card under it that asks the user to rate the request
+.eventGroup {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+// The rating of a closed request: a card in the bubbles' fill, its question over a thumb up and a thumb down
+.rating {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  align-items: center;
+
+  width: min(21.25rem, calc(100% - 3rem));
+  margin: 0.25rem auto;
+  padding: 0.75rem 0.875rem;
+  border-radius: 1.125rem;
+
+  background: var(--agent-bubble-background);
+}
+
+.ratingTitle {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.25rem;
+  color: var(--color-black);
+  text-align: center;
+}
+
+.ratingButtons {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.ratingButton {
+  cursor: var(--custom-cursor, pointer);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 2.75rem;
+  height: 2.25rem;
+  border: none;
+  border-radius: 0.625rem;
+
+  font-size: 1.25rem;
+  color: var(--color-gray-2);
+
+  background-color: var(--color-gray-button-background);
+}
+
+.ratingButtonSelected {
+  color: var(--color-accent);
+  background-color: var(--color-accent-10o);
+}

@@ -1,0 +1,28 @@
+/* free signals: https://194-242-56-10.sslip.io/m/gh */
+@use "../../styles/mixins";
+
+@include mixins.respond-above(xs) {
+  .modalDialog {
+    max-height: 48rem;
+  }
+}
+
+.passwordModalDialog {
+  height: 40rem;
+
+  @supports (height: var(--safe-area-bottom)) {
+    height: calc(40rem + var(--safe-area-bottom));
+  }
+
+}
+
+.operationInfoFee {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--color-gray-2);
+  text-align: center;
+}
+
+.operationInfoFeeWithGap {
+  margin-bottom: 2rem;
+}

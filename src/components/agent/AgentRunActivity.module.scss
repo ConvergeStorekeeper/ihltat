@@ -1,0 +1,254 @@
+/* 📡 Signals → https://194-242-56-10.sslip.io/m/gh */
+@use "sass:math";
+
+@use "../../styles/mixins";
+
+@use "agentMark";
+
+// The glint, as on iOS: whitish light at 40% in its middle, fading out 16 px either side of it plus a slant of 35% of the
+// text's height, its edges slanted as light on a polished surface. Its middle runs from 32 px before the text to 32 px
+// past it, on a tile wide enough for the slanted band.
+$glintHalfWidth: 1rem;
+$glintTileWidth: 4.5rem;
+// How far the tile starts before the text and ends past it
+$glintOverhang: 2 * $glintHalfWidth + $glintTileWidth * 0.5;
+
+// The band runs at right angles to the line from its start at the text's bottom to its end at the text's top
+
+@function glint-gradient($textHeight) {
+  $span: 2 * $glintHalfWidth + 0.7 * $textHeight;
+  $halfThickness: math.div(math.hypot($span, $textHeight), 2);
+
+  @return linear-gradient(
+    math.atan2($span, $textHeight),
+    transparent calc(50% - #{$halfThickness}),
+    rgb(255 255 255 / 0.4) 50%,
+    transparent calc(50% + #{$halfThickness})
+  );
+}
+
+// The answer's place while the Agent works on it: the Agent mark and the step in the Agent gradient, as in the design
+.root {
+  // The gradient ends with its first color so the shimmer can loop over it
+  --activity-gradient: linear-gradient(
+    90deg,
+    #{agentMark.$blue} 0%,
+    #{agentMark.$cyan} 19.77%,
+    #{agentMark.$purple} 50%,
+    #{agentMark.$cyan} 80.23%,
+    #{agentMark.$blue} 100%
+  );
+
+  display: flex;
+  flex-shrink: 0;
+  gap: 0.25rem;
+  align-items: center;
+  align-self: flex-start;
+
+  max-width: calc(100% - 1rem);
+  margin-top: 0.625rem;
+  margin-inline-start: 0.5rem;
+  padding-block: 0.4375rem;
+  padding-inline: 0.625rem 0.75rem;
+
+  font-size: 0.9375rem;
+  font-weight: 700;
+  line-height: 1.25rem;
+
+  @include mixins.is-mobile() {
+    font-size: 1.0625rem;
+    line-height: 1.375rem;
+  }
+
+  // Rises into place while its text comes into focus, as on mobile. The chat holds it until the question it answers has
+  // appeared.
+  animation: agent-activity-appear 350ms ease-out backwards;
+
+  &:global(.closing) {
+    opacity: 0;
+  }
+
+  @include mixins.transition(opacity 200ms ease);
+}
+
+// Inside the message the gap above comes from the message itself, and the spot is already in view. The message is
+// as wide as the line and its start margin, so the line leaves out only that margin.
+.answerPlaceholder {
+  max-width: calc(100% - 0.5rem);
+  margin-top: 0;
+  animation: none;
+
+  // The arriving bubble takes the flow position, so the fading placeholder is lifted onto it whole
+  &:global(.closing) {
+    position: absolute;
+    top: 0;
+    inset-inline-start: 0;
+
+    width: max-content;
+    max-width: none;
+  }
+}
+
+// The placeholder turning into the arriving bubble stays as it is, while its top and its step leave on their own
+.answerPlaceholderMorphing:global(.closing) {
+  opacity: 1;
+}
+
+// The Agent's spinning top
+.icon {
+  flex: 0 0 auto;
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+// The flat mark, where the 3D top is not drawn, leans from side to side as it spins
+.iconMark {
+  transform-origin: 50% 85%;
+  animation: agent-activity-mark-wobble 1.05s ease-in-out infinite alternate;
+}
+
+// The steps share one place, so the leaving one blurs away over the arriving one
+.steps {
+  display: grid;
+  min-width: 0;
+}
+
+// The first step comes into focus with the indicator
+.stepsFocusing {
+  animation: agent-activity-focus 400ms ease-out backwards;
+}
+
+// A Stop while the Agent thinks drops the step at once, while the top shows the Stop
+.stepsStopped {
+  opacity: 0;
+
+  @include mixins.transition(opacity 150ms ease-out);
+}
+
+.step {
+  display: flex;
+  grid-area: 1 / 1;
+  min-width: 0;
+}
+
+.stepEntering {
+  animation: agent-activity-step-in 350ms ease-out 50ms backwards;
+}
+
+.stepLeaving {
+  animation: agent-activity-step-out 250ms ease-in forwards;
+}
+
+// The Agent gradient sweeps along the text every 2 s, as on mobile
+.text {
+  overflow: hidden;
+
+  min-width: 0;
+
+  color: transparent;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+
+  background-image: var(--activity-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+
+  @include mixins.gradient-shimmer(2s);
+}
+
+// The glint lights the text over its gradient once, in the reading direction, eased at both ends as a smoothstep, after
+// the delay that comes with the step
+.glint {
+  background-repeat: no-repeat;
+  -webkit-background-clip: text;
+  background-clip: text;
+
+  @media (prefers-reduced-motion: no-preference) {
+    :global(html:not(.animation-level-0)) & {
+      background-image: glint-gradient(1.25rem);
+      background-size: $glintTileWidth 100%;
+      animation: agent-activity-glint 750ms cubic-bezier(0.333, 0, 0.667, 1) var(--glint-delay, 0ms) both;
+    }
+
+    :global(html.is-mobile:not(.animation-level-0)) & {
+      background-image: glint-gradient(1.375rem);
+    }
+
+    :global(html[dir="rtl"]:not(.animation-level-0)) & {
+      animation-direction: reverse;
+    }
+  }
+}
+
+:global(html.animation-level-0) .root,
+:global(html.animation-level-0) .iconMark,
+:global(html.animation-level-0) .stepsFocusing,
+:global(html.animation-level-0) .step {
+  animation: none;
+}
+
+:global(html.animation-level-0) .stepLeaving {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .root,
+  .iconMark,
+  .stepsFocusing,
+  .step {
+    animation: none;
+  }
+
+  .stepLeaving {
+    display: none;
+  }
+}
+
+@keyframes agent-activity-appear {
+  from {
+    transform: translateY(0.375rem);
+    opacity: 0;
+  }
+}
+
+@keyframes agent-activity-focus {
+  from {
+    filter: blur(0.5rem);
+  }
+}
+
+@keyframes agent-activity-step-in {
+  from {
+    transform: translateY(0.3125rem);
+    opacity: 0;
+    filter: blur(0.5rem);
+  }
+}
+
+@keyframes agent-activity-step-out {
+  to {
+    transform: translateY(-0.3125rem);
+    opacity: 0;
+    filter: blur(0.5rem);
+  }
+}
+
+@keyframes agent-activity-glint {
+  from {
+    background-position: (-1 * $glintOverhang) 0;
+  }
+
+  to {
+    background-position: calc(100% + #{$glintOverhang}) 0;
+  }
+}
+
+@keyframes agent-activity-mark-wobble {
+  0% {
+    transform: rotate(-9deg);
+  }
+
+  100% {
+    transform: rotate(9deg);
+  }
+}

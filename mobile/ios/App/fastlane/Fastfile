@@ -1,0 +1,717 @@
+default_platform(:ios)
+
+require 'open3'
+require 'shellwords'
+require 'tmpdir'
+
+$package_json_path = '../../../../package.json'
+$workspace_path = 'App.xcworkspace'
+$project_path = '../App.xcodeproj/project.pbxproj'
+
+def env_value(name, fallback = nil)
+  value = ENV[name]
+  value.nil? || value.empty? ? fallback : value
+end
+
+# The wrapper around the lane hides fastlane's output, so the reason travels through this file.
+def report_listing_failure(error)
+  UI.error("Store listing was not applied: #{error.message}")
+  path = env_value('LISTING_FAILURE_FILE')
+  File.write(path, "#{error.class}: #{error.message}".gsub(/\s+/, ' ')[0, 300]) if path
+end
+
+# RC_NUMBER must be a bare integer; anything else (empty, or an API error body that slipped
+# through the workflow) is treated as absent so it can never reach the version name or notes.
+def rc_ordinal
+  n = env_value('RC_NUMBER')
+  n.to_s.match?(/\A\d+\z/) ? n : nil
+end
+
+# Compact provenance line for the top of the build notes: RC label + version, build time,
+# and short commit. On release/* the workflow supplies RC_NUMBER (the Nth store build off the
+# branch), so RC builds read "RC 26.7.0-rc.2 ..."; ordinary builds just lead with the version.
+def build_meta_line(version)
+  rc_number = rc_ordinal
+  is_rc = !env_value('IS_RELEASE_CANDIDATE').nil? && !rc_number.nil?
+  sha = (env_value('GITHUB_SHA') || '')[0, 7]
+  stamp = Time.now.utc.strftime('%Y-%m-%d %H:%M')
+  head = is_rc ? "RC #{version}-rc.#{rc_number}" : version
+  parts = [head, "#{stamp} UTC"]
+  parts << sha unless sha.nil? || sha.empty?
+  parts.join(' · ')
+end
+
+$variant = env_value('APP_VARIANT', 'mytonwallet').downcase
+$variant_config = {
+  'mytonwallet' => {
+    app_identifier: 'org.mytonwallet.app',
+    app_identifier_widget: 'org.mytonwallet.app.AirWidget',
+    app_identifier_notification: 'org.mytonwallet.app.notification-service',
+    profile_name: 'MyTonWallet Production profile',
+    profile_name_widget: 'MyTonWallet Production profile - Widget',
+    profile_name_notification: 'MyTonWallet Production profile - NSE',
+    scheme: 'MyTonWallet',
+    scheme_widget: 'AirWidgetExtension',
+    scheme_notification: 'MyTonWalletNotificationServiceExtension',
+    plist_path: '../../App/App/Resources/MyTonWallet/Info.plist',
+    testflight_group: 'MTW external group',
+  },
+  'gram' => {
+    app_identifier: 'io.gramwallet.app',
+    app_identifier_widget: 'io.gramwallet.app.widget',
+    app_identifier_notification: 'io.gramwallet.app.notification-service',
+    profile_name: 'Gram Wallet Production profile',
+    profile_name_widget: 'Gram Wallet Production profile - Widget',
+    profile_name_notification: 'Gram Wallet Production profile – NSE',
+    scheme: 'GramWallet',
+    scheme_widget: 'GramWalletWidgetExtension',
+    scheme_notification: 'GramWalletNotificationServiceExtension',
+    plist_path: '../../App/App/Resources/GramWallet/Info.plist',
+    testflight_group: 'Gram Wallet external group',
+  },
+}
+
+raise "Unknown APP_VARIANT: #{$variant}" unless $variant_config.key?($variant)
+
+$config = $variant_config[$variant]
+$plist_path = env_value('IOS_PLIST_PATH', $config[:plist_path])
+
+$team_id = env_value('IOS_TEAM_ID', CredentialsManager::AppfileConfig.try_fetch_value(:team_id))
+$app_identifier = env_value('IOS_APP_IDENTIFIER', $config[:app_identifier])
+$profile_name = env_value('IOS_PROFILE_NAME', $config[:profile_name])
+$scheme = env_value('IOS_SCHEME', $config[:scheme])
+$app_identifier_widget = env_value('IOS_APP_IDENTIFIER_WIDGET', $config[:app_identifier_widget])
+$profile_name_widget = env_value('IOS_PROFILE_NAME_WIDGET', $config[:profile_name_widget])
+$scheme_widget = env_value('IOS_WIDGET_SCHEME', $config[:scheme_widget])
+$app_identifier_notification = env_value('IOS_APP_IDENTIFIER_NOTIFICATION', $config[:app_identifier_notification])
+$profile_name_notification = env_value('IOS_PROFILE_NAME_NOTIFICATION', $config[:profile_name_notification])
+$scheme_notification = env_value('IOS_NOTIFICATION_SCHEME', $config[:scheme_notification])
+$testflight_group = env_value('IOS_TESTFLIGHT_GROUP', $config[:testflight_group])
+$external_beta_enabled = env_value('IOS_EXTERNAL_BETA_ENABLED', 'false') == 'true'
+$metadata_path = env_value('IOS_METADATA_PATH')
+$asc_key_id = env_value('APP_STORE_CONNECT_KEY_ID', 'TL49GJ73DP')
+$asc_issuer_id = env_value('APP_STORE_CONNECT_ISSUER_ID', '519080b4-bc5f-4d06-a889-a69254108348')
+$asc_key_path = env_value('APP_STORE_CONNECT_KEY_PATH', './AuthKey.p8')
+
+puts "$variant: #{$variant}"
+puts "$app_identifier: #{$app_identifier}"
+puts "$profile_name: #{$profile_name}"
+puts "$scheme: #{$scheme}"
+puts "$app_identifier_widget: #{$app_identifier_widget}"
+puts "$profile_name_widget: #{$profile_name_widget}"
+puts "$scheme_widget: #{$scheme_widget}"
+puts "$app_identifier_notification: #{$app_identifier_notification}"
+puts "$profile_name_notification: #{$profile_name_notification}"
+puts "$scheme_notification: #{$scheme_notification}"
+puts "$testflight_group: #{$testflight_group}"
+puts "$external_beta_enabled: #{$external_beta_enabled}"
+
+$project_data = nil
+$plist_data = nil
+
+def read_files
+  $project_data = File.read($project_path)
+  $plist_data = File.read($plist_path)
+end
+
+# Restores only what was actually read. The lanes that do not build never read these files, and
+# a lane that does can still fail in before_all between the two reads - in both cases the globals
+# below are nil, and File.write(path, nil) does not raise, it truncates the file to nothing. The
+# error hook runs on exactly those failures, so the unguarded version turned any early failure
+# into two emptied tracked files.
+def restore_files
+  File.write($project_path, $project_data) unless $project_data.nil?
+  File.write($plist_path, $plist_data) unless $plist_data.nil?
+end
+
+# Packaging and distributing are two lanes on two runners. Everything up to the binary landing in
+# App Store Connect needs Xcode and is paid for at the macOS rate; everything after it is HTTP
+# polling that a Linux runner does for a tenth of that. The packaging lane leaves this file behind
+# and the distributing lane reads it, so the second runner is handed the version and build number
+# rather than re-deriving them - the derivation depends on GITHUB_RUN_ATTEMPT and would silently
+# name a different build the moment the two jobs disagree about which attempt they belong to.
+$handoff_path = env_value('IOS_TESTFLIGHT_HANDOFF', '../testflight-handoff.json')
+
+def write_distribution_handoff(version, build_number, changelog)
+  File.write($handoff_path, JSON.pretty_generate(
+    'app_identifier' => $app_identifier,
+    'testflight_group' => $testflight_group,
+    'version' => version,
+    'build_number' => build_number.to_s,
+    'changelog' => changelog
+  ))
+  UI.success("Wrote the distribution handoff for #{version} (#{build_number}) to #{$handoff_path}")
+end
+
+def read_distribution_handoff
+  unless File.exist?($handoff_path)
+    UI.user_error!("No distribution handoff at #{$handoff_path}: the packaging lane did not run, or its " \
+      'artifact was not downloaded into this job.')
+  end
+
+  handoff = JSON.parse(File.read($handoff_path))
+  unless handoff['app_identifier'] == $app_identifier
+    UI.user_error!("Distribution app #{$app_identifier} does not match the uploaded app #{handoff['app_identifier'].inspect}")
+  end
+  $testflight_group = handoff.fetch('testflight_group')
+  version = handoff['version']
+  build_number = handoff['build_number']
+  UI.user_error!("Distribution handoff is missing a version or a build number: #{handoff.inspect}") if version.nil? || build_number.nil?
+
+  UI.message("Distributing #{version} (#{build_number}) from the handoff")
+  return version, build_number, handoff['changelog']
+end
+
+$ipa_handoff_path = env_value('IOS_IPA_HANDOFF', '../testflight-upload.ipa')
+
+def upload_from_linux?
+  ENV['IOS_UPLOAD_ON_LINUX'] == 'true'
+end
+
+# The Linux lanes never open the project and never sign anything, so the signing setup
+# below is not merely unnecessary for them - it cannot run at all on the Linux runner they live on.
+# after_all and error need no such test: restore_files restores what it read, and those lanes read
+# nothing.
+def builds_an_archive?(lane)
+  !%i[distribute upload_ipa update_listing].include?(lane.to_sym)
+end
+
+def archive_xcargs
+  args = ['-skipMacroValidation', 'CRASHLYTICS_COLLECTION_ENABLED=YES']
+  if env_value('IOS_BUILD_CHANNEL') == 'preview'
+    api_url = env_value('BRILLIANT_API_BASE_URL')
+    UI.user_error!('BRILLIANT_API_BASE_URL is required for Preview widgets') unless api_url
+    args << Shellwords.escape("WIDGET_API_BASE_URL=#{api_url}")
+  end
+  args.join(' ')
+end
+
+# Wallet secrets live in each app's dedicated App Group keychain group. A binary signed without it could
+# not reach any wallet, an app signed with another app's group could take over that app's wallets, and an
+# extension signed with any of them could query them, so none of these gets uploaded.
+KEYCHAIN_GROUPS = {
+  'org.mytonwallet.app' => 'group.org.mytonwallet.app.keychain',
+  'org.mytonwallet.app.preview' => 'group.org.mytonwallet.app.preview.keychain',
+  'io.gramwallet.app' => 'group.io.gramwallet.app.keychain',
+}.freeze
+
+# App Groups and Keychain Access Groups both make the app a member of a keychain group.
+def signed_wallet_groups(bundle_path)
+  entitlements, status = Open3.capture2('codesign', '-d', '--entitlements', '-', '--xml', bundle_path)
+  UI.user_error!("Could not read the entitlements of #{bundle_path}") unless status.success?
+  # `plutil -extract` would read the dots in these keys as a key path.
+  parsed, status = Open3.capture2('plutil', '-convert', 'json', '-o', '-', '-', stdin_data: entitlements)
+  UI.user_error!("Could not parse the entitlements of #{bundle_path}") unless status.success?
+  entitlements = JSON.parse(parsed)
+  groups = entitlements.fetch('com.apple.security.application-groups', []) +
+    entitlements.fetch('keychain-access-groups', [])
+  groups & KEYCHAIN_GROUPS.values
+end
+
+def verify_keychain_entitlements!(ipa_path, app_identifier = $app_identifier)
+  expected = KEYCHAIN_GROUPS.fetch(app_identifier) do
+    UI.user_error!("No wallet keychain group is known for #{app_identifier}")
+  end
+  Dir.mktmpdir do |directory|
+    _, status = Open3.capture2e('unzip', '-q', ipa_path, '-d', directory)
+    UI.user_error!("Could not unpack #{ipa_path}") unless status.success?
+    app = Dir[File.join(directory, 'Payload', '*.app')].first
+    UI.user_error!("#{ipa_path} contains no app") if app.nil?
+    app_groups = signed_wallet_groups(app)
+    UI.user_error!("#{File.basename(app)} is not signed with #{expected}") unless app_groups.include?(expected)
+    foreign = app_groups - [expected]
+    UI.user_error!("#{File.basename(app)} must not join #{foreign.join(', ')}") unless foreign.empty?
+    Dir[File.join(app, 'PlugIns', '*.appex')].each do |extension|
+      joined = signed_wallet_groups(extension)
+      UI.user_error!("#{File.basename(extension)} must not join #{joined.join(', ')}") unless joined.empty?
+    end
+  end
+  UI.success("#{app_identifier} is signed with #{expected} and its extensions are not")
+end
+
+def build_distribution_archive
+  derived_data = ENV.fetch('GYM_DERIVED_DATA_PATH')
+  build_app(
+    workspace: $workspace_path,
+    scheme: $scheme,
+    export_method: "app-store",
+    export_options: { provisioningProfiles: app_provisioning_profiles },
+    xcargs: archive_xcargs,
+  )
+
+  archive = lane_context.fetch(SharedValues::XCODEBUILD_ARCHIVE)
+  uploader = File.join(derived_data, 'SourcePackages/checkouts/firebase-ios-sdk/Crashlytics/upload-symbols')
+  output = env_value('IOS_DSYM_ZIP', "#{archive}.dSYMs.zip")
+  sh('bash', '../../../../deploy/upload_ios_symbols.sh', archive, uploader, output)
+end
+
+def app_provisioning_profiles
+  profiles = {
+    $app_identifier => $profile_name,
+    $app_identifier_widget => $profile_name_widget,
+    $app_identifier_notification => $profile_name_notification,
+  }
+  profiles
+end
+
+def update_version_and_build_number
+  version = JSON.parse(File.read($package_json_path))["version"]
+  # Build number = the identity of this CI execution plus a fixed offset. What App Store Connect
+  # actually enforces is uniqueness within a version train, not order: a number already uploaded
+  # under the same marketing version is refused as a duplicate, while a number lower than one
+  # already there is accepted as long as nobody has used it. Both repositories that build this app
+  # upload to the same records, on independent run counters, and the publishing one shipped 26.8.0
+  # as build 3684 the day after this one had uploaded 8759 under that same version. So the property
+  # to preserve is that no number is ever offered twice. Within one repository the derivation gives
+  # that outright, by never repeating a (run, attempt) pair. Across the two it does not: they share
+  # this formula, and all that keeps their numbers apart is the distance between the counters, with
+  # the faster one ahead. That is an operational fact, not something the code can hold, so a change
+  # to the offset or the multiplier on either side has to preserve it deliberately. The offset lifts
+  # everything above the numbers minted by the earlier App Store Connect-lookup scheme. No network
+  # call, nothing to get out of date.
+  build_offset = 3300
+
+  # The identity is the pair (run, attempt), not the run alone. GITHUB_RUN_NUMBER deliberately
+  # does not change when a run is re-run, so a job that dies after App Store Connect has already
+  # taken the binary — a flake in the steps that follow the upload, a runner shutting down
+  # mid-job — would offer that same build number on every re-run and be refused as a duplicate
+  # forever. GITHUB_RUN_ATTEMPT starts at 1 and increments per re-run; giving it the last digit
+  # lets a re-run mint a number that is fresh and still increasing. Ten attempts is what one
+  # run's decade holds, and an eleventh collides with the next run rather than overtaking it.
+  attempts_per_run = 10
+
+  # The counter is scoped to the workflow's identity and restarts at 1 if the workflow file is
+  # ever renamed; GitHub offers no way to restore it. A restarted counter replays (run, attempt)
+  # pairs that have already been spent, so it derives numbers that were already uploaded and gets
+  # them back refused as duplicates, with nothing in the error naming the rename. Fail here
+  # instead, where the cause is named.
+  run_number_floor = 390
+
+  run_number = env_value('GITHUB_RUN_NUMBER')
+  UI.user_error!('GITHUB_RUN_NUMBER is not set — the build number can only be derived in CI') if run_number.nil?
+  UI.user_error!("GITHUB_RUN_NUMBER=#{run_number.inspect} is not a bare integer") unless run_number.match?(/\A\d+\z/)
+  if run_number.to_i < run_number_floor
+    UI.user_error!("GITHUB_RUN_NUMBER=#{run_number} is below the known floor of #{run_number_floor}: the " \
+      'workflow run counter has restarted, which is what renaming the workflow file does. The counter ' \
+      'cannot be restored, so recovery takes both edits here: raise build_offset until the ' \
+      'derived build number clears every build number already uploaded, and drop run_number_floor to the ' \
+      'restarted counter. Raising the offset alone leaves this guard firing on every run.')
+  end
+
+  # Required, not defaulted: an absent or empty value would quietly mint the first attempt's build number
+  # again, which is the collision this whole derivation exists to avoid.
+  run_attempt = env_value('GITHUB_RUN_ATTEMPT')
+  UI.user_error!('GITHUB_RUN_ATTEMPT is not set — the build number can only be derived in CI') if run_attempt.nil?
+  UI.user_error!("GITHUB_RUN_ATTEMPT=#{run_attempt.inspect} is not a bare integer") unless run_attempt.match?(/\A\d+\z/)
+  unless (1..attempts_per_run).cover?(run_attempt.to_i)
+    UI.user_error!("GITHUB_RUN_ATTEMPT=#{run_attempt} is outside the #{attempts_per_run} attempts one run's " \
+      'build number can hold; dispatch a fresh run instead of re-running this one again.')
+  end
+
+  build_number = build_offset + run_number.to_i * attempts_per_run + (run_attempt.to_i - 1)
+  UI.message("iOS build number: #{build_offset} + run #{run_number} * #{attempts_per_run} " \
+    "+ (attempt #{run_attempt} - 1) = #{build_number}")
+
+  increment_version_number(version_number: version)
+  increment_build_number(skip_info_plist: true, build_number: build_number)
+
+  return version, build_number
+end
+
+def ensure_no_app_store_review_in_progress!
+  app = Spaceship::ConnectAPI::App.find($app_identifier)
+  UI.user_error!("Could not find App Store Connect app: #{$app_identifier}") if app.nil?
+
+  blocking_states = [
+    Spaceship::ConnectAPI::AppStoreVersion::AppVersionState::WAITING_FOR_REVIEW,
+    Spaceship::ConnectAPI::AppStoreVersion::AppVersionState::IN_REVIEW,
+  ].join(",")
+  blocked_versions = app.get_app_store_versions(
+    filter: {
+      appVersionState: blocking_states,
+      platform: Spaceship::ConnectAPI::Platform::IOS,
+    }
+  )
+  return if blocked_versions.empty?
+
+  details = blocked_versions.map do |version|
+    state = version.app_version_state || version.app_store_state || "unknown"
+    "#{version.version_string} (#{state})"
+  end.join(", ")
+  UI.user_error!("Cannot start App Store release while another version is in review: #{details}")
+end
+
+APP_REVIEW_NOTES_LIMIT = 4000
+
+def review_notes_with_appendix(notes, appendix, marker = appendix)
+  squash = ->(text) { text.to_s.gsub(/\s+/, ' ').strip }
+  return nil if squash.(notes).include?(squash.(marker))
+
+  [notes.to_s.rstrip, appendix.strip].reject(&:empty?).join("\n\n----\n\n")
+end
+
+# App Review asks for the index of the catalog with every submission (Guideline 4.7.4), so its
+# link is written by the lane rather than kept in the notes by hand.
+def review_notes_appendices
+  required = env_value('IOS_REVIEW_NOTES_APPENDIX').to_s.strip
+  index_url = env_value('IOS_REVIEW_CATALOG_INDEX_URL').to_s.strip
+  index = "EXPLORE CATALOG INDEX\n\nAn up-to-date index of the sites and games listed in Explore:\n#{index_url}"
+
+  # Each appendix is paired with the text that marks it as present: for the index that is the
+  # link alone, so notes naming it in other words gain no second block.
+  [[required, required], [index, index_url]].reject { |_text, marker| marker.empty? }
+end
+
+def review_notes_with_appendices(notes, appendices)
+  added = false
+  result = appendices.reduce(notes) do |held, (text, marker)|
+    extended = review_notes_with_appendix(held, text, marker)
+    added ||= !extended.nil?
+    extended || held
+  end
+  added ? result : nil
+end
+
+# The appendices are added to whatever App Store Connect holds rather than replacing it: the notes
+# also carry the reviewers' test wallet, which lives only there.
+def append_review_notes!(version)
+  appendices = review_notes_appendices
+  return if appendices.empty?
+
+  app = Spaceship::ConnectAPI::App.find($app_identifier)
+  edit_version = app&.get_edit_app_store_version(platform: Spaceship::ConnectAPI::Platform::IOS)
+  if edit_version.nil? || edit_version.version_string != version
+    UI.user_error!("No editable App Store version #{version} to add the App Review notes to")
+  end
+
+  detail = edit_version.fetch_app_store_review_detail
+  notes = review_notes_with_appendices(detail&.notes, appendices)
+  return UI.message('App Review notes already hold the required text') if notes.nil?
+
+  UI.user_error!("App Review notes would grow to #{notes.length} characters, over #{APP_REVIEW_NOTES_LIMIT}") if notes.length > APP_REVIEW_NOTES_LIMIT
+  if detail
+    detail.update(attributes: { notes: notes })
+  else
+    edit_version.create_app_store_review_detail(attributes: { notes: notes })
+  end
+  UI.success('Added the required text to the App Review notes')
+end
+
+# deliver deletes every App Review attachment it is not handed, so the attachment travels with
+# each release instead of staying in App Store Connect between versions.
+def review_attachment_path
+  path = env_value('IOS_REVIEW_ATTACHMENT_PATH')
+  return nil if path.nil?
+
+  UI.user_error!("App Review attachment #{path} is missing or empty") unless File.file?(path) && File.size?(path)
+  File.expand_path(path)
+end
+
+def find_review_materials_gaps(notes:, attachment_names:, appendices:, attachment_name:)
+  gaps = []
+  gaps << 'the notes lack the required text' if review_notes_with_appendices(notes, appendices)
+  gaps << "the attachment #{attachment_name} is missing" if attachment_name && !attachment_names.include?(attachment_name)
+  gaps
+end
+
+# The `deliver` action uploads the attachment and submits in one call, so what App Review received
+# is known only by reading the submitted version back
+def verify_review_materials!(version, attempts: 3, pause: 10)
+  appendices = review_notes_appendices
+  attachment_path = review_attachment_path
+  return if appendices.empty? && attachment_path.nil?
+
+  app = Spaceship::ConnectAPI::App.find($app_identifier)
+  filter = { versionString: version, platform: Spaceship::ConnectAPI::Platform::IOS }
+  submitted = app&.get_app_store_versions(filter: filter)&.first
+  UI.user_error!("App Store version #{version} not found to verify its App Review materials") if submitted.nil?
+
+  gaps = []
+  attempts.times do |attempt|
+    sleep(pause) if attempt.positive?
+    detail = submitted.fetch_app_store_review_detail
+    gaps = find_review_materials_gaps(
+      notes: detail&.notes,
+      attachment_names: Array(detail&.app_store_review_attachments).map(&:file_name),
+      appendices: appendices,
+      attachment_name: attachment_path && File.basename(attachment_path)
+    )
+    break if gaps.empty?
+  end
+  UI.user_error!("Version #{version} went to App Review without its materials: #{gaps.join('; ')}") unless gaps.empty?
+  UI.success('App Review notes and attachment are in place')
+end
+
+def beta_review_in_progress?(version)
+  app = Spaceship::ConnectAPI::App.find($app_identifier)
+  raise "Could not find App Store Connect app: #{$app_identifier}" if app.nil?
+
+  app.get_builds(
+    filter: {
+      "betaAppReviewSubmission.betaReviewState" => "WAITING_FOR_REVIEW,IN_REVIEW",
+      "expired" => false,
+      "preReleaseVersion.version" => version,
+    },
+    includes: "betaAppReviewSubmission,preReleaseVersion",
+    limit: 1,
+  ).any?
+end
+
+def should_distribute_external_beta?(version)
+  return false unless $external_beta_enabled
+
+  if beta_review_in_progress?(version)
+    UI.important("External beta submission skipped: another #{version} build is already in review")
+    return false
+  end
+
+  true
+rescue => exception
+  UI.important("Could not check external beta review status; skipping external submission for this build")
+  UI.verbose("#{exception.class}: #{exception.message}")
+  false
+end
+
+def beta_review_conflict_error?(exception)
+  exception.message.include?("Another build in the same train is already in beta review")
+end
+
+def expire_older_beta_reviews(version)
+  app = Spaceship::ConnectAPI::App.find($app_identifier)
+  raise "Could not find App Store Connect app: #{$app_identifier}" if app.nil?
+
+  current_version = Gem::Version.new(version)
+  app.get_builds(
+    filter: {
+      "betaAppReviewSubmission.betaReviewState" => "WAITING_FOR_REVIEW",
+      "expired" => false,
+    },
+    includes: "preReleaseVersion",
+  ).each do |build|
+    next unless build.pre_release_version.platform == Spaceship::ConnectAPI::Platform::IOS
+    next unless Gem::Version.new(build.app_version) < current_version
+
+    # Expiration cancels beta review with API-key auth and stops TestFlight installs.
+    UI.important("Expiring older beta build waiting for review: #{build.app_version} (#{build.version})")
+    build.expire!
+  end
+end
+
+platform :ios do
+  desc "Push a new beta build to TestFlight"
+
+  before_all do |lane|
+    if %i[release update_listing].include?(lane.to_sym) && $app_identifier == 'org.mytonwallet.app.preview'
+      UI.user_error!('Preview is distributed through TestFlight, not the App Store release lane')
+    end
+    app_store_connect_api_key(
+      key_id: $asc_key_id,
+      issuer_id: $asc_issuer_id,
+      key_filepath: $asc_key_path,
+      duration: 1200,
+      in_house: false
+    )
+
+    next unless builds_an_archive?(lane)
+
+    read_files
+
+    update_code_signing_settings(
+      path: "App.xcodeproj",
+      use_automatic_signing: false,
+      profile_name: $profile_name,
+      sdk: "iphoneos*",
+      team_id: $team_id,
+      targets: [$scheme],
+      code_sign_identity: "iPhone Distribution"
+    )
+
+    update_code_signing_settings(
+      path: "App.xcodeproj",
+      use_automatic_signing: false,
+      profile_name: $profile_name_widget,
+      sdk: "iphoneos*",
+      team_id: $team_id,
+      targets: [$scheme_widget],
+      code_sign_identity: "iPhone Distribution"
+    )
+
+    update_code_signing_settings(
+      path: "App.xcodeproj",
+      use_automatic_signing: false,
+      profile_name: $profile_name_notification,
+      sdk: "iphoneos*",
+      team_id: $team_id,
+      targets: [$scheme_notification],
+      code_sign_identity: "iPhone Distribution"
+    )
+  end
+
+  lane :beta do
+    version, build_number = update_version_and_build_number
+
+    build_distribution_archive
+    verify_keychain_entitlements!(lane_context[SharedValues::IPA_OUTPUT_PATH])
+
+    # The provenance line is stamped here rather than in the distributing lane so it keeps naming
+    # the moment the archive was built, not the later moment the notes were written.
+    meta_line = build_meta_line(version)
+
+    # Hand the binary over and stop there. `skip_waiting_for_build_processing` only skips the wait
+    # outright when no changelog is supplied: supply one and pilot still waits for the build to
+    # appear in App Store Connect so it can write the notes, which is the several minutes of macOS
+    # idling this split exists to remove. So the notes are not passed here at all, and nothing
+    # before this point may leave FL_CHANGELOG in the lane context either - the action picks that
+    # up on its own and it would restore the wait without appearing in these arguments.
+    if upload_from_linux?
+      FileUtils.cp(lane_context[SharedValues::IPA_OUTPUT_PATH], $ipa_handoff_path)
+      UI.success("Left #{$ipa_handoff_path} for the distribution job to upload")
+    else
+      upload_to_testflight(
+        app_identifier: $app_identifier,
+        skip_waiting_for_build_processing: true,
+        distribute_external: false,
+      )
+    end
+
+    changelog_from_git_commits(merge_commit_filtering: "exclude_merges", commits_count: 3)
+
+    # Prepend the compact provenance line to the "What to Test" notes so a tester can pin down
+    # the exact build (RC ordinal, build time, commit); the notes are the per-build field a
+    # TestFlight tester sees. Applies to every build; RC builds lead with the RC label.
+    base_notes = lane_context[SharedValues::FL_CHANGELOG] || ""
+    write_distribution_handoff(version, build_number, "#{meta_line}\n\n#{base_notes}")
+  end
+
+  desc "Upload the ipa the beta lane left behind, from the Linux distribution job"
+  lane :upload_ipa do
+    require_relative 'build_upload'
+
+    version, build_number, _changelog = read_distribution_handoff
+    app = Spaceship::ConnectAPI::App.find($app_identifier)
+    UI.user_error!("Could not find App Store Connect app: #{$app_identifier}") if app.nil?
+
+    # The token from before_all lives twenty minutes, and uploading plus waiting for Apple can outlast it.
+    api_token = Spaceship::ConnectAPI.token
+    result = AppStoreBuildUpload.upload(
+      ipa_path: $ipa_handoff_path, app_id: app.id, version: version, build_number: build_number,
+      token: -> { api_token.refresh!; api_token.text },
+    )
+    UI.success("Upload of #{version} (#{build_number}) ended in #{result}")
+  end
+
+  desc "Set the notes on the build the beta lane uploaded and submit it to the external beta"
+  lane :distribute do
+    version, build_number, changelog = read_distribution_handoff
+
+    distribute_external = should_distribute_external_beta?(version)
+    upload_params = {
+      app_identifier: $app_identifier,
+      distribute_only: true,
+      # There is no ipa here to read the platform out of, and pilot asks for it on stdin when it
+      # cannot infer one, which on a runner is a crash rather than a question.
+      app_platform: "ios",
+      # Named, not inferred. Left out, pilot distributes whichever build is newest for the app,
+      # which on a busy day is another run's binary rather than this run's.
+      app_version: version,
+      build_number: build_number,
+      changelog: changelog,
+      distribute_external: distribute_external,
+      groups: distribute_external ? $testflight_group : nil,
+      beta_app_description: "Bug fixes and performance improvements",
+      # App Store Connect finishes processing in minutes; a build still missing after half an hour
+      # is stuck on Apple's side. Fail here, where the message names the build being waited for,
+      # rather than hold the runner until the job timeout kills it with nothing to read.
+      wait_processing_timeout_duration: 1800,
+    }
+
+    begin
+      upload_to_testflight(upload_params)
+    rescue Spaceship::UnexpectedResponse => exception
+      raise unless distribute_external && beta_review_conflict_error?(exception)
+
+      UI.important("Internal TestFlight upload succeeded; external beta submission skipped because another #{version} build is in review")
+    else
+      expire_older_beta_reviews(version) if distribute_external
+    end
+  end
+
+  lane :update_listing do
+    require_relative 'store_listing'
+    mode = ENV.fetch('LISTING_MODE')
+    UI.user_error!('Invalid iOS listing mode') unless %w[text all promotional_text].include?(mode)
+    app = Spaceship::ConnectAPI::App.find($app_identifier)
+    StoreListing.update(app, ENV.fetch('LISTING_TARGET'), ENV.fetch('STORE_LISTING_PATH'), mode)
+  end
+
+  lane :release do
+    ensure_no_app_store_review_in_progress!
+    version, build_number = update_version_and_build_number
+
+    changelog_path = "../../../../changelogs/" + version + ".txt"
+    if !File.exist?(changelog_path)
+      raise "There is no changelog for version " + version
+    end
+
+    changelog = File.read(changelog_path)
+
+    build_distribution_archive
+    verify_keychain_entitlements!(lane_context[SharedValues::IPA_OUTPUT_PATH])
+
+    upload_options = {
+      app_identifier: $app_identifier,
+      skip_screenshots: true,
+      skip_metadata: false,
+      precheck_include_in_app_purchases: false,
+      submit_for_review: true,
+      submission_information: {
+        add_id_info_uses_idfa: false
+      },
+      force: true,
+      release_notes: {
+        "default" => changelog,
+        "en-US" => changelog,
+      }
+    }
+    listing = env_value('STORE_LISTING_PATH')
+    upload_options[:metadata_path] = $metadata_path if $metadata_path && !listing
+    attachment_path = review_attachment_path
+    upload_options[:app_review_attachment_file] = attachment_path if attachment_path
+
+    # Review state can change while Xcode builds the archive. Check again immediately before
+    # set_changelog can rename the editable App Store version.
+    ensure_no_app_store_review_in_progress!
+
+    # App Store Connect can have localizations that are not represented in fastlane/metadata.
+    # This updates the edit version's existing localizations before deliver submits for review.
+    set_changelog(
+      app_identifier: $app_identifier,
+      version: version,
+      changelog: changelog,
+      platform: "ios"
+    )
+    # A listing Apple refuses must not hold back the build: the version then ships with its live listing.
+    if listing
+      begin
+        require_relative 'store_listing'
+        app = Spaceship::ConnectAPI::App.find($app_identifier)
+        StoreListing.update(app, version, listing, 'all', changelog: changelog)
+      rescue StandardError => error
+        report_listing_failure(error)
+      end
+    end
+    append_review_notes!(version)
+
+    upload_to_app_store(upload_options)
+    verify_review_materials!(version)
+  end
+
+  after_all do |lane|
+    restore_files
+  end
+
+  error do |lane, exception|
+    restore_files
+  end
+
+end

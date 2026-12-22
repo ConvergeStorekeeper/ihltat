@@ -1,0 +1,2868 @@
+$auth_intro: |-
+  خزّن العملات المشفرة **بأمان** ونفّذ مدفوعات
+  البلوكتشين **بسرعة الضوء**.
+Create New Wallet: إنشاء محفظة جديدة
+Import From %count% Secret Words: استيراد من %count% عبارة استرداد
+More about %app_name%: المزيد عن %app_name%
+Creating Wallet...: جارٍ إنشاء المحفظة...
+On the count of three...: عند العد لثلاثة...
+$back_up_auth: النسخ الاحتياطي
+$back_up_security: النسخ الاحتياطي
+Confirm with: تأكيد مع
+Add an extra layer of security for your wallet in TON network.: أضف طبقة إضافية من الأمان لمحفظتك في شبكة TON.
+Sign transfers and important actions with your passcode, then confirm them in Telegram.: قم بتسجيل عمليات النقل والإجراءات المهمة باستخدام رمز المرور الخاص بك، ثم قم بتأكيدها في Telegram.
+This helps protect your funds even if your recovery phrase or keys are compromised.: وهذا يساعد على حماية أموالك حتى لو تعرضت عبارة الاسترداد أو المفاتيح الخاصة بك للاختراق.
+"Connection Fee:": "رسوم الاتصال:"
+Connect Telegram: قم بتوصيل Telegram
+Add in Gram Wallet: أضف في Gram Wallet
+Telegram will be used to confirm transfers and important actions.: سيتم استخدام Telegram لتأكيد عمليات النقل والإجراءات المهمة.
+My Telegram Account: حساب Telegram الخاص بي
+Without username: بدون اسم المستخدم
+Unlink Account: إلغاء ربط الحساب
+An extra security layer requires confirming actions in Telegram after signing.: تتطلب طبقة الأمان الإضافية تأكيد الإجراءات في Telegram بعد التوقيع.
+Confirm Connection: تأكيد الاتصال
+Confirm Disconnection: تأكيد قطع الاتصال
+$2fa_security: 2FA مع Telegram
+2FA with Telegram: 2FA مع Telegram
+Confirm operations in Telegram as a second step.: قم بتأكيد العمليات في Telegram كخطوة ثانية.
+Passwords must be equal.: يجب أن تكون كلمات المرور متساوية.
+To protect your wallet as much as possible, use a password with: لحماية محفظتك قدر الإمكان، استخدم كلمة مرور مع
+$auth_password_rule_8chars: 8 أحرف على الأقل
+$auth_password_rule_one_small_char: حرف واحد صغير
+$auth_password_rule_one_capital_char: حرف واحد كبير
+$auth_password_rule_one_digit: رقم واحد
+$auth_password_rule_one_special_char: ورمز خاص واحد
+Create a password to protect it.: قم بإنشاء كلمة مرور لحمايتها.
+Enter your password: أدخل كلمة المرور الخاصة بك
+Enter your password...: أدخل كلمة المرور الخاصة بك...
+...and repeat it: .. وكرر ذلك
+Cancel: إلغاء
+Insecure Password: كلمة مرور غير آمنة
+Your have entered an insecure password, which can be easily guessed by scammers.: لقد قمت بإدخال كلمة مرور غير آمنة، والتي يمكن للمحتالين تخمينها بسهولة.
+Continue or change password to something more secure?: هل تريد المتابعة أو تغيير كلمة المرور إلى شيء أكثر أمانًا؟
+Change: تغيير
+"%count% Secret Words": عبارات الاسترداد %count%
+Secret Words: عبارات الاسترداد
+$auth_import_mnemonic_description: يمكنك استعادة الوصول إلى محفظتك بإدخال **%counts% عبارة استرداد** التي دوّنتها عند إنشاء المحفظة.
+Let’s make sure your secrets words are recorded correctly.: لنتأكد من أنك دوّنت عبارات الاسترداد بشكل صحيح.
+$check_words_description: لنتحقق الآن من أنك كتبت عبارات الاسترداد بشكل صحيح.
+$mnemonic_list_description: اكتب هذه الكلمات **بالترتيب الصحيح** واحفظها في **مكان آمن**.
+$private_key_description: احفظ هذا المفتاح الخاص **بشكل صحيح** وقم بتخزينه في **مكان آمن**.
+$mnemonic_warning: |-
+  لا ترسلها أو تظهرها لأي شخص،
+  لا تدخله في أي مكان.
+View Secret Words: عرض عبارات الاسترداد
+View %chain% Private Key: عرض المفتاح الخاص %chain%
+Can be imported to non-multichain wallets for %chain%.: يمكن استيرادها إلى محافظ غير متعددة السلسلة لـ %chain%.
+Can be imported to any multichain wallet supporting %chain%.: يمكن استيرادها إلى أي محفظة متعددة السلاسل تدعم %chain%.
+Let's Check: دعونا نتحقق
+Let's Check!: دعونا نتحقق!
+Safety Rules: قواعد السلامة
+$safety_rules_private_key_one: في الشاشة التالية سترى **المفتاح الخاص %chain%**. احفظه بشكل صحيح و**خزنه في مكان آمن**.
+$safety_rules_private_key_two: فهو يسمح بـ **فتح محفظتك** إذا فقدت كلمة المرور الخاصة بك أو الوصول إلى هذا الجهاز.
+$safety_rules_private_key_three: إذا رأى أي شخص آخر هذا المفتاح الخاص، **قد تُسرق أموالك**. **لا ترسله أو تعرضه لأي شخص**، ولا حتى للمطورين أو الدعم الفني.
+$safety_rules_one: في الشاشة التالية سترى **عبارات الاسترداد**. اكتبها بالترتيب الصحيح و**خزنها في مكان آمن**.
+$safety_rules_two: إنها تسمح بـ **فتح محفظتك** إذا فقدت كلمة المرور الخاصة بك أو الوصول إلى هذا الجهاز.
+$safety_rules_three: إذا رأى أي شخص آخر هذه العبارات، **قد تُسرق أموالك**. **لا ترسلها لأي شخص**، ولا حتى للمطورين أو الدعم الفني.
+Continue: متابعة
+Close: يغلق
+Back: رجوع
+Search...: يبحث...
+Main menu: القائمة الرئيسية
+TON Proxy: TON Proxy
+Toggle TON Proxy: تبديل TON Proxy
+Back Up Secret Words: نسخ عبارات الاسترداد احتياطيًا
+Settings: إعدادات
+About %app_name%: حول %app_name%
+Exit: خروج
+Remove Wallet: إزالة المحفظة
+Remove Wallets: إزالة المحافظ
+Something went wrong.: حدث خطأ ما.
+Something went wrong: حدث خطأ ما
+Logo: الشعار
+$about_description1: قم بتخزين العملات المشفرة بشكل آمن، واستكشف التطبيقات اللامركزية، وقم بإجراء مدفوعات blockchain بسرعة **سرعة الضوء**.
+$about_description2: المحفظة **غير احتجازية وآمنة**. المطورون **لا يملكون** حق الوصول إلى أموالك أو سجل التصفح أو أي معلومات أخرى.
+What is TON Proxy?: ما هو TON Proxy؟
+$about_extension_description1: يفتح TON Proxy طريقة **للإنترنت اللامركزي** من خلال السماح بالوصول المجهول إلى TON Sites.
+More info and demo.: مزيد من المعلومات والعرض التوضيحي.
+$about_proxy_magic_description: للاستمتاع **بالإنترنت اللامركزي** والوصول إلى **TON Sites**، لا تتردد في تثبيت %extension_link%.
+$about_extension_link_text: "**امتداد %app_name%**"
+Is it open source?: هل هو مفتوح المصدر؟
+$about_wallet_github: نعم إنه كذلك. لا تتردد في استكشاف %github_link% لدينا.
+$about_github_link_text: "**مستودع جيثب**"
+Is there a community?: هل هناك مجتمع؟
+$about_wallet_community: بالتأكيد، مرحبًا بك في %community_link%.
+$about_community_link_text: "**قناة Telegram**"
+Currency History: تاريخ العملة
+Net Worth: صافي القيمة
+Price: سعر
+Enter Password: أدخل كلمة المرور
+Send: يرسل
+Add Wallet: أضف المحفظة
+Done: منتهي
+Delete: يمسح
+Delete Saved Address: حذف العنوان المحفوظ
+Are you sure you want to remove this address from your saved ones?: هل أنت متأكد أنك تريد إزالة هذا العنوان من عناوينك المحفوظة؟
+Address removed from saved: تمت إزالة العنوان من الحفظ
+Warning!: تحذير!
+$logout_without_backup_warning: لم تقم بعمل نسخة احتياطية لهذه المحفظة. إذا قمت بإزالته الآن، فسوف تفقد الوصول إلى الرموز المميزة الخاصة بك وNFTs.
+$logout_accounts_without_backup_warning: لم تقم بعمل نسخة احتياطية من %links%. إذا قمت بالمتابعة، فسوف تفقد الوصول إلى الرموز المميزة الخاصة بك وNFTs.
+$logout_current_wallet_warning: سيؤدي هذا إلى إزالة المحفظة الحالية من التطبيق.
+$logout_selected_wallet_warning: سيؤدي هذا إلى إزالة المحفظة المحددة من التطبيق.
+$logout_selected_wallets_warning: سيؤدي هذا إلى إزالة المحافظ المحددة من التطبيق.
+$logout_all_wallets_warning: سيؤدي هذا إلى إزالة جميع المحافظ من التطبيق.
+$secret_words_backup_reminder: تأكد من حفظ **عبارات الاسترداد** احتياطيًا.
+$all_secret_words_backup_reminder: تأكد من حفظ جميع **عبارات الاسترداد** احتياطيًا.
+$secret_word_input_aria_label: "كلمة الاسترداد %number%"
+Create Deposit Link: إنشاء رابط الإيداع
+$receive_invoice_description: |-
+  يمكنك تحديد المبلغ والغرض منه
+  الدفع لإنقاذ المرسل بعض الوقت.
+Amount: كمية
+Comment: تعليق
+Comment or Memo: تعليق أو Memo
+Share this URL to receive %token%: قم بمشاركة URL لتحصل على %token%
+Invoice Link Copied: تم نسخ رابط الفاتورة
+Theme: سمة
+Language: لغة
+Enable Animations: تمكين الرسوم المتحركة
+Animations: الرسوم المتحركة
+Enable Seasonal Theming: تمكين السمات الموسمية
+Seasonal Theming: السمات الموسمية
+Enable Landscape Mode: تمكين الوضع الأفقي
+Disable Seasonal Theming: تعطيل السمات الموسمية
+You can always enable seasonal theming again in the appearance settings.: يمكنك دائمًا تمكين السمات الموسمية مرة أخرى في إعدادات المظهر.
+Base Currency: العملة الأساسية
+Investor View: عرض المستثمر
+Toggle Investor View: تبديل عرض المستثمر
+Hide Tiny Transfers and Spam: إخفاء التحويلات الصغيرة والرسائل المزعجة
+Toggle Hide Tiny Transfers and Spam: تبديل إخفاء التحويلات الصغيرة والرسائل المزعجة
+Network: شبكة
+Developer Options: خيارات المطور
+All Wallet Versions: جميع إصدارات المحفظة
+Create TON-Only Wallet: إنشاء محفظة TON فقط
+Confirmation: تأكيد
+Signing Data: بيانات التوقيع
+Contract Initialization Data: بيانات تهيئة العقد
+$dont_have_required_token: ليس لديك التوكن المطلوب لإرساله، ولكن يمكن استبداله.
+$unknown_token_address: عنوان رمزي غير معروف.
+$dont_have_required_nft: ليس لديك NFT المطلوب لإرساله.
+$state_init_invalid: بيانات تهيئة العقد غير صالحة.
+$signature_warning: يعد التوقيع على البيانات المخصصة أمرًا خطيرًا للغاية. استخدمه فقط إذا كنت تثق بمصدره.
+Sign: لافتة
+Done!: منتهي!
+Signing Confirmed: تم تأكيد التوقيع
+Activity Details: تفاصيل النشاط
+No activities found: لم يتم العثور على أي أنشطة
+Comment Copied: تم نسخ التعليق
+Copy Text: نسخ النص
+Copy Description: نسخ الوصف
+Description Copied: الوصف منسوخ
+Message Copied: تم نسخ الرسالة
+Sender: مرسل
+Recipient: متلقي
+Spender: الجهة المصرح لها
+Token Approval: موافقة الرمز المميز
+Allowance: حد السماح
+"%chain% Address Copied": تم نسخ عنوان %chain%
+Repeat: يكرر
+Switch Account: تبديل الحساب
+Copy wallet address: انسخ عنوان المحفظة
+View address on %explorer_name%: عرض العنوان على %explorer_name%
+You have just created a new wallet: لقد قمت للتو بإنشاء محفظة جديدة
+Assets: أصول
+Activity: نشاط
+$home_activity: النشاط
+NFT: NFT
+No NFTs yet: لا يوجد NFTs حتى الآن
+No hidden NFTs.: لا توجد رموز NFT مخفية.
+$nft_explore_offer: |-
+  استكشف السوق لاكتشافه
+  مجموعات NFT الحالية.
+Received: تلقى
+Sent: مرسل
+$transaction_from: من %address%
+$transaction_to: إلى %address%
+$transaction_on: على %address%
+Wallet is not backed up: لم يتم الاحتفاظ بنسخة احتياطية من المحفظة
+Testnet Version: نسخة Testnet
+Error reading clipboard: خطأ في قراءة الحافظة
+$fee_value: رسوم %fee%
+$fee_value_with_colon: "الرسوم: %fee%"
+Pay fee with %stars_symbol%: ادفع الرسوم باستخدام %stars_symbol%
+Loading...: تحميل...
+No price data: لا توجد بيانات الأسعار
+Price Copied: السعر منسوخ
+Recipient Address: عنوان المستلم
+Wallet address or domain: عنوان المحفظة أو المجال
+Incorrect address: عنوان غير صحيح
+Incorrect address.: عنوان غير صحيح.
+Paste: لصق
+Insufficient balance: رصيد غير كاف
+Insufficient Balance: رصيد غير كافي
+$seed_phrase_scam_warning: |-
+  لا تحتوي هذه المحفظة على أموال كافية لتغطية رسوم سحب الرموز المميزة.
+
+  يبدو أن هذه عملية **احتيال** شائعة حيث يتم تشجيعك على إيداع أموالك الخاصة لتغطية الرسوم.
+
+  **لا تقم بإيداع** أموالك الخاصة، فقد تخسرها! تعرف على المزيد حول هذا الأمر وغيره من عمليات الاحتيال في %help_center_link% الخاص بنا.
+$help_center_prepositional: مركز المساعدة
+Optional: خياري
+What went wrong?: ما الخطأ الذي حدث؟
+$send_token_symbol: أرسل %symbol%
+Is it all ok?: هل كل شيء على ما يرام؟
+Receiving Address: عنوان الاستلام
+Contract Address: عنوان العقد
+Fee: مصاريف
+Edit: يحرر
+Regenerate: إعادة التوليد
+Confirm: يتأكد
+Data Signed: البيانات الموقعة
+Details: تفاصيل
+View details: عرض التفاصيل
+Change password visibility: تغيير رؤية كلمة المرور
+Amount value: قيمة المبلغ
+Save Address: حفظ العنوان
+Name: اسم
+Save: يحفظ
+Copy: ينسخ
+Remove from Saved: إزالة من المحفوظة
+View on Explorer: عرض على اكسبلورر
+No suggestions, you're on your own!: لا توجد اقتراحات، أنت لوحدك!
+Play Sounds: تشغيل الأصوات
+Focus on asset value rather than current balance: التركيز على قيمة الأصول بدلا من الرصيد الحالي
+$logout_confirm: قم بإزالة **جميع** المحافظ
+$tiny_transfers_help: "إخفاء التحويلات التي تقل قيمتها عن $%value%. ضع في اعتبارك: غالبًا ما يتم إرسال مبالغ صغيرة بواسطة مرسلي البريد العشوائي والمحتالين."
+Today: اليوم
+Total: المجموع
+Zoom Out: كل الوقت
+Yesterday: أمس
+Now: الآن
+$receive_description: امسح رمز QR هذا ضوئيًا أو شارك العنوان لتعبئة رصيد المحفظة.
+Wrong password, please try again.: كلمة المرور خاطئة، يرجى المحاولة مرة أخرى.
+Appearance: مظهر
+Light: ضوء
+Dark: مظلم
+System: نظام
+$stake_asset: حصة %symbol%
+Add Stake: أضف حصة
+"🔒 %amount% %symbol% staked elsewhere": "\u200F🔒 \u200E%amount% %symbol%\u200F في استيكينغ آخر"
+"Unlock your %symbol% to access higher-yield staking.": "حرّر %symbol% الخاصة بك للوصول إلى استيكينغ بعائد أعلى."
+"💎 Higher-yield staking available": "💎 يتوفر استيكينغ بعائد أعلى"
+"Tap to restake your %symbol% with higher returns.": "اضغط لإعادة استيكينغ %symbol% الخاصة بك مع عوائد أعلى."
+"Restake Now": "أعد الاستيكينغ الآن"
+Earn from your tokens while holding them: اربح من الاحتفاظ بـ %symbol%
+Current APY: أبي الحالي
+Est. Yearly Earnings: "\u200FEST. الأرباح السنوية"
+Staking Details: تفاصيل التوقيع المساحي
+Why this is safe: لماذا هذا آمن
+$safe_staking_description1: الستاكينغ **لامركزي بالكامل** ويتم تشغيله بواسطة العقود الذكية **TON Liquid Scking** الرسمية.
+$safe_staking_description2: سيتم استخدام الحصة المودعة للتحقق من صحة شبكة %chain% كجزء من جوهر **إثبات الحصة**.
+$safe_staking_description3: يمكنك سحب حصتك في **أي وقت** وسيتم إيداعها مرة أخرى في حسابك خلال **يومين**.
+$safe_staking_description_jetton1: إن تخزين الرموز المميزة **لامركزي بالكامل** ويتم تشغيله بواسطة العقود الذكية **مفتوحة المصدر** التي طورتها %jvault_link% واجتازت **عمليات التدقيق الأمني**.
+$safe_staking_description_jetton2: يمكنك سحب حصتك في **أي وقت** وسيتم إيداعها مرة أخرى في حسابك **على الفور**.
+$min_value: الحد الأدنى %value%
+Est. balance in a year: "\u200FEST. الرصيد في السنة"
+Confirm Staking: تأكيد التوقيع المساحي
+View: منظر
+Stake More: حصة أكثر
+Staking: التوقيع المساحي
+Currently Staked: راهنة حاليا
+Total Staked: إجمالي الرهان
+Total Stakers: مجموع ستيكرز
+Unstake: غير مستقر
+Earning History: تاريخ الكسب
+$total: "الإجمالي: %value%"
+$unstake_asset: إلغاء تثبيت %symbol%
+Amount to unstake: المبلغ المراد فكه
+Confirm Unstaking: تأكيد عدم الثبات
+$unstaking_when_receive: سوف تتلقى وديعتك غير المستحقة في %time%.
+$unstaking_when_receive_with_amount: سوف تتلقى %amount% غير المقيد في %time%.
+$unstaking_when_receive_with_amount_ethena: ستتمكن من استلام %amount% غير المقيد في %time%.
+$unstake_insufficient_balance: يجب أن يكون لديك %balance% في رصيدك الرئيسي حتى تتمكن من متابعة عملية الإزالة.
+at %annual_yield%: في %annual_yield%
+Est. %annual_yield%: EST. %annual_yield%
+Staked: راهن
+$stake_action: حصة
+Unstaked: غير مقيد
+Not staked: غير مراهنة
+Unstaking: غير مؤكد
+$unstake_action: غير مستقر
+The network fee has slightly changed, try sending again.: لقد تغيرت رسوم الشبكة قليلاً، حاول الإرسال مرة أخرى.
+Transfer was unsuccessful. Try again later.: لم ينجح النقل. حاول مرة أخرى لاحقًا.
+Action Partially Completed: اكتمل الإجراء جزئيًا
+$action_partially_completed_description: "اكتملت %completed% من أصل %total% عمليات. لم تكتمل العمليات المتبقية. تحقق من نشاطك قبل المحاولة مرة أخرى."
+Check Your Activity: تحقّق من سجل نشاطك
+$action_status_unknown_description: "ربما تم تنفيذ طلبك بالفعل. تحقّق من سجل نشاطك ورصيدك قبل المحاولة مجددًا لتجنّب إرساله مرتين."
+$action_will_continue_in_background: سيستمر الإجراء في الخلفية.
+Invalid amount: مبلغ غير صالح
+Invalid address: عنوان غير صالح
+Domain is not connected to a wallet: المجال غير متصل بالمحفظة
+Unexpected error: خطأ غير متوقع
+Unexpected Error: خطأ غير متوقع
+Earn: يكسب
+Earning: كسب
+Unexpected: خطأ غير متوقع
+You can save this address for quick access while sending.: يمكنك حفظ هذا العنوان للوصول إليه بسرعة أثناء الإرسال.
+Stake Again: حصة مرة أخرى
+Earned: حصل
+$staking_history_earned: حصل
+Select wallet to use on this app: حدد المحفظة لاستخدامها في هذا التطبيق
+Connect: يتصل
+Already Connected: متصل بالفعل
+Return to the dapp to proceed, or reconnect.: ارجع إلى التطبيق اللامركزي للمتابعة، أو أعد الاتصال.
+Dapp Disconnected: تم قطع اتصال Dapp
+Please reconnect your wallet from the dapp.: يرجى إعادة توصيل محفظتك في dapp.
+Dapp Not Responding: داب لا يستجيب
+You may need to reconnect your wallet from the dapp if this keeps happening.: قد تحتاج إلى إعادة توصيل محفظتك في التطبيق اللامركزي إذا استمر حدوث ذلك.
+Payload: الحمولة
+$many_transactions:
+  zeroValue: لا التحويلات
+  oneValue: نقل %count%
+  otherValue: تحويلات %count%
+Total Amount: المبلغ الإجمالي
+$unstaking_short: غير مؤكد
+Handle ton:// links: "التعامل مع طن: // الروابط"
+Back up wallet to have full access to it: قم بعمل نسخة احتياطية من المحفظة للوصول إليها بشكل كامل
+Consider More Secure Version: فكر في إصدار أكثر أمانًا
+Install our native app or browser extension.: قم بتثبيت تطبيقنا الأصلي أو امتداد المتصفح.
+Scam: غش
+Scam comment is hidden.: تعليق احتيال مخفي.
+Display: عرض
+Nested Transaction: معاملة متداخلة
+Disconnect All Apps: افصل جميع التطبيقات
+Disconnect: قطع الاتصال
+Disconnect App: قطع اتصال التطبيق
+Disconnect Apps: افصل التطبيقات
+Are you sure you want to disconnect?: هل أنت متأكد أنك تريد قطع اتصال %dappname%؟
+Are you sure you want to disconnect all websites?: هل أنت متأكد أنك تريد قطع اتصال جميع مواقع الويب؟
+Logged in with %app_name%: تم تسجيل الدخول باستخدام %app_name%
+No active connections: لا توجد اتصالات نشطة
+Other: آخر
+Portfolio: مَلَفّ
+Performance, insights and P&L: الأداء والرؤى والأرباح والخسائر
+Overview: ملخص
+Total Balance: الرصيد الإجمالي
+Net Change: صافي التغيير
+No data: لا توجد بيانات
+Total Value: القيمة الإجمالية
+Tracked asset value over time.: تتبع قيمة الأصول مع مرور الوقت.
+Total P&L: إجمالي الربح والخسارة
+Daily P&L: الربح والخسارة اليومية
+Portfolio Share: حصة المحفظة
+Current allocation across tracked assets.: التخصيص الحالي عبر الأصول المتعقبة.
+Deep history analysis will be available in upcoming updates.: سيكون تحليل التاريخ العميق متاحًا في التحديثات القادمة.
+By Chain: بواسطة السلسلة
+$portfolio_other_chains: أخرى
+No chain balances: لا أرصدة السلسلة
+Native: محلي
+Stablecoins: العملات المستقرة
+Altcoins: العملات البديلة
+Asset Mix: مزيج الأصول
+No asset balances: عدم وجود أرصدة الأصول
+No staked assets: لا الأصول المرهونة
+Entire Period: الفترة بأكملها
+"Asset %asset%": الأصل %asset%
+Assets & Activity: الأصول والنشاط
+Token Settings: إعدادات التوكن
+Add Token: إضافة توكن
+Delete Token: حذف التوكن
+Are you sure you want to delete?: هل أنت متأكد أنك تريد حذف %token%؟
+Hide Tokens With No Cost: إخفاء الرموز دون أي تكلفة
+Localized Token Names: الأسماء المترجمة
+Sort By Cost: فرز حسب التكلفة
+Update %app_name%: تحديث %app_name%
+Connect Ledger: قم بتوصيل Ledger
+Connecting to your Ledger...: جارٍ الاتصال بـ Ledger...
+Failed to connect: فشل الاتصال
+Ledger Connected!: "\u200FLedger متصل!"
+Select Ledger Wallets: حدد محافظ Ledger
+"%count% Selected": "%count% تم التحديد"
+Add: يضيف
+Try Again: حاول ثانية
+Driver: سائق
+Unlock it and open the %chain% App: افتحه وافتح تطبيق %chain%
+Maybe you need to check the password or change the driver.: ربما تحتاج إلى التحقق من كلمة المرور أو تغيير برنامج التشغيل.
+Confirm via Ledger: قم بالتأكيد عبر Ledger
+$ledger_confirm_progress: قم بتأكيد %current% من %total%
+Declined: انخفض
+Switch to the newly opened tab to connect Ledger.: قم بالتبديل إلى علامة التبويب المفتوحة حديثًا للاتصال Ledger.
+Once connected, switch back to this window to proceed.: بمجرد الاتصال، قم بالتبديل مرة أخرى إلى هذه النافذة للمتابعة.
+The time on your device is incorrect, sync it and try again.: الوقت الموجود على جهازك غير صحيح، قم بمزامنته وحاول مرة أخرى.
+Name or Address...: الاسم أو العنوان...
+Such error, many tabs: مثل هذا الخطأ، العديد من علامات التبويب
+$many_tabs_error_description: |-
+  يدعم %app_name% علامة تبويب نشطة واحدة فقط مع التطبيق.
+  يرجى إعادة تحميل هذه الصفحة لمواصلة استخدام علامة التبويب هذه أو إغلاقها.
+Reload App: إعادة تحميل التطبيق
+Token Not Found: لم يتم العثور على التوكن
+Try another keyword or address.: جرّب كلمة رئيسية أو عنوانًا آخر.
+Decrypt: فك التشفير
+Encrypted Message: رسالة مشفرة
+Message is encrypted: الرسالة مشفرة
+Agree: يوافق
+$swap_action: تبديل
+$swap_batch_tx_duration_hint: قد يستغرق الإرسال ما يصل إلى دقيقة واحدة.
+Swap: تبديل
+You Sell: أنت تبيع
+You Buy: تشتري
+Swap Details: تفاصيل المبادلة
+Blockchain Fee: رسوم البلوكشين
+Included: متضمنة
+Price Impact: تأثير السعر
+Minimum Received: الحد الأدنى المستلم
+Slippage: الانزلاق
+$swap_from_to: قم بتبديل %from% %icon% %to%
+The exchange rate is below market value!: سعر الصرف %value% أقل من القيمة السوقية!
+Invalid Pair: التبديل غير متاح
+Unsupported Pair: زوج غير مدعوم
+We do not recommend to perform an exchange, try to specify a lower amount.: لا ننصح بإجراء عملية تبادل، حاول تحديد مبلغ أقل.
+$swap_minimum_received_tooltip1: هذا هو أقل قدر من الرموز الجديدة التي ستحصل عليها من هذه المبادلة، مع الأخذ في الاعتبار ظروف السوق الحالية، وتحمل الانزلاق، والتأثير المحتمل على السعر.
+$swap_minimum_received_tooltip2: إنه الحد الأدنى المتوقع، ولكن إذا تغيرت الظروف كثيرًا أثناء معالجة المبادلة الخاصة بك، فقد يكون المبلغ النهائي أقل.
+$swap_price_impact_tooltip1: يوضح هذا مقدار تأثير تجارتك على سعر التوكن.
+$swap_price_impact_tooltip2: الصفقات الكبيرة يمكن أن تجعل السعر يرتفع أو ينخفض ​​أكثر. أقل عادة ما يكون أفضل.
+Slippage is the difference between the expected and actual trade price caused by price changes during execution.: الانزلاق هو الفرق بين سعر التداول المتوقع والسعر الفعلي بسبب تغيرات السعر أثناء التنفيذ.
+$swap_slippage_tooltip1: يحدد هذا المبلغ المسموح للسعر بالتغيير قبل معالجة المبادلة الخاصة بك.
+$swap_slippage_tooltip2: إذا تغير السعر أكثر من هذه القيمة أثناء معالجة المبادلة الخاصة بك، فسيتم إلغاء طلبك.
+Slippage not specified: الانزلاق غير محدد
+Slippage too high: الانزلاق مرتفع جدًا
+Not Enough %symbol%: لا يكفي %symbol%
+Use Responsibly: استخدم بمسؤولية
+$auth_responsibly_description1: "%app_name% هي محفظة **ذاتية الحراسة**، مما يعني أنك **أنت فقط** تتمتع بالتحكم الكامل، والأهم من ذلك، **المسؤولية الكاملة** عن أموالك."
+$auth_responsibly_description2: تُخزّن مفاتيحك الخاصة على جهازك وقد تتعرض **لهجمات القراصنة**. إذا كان جهازك مصابًا **ببرامج ضارة**، فمن المرجح أن تُسرق أموالك.
+$auth_responsibly_description3: فريق %app_name% **ليس مسؤولاً** عن سلامة أموالك، تمامًا كما أن الشركة المصنعة لجهاز الكمبيوتر الخاص بك أو مزود الإنترنت ليس مسؤولاً.
+$auth_responsibly_description4: "**لا تخزّن أبدًا** كل أموالك في مكان واحد. **نوّع** واستخدم برامج وأجهزة مختلفة. احرص دائمًا على **إجراء بحثك الخاص** وتعلّم المزيد عن أمان العملات المشفرة."
+Start Wallet: ابدأ المحفظة
+$auth_backup_warning_notice: تحتاج الآن إلى **نسخ المفاتيح السرية احتياطيًا** يدويًا في حال نسيت كلمة المرور أو فقدت الوصول إلى هذا الجهاز.
+$ledger_verify_address: تحقق دائمًا من العنوان الذي تم لصقه باستخدام جهاز Ledger الخاص بك.
+$ledger_not_ready: "\u200FLedger غير متصل أو تطبيق %chain% غير مفتوح."
+Verify now: تحقق الآن
+Invalid address format. Only URL Safe Base64 format is allowed.: تنسيق العنوان غير صالح. يُسمح فقط بتنسيق URL Safe Base64.
+Swap Placed: تم وضع المبادلة
+Swapping: مبادلة
+Swapped: مبادلة
+Swap Again: مبادلة مرة أخرى
+Terms of Use: شروط الاستخدام
+Privacy Policy: سياسة الخصوصية
+Insufficient liquidity: سيولة غير كافية
+$swap_quote_unavailable: لا توجد عروض
+$swap_service_unavailable: المبادلة غير متاحة
+This address is new and never received transfers before.: هذا العنوان جديد ولم يتم استقبال تحويلات من قبل.
+Create Backup: إنشاء نسخة احتياطية
+Sending: إرسال
+$send_action: يرسل
+Failed: فشل
+Refunded: ردها
+On Hold: في الانتظار
+Expired: منتهي الصلاحية
+In Progress: في تَقَدم
+Waiting for Payment: في انتظار الدفع
+Blockchain: بلوكتشين
+Your address on another blockchain: عنوانك على blockchain آخر
+Please provide an address of your wallet in %blockchain% blockchain to receive bought tokens.: يرجى تقديم عنوان محفظتك في %blockchain% blockchain لتلقي الرموز المميزة المشتراة.
+The time for sending coins is over.: لقد انتهى وقت إرسال العملات المعدنية.
+You have not sent the coins to the specified address.: لم تقم بإرسال العملات المعدنية إلى العنوان المحدد.
+Exchange failed and coins were refunded to your wallet.: فشل التبادل وتم رد العملات المعدنية إلى محفظتك.
+Swap Expired: انتهت صلاحية المبادلة
+Address for %blockchain% transfer: عنوان نقل %blockchain%
+Password must contain %length% digits.: يجب أن تحتوي كلمة المرور على أرقام %length%.
+Deposit Link: رابط الإيداع
+Minimum amount: الحد الأدنى %value%
+Maximum amount: الحد الأقصى لـ %value%
+Display Tray Icon: أيقونة عرض الدرج
+Auto-Updates: التحديثات التلقائية
+Biometric Authentication: المصادقة البيومترية
+If you turn off biometric protection, you will need to create a password.: إذا قمت بإيقاف تشغيل الحماية البيومترية، فستحتاج إلى إنشاء كلمة مرور.
+Enter your current password: أدخل كلمة المرور الحالية الخاصة بك
+Turn On Biometrics: قم بتشغيل القياسات الحيوية
+Enabling biometric confirmation will reset the password.: سيؤدي تمكين التأكيد البيومتري إلى إعادة تعيين كلمة المرور.
+Biometric Registration: التسجيل البيومتري
+Step 1 of 2. Registration: الخطوة 1 من 2. التسجيل
+Step 2 of 2. Verification: الخطوة 2 من 2. التحقق
+Download Logs: تحميل السجلات
+Copy Logs: نسخ السجلات
+Logs Copied: تم نسخ السجلات
+Biometric setup failed.: فشل إعداد المقاييس الحيوية.
+Biometric confirmation failed.: فشل التأكيد البيومتري.
+Failed to disable biometrics.: فشل في تعطيل القياسات الحيوية.
+Biometric Confirmation: التأكيد البيومتري
+Create Password: إنشاء كلمة المرور
+Complete: مكتمل
+Verification: تَحَقّق
+Connect Biometrics: ربط القياسات الحيوية
+Use Password: استخدم كلمة المرور
+Biometrics Disabled: القياسات الحيوية معطلة
+Biometrics Enabled: تم تمكين القياسات الحيوية
+A request is already pending: الطلب معلق بالفعل
+Please confirm action using biometrics: يرجى تأكيد الإجراء باستخدام القياسات الحيوية
+Scan QR Code: مسح رمز الاستجابة السريعة
+Open the QR scanner.: افتح الماسح الضوئي QR.
+Open scanner in ${applicationName}: فتح الماسح الضوئي في ${applicationName}
+Scan a code with ${applicationName}: امسح رمزًا ضوئيًا باستخدام ${applicationName}
+Scan QR: مسح QR
+Scan QR with ${applicationName}: مسح QR ضوئيًا باستخدام ${applicationName}
+Account: حساب
+Accounts: الحسابات
+Networks: الشبكات
+Blockchains: سلاسل البلوكشين
+All Chains: جميع سلاسل البلوكشين
+"You will still be able to receive and send tokens in hidden chains.": "سيظل بإمكانك استلام الرموز وإرسالها على سلاسل البلوكشين المخفية."
+"Sort by Value": "الترتيب حسب القيمة"
+"Automatically sort and hide chains based on your portfolio.": "رتّب سلاسل البلوكشين وأخفِها تلقائيًا بناءً على محفظتك."
+"Hidden chains will still be available to receive and send tokens, but won’t appear in the main list.": "ستظل سلاسل البلوكشين المخفية متاحة لاستلام الرموز وإرسالها، لكنها لن تظهر في القائمة الرئيسية."
+"Move Up": "تحريك لأعلى"
+"Move Down": "تحريك لأسفل"
+Tokens: الرموز
+Receive Funds: تلقي الأموال
+Open the receive screen.: افتح شاشة الاستلام.
+Receive with ${applicationName}: تلقي مع ${applicationName}
+Add crypto with ${applicationName}: أضف التشفير باستخدام ${applicationName}
+Open receive in ${applicationName}: فتح الاستلام في ${applicationName}
+Send Token: إرسال رمز
+Open Token: فتح التوكن
+Open ${target} in ${applicationName}: افتح ${target} في ${applicationName}
+Show ${target} in ${applicationName}: إظهار ${target} في ${applicationName}
+Open the token screen.: افتح شاشة التوكن.
+Open the send screen.: افتح شاشة الإرسال.
+Send token with ${applicationName}: إرسال التوكن مع ${applicationName}
+Send crypto with ${applicationName}: أرسل التشفير باستخدام ${applicationName}
+Open send in ${applicationName}: فتح إرسال ${applicationName}
+Permission denied. Please grant camera permission to use the QR code scanner.: تم رفض الإذن. يرجى منح الكاميرا الإذن لاستخدام الماسح الضوئي لرمز الاستجابة السريعة.
+This QR Code is not supported: رمز الاستجابة السريعة هذا غير مدعوم
+An error on the server side. Please try again.: خطأ من جانب الخادم. يرجى المحاولة مرة أخرى.
+Address Saved: تم حفظ العنوان
+US Dollar: الدولار الأمريكي
+Euro: اليورو
+Russian Ruble: الروبل الروسي
+Chinese Yuan: اليوان الصيني
+Bitcoin: بيتكوين
+$max_balance: "الحد الأقصى: %balance%"
+$send_recipient_invalid: غير صالح
+$send_recipient_not_compatible: غير متوافق
+$send_recipient_self_transfer: لا يمكنك الإرسال إلى نفسك
+$unstake_information_instantly: سوف تحصل على الودائع الخاصة بك على الفور
+Select Token: حدد التوكن
+$token_picker_hidden: المخفية
+MY: لي
+Popular: شائع
+Not Found: لم يتم العثور عليه
+Wallet is ready!: المحفظة جاهزة!
+Wallet is imported!: المحفظة مستوردة!
+Create a code to protect it: قم بإنشاء رمز لحمايته
+Enter your code again: أدخل الرمز الخاص بك مرة أخرى
+Code set successfully: تم تعيين الرمز بنجاح
+Use Touch ID: استخدم اللمس ID
+Use Face ID: استخدم الوجه ID
+Connect Touch ID: قم بتوصيل المس ID
+Connect Face ID: ربط الوجه ID
+Not Now: ليس الآن
+Touch ID: المس ID
+Face ID: الوجه ID
+Turn Off Touch ID: قم بإيقاف تشغيل اللمس ID
+Turn Off Face ID: قم بإيقاف تشغيل الوجه ID
+Turn Off Biometrics: قم بإيقاف تشغيل القياسات الحيوية
+Enter code: أدخل الرمز
+Enter code or use Face ID: أدخل الرمز أو استخدم Face ID
+Enter code or use Touch ID: أدخل الرمز أو استخدم المس ID
+Enter code or use biometrics: أدخل الرمز أو استخدم القياسات الحيوية
+Wrong code, please try again: رمز خاطئ، يرجى المحاولة مرة أخرى
+Scan your fingerprint: مسح بصمة الإصبع الخاصة بك
+Incorrect code, please try again.: الرمز غير صحيح، يرجى المحاولة مرة أخرى.
+Correct: صحيح
+Confirm Action: تأكيد الإجراء
+Confirm Swap: تأكيد المبادلة
+Confirm Rewards Claim: تأكيد المطالبة بالمكافآت
+"%amount% to %address%": "%amount% إلى %address%"
+"%amount_from% to %amount_to%": "%amount_from% إلى %amount_to%"
+Failed to enable biometrics.: فشل في تمكين القياسات الحيوية.
+Please try to confirm your biometrics again: يرجى محاولة تأكيد القياسات الحيوية الخاصة بك مرة أخرى
+Unknown error: خطأ غير معروف
+Are you sure you want to disable Face ID?: هل أنت متأكد أنك تريد تعطيل Face ID؟
+Are you sure you want to disable Touch ID?: هل أنت متأكد أنك تريد تعطيل Touch ID؟
+Are you sure you want to disable biometrics?: هل أنت متأكد أنك تريد تعطيل القياسات الحيوية؟
+"Yes": نعم
+Biometric confirmation failed: فشل التأكيد البيومتري
+No Activity: لا يوجد نشاط
+Loading Activity: جارٍ تحميل النشاط
+Loading More Activity: جارٍ تحميل المزيد من النشاط
+Your activity history is loading.: جارٍ تحميل سجل نشاطك.
+Taking Longer Than Usual: يستغرق وقتًا أطول من المعتاد
+Activity history is taking longer to load. Please check back shortly.: يستغرق تحميل سجل النشاط وقتًا أطول من المعتاد. يُرجى العودة بعد قليل.
+Activity Unavailable: النشاط غير متاح
+Activity history is temporarily unavailable. We’ll try again shortly.: سجل النشاط غير متاح مؤقتًا. سنحاول مجددًا بعد قليل.
+Fund: تمويل
+Buy with Card: الشراء بالبطاقة
+Buy with Crypto: الشراء باستخدام التشفير
+Add funds to swap: أضف رصيدًا للتبديل
+Direct swap unavailable: التبديل المباشر غير متاح
+"Direct exchange unavailable": "التبادل المباشر غير متاح"
+"To receive %buy_token%, first receive %token%, then exchange it for %buy_token%.": "لاستلام %buy_token%، استلم %token% أولًا، ثم بادله مقابل %buy_token%."
+Swap on an external service: التبديل عبر خدمة خارجية
+Buy with a card or receive crypto to fund this swap.: اشترِ عملات مشفرة بالبطاقة أو استلم عملات مشفرة لتوفير رصيد لهذا التبديل.
+Buy crypto or choose another token to sell.: اشترِ عملات مشفرة أو اختر رمزًا آخر للبيع.
+Your balances are small. Add funds or choose another token to swap.: أرصدتك منخفضة. أضف رصيدًا أو اختر رمزًا آخر للتبديل.
+To buy %buy_token%, first buy %token%, then swap it for %buy_token%.: لشراء %buy_token%، اشترِ %token% أولًا، ثم بدّله مقابل %buy_token%.
+Open %provider% to swap this pair in the browser.: افتح %provider% لتبديل هذا الزوج في المتصفح.
+"Better rate is available if you add %amount% %symbol% for network fee.": "يتوفر سعر صرف أفضل إذا أضفت %amount% %symbol% لتغطية رسوم الشبكة."
+Buy %token%: شراء %token%
+Open %provider%: فتح %provider%
+Cannot load widget: لا يمكن تحميل القطعة
+Cannot open this page in the app: لا يمكن فتح هذه الصفحة في التطبيق
+Error: خطأ
+Explore: يستكشف
+$lockdown_mode_enabled_title: تم تمكين وضع التأمين
+$lockdown_mode_walletconnect_unavailable: "\u200FWalletConnect غير متوفر في وضع التأمين. لاستخدامه، قم بتعطيل وضع التأمين لـ %app_name% في الإعدادات > الخصوصية والأمان > وضع التأمين > تكوين تصفح الويب."
+No partners yet: لا يوجد شركاء حتى الآن
+Clear: واضح
+Unavailable: غير متاح
+$unstake_up_to_information: على الفور – حتى %value%
+$all_balance: "الكل: %balance%"
+$unstaking_not_enough_balance: يجب أن يكون لديك %value% في رصيدك الرئيسي حتى تتمكن من متابعة عملية الإزالة.
+$ledger_verify_address_on_device: يرجى التحقق من العنوان الموجود على Ledger الخاص بك.
+Wallet Versions: إصدارات المحفظة
+$read_more_about_wallet_version: اقرأ المزيد حول أنواع عقود المحفظة على %link%.
+$current_wallet_version: إصدار محفظتك الحالي هو %version%.
+You have tokens on other versions of your wallet. You can import them from here.: لديك رموز مميزة على إصدارات أخرى من محفظتك. يمكنك استيرادها من هنا.
+$wallet_switch_version_1: يمكنك أيضًا استخدام %action%.
+$wallet_switch_version_2: التبديل إلى إصدار محفظة آخر
+or import from: أو الاستيراد من
+or enter manually: أو أدخلها يدويًا
+Insufficient fee: رسوم غير كافية
+$insufficient_fee: "رسوم غير كافية: %fee%"
+Required: مطلوب
+Comment is too long.: التعليق طويل جدًا.
+Memo: Memo
+Memo Copied: تم نسخ Memo
+$hide_tokens_no_cost_help: "إخفاء الرموز المميزة التي تقل قيمتها عن $%value%. ضع في اعتبارك: غالبًا ما يتم إرسال الرموز المميزة التي لا قيمة لها بواسطة مرسلي البريد العشوائي والمحتالين. على نفس الشاشة أدناه، يمكنك إخفاء الرموز الفردية."
+No internet connection. Please check your connection and try again.: لا يوجد اتصال بالإنترنت. يرجى التحقق من اتصالك والمحاولة مرة أخرى.
+To use this feature, first enable Face ID in your phone settings.: لاستخدام هذه الميزة، قم أولاً بتمكين Face ID في إعدادات هاتفك.
+To use this feature, first enable biometrics in your phone settings.: لاستخدام هذه الميزة، قم أولاً بتمكين القياسات الحيوية في إعدادات هاتفك.
+Open Settings: افتح الإعدادات
+No Price: لا يوجد سعر
+$dapp_transfer_tokens_burn: حرق %amount%
+$dapp_dns_set_wallet_payload: تغيير المحفظة المرتبطة للمجال %domain% إلى %address%
+$dapp_dns_delete_wallet_payload: حذف المحفظة المرتبطة للمجال %domain%
+$dapp_dns_change_record_payload: تغيير سجل "%category%" للمجال %domain% إلى %value%
+$dapp_dns_delete_record_payload: حذف سجل "%category%" للمجال %domain%
+$dapp_token_bridge_pay_swap_payload: تأكيد التبادل عبر جسر عبر السلسلة
+$dapp_liquid_staking_deposit_payload: إيداع في عمادا السائل
+$dapp_liquid_staking_vote_payload: التصويت بـ "%vote%" لاقتراح %votingAddress%
+$dapp_single_nominator_change_validator_payload: تغيير عنوان مدقق عقد التوقيع المساحي SingleNominator إلى %address%
+$dapp_single_nominator_withdraw_payload: سحب %amount% من عقد التوقيع المساحي SingleNominator
+$dapp_vesting_add_whitelist_payload: إضافة %address% إلى القائمة البيضاء للمحفظة
+$dapp_teleitem_start_auction_payload: Starting auction of %name% with a min bid of %amount%
+$dapp_teleitem_cancel_auction_payload: Cancelling auction of %name%
+$dapp_teleitem_deploy_payload: First bid for %name% with a min bid of %amount%
+$dapp_teleitem_bid_info_payload: Auction bid of %amount%
+$dapp_teleitem_return_bid_payload: Auction bid refund
+Time synchronization issue. Please ensure your device's time settings are correct.: مشكلة مزامنة الوقت. يرجى التأكد من صحة إعدادات الوقت بجهازك.
+Data Copied: تم نسخ البيانات
+URL Copied: تم نسخ URL
+Private Key Copied: تم نسخ المفتاح الخاص
+Contract Initialization Data Copied: تم نسخ بيانات تهيئة العقد
+$state_init_deploys_wallet: سيتم إنشاء محفظة %version% على عنوان المستلم إذا لم يكن هناك شيء بعد.
+$state_init_deploys_contract: سيتم إنشاء عقد ذكي على عنوان المستلم إذا لم يكن هناك شيء بعد.
+$state_init_not_deployable: ستتجاهل الشبكة هذه البيانات، ولن يتم إنشاء أي شيء.
+Open NFT Collection: افتح مجموعة NFT
+Previous: سابق
+Next: التالي
+Updating: تحديث
+Insufficient %token% for fee.%fee%: "%token% غير كافية للرسوم.%fee%"
+Send NFT: أرسل NFT
+Send Collectible: إرسال تحصيل
+Send Collectibles: إرسال المقتنيات
+$nfts_burned:
+  zeroValue: تم حرق %count% NFTs
+  oneValue: تم حرق %count% NFT
+  otherValue: تم حرق %count% NFTs
+No NFT selected: لم يتم تحديد NFT
+Cannot be sent: لا يمكن إرسالها
+NFT is for sale: "\u200FNFT للبيع"
+More actions: المزيد من الإجراءات
+Open on %explorer_name%: مفتوح على %explorer_name%
+Swap is not supported in Testnet.: المبادلة غير مدعومة في Testnet.
+Swap is not yet supported by Ledger.: المبادلة غير مدعومة حتى الآن بواسطة Ledger.
+Buying with card is not supported in Testnet.: الشراء باستخدام البطاقة غير مدعوم في Testnet.
+Staking is not supported in Testnet.: التوقيع المساحي غير مدعوم في Testnet.
+Get Support: احصل على الدعم
+$transfer_link_expired: انتهت صلاحية رابط النقل
+$transfer_text_and_bin_exclusive: لا يمكن استخدام معلمات النص وbin معًا
+$unsupported_deeplink_parameter: يحتوي هذا الرابط لموضع معين على معلمات غير مدعومة.
+$unsupported_chain: "\u200Fblockchain غير مدعوم."
+$token_chain_not_supported_by_wallet: "محفظتك الحالية لا تدعم %chain%. أنشئ محفظة متعددة السلاسل لاستخدام هذا الرمز."
+Successfully: بنجاح
+Estimated Time: الوقت المقدّر
+$utxo_confirmations:
+  zeroValue: "%count% من %max% تأكيدات"
+  oneValue: "%count% من %max% تأكيد"
+  twoValue: "%count% من %max% تأكيدات"
+  fewValue: "%count% من %max% تأكيدات"
+  manyValue: "%count% من %max% تأكيدًا"
+  otherValue: "%count% من %max% تأكيد"
+$utxo_estimated_time: "~ %duration%"
+Unstake More: إلغاء المزيد
+Are you sure you want to burn this NFT? It will be lost forever.: |-
+  هل أنت متأكد أنك تريد حرق NFT؟
+  وسوف تضيع إلى الأبد.
+$multi_burn_nft_warning: |-
+  سوف تقوم بحرق ملف %amount% NFTs. قد تستغرق العملية ~%duration%. يرجى عدم إغلاق التطبيق أو تبديل المحافظ حتى الانتهاء.
+
+  سيتم فقدان NFTs إلى الأبد.
+$duration_minutes:
+  zeroValue: دقائق %count%
+  oneValue: دقيقة %count%
+  otherValue: دقائق %count%
+$multi_send_nft_warning: قد تستغرق العملية حوالي دقيقة (دقائق) %duration%. يرجى عدم إغلاق التطبيق وعدم تبديل الحسابات حتى يتم الانتهاء منه.
+Burn NFT: حرق NFT
+Burn Collectibles: حرق المقتنيات
+Burn: يحرق
+Private Key: مفتاح خاص
+"%amount% NFTs":
+  zeroValue: لا يوجد NFTs
+  oneValue: "%amount% NFT"
+  twoValue: "%amount% NFTs"
+  fewValue: "%amount% NFTs"
+  manyValue: "%amount% NFTs"
+  otherValue: "%amount% NFTs"
+1 NFT: 1 NFT
+1 NFT Selected: تم تحديد 1 NFT
+"%amount% NFTs Selected":
+  zeroValue: لم يتم تحديد أي NFT
+  oneValue: "تم تحديد %amount% NFT"
+  twoValue: "تم تحديد %amount% NFTs"
+  fewValue: "تم تحديد %amount% NFTs"
+  manyValue: "تم تحديد %amount% NFTs"
+  otherValue: "تم تحديد %amount% NFTs"
+For sale. Cannot be sent and burned: للبيع. لا يمكن إرسالها وحرقها
+Select: يختار
+Send All: أرسل الكل
+Burn All: حرق الكل
+Select All: حدد الكل
+Collection: مجموعة
+Unnamed Collection: مجموعة غير محددة
+Transaction ID Copied: تم نسخ المعاملة ID
+Your %blockchain% Address: عنوان %blockchain% الخاص بك
+My %blockchain% Address: عنوان %blockchain% الخاص بي
+"%blockchain% Address": عنوان %blockchain%
+$view_only_wallet_receive_warning: |-
+  **وضع العرض: هذه ليست محفظتك**
+  تحقق بعناية قبل إرسال الأموال.
+Vesting: استحقاق
+Vesting Balance: رصيد الاستحقاق
+Ready to Unfreeze: جاهز لفك التجميد
+You will receive your unfrozen coins in a few minutes.: سوف تتلقى عملاتك المعدنية غير المجمدة في بضع دقائق.
+Vesting Schedule: جدول الاستحقاق
+Loyal User Airdrop: المستخدم المخلص Airdrop
+Unfrozen: غير مجمدة
+Missed: مٌفتَقد
+Frozen: المجمدة
+until %date%: حتى %date%
+$until_date_capitalized: حتى %date%
+"%volume% in %amount% parts": "%volume% في أجزاء %amount%"
+Unfreeze: قم بإلغاء التجميد
+Claim: مطالبة
+Confirm Unfreezing: تأكيد إلغاء التجميد
+Insufficient Balance for Fee: رصيد غير كافي للرسوم
+$fee_value_bold: "**الرسوم:** %fee%"
+"%app_name% Features": ميزات %app_name%
+Security: حماية
+To avoid entering the passcode every time, you can use biometrics.: لتجنب إدخال رمز المرور في كل مرة، يمكنك استخدام القياسات الحيوية.
+To avoid entering the password every time, you can use biometrics.: لتجنب إدخال كلمة المرور في كل مرة، يمكنك استخدام القياسات الحيوية.
+Change Passcode: تغيير رمز المرور
+Change Password: تغيير كلمة المرور
+Confirm Password: تأكيد كلمة المرور
+The passcode will be changed for all your wallets.: سيتم تغيير رمز المرور لجميع محافظك.
+The password will be changed for all your wallets.: سيتم تغيير كلمة المرور لجميع محافظك.
+Password Changed!: تم تغيير كلمة المرور!
+Passcode Changed!: تم تغيير رمز المرور!
+New code set successfully: تم تعيين الكود الجديد بنجاح
+Codes don’t match: الرموز غير متطابقة
+Enter your new code: أدخل الرمز الجديد الخاص بك
+Re-enter your new code: أعد إدخال الرمز الجديد الخاص بك
+Install on Desktop: تثبيت على سطح المكتب
+Install on Mobile: التثبيت على الجوال
+Install App: تثبيت التطبيق
+Hide: يخفي
+Hide and Report: إخفاء وإبلاغ
+Hide and Report NFT: إخفاء NFT والإبلاغ عنه
+Report: إبلاغ
+Report NFT: الإبلاغ عن NFT
+This NFT will remain hidden on this device and be reported.: سيظل NFT هذا مخفيًا على هذا الجهاز وسيتم الإبلاغ عنه.
+Only Hide: إخفاء فقط
+Do you also want to report this NFT as inappropriate? It will be then permanently removed on this device.: هل تريد أيضًا الإبلاغ عن هذا الـ NFT باعتباره غير لائق؟ ستتم إزالته نهائيًا من هذا الجهاز بعد ذلك.
+This NFT will be permanently hidden on this device and reported.: سيتم إخفاء NFT هذا نهائيًا على هذا الجهاز والإبلاغ عنه.
+Hidden NFTs: "\u200FNFTs المخفية"
+Hidden By Me: مخفي من قبلي
+Probably Scam: ربما عملية احتيال
+$settings_nft_probably_scam_description: تم تعطيل NFTs تلقائيًا بواسطة الحماية ضد الاحتيال. يمكنك إعادة العناصر الضرورية إلى الصفحة الرئيسية إذا كنت تعتقد أنها مدرجة في هذه القائمة عن طريق الخطأ.
+Unhide: إظهار
+Hide All: إخفاء الكل
+Hide NFT: إخفاء NFT
+Reload Page: إعادة تحميل الصفحة
+Open in Safari: فتح في Safari
+Open in Browser: فتح في المتصفح
+CopyURL: انسخ URL
+Share: يشارك
+Unhide NFT: إظهار NFT
+$unhide_nft_warning: هل أنت متأكد أنك تريد إظهار %name%؟ يبدو NFT مشبوهًا وقد لا يتطابق مع اسمه ووصفه.
+Hide NFTs: إخفاء NFTs
+Are you sure you want to hide this NFT collection containing %number% NFTs?: هل أنت متأكد أنك تريد إخفاء مجموعة NFT التي تحتوي على %number% NFTs؟
+Are you sure you want to hide these %number% NFTs?: هل أنت متأكد أنك تريد إخفاء %number% NFTs؟
+Show: يعرض
+Confirm Sending: تأكيد الإرسال
+Confirm Burning: تأكيد الحرق
+Confirm Passcode: تأكيد رمز المرور
+Enter your code: أدخل الرمز الخاص بك
+$hardware_blind_sign_not_enabled: للمتابعة، قم بتمكين خيار "Blind Signing" في إعدادات تطبيق %chain% على Ledger.
+Switch to W5: قم بالتبديل إلى W5
+Not Scam: لا احتيال
+Untitled: بدون عنوان
+Multichain: متعدد السلاسل
+$swap_too_small_amount: كمية صغيرة جدًا
+$swap_slippage_violation: فشلت محاكاة المبادلة بسبب انتهاك الانزلاق. يرجى المحاولة مرة أخرى.
+$not_enough_symbol_lowercase: لا يكفي %symbol%
+Enter Secret Words: أدخل عبارات الاسترداد
+Turn this off so you can manually download updates and verify signatures.: قم بإيقاف تشغيل هذا حتى تتمكن من تنزيل التحديثات يدويًا والتحقق من التوقيعات.
+InvalidMnemonic: عبارات الاسترداد غير صالحة
+NFT Menu: قائمة NFT
+Connection Type: نوع الاتصال
+Ledger is not supported on this device: "\u200FLedger غير مدعوم على هذا الجهاز"
+Connect your Ledger: قم بتوصيل Ledger الخاص بك
+$app_lock_description: عند تمكين قفل التطبيق، يظهر رمز القفل على البطاقة في الصفحة الرئيسية. استخدامه لقفل %app_name%.
+App Lock: قفل التطبيق
+Auto-Lock: القفل التلقائي
+Disabled: عاجز
+30 seconds: 30 ثانية
+3 minutes: 3 دقائق
+10 minutes: 10 دقائق
+If away for 30 sec: إذا كنت بعيدا لمدة 30 ثانية
+If away for 3 min: إذا كنت بعيدا لمدة 3 دقائق
+If away for 10 min: إذا كنت بعيدا لمدة 10 دقيقة
+Unlock: فتح
+This address mimics another address that you previously interacted with.: يحاكي هذا العنوان عنوانًا آخر تفاعلت معه مسبقًا.
+Biometric authentication failed: فشلت المصادقة البيومترية
+Authentication is already configured: تم إعداد المصادقة بالفعل
+Reset biometrics in security settings, or use a passcode.: قم بإعادة ضبط القياسات الحيوية في إعدادات الأمان، أو استخدم رمز المرور.
+Add Tokens: إضافة الرموز
+No tokens yet: لا توجد رموز حتى الآن
+$no_tokens_description: احصل على الرموز المميزة من محفظة أخرى، أو ببساطة قم بتمكين الرموز المميزة المفضلة في إعدادات المراقبة.
+Exchange Rate: سعر الصرف
+Install Card: تثبيت البطاقة
+Reset Card: إعادة تعيين البطاقة
+Return Test Card: إرجاع بطاقة الاختبار
+Return this test card to the reserve? The purchase price will not be refunded.: هل تريد إرجاع بطاقة الاختبار هذه إلى الاحتياطي؟ لن يتم رد مبلغ الشراء.
+Apply Palette: تثبيت لوحة
+Reset Palette: إعادة ضبط اللوحة
+Notifications & Sounds: الإخطارات والأصوات
+Sounds: يبدو
+Push Notifications: الإشعارات الفورية
+Select up to %count% wallets for notifications: حدد ما يصل إلى محافظ %count% للإشعارات
+Accumulated Rewards: المكافآت المتراكمة
+$swap_reverse_prohibited: من المستحيل تحديد مبلغ الشراء لهذا الزوج من الرموز المميزة
+Blockchain Fee Details: تفاصيل رسوم البلوكشين
+Final Fee: الرسوم النهائية
+Excess: إفراط
+$fee_details: |-
+  يجب خصم %full_fee% على الفور من محفظتك لدفع الرسوم. سيتم إرجاع جزء من هذا **في** %excess_symbol% إليك كفائض في غضون بضع دقائق.
+
+  هذه هي الطريقة التي يعمل بها %chain_name% Blockchain.
+$fee_details_reserve: "يجب أن يتوفر في محفظتك %full_fee% لإرسال هذه المعاملة. تُخصم الرسوم النهائية فقط، ويبقى الباقي في محفظتك."
+Got It: فهمتها
+Wallet: محفظة
+Trending: تتجه
+No Data: لا توجد بيانات
+Toggle fullscreen: تبديل ملء الشاشة
+Transaction ID: المعاملة ID
+Help Center: مركز المساعدة
+"%app_name% Tips": نصائح %app_name%
+Open %nft_marketplace%: افتح %nft_marketplace%
+Link Copied: تم نسخ الرابط
+Share Link: مشاركة الرابط
+$dapp_return_details: |-
+  سيتم خصم %fee_amount% على الفور من محفظتك لدفع الرسوم.
+
+  سيتم إرجاع %received_amount% إليك خلال بضع دقائق.
+$dapp_return_disclaimer: المبلغ المُعاد المعروض غير مضمون، وقد تتلاعب به التطبيقات اللامركزية الضارة. ألغِ العملية إذا لم تكن متأكدًا من موثوقية هذه الخدمة.
+Additional Amount Sent: المبلغ الإضافي المرسل
+Show Sensitive Data: إظهار البيانات الحساسة
+Hide Sensitive Data: إخفاء البيانات الحساسة
+Copy Address: نسخ العنوان
+Copy Transaction ID: نسخ المعاملة ID
+Requesting Unstake: طلب فك الارتباط
+Requested Unstake: طلب فك الارتباط
+Unstake Requested: طلب فك الارتباط
+$request_unstake_action: طلب إلغاء الاشتراك
+Calling Contract: عقد الدعوة
+Called Contract: يسمى العقد
+$call_contract_action: عقد الاتصال
+Deploying Contract: نشر العقد
+Deployed Contract: عقد منتشر
+$deploy_contract_action: نشر العقد
+Minting: سك العملة
+Minted: سكت
+$mint_action: نعناع
+Burning: حرق
+Burned: محترق
+$burn_action: يحرق
+Futures Deposit: إيداع في العقود الآجلة
+$futures_deposit_action: إيداع في العقود الآجلة
+Futures Withdrawal: سحب من العقود الآجلة
+$futures_withdraw_action: سحب من العقود الآجلة
+Updating Address: تحديث العنوان
+Updated Address: العنوان المحدث
+$update_address_action: تحديث العنوان
+Updating Site: تحديث الموقع
+Updated Site: الموقع المحدث
+$update_site_action: تحديث الموقع
+Updating Subdomains: تحديث النطاقات الفرعية
+Updated Subdomains: النطاقات الفرعية المحدثة
+$update_subdomains_action: تحديث النطاقات الفرعية
+Updating Storage: تحديث التخزين
+Updated Storage: تخزين محدث
+$update_storage_action: تحديث التخزين
+Deleting Domain Record: حذف سجل المجال
+Deleted Domain Record: سجل المجال المحذوف
+$delete_domain_record_action: حذف سجل المجال
+Renewing Domain: تجديد النطاق
+Renewed Domain: النطاق المتجدد
+$renew_domain_action: تجديد المجال
+Providing Liquidity: توفير السيولة
+Provided Liquidity: السيولة المقدمة
+$provide_liquidity_action: توفير السيولة
+Withdrawing Liquidity: سحب السيولة
+Withdrawn Liquidity: السيولة المسحوبة
+$withdraw_liquidity_action: سحب السيولة
+Bounced: ارتد
+Bouncing: كذاب
+$bounce_action: ترتد
+NFT Auction Bid: عرض مزاد NFT
+Started Auction: Started Auction
+Starting Auction: Starting Auction
+$start_nft_auction_action: Start Auction
+Cancelled Auction: Cancelled Auction
+Cancelling Auction: Cancelling Auction
+$cancel_nft_auction_action: Cancel Auction
+Bidding at NFT Auction: المزايدة في مزاد NFT
+Buying NFT: شراء NFT
+Bought NFT: اشترى NFT
+$buy_nft_action: شراء NFT
+Sold NFT: تم بيعها NFT
+Selling NFT: بيع NFT
+$sell_nft_action: بيع NFT
+Receiving: الاستلام
+$receive_action: يستلم
+Change Palette: تغيير لوحة
+Palette: لوحة
+Unlock New Palettes: فتح لوحات جديدة
+Get a unique My Wallet Card to unlock new palettes.: احصل على بطاقة My Wallet الفريدة لفتح لوحات جديدة.
+Mint Cards: بطاقات النعناع
+Card has been upgraded!: تمت ترقية البطاقة!
+"MintCardQuoteExpired": "لم تُرسل الدفعة. تحقّق من سعر البطاقة وتوفّرها مجددًا."
+$mint_card_result: سيتم **سك** بطاقة NFT و **تثبيتها تلقائيًا** خلال دقيقة واحدة.
+Unique: فريد
+Get a card with unique background and personalized palette for wallet interface.: احصل على بطاقة ذات خلفية فريدة ولون مميز مخصص لواجهة المحفظة.
+Get custom accent color for wallet interface.: احصل على لون مميز لواجهة المحفظة.
+Easily send your upgraded card to friends.: أرسل بطاقتك المطوّرة إلى أصدقائك بسهولة.
+Sell or auction your card on marketplaces.: بع بطاقتك أو اعرضها في مزاد على الأسواق.
+Transferable: قابلة للتحويل
+Easily send your upgraded card to any of your friends.: أرسل بطاقتك التي تمت ترقيتها بسهولة إلى أي من أصدقائك.
+Tradable: قابلة للتداول
+Sell or auction your card on third-party NFT marketplaces.: قم ببيع بطاقتك أو بيعها بالمزاد العلني في أسواق NFT التابعة لجهات خارجية.
+Upgrade for %amount% %currency%: الترقية إلى %amount% %currency%
+"%amount% sold": تم بيع %amount%
+This card has been sold out: لقد تم بيع هذه البطاقة
+"Mint starts in %time%": "يبدأ السكّ خلال %time%"
+"Congrats! Your first %card% comes at %percent% off.": "تهانينا! تحصل على أول %card% بخصم %percent%."
+"Most active users get %percent% off their first %card%. Trade or stake to qualify for next time!": "يحصل المستخدمون الأكثر نشاطًا على خصم %percent% على أول %card%. تداول أو قم بالتخزين لتتأهل في المرة القادمة!"
+"%amount% unique cards total":
+  zeroValue: "إجمالي البطاقات الفريدة: %amount%"
+  oneValue: "إجمالي البطاقات الفريدة: %amount%"
+  twoValue: "إجمالي البطاقات الفريدة: %amount%"
+  fewValue: "إجمالي البطاقات الفريدة: %amount%"
+  manyValue: "إجمالي البطاقات الفريدة: %amount%"
+  otherValue: "إجمالي البطاقات الفريدة: %amount%"
+Import Existing Wallet: استيراد المحفظة الموجودة
+View Any Address: عرض أي عنوان
+View Mode: وضع العرض
+"%counts% Secret Words": عبارات الاسترداد %counts%
+Address or Domain: العنوان أو المجال
+$import_view_account_note: أضف **أي** عنوان **لمراقبة** نشاطه.
+$view_mode: منظر
+Import Wallet: استيراد المحفظة
+Please top up your %token% balance.: يرجى تعبئة رصيد %token% الخاص بك.
+Remember Passcode: تذكر رمز المرور
+Remember Password: تذكر كلمة المرور
+App will not ask for signature for %minutes% minutes after last entry.: لن يطلب التطبيق توقيعًا لمدة دقائق %minutes% بعد آخر إدخال.
+Auto-Exit: الخروج التلقائي
+Log out of all wallets after failed attempts.: تسجيل الخروج من جميع المحافظ بعد محاولات فاشلة.
+"%count% attempts": "%count% محاولات"
+Preview: معاينة
+$preview_not_guaranteed: نتيجة المعاينة **غير مضمونة** و **يمكن تزويرها** بواسطة الخدمة.
+Unverified Source: مصدر لم يتم التحقق منه
+DappurlTrustStatusInvalidTitle: عدم تطابق المجال
+$DappurlTrustStatusInvalidHelp: الأصل لا يتطابق مع المجال الذي تم التحقق منه لهذا التطبيق. تابع فقط إذا كنت تثق بهذا الموقع.
+DappurlTrustStatusDangerousTitle: موقع ضار محتمل
+$DappurlTrustStatusDangerousHelp: تم وضع علامة على هذا النطاق على أنه خطير من خلال عمليات التحقق الأمني. الاتصال قد يعرض أموالك للخطر. استمر فقط إذا كنت متأكدًا تمامًا.
+$reopen_in_iab: من فضلك، استخدم %app_name% %mobileAppButton% أو %browserExtensionButton% لتجنب هذا التحذير.
+$reopen_in_iab_explore: يرجى استخدام قسم %exploreTab% عند تصفح التطبيقات لتجنب هذا التحذير.
+My Wallet Browser: متصفح My Wallet
+mobile app: تطبيق جوال
+browser extension: امتداد المتصفح
+Exit all wallets: الخروج من جميع المحافظ
+Can't confirm?: لا يمكن تأكيد؟
+$safe_staking_ethena_description1: الستاكينغ لامركزي بالكامل وتديره **عقود Ethena الرسمية** للتخزين السائل **المدققة**.
+$safe_staking_ethena_description2: يتم استخدام حصة USDe المودعة في **استراتيجيات التداول والاستثمار** الخاصة بـ Ethena للحصول على مكافآت تلقائيًا وبشفافية.
+$safe_staking_ethena_description3: يمكنك **سحب** حصتك مع المكافآت في أي وقت، وسيتم إعادتها إلى حسابك **في 7 أيام**، وفقًا لفترة السحب القياسية في Ethena.
+Unstake %amount%: إلغاء تثبيت %amount%
+Request Unstaking: طلب غير ثابت
+$unstaking_when_receive_ethena: ستتمكن من استلام إيداعك بعد إلغاء الستاكينغ خلال **7 أيام**.
+Confirm Upgrading: تأكيد الترقية
+How does it work?: كيف يعمل؟
+Multisend: إرسال متعدد
+Renew All: تجديد الكل
+Renew: تجديد
+Renew Domain: تجديد المجال
+Renew Domains: تجديد النطاقات
+Some domains are about to expire: بعض النطاقات على وشك الانتهاء
+$domain_expire: "**%domain%** تنتهي صلاحية %days%"
+"%token% Staking": "%token% التوقيع المساحي"
+Add Tab: إضافة علامة تبويب
+Customize Tabs: تخصيص علامات التبويب
+Remove Tab: إزالة علامة التبويب
+Reset: إعادة ضبط
+Tabs: علامات التبويب
+Tap or drag to add tabs.: انقر أو اسحب لإضافة علامات التبويب.
+$iab_tabs_count:
+  zeroValue: علامات التبويب %count%
+  oneValue: علامة التبويب %count%
+  otherValue: علامات التبويب %count%
+$iab_more_tabs_count:
+  zeroValue: "+ علامات التبويب %count%"
+  oneValue: "+ علامة التبويب %count%"
+  otherValue: "+ علامات التبويب %count%"
+Close Tab: إغلاق علامة التبويب
+Close All: "إغلاق الكل"
+$browser_more_tabs:
+  oneValue: "%title% و%count% أخرى"
+  otherValue: "%title% و%count% أخرى"
+$domains_amount %count%:
+  zeroValue: لا المجالات
+  oneValue: المجال %count%
+  otherValue: مجالات %count%
+Stake: حصة
+Manage Tokens: إدارة الرموز
+Claim Rewards: المطالبة بالمكافآت
+Configure DNS: تكوين DNS
+Link to Wallet: رابط إلى المحفظة
+Change Wallet: تغيير المحفظة
+Change Linked Wallet: تغيير المحفظة المرتبطة
+Domain Renewed: تم تجديد النطاق
+Domains Renewed: تم تجديد النطاقات
+Linked Wallet: المحفظة المرتبطة
+Domain Linked: المجال مرتبط
+Link: وصلة
+Confirm Renewing: تأكيد التجديد
+Confirm Linking: تأكيد الارتباط
+$domains_expire:
+  zeroValue: لا توجد مجالات تنتهي صلاحيتها %days%
+  oneValue: "**نطاق %domain%** تنتهي صلاحيته %days%"
+  otherValue: "**نطاقات %domain%** تنتهي صلاحية %days%"
+$in_days:
+  zeroValue: في أيام %count%
+  oneValue: في يوم %count%
+  otherValue: في أيام %count%
+$domain_was_expired: "**%domain%** انتهت صلاحيته"
+$domains_was_expired:
+  zeroValue: لا توجد مجالات منتهية الصلاحية
+  oneValue: "**نطاق %domain%** منتهي الصلاحية"
+  otherValue: "**نطاقات %domain%** منتهية الصلاحية"
+Reload: إعادة تحميل
+Copy Link: نسخ الوصلة
+Check eligibility for max APY: تحقق من أهلية الحد الأقصى لـ APY
+Check eligibility: التحقق من الأهلية
+$expired_many: منتهي الصلاحية
+$one_domain_expires %days%: تنتهي صلاحية %days%
+$multiple_domains_expire %days%: تنتهي صلاحية %days%
+Message: رسالة
+Binary Data: البيانات الثنائية
+The binary data content is unclear. Sign it only if you trust the service.: محتوى البيانات الثنائية غير واضح. قم بالتوقيع عليه فقط إذا كنت تثق في الخدمة.
+Cell Schema: مخطط الخلية
+Parsed Cell: الخلية المحللة
+Cell Metadata: بيانات الخلية الوصفية
+Bits: البتات
+References: المراجع
+Hash: التجزئة
+Parsing Error: خطأ التحليل
+Cell Fields: حقول الخلية
+Cell Data: بيانات الخلية
+Sign Data: بيانات التوقيع
+EIP-712 typed data: "\u200FEIP-712 البيانات المكتوبة"
+Domain: اِختِصاص
+Primary type: النوع الأساسي
+Please confirm signature on your Ledger: يرجى تأكيد التوقيع على Ledger الخاص بك
+Utilities: المرافق
+Games: ألعاب
+Entertainment: ترفيه
+Toggle to landscape layout: التبديل إلى تخطيط أفقي
+Toggle to portrait layout: التبديل إلى التخطيط العمودي
+Attributes: صفات
+Show All: إظهار الكل
+Description: وصف
+No additional data.: لا توجد بيانات إضافية.
+"%chain% Domain Copied": تم نسخ المجال %chain%
+$in_currency: في %currency%
+Rename Wallet: إعادة تسمية المحفظة
+You can rename this wallet for easier identification.: يمكنك إعادة تسمية هذه المحفظة لتسهيل التعرف عليها.
+Telegram Gifts: هدايا Telegram
+Collectibles: المقتنيات
+Bluetooth unavailable: البلوتوث غير متوفر
+$bluetooth_enable_guide: قم بتشغيل Bluetooth في إعدادات الجهاز واسمح للتطبيق بالوصول إلى Bluetooth.
+Canceled by the user: تم الإلغاء من قبل المستخدم
+The proof for signing provided by the app is too large: إثبات التوقيع المقدم من التطبيق كبير جدًا
+$domain_like_scam_warning: |-
+  من المحتمل أن يكون العنوان الذي تم إدخاله **عملية احتيال**. هذا **ليس** عنوانًا لأي بورصة أو لمحفظة العملات الرقمية الخاصة بك.
+
+  هذا **نطاق** طويل يستخدمه **المحتالون** لإقناع الأشخاص بأنهم يرسلون رموزًا مميزة إلى عنوان معروف.
+
+  **ألغِ** عملية النقل هذه و **لا** تثق أبدًا في الغرباء. تعرف على المزيد حول هذا الأمر وغيره من عمليات الاحتيال في %help_center_link% الخاص بنا.
+Allow Suspicious Actions: السماح بالإجراءات المشبوهة
+$allow_suspicious_actions_description: السماح بالإرسال إلى عناوين مشبوهة والتفاعل مع العقود التي قد تكون غير آمنة.
+Multisig Wallet Detected: تم اكتشاف محفظة Multisig
+$multisig_warning_text: تتطلب هذه المحفظة توقيعات متعددة لإجراء التحويلات. **لا يمكنك سحب** أي أموال هنا باستخدام %app_name%. تأكد من أنها ملكك، وإلا فقد تكون جزءًا من عملية احتيال. %multisig_warning_link%
+$multisig_warning_link: انقر لمعرفة المزيد
+Multisig sending disabled: تم تعطيل إرسال Multisig
+$try_new_air_version: جرّب تجربة التطبيق الأصلي، فهو أخف وأسرع ومصمم لجهازك. يمكنك التبديل مرة أخرى في أي وقت.
+$accept_terms_with_link: أنا أوافق على %link%
+use the wallet responsibly: استخدم المحفظة بمسؤولية
+"%app_name% Resources": موارد %app_name%
+Resources: موارد
+Watch Video about Features: شاهد الفيديو حول الميزات
+Enjoy Monthly Updates in Blog: استمتع بالتحديثات الشهرية في المدونة
+Learn New Things in Help Center: تعلم أشياء جديدة في مركز المساعدة
+Frequent Questions & Answers: أسئلة وأجوبة متكررة
+Paste from Clipboard: لصق من الحافظة
+Use biometric authentication or create a password to protect it.: استخدم المصادقة البيومترية أو قم بإنشاء كلمة مرور لحمايتها.
+Go to Words: الانتقال إلى العبارات
+Copy to Clipboard: نسخ إلى الحافظة
+$mnemonic_check_words_list: "الرجاء اختيار الكلمات الصحيحة %word_numbers%:"
+$mnemonic_check_error: الكلمات غير متطابقة، يرجى المحاولة مرة أخرى.
+Open Wallet: افتح المحفظة
+All Set!: كل شيء جاهز!
+$wallet_create_done: منتهي! لقد قمت بإنشاء محفظة.
+$wallet_import_done:
+  zeroValue: منتهي! لقد قمت باستيراد محفظة.
+  oneValue: منتهي! لقد قمت باستيراد محفظة.
+  otherValue: منتهي! لقد قمت باستيراد محافظ %count%.
+$wallet_done_description: يمكنك الآن تخزين واستقبال وإرسال العملات المعدنية والأصول الرقمية الأخرى بشكل آمن.
+Security Warning: تحذير أمني
+Go back to Words: ارجع إلى الكلمات
+I’m sure. Continue: أنا متأكد. متابعة
+$copy_mnemonic_warning: تخزين عبارات الاسترداد في بيئة رقمية، بما في ذلك **الحافظة**، ليس آمنًا. تأكد من حفظ عبارات الاسترداد بأمان.
+$screenshot_mnemonic_warning: تخزين عبارات الاسترداد في بيئة رقمية، بما في ذلك **لقطة الشاشة**، ليس آمنًا. تأكد من حفظ عبارات الاسترداد بأمان.
+Other apps will be able to read your secret words!: ستتمكن التطبيقات الأخرى من قراءة عبارات الاسترداد!
+I’m sure. Copy anyway: أنا متأكد. انسخ على أي حال
+$auth_biometric_info: يمكنك ربط بياناتك البيومترية **لمزيد من الراحة.**
+Open wallet without checking: فتح المحفظة دون التحقق
+Make sure you have your secret words securely saved.: تأكد من حفظ عبارات الاسترداد بأمان.
+Without it, you won't be able to access your wallet.: وبدون ذلك، لن تتمكن من الوصول إلى محفظتك.
+$ledger_connection_broken: لقد انقطع اتصال Ledger. الرجاء إعادة الاتصال والمحاولة مرة أخرى.
+$ledger_wrong_device: تم إعداد الحساب الحالي بعبارات الاسترداد أو عبارة مرور Ledger مختلفة، أو تم تخزينه على جهاز Ledger آخر
+Show More: عرض المزيد
+Show Less: عرض أقل
+Search app or enter address: ابحث في التطبيق أو أدخل العنوان
+Search or Ask: ابحث أو اسأل
+Connected Apps: التطبيقات المتصلة
+Connected Sites: المواقع المتصلة
+Popular Apps: التطبيقات الشعبية
+Popular Sites: المواقع الشعبية
+$wallets_amount:
+  zeroValue: لا محافظ
+  oneValue: محفظة %count%
+  otherValue: محافظ %count%
+$total_balance: إجمالي %balance%
+No wallets: لا محافظ
+View as List: عرض كقائمة
+View as Cards: عرض كبطاقات
+Reorder: إعادة الترتيب
+Reorder Tabs: إعادة ترتيب علامات التبويب
+Rename: إعادة تسمية
+Customize: تخصيص
+Manage Wallets: إدارة المحافظ
+i18n_dragToSort: اسحب للفرز
+My: لي
+All: الجميع
+$view_accounts: منظر
+Add your first one to begin.: أضف أول واحد للبدء.
+You don’t have any wallets yet: ليس لديك أي محافظ حتى الآن
+Add Ledger Wallet: أضف محفظة Ledger
+Add View Wallet: إضافة عرض المحفظة
+No Ledger wallets yet: لا توجد محافظ Ledger حتى الآن
+No view wallets yet: لم يتم عرض المحافظ حتى الآن
+View wallets can receive assets, but you cannot use them to send or sign transactions.: يمكن أن تتلقى محافظ العرض الأصول، لكن لا يمكنك استخدامها لإرسال المعاملات أو التوقيع عليها.
+Add the first one to track balances and activity for any address.: أضف الأول لتتبع الأرصدة والنشاط لأي عنوان.
+Customize Wallet: تخصيص المحفظة
+"Select the card stored in this wallet:": "حدد البطاقة المخزنة في هذه المحفظة:"
+This card will be installed for this wallet and will be displayed on the home screen and in the wallets list.: سيتم تثبيت هذه البطاقة لهذه المحفظة وسيتم عرضها على الشاشة الرئيسية وفي قائمة المحافظ.
+Get More Cards: احصل على المزيد من البطاقات
+Browse My Wallet Cards available for purchase.: تصفح بطاقات My Wallet المتاحة للشراء.
+You don’t have any cards to customize yet: ليس لديك أي بطاقات لتخصيصها بعد
+My Wallet Cards can be installed for wallets and displayed on the home screen and in the wallet list.: يمكن تثبيت بطاقات My Wallet للمحافظ وعرضها على الشاشة الرئيسية وفي قائمة المحفظة.
+Get First Card: احصل على البطاقة الأولى
+Palette and Card: لوحة وبطاقة
+Customize the wallet’s card appearance and color accents the way you like.: قم بتخصيص مظهر بطاقة المحفظة ولون اللمسات بالطريقة التي تريدها.
+Address doesn't exist: العنوان غير موجود
+The address is not a token minter address: العنوان ليس عنوانًا مميزًا
+$joining_comma: "، "
+$joining_and: " و "
+$joining_or: " أو "
+View in App: عرض في التطبيق
+Save Account: حفظ الحساب
+$invalid_address_format: تنسيق العنوان غير صالح
+$no_valid_view_addresses: لا توجد عناوين صالحة لعرضها
+Account Saved: تم حفظ الحساب
+Share Wallet Link: مشاركة رابط المحفظة
+Address: العنوان
+Remove: يزيل
+$missing_offramp_deposit_address: عنوان الإيداع مفقود خارج الطريق المنحدر.
+Buy: يشتري
+Sell: يبيع
+Sell on Card: بيع على البطاقة
+Sell %symbol%: بيع %symbol%
+$connect_dapp_description: يمكن للتطبيقات المتصلة رؤية عنوان محفظتك فقط ولن تتمكن من نقل الأصول الخاصة بك دون إذن.
+$connect_dapp_title: الاتصال بـ %name%؟
+Choose Wallet: اختر المحفظة
+Wallet to use on %host%: المحفظة المستخدمة على %host%
+Selected Wallet: المحفظة المختارة
+Connect Wallet: ربط المحفظة
+Connect Anyway: الاتصال على أي حال
+Insufficient Fee: رسوم غير كافية
+Waiting for a View deeplink to display a wallet address.: في انتظار عرض الرابط العميق لعرض عنوان المحفظة.
+Adding wallets is not available in explorer mode: إضافة المحافظ غير متاح في وضع المستكشف
+$explorer_mode_warning: "وضع المستكشف: انتظار رابط عرض عميق لفتح عنوان"
+This command is not supported in explorer mode: هذا الأمر غير مدعوم في وضع المستكشف
+$saved_addresses_header: أنقذ
+confirm an action in My Wallet: تأكيد الإجراء في My Wallet
+Timed out waiting for account to be ready: انتهت المهلة في انتظار أن يصبح الحساب جاهزًا
+$connected_apps:
+  otherValue: "%count% متصل"
+Night Mode, Palette, Card: الوضع الليلي، لوحة الألوان، البطاقة
+Back Up, Passcode, Auto-Lock: النسخ الاحتياطي، رمز المرور، القفل التلقائي
+Back Up, Password, Auto-Lock: النسخ الاحتياطي، كلمة المرور، القفل التلقائي
+Base Currency, Token Order, Hidden NFTs: العملة الأساسية، طلب التوكن، NFTs المخفي
+Your assets on other contracts: الأصول الخاصة بك على العقود الأخرى
+Wallets, Sounds: محافظ، الأصوات
+Help: يساعد
+About: عن
+Wallets: محافظ
+Open: يفتح
+Open in %app_name%: فتح في %app_name%
+Blog: مدونة
+Apps: تطبيقات
+$nft_not_found: لم يتم العثور على NFT
+You will be able to save it again via Transfer Info with this address.: ستتمكن من حفظه مرة أخرى عبر معلومات النقل بهذا العنوان.
+Transfer Info: معلومات النقل
+Transfer not found: لم يتم العثور على النقل
+Failed to fetch transfer: فشل جلب النقل
+Transfer in progress: النقل قيد التقدم
+Please confirm transfer on your Ledger: يرجى تأكيد النقل على Ledger الخاص بك
+Please confirm action on your Ledger: يرجى تأكيد الإجراء على Ledger الخاص بك
+Not all transfers were sent successfully: لم يتم إرسال كافة التحويلات بنجاح
+Please confirm transfer using biometrics: يرجى تأكيد النقل باستخدام القياسات الحيوية
+$transfer_inactive_contract_error: |-
+  لقد أدخلت عنوانًا بتنسيق "EQ..."، لكن العنوان غير نشط، لذا لن يكتمل النقل.
+  إذا كنت تريد بالتأكيد الإرسال إلى هذا العنوان، فأدخل العنوان بتنسيق "UQ...".
+$transaction_not_found: لم يتم العثور على النقل.
+$could_not_determine_address: لا يمكن تحديد عنوان المحفظة من التحويل
+WrongAddress: طلب التطبيق إجراءً من محفظة أخرى.
+WrongNetwork: طلب التطبيق إجراءً من شبكة أخرى.
+Another transfer was sent from this wallet simultaneously. Please try again.: تم إرسال تحويل آخر من هذه المحفظة في وقت واحد. يرجى المحاولة مرة أخرى.
+Confirm action with your password: قم بتأكيد الإجراء باستخدام كلمة المرور الخاصة بك
+$dapps-description: يمكنك تسجيل الدخول على التطبيقات التي تدعم %app_name%. يمكنهم عرض عنوان المحفظة والرصيد وطلب الإجراءات.
+Please verify the action.: يرجى التحقق من الإجراء.
+$service_token_transfer_warning: أنت على وشك نقل رمز خدمة مهم مطلوب لسحب إيداعك أو إكمال إجراءات الخدمة. يرجى التأكد من أن هذا هو الإجراء الذي تنوي اتخاذه.
+$ledger_outdated: هذا الإجراء غير مدعوم في إصدار تطبيق Ledger %chain%. يرجى تحديثه باستخدام Ledger Live.
+$hardware_payload_warning: "**تطلب خدمة تابعة لجهة خارجية الوصول إلى محفظتك.** قد يؤدي ذلك إلى فقدان الأموال. قم بإلغاء الإجراء إذا لم تكن متأكدًا من موثوقية هذه الخدمة."
+Pin: دبوس
+Unpin: إزالة التثبيت
+My Assets: أصولي
+Owner: مالك
+Show All Wallets: عرض الكل المحافظ
+Ask a Question: اطرح سؤالاً
+Ask anything: اسأل أي شيء
+Agent: عامل
+Learn more: يتعلم أكثر
+Data shared with Agent: البيانات المشتركة مع الوكيل
+$agent_consent_allow_button: السماح للوكيل
+$agent_consent_feature_answers: احصل على إجابات حول %app_name% والرموز المميزة ونشاط المحفظة.
+$agent_consent_feature_actions: قم بإعداد الإجراءات المدعومة مثل الإرسال والاستلام والتخزين.
+$agent_consent_feature_context: استخدم سياق المحفظة حتى تتمكن الإجابات من الرجوع إلى الأصول والعناوين ذات الصلة.
+$agent_consent_disclosure_text: من خلال النقر على "السماح للوكيل"، فإنك تسمح لـ %app_name% بإرسال رسائل الوكيل وسياق المحفظة ذات الصلة إلى وكيل %app_name% (agent.mywallet.io) وإلى موفري الذكاء الاصطناعي التابعين لجهات خارجية لدينا، OpenAI وAnthropic، لمعالجة طلباتك. قد يتضمن سياق المحفظة عناوين المحفظة والأرصدة والرموز المميزة والنشاط وتفاصيل الإجراء المطلوب. عند استخدام الإدخال الصوتي، يُرسل تسجيلك إلى Inworld، وعند الحاجة إلى ElevenLabs عبر OpenRouter، لتحويله إلى نص. يتم استخدام البيانات فقط لتوفير استجابات الوكيل وإعداد الإجراءات التي تطلبها.
+$agent_consent_search_disclosure_text: عند البحث على الويب، تُرسل عبارات البحث فقط إلى OpenAI، وعند الحاجة إلى Serper؛ ولا يُرسل سياق المحفظة أو سجل المحادثة.
+$settings_token_change_threshold: حدّ التغيّر %
+$settings_token_change_threshold_description: يخفي تغيّرات النسبة المئوية خلال 24 ساعة التي تقل عن الحد المحدد.
+$settings_token_change_threshold_off: إيقاف
+Blockchain Badges: شارات البلوكشين
+$settings_blockchain_badges_description: إظهار شارات البلوكشين لجميع العملات. افتراضيًا، تُعرض فقط للعملات المستقرة والأسهم المرمّزة المتاحة على عدة سلاسل بلوكشين.
+Show on Card: إظهار على البطاقة
+Top Address: العنوان الرئيسي
+Highest-Balance Address: العنوان ذو الرصيد الأعلى
+3 Highest-Balance Addresses: أعلى 3 عناوين من حيث الرصيد
+3 Top Addresses: أعلى 3 عناوين
+Collectibles Section: قسم المقتنيات
+$settings_wallet_card_description: خصّص ما يظهر على بطاقة محفظتك.
+Retry: إعادة المحاولة
+$agent_chat_running: قيد التشغيل في الخلفية
+$agent_connection_interrupted: تم قطع اتصال الوكيل. حاول مرة أخرى.
+$agent_history_unavailable: تعذر تحميل سجل الدردشة. حاول مرة أخرى.
+$agent_secret_words_removed: "[تمت إزالة عبارات الاسترداد ولم تُرسل]"
+$agent_activity_analyzing_request: جارٍ تحليل طلبك…
+$agent_analyzing: جارٍ التحليل
+$agent_activity_wallet: جارٍ قراءة بيانات المحفظة…
+$agent_activity_transactions: جارٍ مراجعة نشاط المحفظة…
+$agent_activity_portfolio: جارٍ تحميل بيانات المحفظة الاستثمارية…
+$agent_activity_assets: جارٍ البحث عن الأصول…
+$agent_activity_addresses: جارٍ التحقق من العناوين المحفوظة…
+$agent_activity_planning: جارٍ تخطيط الإجابة…
+$agent_activity_planning_completed: خطة الإجابة جاهزة
+$agent_activity_web_searching: جارٍ البحث على الويب…
+$agent_activity_web_searching_completed: تم العثور على مصادر ذات صلة
+$agent_activity_help_searching: جارٍ البحث في مركز المساعدة…
+$agent_activity_help_searching_completed: تم التحقق من مركز المساعدة
+$agent_activity_web_reading_sources: جارٍ مراجعة المصادر…
+$agent_activity_web_reading_sources_completed: "المصادر التي تمت مراجعتها: %count%"
+$agent_activity_web_reading_sources_completed_generic: تمت مراجعة المصادر
+$agent_activity_market_data: جارٍ التحقق من بيانات السوق…
+$agent_activity_market_data_completed: تم التحقق من بيانات السوق
+$agent_activity_checking_freshness: جارٍ التحقق من حداثة البيانات…
+$agent_activity_checking_freshness_completed: تم التحقق من حداثة البيانات
+$agent_activity_computing: جارٍ إجراء الحسابات…
+$agent_activity_computing_completed: اكتمل إجراء الحسابات
+$agent_activity_writing: جارٍ كتابة الإجابة…
+$agent_activity_writing_completed: الإجابة جاهزة
+$agent_activity_preparing_response: جارٍ إعداد إجابتك…
+$agent_market_analysis_title: تحليل السوق
+Analyze it: تحليل
+Check allocation: تقييم التوزيع
+Compare with last month: "مقارنة بالشهر الماضي"
+Best & worst performers: "الأفضل والأسوأ أداءً"
+Biggest profit today: "أكبر ربح اليوم"
+$agent_prompt_portfolio_share: "حلّل مدى تنوع محفظتي وحدّد أي تركّز في أصول بعينها."
+$agent_prompt_portfolio_compare: "قارن القيمة الحالية لمحفظتي بقيمتها قبل شهر."
+$agent_prompt_portfolio_performers: "ما الأصول في محفظتي التي حققت أفضل وأسوأ نتائج من حيث الأرباح والخسائر خلال الفترة المحددة (%period%)؟"
+$agent_prompt_portfolio_best_day: "في أي يوم خلال الفترة المحددة (%period%) حققت محفظتي أكبر ربح؟"
+$agent_prompt_token_price: "حلّل سعر %token%."
+$agent_hint_capabilities_title: ماذا يمكنك أن تفعل؟
+$agent_hint_portfolio_title: أداء المحفظة
+$agent_hint_portfolio_prompt: حلل أداء محفظتي.
+$agent_hint_swap_title: كيف تعمل المبادلات؟
+$agent_hint_swap_prompt: اشرح كيف تعمل مبادلات الرموز.
+$agent_hint_staking_title: ما هو التخزين؟
+$agent_hint_staking_prompt: اشرح التخزين من البداية، كما لو أنني لم أستخدم العملات المشفرة من قبل.
+$agent_hint_security_title: أمان المحفظة
+$agent_hint_security_prompt: كيف أحمي محفظتي؟
+$agent_hint_receive_title: استقبال الرموز
+$agent_hint_receive_prompt: ساعدني على استقبال الرموز.
+$agent_hint_assets_title: أصولي
+$agent_hint_assets_prompt: اعرض أصولي
+$agent_hint_total_title: إجمالي الرصيد
+$agent_hint_total_prompt: كم إجمالي رصيدي؟
+$agent_hint_spending_title: إنفاق الأسبوع
+$agent_hint_spending_prompt: على ماذا أنفقت هذا الأسبوع؟
+$agent_hint_last_transfer_title: آخر تحويل
+$agent_hint_last_transfer_prompt: اعرض آخر تحويل لي
+$agent_hint_fund_title: شحن المحفظة
+$agent_hint_fund_prompt: كيف أشحن محفظتي؟
+$agent_hint_market_today_title: السوق اليوم
+$agent_hint_market_today_prompt: ماذا يحدث في السوق اليوم؟
+$agent_hint_news_today_title: أخبار اليوم
+$agent_hint_news_today_prompt: أهم أخبار اليوم
+$agent_hint_bitcoin_title: البيتكوين اليوم
+$agent_hint_bitcoin_prompt: ما الذي يحدث مع البيتكوين؟
+$agent_hint_price_title: كم سعر 0.5 ETH؟
+$agent_hint_staking_yield_title: عائد التخزين
+$agent_hint_staking_yield_prompt: أين العائد أعلى؟
+$agent_hint_staking_options_title: خيارات التخزين
+$agent_hint_staking_options_prompt: ما خيارات التخزين المتاحة؟
+$agent_hint_multisend_title: الإرسال إلى عدة أشخاص
+$agent_hint_multisend_prompt: كيف أرسل إلى عدة أشخاص؟
+$agent_hint_tips_title: نصائح المحفظة
+$agent_hint_tips_prompt: أعطني بعض النصائح لاستخدام المحفظة
+$agent_hint_fun_fact_title: معلومة طريفة
+$agent_hint_fun_fact_prompt: أخبرني بمعلومة طريفة عن العملات المشفرة
+$agent_hint_action_swap_title: مبادلة الرموز
+$agent_hint_action_send_title: إرسال العملات المشفرة
+$agent_hint_action_stake_title: بدء التخزين
+$agent_notice_content_over_budget: النتيجة كبيرة جدًا لعرضها بالكامل.
+$agent_notice_web_search_no_results: تعذّر العثور على معلومات مطابقة لطلبك.
+$agent_error_session: انتهت صلاحية جلسة الوكيل الخاصة بك. أعد فتح الوكيل وحاول مرة أخرى.
+$agent_error_limit: لا يمكن إكمال الطلب بسبب الوصول إلى حد الوكيل.
+$agent_error_tool: تعذر إتمام عملية المحفظة. الرجاء المحاولة مرة أخرى.
+$agent_error_conversation_updated: تم تحديث المحادثة. الرجاء إعادة محاولة الطلب.
+$agent_error_generic: لم يتمكن الوكيل من إكمال الطلب. الرجاء المحاولة مرة أخرى.
+$agent_error_recording_too_large: "التسجيل طويل جدًا. أملِ دقيقة واحدة كحد أقصى في كل مرة."
+$agent_error_audio_unreadable: "تعذرت معالجة التسجيل. سجّله مرة أخرى."
+$agent_error_transcription_unavailable: "الإدخال الصوتي غير متاح حاليًا. حاول مرة أخرى لاحقًا."
+$agent_dictation_start: "إملاء"
+$agent_dictation_finish: "إنهاء الإملاء"
+$agent_dictation_recognizing: "جارٍ التعرّف…"
+$agent_dictation_no_speech: "لم يُسمع أي كلام. تحدّث بالقرب من الميكروفون وحاول مرة أخرى."
+$agent_dictation_time_left: "متبقٍ %seconds% ث"
+$agent_dictation_time_left_short: "%seconds% ث"
+$agent_dictation_limit_reached: "توقف الإملاء بعد دقيقة واحدة، وهي أقصى مدة للتسجيل."
+$agent_stop_answer: "إيقاف الرد"
+$agent_dictation_microphone_denied_browser: "اسمح بالوصول إلى الميكروفون من إعدادات المتصفح لتتمكن من الإملاء."
+$agent_dictation_microphone_denied_system: "اسمح بالوصول إلى الميكروفون من إعدادات النظام لتتمكن من الإملاء."
+$agent_dictation_hold_hint: "اضغط مطولًا للإملاء. اسحب لأعلى للتسجيل دون الاستمرار بالضغط."
+$agent_dictation_too_short: "التسجيل قصير جدًا. استمر بالضغط أثناء التحدث."
+$agent_dictation_deleted: "تم حذف التسجيل"
+$agent_error_invalid_response: تعذّرت قراءة رد الوكيل. يُرجى المحاولة مرة أخرى.
+$agent_error_update_required: قم بتحديث التطبيق للمتابعة.
+$agent_wallet_page_navigation: صفحات بيانات المحفظة
+$agent_wallet_page_indicator: "%current% من %total%"
+Clear Chat: مسح الدردشة
+Unsupported link: رابط غير معتمد
+My Wallet Features: ميزات My Wallet
+Notifications: إشعارات
+Wrong passcode, please try again: رمز المرور خاطئ، يرجى المحاولة مرة أخرى
+Use biometric authentication or create a passcode to protect it.: استخدم المصادقة البيومترية أو قم بإنشاء رمز مرور لحمايتها.
+Use Passcode: استخدم رمز المرور
+Create Passcode: إنشاء رمز المرور
+Create a passcode to protect it.: قم بإنشاء رمز مرور لحمايته.
+Enter Passcode: أدخل رمز المرور
+If you turn off biometric protection, you will need to create a passcode.: إذا قمت بإيقاف تشغيل الحماية البيومترية، فستحتاج إلى إنشاء رمز مرور.
+Enabling biometric confirmation will reset the passcode.: سيؤدي تمكين التأكيد البيومتري إلى إعادة تعيين رمز المرور.
+Confirm action with your passcode: قم بتأكيد الإجراء باستخدام رمز المرور الخاص بك
+No Image: لا توجد صورة
+Different blockchain. Cannot be selected: بلوكتشين مختلفة. لا يمكن تحديده
+Subwallets: محافظ فرعية
+Other addresses for this wallet: عناوين أخرى لهذه المحفظة
+Current Wallet: المحفظة الحالية
+Add Subwallet: إضافة المحفظة الفرعية
+Create Subwallet: إنشاء محفظة فرعية
+Add All Found: أضف كل ما تم العثور عليه
+You have tokens on other subwallets. You can switch to them here.: لديك الرموز المميزة على المحافظ الفرعية الأخرى. يمكنك التبديل إليهم هنا.
+Subwallet Created: تم إنشاء المحفظة الفرعية
+Subwallet Added: تمت إضافة المحفظة الفرعية
+Subwallet Switched: تم تبديل المحفظة الفرعية
+Top 1: أعلى 1
+Top 3: أعلى 3
+Top 5: أعلى 5
+Top 10: أعلى 10
+Top 30: أعلى 30
+Manage Assets: إدارة الأصول
+Pulse: نبض
+Edit Message: تحرير الرسالة
+Toggle Hints: تبديل التلميحات
+Scroll To Bottom: قم بالتمرير إلى الأسفل
+$agent_clear_chat_confirm: هل أنت متأكد أنك تريد مسح سجل الدردشة؟
+Report a Problem: الإبلاغ عن مشكلة
+$agent_report_problem_description: سيتم إرسال الرسائل الأخيرة من هذه الدردشة إلى فريقنا للمساعدة في حل المشكلة.
+$agent_report_problem_sent: شكرًا لك! تم إرسال بلاغك.
+$agent_report_problem_failed: تعذّر إرسال البلاغ. يرجى المحاولة مرة أخرى.
+$agent_report_problem_rate_limited: لقد أرسلت عدة بلاغات مؤخرًا. يرجى المحاولة مرة أخرى لاحقًا.
+Like: إعجاب
+Dislike: عدم إعجاب
+$agent_feedback_failed: تعذّر حفظ تقييمك. يرجى المحاولة مرة أخرى.
+$unknown_swap_token: رمز غير معروف في رابط المبادلة. تم استخدام الرموز الافتراضية.
+$action_not_available_view_mode: هذا الإجراء غير متاح لعرض المحافظ
+Deposit: إيداع
+Trade: تجارة
+Show All Assets: إظهار كافة الأصول
+Show All Collectibles: عرض جميع المقتنيات
+Show All Actions: عرض جميع الإجراءات
+Show All %collection_name%: إظهار الكل %collection_name%
+Scanning for subwallets...: جارٍ البحث عن المحافظ الفرعية...
+Your assets on other TON contracts: الأصول الخاصة بك على عقود TON الأخرى
+No existing subwallets found: لم يتم العثور على محافظ فرعية موجودة
+You can create a new subwallet if you need another address on the same secret words.: يمكنك إنشاء محفظة فرعية جديدة إذا كنت بحاجة إلى عنوان آخر بنفس عبارات الاسترداد.
+You have tokens on other subwallets. Each subwallet has its own address.: لديك الرموز المميزة على المحافظ الفرعية الأخرى. كل محفظة فرعية لها عنوانها الخاص.
+Scanning...: مسح...
+No collectibles yet: لا يوجد مقتنيات حتى الآن
+Hide Tab: إخفاء علامة التبويب
+Show Collectibles: عرض المقتنيات
+Show Assets: إظهار الأصول
+Top %amount%: أعلى %amount%
+No subwallets yet.: لا توجد محافظ فرعية حتى الآن.
+$subwallets_found:
+  oneValue: "تم العثور عليه: %count%"
+  otherValue: "تم العثور عليه: %count%"
+$subwallet_scan_no_native_balances: لا توجد أرصدة محلية
+$subwallet_scan_other_tokens_suffix:
+  oneValue: + %count% توكن آخر
+  otherValue: + %count% الرموز الأخرى
+Send, receive, and trade tokens and collectibles.: إرسال واستقبال وتداول الرموز والمقتنيات.
+$overview_cell_size_small: صغير
+$overview_cell_size_medium: واسطة
+$overview_cell_size_big: كبير
+Set Name: تعيين الاسم
+Wallet Created: تم إنشاء المحفظة
+Wallet Imported: المحفظة مستوردة
+View Wallet Added: عرض المحفظة المضافة
+Scroll Left: قم بالتمرير إلى اليسار
+Scroll Right: قم بالتمرير إلى اليمين
+Sent NFT: تم إرسال NFT
+Sending NFT: إرسال NFT
+$send_nft_action: أرسل NFT
+Received NFT: تم استلام NFT
+Receiving NFT: جارٍ استلام NFT
+$receive_nft_action: تلقي NFT
+Minted NFT: سك NFT
+Minting NFT: سك NFT
+$mint_nft_action: النعناع NFT
+Burned NFT: تم حرق NFT
+Burning NFT: حرق NFT
+$burn_nft_action: حرق NFT
+New Wallet: محفظة جديدة
+From new secret words: من عبارات الاسترداد الجديدة
+New Subwallet: المحفظة الفرعية الجديدة
+From current secret words: من عبارات الاسترداد الحالية
+$secret_words: عبارات الاسترداد
+Restore wallet from 12 or 24 words: استعادة المحفظة من 12 أو 24 كلمة
+Connect your hardware wallet: قم بتوصيل محفظة الأجهزة الخاصة بك
+Watch wallet in read-only mode: مشاهدة المحفظة في وضع القراءة فقط
+More: أكثر
+at: في
+I agree to %term%: أنا أوافق على %term%
+See Words: انظر الكلمات
+Wrong Phrase: عبارة خاطئة
+Permission Denied: تم رفض الإذن
+USB: USB
+Bluetooth: بلوتوث
+Locked: مغلق
+Enter passcode or use fingerprint: أدخل رمز المرور أو استخدم بصمة الإصبع
+Use PIN: استخدم PIN
+Try again in %duration%: حاول مرة أخرى في %duration%
+Try again in %duration% and %unit%: حاول مرة أخرى في %duration% و%unit%
+Screen Recording Detected: تم اكتشاف تسجيل الشاشة
+$screen_recording_info: |-
+  أنت تقوم حاليًا بتسجيل شاشتك.
+  قد تحتوي هذه الشاشة على معلومات حساسة أو خاصة.
+  يرجى التأكد من أنك على علم بما سيتم مشاركته.
+Screen Recording: تسجيل الشاشة
+Disable Screen Record Warning: تعطيل تحذير تسجيل الشاشة
+I Understand, Proceed: أنا أفهم، تابع
+Waiting for Network: في انتظار الشبكة
+My Wallet: My Wallet
+$no_activity_history: لا يوجد سجل نشاط في هذه المحفظة حتى الآن.
+Standalone: مستقل
+"Enter wallet name:": "أدخل اسم المحفظة:"
+All Telegram Gifts: جميع هدايا Telegram
+Add Crypto: أضف التشفير
+Share QR Code: مشاركة رمز الاستجابة السريعة
+$send_only_ton: أرسل فقط الأصول المستندة إلى GRAM أو TON إلى هذا العنوان. إرسال الرموز الأخرى سيؤدي إلى الخسارة.
+$send_only_chain: أرسل فقط الأصول المستندة إلى %symbol% أو %chain% إلى هذا العنوان. إرسال الرموز الأخرى سيؤدي إلى الخسارة.
+$send_only_token_chain: أرسل فقط %tokenSymbol% أو الأصول الأخرى المستندة إلى %chain% إلى هذا العنوان. إرسال الرموز الأخرى سيؤدي إلى الخسارة.
+$send_only_chain_no_tokens: أرسل فقط %symbol% إلى هذا العنوان. إرسال الرموز الأخرى سيؤدي إلى الخسارة.
+Buying with card is not supported for this account.: الشراء باستخدام البطاقة غير مدعوم لهذا الحساب.
+Swapped at: تم المبادلة عند
+Price per: السعر لكل
+from: من
+to: ل
+Currency: عملة
+Select Token to Send: حدد التوكن للإرسال
+Send to: أرسل إلى
+Add a message, if needed: أضف رسالة، إذا لزم الأمر
+Collapse: ينهار
+Expand: يوسع
+Standalone NFT: مستقل NFT
+$nft_select: يختار
+$nft_batch_on_sale: مقتنيات مختارة معروضة للبيع.
+$nft_batch_different_chains: المقتنيات المختارة موجودة في سلاسل مختلفة.
+$nft_expired: منتهي الصلاحية
+Linked Address: العنوان المرتبط
+Enter Address: أدخل العنوان
+D: ي
+W: أ
+M: ش
+3M: ٣ش
+"Y": س
+$amount_K: "%amount%K"
+$amount_M: "%amount%M"
+Happening Now: يحدث الآن
+No Dapps Found!: لم يتم العثور على تطبيقات دابس!
+Edit Wallet Name: تحرير اسم المحفظة
+Wallet Name: اسم المحفظة
+App Icon: أيقونة التطبيق
+Rounded Toolbars: أشرطة الأدوات المستديرة
+Toolbar: شريط الأدوات
+Toolbars: أشرطة الأدوات
+Side Gutters: المزاريب الجانبية
+Gradient Navigation Bar: شريط التنقل المتدرج
+Tokens on Home Screen: الرموز على الشاشة الرئيسية
+Current Wallet Version: نسخة المحفظة الحالية
+Tokens on Other Versions: الرموز على الإصدارات الأخرى
+Show Secret Words: إظهار عبارات الاسترداد
+Passcode: رمز المرور
+Lock the app after: قفل التطبيق بعد
+Never: أبداً
+"%count% seconds": "%count% ثانية"
+"%count% minutes": دقائق %count%
+Unstake Request: طلب إلغاء الاشتراك
+History: تاريخ
+Earn up to %apy% per year from your tokens: اربح ما يصل إلى %apy% سنويًا من الرموز المميزة الخاصة بك
+Insufficient %symbol% Balance: رصيد %symbol% غير كافي
+Instant Withdrawal: السحب الفوري
+Instantly: فورا
+Up to %amount%: ما يصل إلى %amount%
+$up_to_amount_lowercase: ما يصل إلى %amount%
+Current APR: أبريل الحالي
+in: في
+Network Error: خطأ في الشبكة
+Enter Amount: أدخل المبلغ
+"Swap %from% to %to%": قم بتبديل %from% إلى %to%
+"%from% to %to%": "%from% إلى %to%"
+"Max %amount%": ماكس %amount%
+"Authorize %token% fee": تفويض رسوم %token%
+Pending previous fee: في انتظار الرسوم السابقة
+AML/KYC: مكافحة غسل الأموال/اعرف عميلك
+Receive to: تلقي ل
+Enter %token% address: أدخل عنوان %token%
+"Send %token% this address:": "أرسل %token% هذا العنوان:"
+Swap is not supported on this account.: المبادلة غير مدعومة في هذا الحساب.
+"%amount% will be returned": سيتم إرجاع %amount%
+Connecting your wallet: ربط محفظتك
+Action is not possible on a view-only wallet.: الإجراء غير ممكن على محفظة العرض فقط.
+No matching chains: لا توجد شبكات متوافقة
+Logged in with My Wallet: تم تسجيل الدخول باستخدام My Wallet
+You have no apps connected to this wallet.: ليس لديك أي تطبيقات متصلة بهذه المحفظة.
+Asset: أصل
+Sent to: أرسلت إلى
+via %agg%: عبر %agg%
+Switch to Legacy Version: التبديل إلى الإصدار الكلاسيكي
+Received from: تم الاستلام من
+Your Secret Words: عبارات الاسترداد الخاصة بك
+day:
+  zeroValue: يوم %count%
+  oneValue: يوم %count%
+  otherValue: "%count% أيام"
+hour:
+  zeroValue: ساعة %count%
+  oneValue: ساعة %count%
+  otherValue: ساعات %count%
+minute:
+  zeroValue: دقيقة %count%
+  oneValue: دقيقة %count%
+  otherValue: دقائق %count%
+second:
+  zeroValue: "%count% الثانية"
+  oneValue: "%count% الثانية"
+  otherValue: "%count% ثانية"
+Confirm Actions:
+  zeroValue: قم بتأكيد إجراءات %count%
+  oneValue: تأكيد الإجراء
+  otherValue: تأكيد الإجراءات
+A ~ Z: أ~ز
+Biometric authentication not available.: المصادقة البيومترية غير متوفرة.
+Wallet to use on: المحفظة لاستخدامها
+Clipboard empty: الحافظة فارغة
+Confirm Connect: تأكيد الاتصال
+Connected apps can only see your wallet address and will not be able to move your assets without permission.: يمكن للتطبيقات المتصلة رؤية عنوان محفظتك فقط ولن تتمكن من نقل الأصول الخاصة بك دون إذن.
+"Connect to %name%?": الاتصال بـ %name%؟
+Don’t show tokens on your account with value less than $0.01. You can also selectively enable and disable particular tokens using the list below.: لا تعرض الرموز المميزة على حسابك بقيمة أقل من 0.01 دولار. يمكنك أيضًا تمكين وتعطيل رموز معينة بشكل انتقائي باستخدام القائمة أدناه.
+Don’t show transactions of less than $0.01. Such small transactions are often used for spam and scam.: لا تعرض المعاملات التي تقل قيمتها عن 0.01 دولار. غالبًا ما تُستخدم مثل هذه المعاملات الصغيرة في البريد العشوائي والاحتيال.
+Enter your Wallet Passcode: أدخل رمز المرور الخاص بمحفظتك
+Import failed: فشل الاستيراد
+Install Palette: تثبيت لوحة
+Ledger: Ledger
+Moving to staking balance: الانتقال إلى التوازن المساحي
+My Wallet uses biometric authentication to unlock and authorize transactions: يستخدم My Wallet المصادقة البيومترية لفتح المعاملات والترخيص بها
+Network error: خطأ في الشبكة
+No Camera Access: لا يوجد وصول للكاميرا
+Not all transactions were sent successfully.: لم يتم إرسال كافة المعاملات بنجاح.
+OK: نعم
+Open in Explorer: فتح في اكسبلورر
+Open in...: فتح في...
+Passcode changed: تم تغيير رمز المرور
+Please make sure your internet connection is working and try again.: يرجى التأكد من أن اتصالك بالإنترنت يعمل ثم حاول مرة أخرى.
+Please set a passcode on your device, and then try to use biometric authentication.: يرجى تعيين رمز مرور على جهازك، ثم حاول استخدام المصادقة البيومترية.
+Please try again: يرجى المحاولة مرة أخرى
+Please wait...: انتظر من فضلك...
+Preview is currently unavailable.: المعاينة غير متاحة حاليًا.
+Read-only account: حساب للقراءة فقط
+Request for unstaking: طلب التفكيك
+Set a passcode: قم بتعيين رمز مرور
+"Show All %name%": إظهار الكل %name%
+TON Wallet Versions: إصدارات المحفظة TON
+Tap to reveal: انقر للكشف
+The current version of Ledger only supports English-language comments without special characters.: الإصدار الحالي من Ledger يدعم فقط التعليقات باللغة الإنجليزية بدون أحرف خاصة.
+There is no activity history for this wallet yet.: لا يوجد سجل نشاط لهذه المحفظة حتى الآن.
+This type of transaction is not yet supported by Ledger.: هذا النوع من المعاملات غير مدعوم حتى الآن بواسطة Ledger.
+Transaction to this smart contract is not yet supported by Ledger.: المعاملة على هذا العقد الذكي غير مدعومة حتى الآن بواسطة Ledger.
+Transferring NFT is not yet supported by Ledger.: نقل NFT غير مدعوم حتى الآن بواسطة Ledger.
+Connect your Ledger via Bluetooth: قم بتوصيل Ledger عبر البلوتوث
+Discovering wallets: اكتشاف المحافظ
+Bluetooth Access Denied: تم رفض الوصول إلى البلوتوث
+Bluetooth access is needed to connect Ledger.: يلزم الوصول إلى البلوتوث لتوصيل Ledger.
+Address not resolved: لم يتم حل العنوان
+Sending more than one NFT isn't supported by Ledger: لا يدعم Ledger إرسال أكثر من NFT
+Updating…: جارٍ التحديث…
+This is how the TON Blockchain works.: هذه هي الطريقة التي تعمل بها سلسلة TON Blockchain.
+Waiting for network…: في انتظار الشبكة...
+Wallet is Locked: المحفظة مقفلة
+Warning: تحذير
+Wear: يرتدي
+Passcodes don't match. Please try again.: رموز المرور غير متطابقة. يرجى المحاولة مرة أخرى.
+Secret phrase was copied to clipboard: تم نسخ العبارة السرية إلى الحافظة
+Copy Anyway: نسخ على أي حال
+12 Words: 12 كلمة
+24 Words: 24 كلمة
+Words don’t match, please try again.: الكلمات غير متطابقة، يرجى المحاولة مرة أخرى.
+Load 5 More Wallets: قم بتحميل 5 محافظ أخرى
+$n_wallets_selected:
+  zeroValue: تم تحديد %count%
+  oneValue: تم تحديد %count%
+  otherValue: تم تحديد %count%
+Are you sure you want to unpin %tab%?: هل أنت متأكد أنك تريد إلغاء تثبيت %tab%؟
+add: يضيف
+send: يرسل
+swap: تبديل
+earn: يكسب
+Actions: الإجراءات
+$actions_description: الوصول بسرعة إلى الإجراءات الأكثر شيوعا.
+Rate: معدل
+$rate_description: عرض المعدل الحالي لأي رمز محدد.
+Rate with Chart: معدل مع الرسم البياني
+$rate_with_chart_description: عرض المعدل الحالي وتتبع أداء أي رمز محدد.
+Style: أسلوب
+Neutral: حيادي
+Vivid: واضح
+Chart Period: فترة الرسم البياني
+$period_all: كل الوقت
+$period_day: 1 يوم
+$period_week: 1 أسبوع
+$period_month: 1 شهر
+$period_3months: 3 أشهر
+$period_year: 1 سنة
+Token: توكن
+All Tokens: جميع الرموز
+Customize Widget: تخصيص القطعة
+Ask Agent: اسأل المساعد
+Chats: المحادثات
+Recent Searches: عمليات البحث الأخيرة
+Clear All: مسح الكل
+Suggestions: اقتراحات
+Suggest: اقتراحات
+Popular and connected apps: التطبيقات الشائعة والمتصلة
+Site: موقع
+Sites: المواقع
+App: تطبيق
+Collectible: مقتنى
+Action: الإجراء
+Tokens and Stocks: التوكنات والأسهم
+View Wallet: عرض المحفظة
+Connected Dapp: تطبيق متصل
+$ago: منذ %time%
+$visited_ago: تمت زيارته منذ %time%
+Notifications are disabled: تم تعطيل الإخطارات
+Enable in Settings: تمكين في الإعدادات
+Open Link: افتح الرابط
+Open in App: فتح في التطبيق
+Search in Google: ابحث في جوجل
+Stock: سهم
+Recent Chat: المحادثة الأخيرة
+Recent Chats: المحادثات الأخيرة
+Recent Search: البحث الأخير
+Google: جوجل
+Open Website: فتح الموقع
+Open Collectible: فتح المقتنى
+Open Collection: فتح المجموعة
+Open App: فتح التطبيق
+Open Chat: فتح المحادثة
+$universal_search_recent: الأخيرة
+$universal_search_start_conversation: بدء محادثة
+$universal_search_dictate: إملاء
+$universal_search_clear_text: مسح النص
+$universal_search_switch_section_contents: تبديل محتوى القسم
+$remove_wallets:
+  zeroValue: إزالة المحفظة
+  oneValue: إزالة المحفظة
+  otherValue: قم بإزالة محافظ %count%
+Encryption is not possible. The recipient is not a wallet or has no outgoing transactions.: التشفير غير ممكن. المستلم ليس محفظة أو ليس لديه معاملات صادرة.
+just now: الآن
+"No": لا
+Search: يبحث
+State init supplied without message body: تم توفير الحالة init بدون نص الرسالة
+Swap Failed: فشل المبادلة
+The wallet is ready: المحفظة جاهزة
+Unexpected error. Please let the support know.: خطأ غير متوقع. يرجى إعلام الدعم.
+Unlock it and open the TON App: افتحه وافتح تطبيق TON
+Use 4-digit Passcode: استخدم رمز المرور المكون من 4 أرقام
+Use 6-digit Passcode: استخدم رمز المرور المكون من 6 أرقام
+$authorize_token_fee_capitalized: تفويض رسوم %token%
+Awaiting Previous Fee: في انتظار الرسوم السابقة
+Lock: قفل
+My Wallet Cards can be installed for wallets and displayed on the home screen an in the wallet list.: يمكن تثبيت بطاقات My Wallet للمحافظ وعرضها على الشاشة الرئيسية وفي قائمة المحفظة.
+Receive: يستلم
+Scan: مسح
+$web_permission_prompt: هل تسمح لـ %origin% باستخدام %permissions% الخاص بك؟
+$web_permission_allow: يسمح
+$web_permission_deny: لا تسمح
+$web_permission_camera: آلة تصوير
+$web_permission_microphone: ميكروفون
+$web_permission_location: موقع
+$web_permission_device_features: ميزات الجهاز
+$web_permission_this_site: هذا الموقع
+push_title_wallet: "%wallet_title%"
+push_activity_token_sent: "تم إرسال \u2066%amount% %symbol%\u2069"
+push_activity_token_received: "تم استلام \u2066%amount% %symbol%\u2069"
+push_activity_contract_called: تم استدعاء العقد الذكي
+push_activity_contract_deployed: تم نشر العقد الذكي
+push_activity_token_minted: "تم سك \u2066%amount% %symbol%\u2069"
+push_activity_token_burned: "تم حرق \u2066%amount% %symbol%\u2069"
+push_activity_nft_sent: تم إرسال NFT
+push_activity_nft_sent_named: "تم إرسال NFT: %name%"
+push_activity_nft_received: تم استلام NFT
+push_activity_nft_received_named: "تم استلام NFT: %name%"
+push_activity_nft_minted: تم سك NFT
+push_activity_nft_minted_named: "تم سك NFT: %name%"
+push_activity_liquidity_deposited: تم توفير السيولة
+push_activity_liquidity_withdrawn: تم سحب السيولة
+push_activity_stake_deposit: "تم تخزين \u2066%amount% %symbol%\u2069"
+push_activity_stake_withdrawal: "تم إلغاء تخزين \u2066%amount% %symbol%\u2069"
+push_activity_stake_withdrawal_request: تم طلب إلغاء التخزين
+push_activity_auction_bid: "تم تقديم عرض في المزاد \u2066%amount% %symbol%\u2069"
+push_activity_dns_changed: تم تحديث سجل DNS
+push_activity_dns_deleted: تم حذف سجل DNS
+push_activity_dns_renewed: تم تجديد DNS
+push_activity_subscription_started: بدأ الاشتراك
+push_activity_subscription_payment_received: "تم استلام دفعة الاشتراك \u2066%amount% %symbol%\u2069"
+push_activity_subscription_canceled: تم إلغاء الاشتراك
+push_activity_swap_completed: "تمت مبادلة \u2066%from_symbol% → %to_symbol%\u2069"
+push_activity_swap_failed: "فشلت مبادلة \u2066%from_symbol% → %to_symbol%\u2069"
+push_activity_swap_expired: "انتهت صلاحية مبادلة \u2066%from_symbol% → %to_symbol%\u2069"
+push_activity_swap_pending: "مبادلة \u2066%from_symbol% → %to_symbol%\u2069 %status%"
+push_activity_staking_profit: "أرباح التخزين \u2066%amount% GRAM\u2069"
+push_activity_staking_loyalty_profit: "أرباح ولاء التخزين \u2066%amount% GRAM\u2069"
+push_domain_title_renew: جدّد نطاقك
+push_domain_expired_yesterday: انتهت صلاحية نطاقك %domain% أمس. يرجى تجديده في أقرب وقت ممكن لتجنب فقدان الوصول
+push_domain_expired_days_ago: انتهت صلاحية نطاقك %domain% منذ %days% أيام. يرجى تجديده في أقرب وقت ممكن لتجنب فقدان الوصول
+push_domain_expires_today: ستنتهي صلاحية نطاقك %domain% اليوم. يرجى تجديده لتجنب فقدان الوصول
+push_domain_expires_tomorrow: ستنتهي صلاحية نطاقك %domain% غدًا. يرجى تجديده لتجنب فقدان الوصول
+push_domain_expires_in_days: ستنتهي صلاحية نطاقك %domain% خلال %days% أيام. يرجى تجديده لتجنب فقدان الوصول
+$more_nfts:
+  zeroValue: لا يوجد NFTs
+  oneValue: +1 NFT
+  otherValue: +%count% NFTs
+$subwallets_hint: استخدم المحافظ الفرعية للحصول على عناوين إضافية دون إنشاء مجموعة جديدة من عبارات الاسترداد.
+$subwallets_created_wallets: إذا قمت بإنشاء محافظ فرعية مسبقًا، فسوف تظهر في القائمة أدناه.
+$subwallets_none: لا توجد محافظ فرعية حتى الآن.
+Tracked asset value over time: تتبع قيمة الأصول مع مرور الوقت
+Current allocation across tracked assets: التخصيص الحالي عبر الأصول المتعقبة
+Limited history: تاريخ محدود
+Cumulative profit and loss over time: الربح والخسارة التراكمية مع مرور الوقت
+Day-by-day profit and loss: الربح والخسارة يوما بعد يوم
+This action is not supported in explorer mode.: هذا الإجراء غير مدعوم في وضع المستكشف.
+$relative_today: اليوم
+$relative_tomorrow: غداً
+$swap_activity_title: مبادلة
+Processing Payment: جارٍ معالجة الدفع
+It may take a few seconds: قد يستغرق ذلك بضع ثوانٍ
+$swap_cex_to_wallet_description: أرسل %value% إلى هذا العنوان في بلوكتشين %blockchain% خلال %time%
+$swap_cex_terms_of_use: شروط الاستخدام
+$swap_cex_privacy_policy: سياسة الخصوصية
+$swap_cex_legal_message: بالمتابعة، أنت توافق على %terms% و%policy%.
+$swap_cex_legal_message_with_aml: بالمتابعة، أنت توافق على %terms% و%policy% وتدرك أن التحويل قد يستدعي التحقق وفقًا لسياسة %aml%.
+$swap_cex_from_wallet_description: "سيتم إرسال التوكنات إلى عنوانك في بلوكتشين %blockchain% قريبًا:"
+$available_balance: "المتاح: %balance%"
+$dapp_insufficient_network_fee_warning: لا يوجد %token% كافٍ لتغطية رسوم الشبكة
+External Exchange ID Copied: تم نسخ معرّف المنصة الخارجية
+$swap_cex_support: "إذا حدث خطأ ما، تواصل مع %support% وقدّم **معرّف المنصة الخارجية** هذا:"
+$swap_cex_hold_support: "يرجى التواصل مع %support% وتقديم **معرّف المنصة الخارجية** هذا لاجتياز مراجعة المزوّد:"
+$swap_cex_provider_support: دعم %provider%
+Email: البريد الإلكتروني
+$swap_cex_support_footer_email: "إذا حدث خطأ ما، تواصل مع %support% عبر %email% وقدّم معرّف المبادلة."
+$swap_cex_hold_support_footer_email: "لاجتياز مراجعة المزوّد، تواصل مع %support% عبر %email% وقدّم معرّف المبادلة."
+$swap_cex_support_footer: "إذا حدث خطأ ما، تواصل مع %support% وقدّم معرّف المبادلة."
+$swap_cex_hold_support_footer: "لاجتياز مراجعة المزوّد، تواصل مع %support% وقدّم معرّف المبادلة."
+The NFT has been hidden: تم إخفاء NFT
+The NFT is no longer hidden: لم يعد NFT مخفيًا
+Outgoing Transaction ID: معرّف المعاملة الصادرة
+Incoming Transaction ID: معرّف المعاملة الواردة
+Wallet to use for payment: المحفظة المستخدمة للدفع
+$wallet_connect_pay_no_options: لا تتوفر خيارات دفع لهذه المحفظة.
+$wallet_connect_pay_try_another_wallet: جرّب اختيار محفظة أخرى.
+Permissions: الأذونات
+Token approvals and wallet permissions: موافقات التوكن وأذونات المحفظة
+Approvals & Delegations: الموافقات والتفويضات
+Plugins: الإضافات
+No Permissions: لا توجد أذونات
+Unlimited: غير محدود
+Approved to %name%: موافقة ممنوحة لـ %name%
+Wallet Delegation: تفويض المحفظة
+Wallet Delegation to %name%: تفويض المحفظة إلى %name%
+Revoke Delegation: إلغاء التفويض
+Are you sure you want to revoke delegation for %name%?: هل أنت متأكد أنك تريد إلغاء التفويض لـ %name%؟
+Revoke: إلغاء
+Revoke Approval: إلغاء الموافقة
+Are you sure you want to revoke approval for %token%?: هل أنت متأكد أنك تريد إلغاء الموافقة على %token%؟
+Confirm Revoking: تأكيد الإلغاء
+Unknown Plugin: إضافة غير معروفة
+$address_suggestion_no_chain: بدون %chain%
+Swap ID: معرّف المبادلة
+Swap ID for %provider%: معرّف المبادلة لدى %provider%
+Copy Swap ID: نسخ معرّف المبادلة
+Swap ID Copied: تم نسخ معرّف المبادلة
+Payment Address: عنوان الدفع
+P&L Change: تغيّر الربح والخسارة
+Choose Token: اختيار التوكن
+You don't have any eligible tokens for this payment: ليس لديك أي توكنات مؤهلة لهذا الدفع
+Buy, swap, or receive a supported token to continue.: اشترِ أو بادل أو استلم توكنًا مدعومًا للمتابعة.
+Are you sure you want to cancel the payment?: هل أنت متأكد أنك تريد إلغاء الدفع؟
+Cancel Payment: إلغاء الدفع
+Paid: تم الدفع
+Payment: الدفع
+$chart_months_short: يناير,فبراير,مارس,أبريل,مايو,يونيو,يوليو,أغسطس,سبتمبر,أكتوبر,نوفمبر,ديسمبر
+$chart_week_days: الأحد,الاثنين,الثلاثاء,الأربعاء,الخميس,الجمعة,السبت
+$chart_week_days_short: أحد,اثنين,ثلاثاء,أربعاء,خميس,جمعة,سبت
+Select multichain wallet: اختيار محفظة متعددة السلاسل
+Rounded Corners: زوايا مستديرة
+Blur: التمويه
+Top Tabs: علامات التبويب العلوية
+Liquid Glass: الزجاج السائل
+App Font: خط التطبيق
+Rounded Balance Font: خط الرصيد المستدير
+My Wallet Cards NFT: My Wallet Cards NFT
+Selling to card is not supported in Testnet.: البيع على البطاقة غير مدعوم في Testnet.
+Selling to card is not supported for this account.: البيع على البطاقة غير مدعوم لهذا الحساب.
+Copy Wallet Link: نسخ رابط المحفظة
+$connect_dapp_no_compatible_wallets_found: يتطلب هذا الاتصال محفظة متعددة السلاسل. محفظتك الحالية تدعم TON فقط، وليس لديك محافظ أخرى متعددة السلاسل. استخدم الزر أدناه لإنشاء محفظة جديدة متعددة السلاسل.
+Create Multichain Wallet: إنشاء محفظة متعددة السلاسل
+push_domain_expired_days_ago_number:
+  zeroValue: انتهت صلاحية نطاقك %domain% منذ %days% يوم. يرجى تجديده في أقرب وقت ممكن لتجنب فقدان الوصول
+  oneValue: انتهت صلاحية نطاقك %domain% منذ %days% يوم. يرجى تجديده في أقرب وقت ممكن لتجنب فقدان الوصول
+  twoValue: انتهت صلاحية نطاقك %domain% منذ يومين. يرجى تجديده في أقرب وقت ممكن لتجنب فقدان الوصول
+  fewValue: انتهت صلاحية نطاقك %domain% منذ %days% أيام. يرجى تجديده في أقرب وقت ممكن لتجنب فقدان الوصول
+  manyValue: انتهت صلاحية نطاقك %domain% منذ %days% يومًا. يرجى تجديده في أقرب وقت ممكن لتجنب فقدان الوصول
+  otherValue: انتهت صلاحية نطاقك %domain% منذ %days% يوم. يرجى تجديده في أقرب وقت ممكن لتجنب فقدان الوصول
+push_domain_expires_in_days_number:
+  zeroValue: ستنتهي صلاحية نطاقك %domain% خلال %days% يوم. يرجى تجديده لتجنب فقدان الوصول
+  oneValue: ستنتهي صلاحية نطاقك %domain% خلال %days% يوم. يرجى تجديده لتجنب فقدان الوصول
+  twoValue: ستنتهي صلاحية نطاقك %domain% خلال يومين. يرجى تجديده لتجنب فقدان الوصول
+  fewValue: ستنتهي صلاحية نطاقك %domain% خلال %days% أيام. يرجى تجديده لتجنب فقدان الوصول
+  manyValue: ستنتهي صلاحية نطاقك %domain% خلال %days% يومًا. يرجى تجديده لتجنب فقدان الوصول
+  otherValue: ستنتهي صلاحية نطاقك %domain% خلال %days% يوم. يرجى تجديده لتجنب فقدان الوصول
+Migration was rolled back: تم التراجع عن الترحيل
+Rollback Enclave Migration: التراجع عن ترحيل Enclave
+Unable to migrate wallet data. Please contact support.: تعذر ترحيل بيانات المحفظة. يرجى التواصل مع الدعم.
+Failed to retrieve password from biometrics: فشل استرداد كلمة المرور من القياسات الحيوية
+Migration failed. Please try again.: فشل الترحيل. يرجى المحاولة مرة أخرى.
+Chains: السلاسل
+enclave_use_biometrics: استخدم القياسات الحيوية
+Copy Storage Data: نسخ بيانات التخزين
+Rollback Migration: التراجع عن الترحيل
+Enclave session expired: انتهت صلاحية جلسة Enclave
+Failed to setup auth: فشل إعداد المصادقة
+Failed to setup biometric auth: فشل إعداد المصادقة البيومترية
+No enclave session token available: لا يوجد رمز جلسة Enclave متاح
+Missing authorization: التفويض مفقود
+$enclave_use_biometrics: استخدم القياسات الحيوية
+$enclave_enter_passcode_or_use_biometrics: أدخل رمز المرور أو استخدم بصمة الإصبع
+$enclave_use_pin: استخدم رمز PIN
+$enclave_cancel: إلغاء
+Unsupported Chain: سلسلة غير مدعومة
+Please upgrade to multichain to use this app.: يرجى الترقية إلى محفظة متعددة السلاسل لاستخدام هذا التطبيق.
+Deprecated Website: موقع ويب قديم
+This version is deprecated. Re-import your wallets on %new_domain% or %download_app%.: هذا الإصدار قديم. أعد استيراد محافظك على %new_domain% أو %download_app%.
+download the app: قم بتنزيل التطبيق
+Open %new_domain%: فتح %new_domain%
+"Why is %tokenName% %direction% %timeframe%?": "لماذا %direction% سعر %tokenName% %timeframe%؟"
+up: ارتفع
+down: انخفض
+today: اليوم
+this week: هذا الأسبوع
+this month: هذا الشهر
+Info: معلومات
+Market: السوق
+Market Cap: القيمة السوقية
+Created: تاريخ الإنشاء
+Expanded: موسّع
+Collapsed: مطوي
+Circulating / Total Supply: المعروض المتداول / الإجمالي
+Circulating Supply: المعروض المتداول
+Total Supply: إجمالي المعروض
+Volume · 24h: حجم التداول · 24 ساعة
+Token Info Mock: بيانات رمزية تجريبية
+Design: التصميم
+Localized Description: الوصف المترجم
+Long / Sparse: طويل / ناقص
+Loading: جارٍ التحميل
+Missing Description: الوصف مفقود
+Missing Token Info: معلومات الرمز مفقودة
+Website: الموقع الإلكتروني
+Documentation: التوثيق
+Source Code: الشيفرة المصدرية
+Translated from English: مترجم من الإنجليزية
+Show Original: عرض الأصل
+Show Translation: عرض الترجمة
+Original Text: النص الأصلي
+$token_info_market_cap_hint: القيمة السوقية الإجمالية للمعروض المتداول من الرمز.
+$token_info_supply_hint: عدد الرموز المتداولة حاليًا مقارنةً بإجمالي المعروض.
+$token_info_volume_hint: إجمالي القيمة المتداولة خلال آخر 24 ساعة.
+$token_info_expand_hint: يوسّع معلومات الرمز.
+$token_info_collapse_hint: يطوي معلومات الرمز.
+$token_info_open_in_browser_hint: يفتح في المتصفح.
+$token_info_fallback_description: لا تتوفر معلومات عامة
+$token_info_no_description: لا يتوفر وصف
+$swap_cex_aml_kyc_policy_with_provider: AML/KYC الخاصة بـ %provider%
+$enclave_migration_damaged_title: بيانات المحفظة تالفة
+$enclave_migration_damaged_message: |
+  المشكلة ليست في كلمة المرور. تعذّرت قراءة البيانات المحفوظة لإحدى محافظك، لذلك توقّف التحديث وبقيت محافظك الأخرى بالتنسيق السابق.
+
+  لا تعِد تثبيت التطبيق ولا تمسح بياناته، فهذا سيمحو المحافظ التي ما زالت سليمة. يُرجى التواصل مع %support_link% وسنساعدك في استعادتها.
+$enclave_recovery_required_tooltip: تعذّرت قراءة البيانات المحفوظة لهذه المحفظة. لا تحذف هذه المحفظة ولا تمسح بيانات التطبيق، وتواصل مع الدعم لاستعادتها.
+$logout_recovery_required_warning: تعذّرت قراءة البيانات المحفوظة لهذه المحفظة، لذلك لا يمكن عرض عبارات الاسترداد الخاصة بها. حذف المحفظة يمحو النسخة الوحيدة المتبقية على هذا الجهاز، ولا يمكن استعادتها بدون عبارات الاسترداد.
+$logout_recovery_required_accounts_warning: تعذّرت قراءة البيانات المحفوظة لـ %links%، لذلك لا يمكن عرض عبارات الاسترداد. الحذف يمحو النسخة الوحيدة المتبقية من هذه المحافظ على هذا الجهاز، ولا يمكن استعادتها بدون عبارات الاسترداد.
+$enclave_migration_interrupted_title: توقّف التحديث
+$enclave_migration_interrupted_message: |
+  توقّفت محاولة سابقة لتحديث بيانات محفظتك في منتصفها، ولا يمكن استئنافها من هذه الشاشة. إعادة المحاولة هنا لن تفيد.
+
+  لا تعِد تثبيت التطبيق ولا تمسح بياناته، فمحافظك ما زالت مخزّنة على هذا الجهاز. يُرجى التواصل مع %support_link% وسنساعدك في إكمال التحديث.
+$enclave_migration_unexpected_title: تعذّر إكمال التحديث
+$enclave_migration_unexpected_message: |
+  توقّف تحديث بيانات محفظتك بسبب خطأ غير متوقّع، ولا يستطيع التطبيق تحديد سببه. لم يُحذف أي شيء: ما زالت جميع محافظك مخزّنة على هذا الجهاز.
+
+  أغلق هذه الرسالة وحاول مرة أخرى، فالمحاولة مرة أخرى لن تضرّ بمحافظك. إذا استمرّ التحديث في التوقّف، فلا تعِد تثبيت التطبيق ولا تمسح بياناته، وأرسل هذا الرمز إلى %support_link%: %error_code%
+$enclave_migration_retry_title: لم يكتمل التحديث
+$enclave_migration_retry_message: |
+  توقّف تحديث بيانات محفظتك قبل اكتماله. لم يُحذف أي شيء: ما زالت جميع محافظك مخزّنة على هذا الجهاز.
+
+  أغلق هذه الرسالة وحاول مرة أخرى، فالمحاولة مرة أخرى لن تضرّ بمحافظك. إذا استمرّ التحديث في التوقّف، فلا تعِد تثبيت التطبيق ولا تمسح بياناته، وأرسل هذا الرمز إلى %support_link%: %error_code%
+$enclave_migration_storage_full_title: لا توجد مساحة كافية
+$enclave_migration_storage_full_message: |
+  يحتاج تحديث بيانات محفظتك إلى مساحة خالية أكبر من المساحة المتبقية على هذا الجهاز، لذلك توقّف. لم يُحذف أي شيء: ما زالت جميع محافظك مخزّنة على هذا الجهاز.
+
+  وفّر بعض المساحة وافتح التطبيق مرة أخرى. لا تعِد تثبيت التطبيق ولا تمسح بياناته، فذلك سيمحو المحافظ التي ما زالت سليمة.
+Hide Unverified NFTs: إخفاء NFTs غير الموثّقة
+Unverified: غير موثّقة
+$agent_capacity_limit_title: الوكيل غير متاح مؤقتًا
+$agent_capacity_limit_known: ستتمكن من إرسال طلبات جديدة بعد %duration%.
+$agent_capacity_degraded_title: قد تكون استجابات الوكيل غير مستقرة
+$agent_capacity_limit_unknown: يمكنك المحاولة مرة أخرى، ولكن قد لا يتم تحميل الرد.
+$agent_retry_request: إعادة محاولة الطلب
+$agent_rate_limit_title: طلبات كثيرة جدًا إلى الوكيل
+$agent_rate_limit_body: حاول مرة أخرى خلال %duration%.
+$agent_user_quota_exhausted_title: حصة الوكيل غير كافية
+$agent_user_quota_exhausted_body: الحصة المتاحة لا تكفي لهذا الطلب. الحد اليومي هو %limit% وحدة وتُعاد تهيئته خلال %duration%.
+$agent_time_hours: "%value% س"
+$agent_time_minutes: "%value% د"
+$agent_time_seconds: "%value% ث"
+Switched to %account%: تم التبديل إلى %account%
+See All: عرض الكل
+Add an **extra layer of security** for your wallet in TON network.: أضف **طبقة إضافية من الأمان** لمحفظتك على شبكة TON.
+Agent is unavailable: الوكيل غير متاح
+Another transaction was sent from this wallet simultaneously. Please try again.: تم إرسال معاملة أخرى من هذه المحفظة في الوقت نفسه. يرجى المحاولة مرة أخرى.
+Telegram Wallet contract was not found at this address.: لم يتم العثور على عقد Telegram Wallet على هذا العنوان.
+Telegram Wallet public key does not match this seed. The wallet may have rotated its key.: لا يتطابق المفتاح العام لـ Telegram Wallet مع عبارة seed هذه. ربما غيّرت المحفظة مفتاحها.
+Buying with card is not supported for this chain.: الشراء باستخدام البطاقة غير مدعوم لهذه الشبكة.
+Confirm with Telegram: التأكيد عبر Telegram
+Couldn't open support chat. Please try again.: تعذر فتح محادثة الدعم. يرجى المحاولة مرة أخرى.
+Couldn't prepare logs for export. Please try again.: تعذر إعداد السجلات للتصدير. يرجى المحاولة مرة أخرى.
+Disconnect Dapps: افصل التطبيقات
+EIP-712 domain: نطاق EIP-712
+Earn is not supported on this account.: الستاكينغ غير مدعوم في هذا الحساب.
+Export Logs: تصدير السجلات
+Failed to load chat: تعذر تحميل الدردشة
+Gram: Gram
+MFA NFT transfers support up to 4 NFTs at a time.: تدعم عمليات نقل NFT باستخدام MFA ما يصل إلى 4 NFTs في المرة الواحدة.
+More Details: مزيد من التفاصيل
+Open Telegram: فتح Telegram
+Open addresses: يفتح العناوين
+SDK is not ready. Please try again.: حزمة SDK غير جاهزة. يرجى المحاولة مرة أخرى.
+Selected NFTs must use the same network: يجب أن تستخدم رموز NFT المحددة الشبكة نفسها
+Selling is not supported for this token.: بيع هذا الرمز غير مدعوم.
+Shows more information: يعرض المزيد من المعلومات
+Sign transfers and important actions with your passcode, **then confirm them in Telegram**.: وقّع عمليات النقل والإجراءات المهمة باستخدام رمز المرور، **ثم أكّدها في Telegram**.
+Telegram Account: حساب Telegram
+This action cannot be undone.: لا يمكن التراجع عن هذا الإجراء.
+This action is no longer available.: لم يعد هذا الإجراء متاحًا.
+This helps **protect your funds** even if your recovery phrase or keys are compromised.: وهذا يساعد على **حماية أموالك** حتى لو تعرضت عبارة الاسترداد أو المفاتيح الخاصة بك للاختراق.
+Transaction is not ready: المعاملة غير جاهزة
+Unsupported Wallet Version: إصدار المحفظة غير مدعوم
+Unsupported version: إصدار غير مدعوم
+Waiting For Payment: في انتظار الدفع
+Today's Movers: الأكثر تحركًا اليوم
+Popular Tokens: الرموز الشائعة
+Tokenized Stocks: الأسهم المرمّزة
+Tokenized Gold: الذهب المرمّز
+Index Funds: صناديق المؤشرات
+Search token or stock: ابحث عن توكن أو سهم
+"Activity Failed to Load": "تعذر تحميل النشاط"
+"$agent_source_bea_attribution": "يستخدم هذا المنتج واجهة بيانات مكتب التحليل الاقتصادي (BEA)، لكنه غير معتمد أو مصدّق عليه من BEA."
+"Address was copied!": "تم نسخ العنوان!"
+"Allow App Lock": "السماح بقفل التطبيق"
+"An error occurred": "حدث خطأ"
+"App Fee Details": "تفاصيل رسوم التطبيق"
+"Backend": "الخادم"
+"Chat options": "خيارات المحادثة"
+"Copied": "تم النسخ"
+"Customize the wallet's home screen and color accents the way you like.": "خصّص الشاشة الرئيسية للمحفظة والألوان المميزة كما تريد."
+"Dangerous": "خطير"
+"Failed to Load": "تعذر التحميل"
+"HardwareOutdated": "تطبيق Ledger قديم. يرجى تحديثه باستخدام Ledger Live."
+"Icon": "أيقونة"
+"Loading more": "جارٍ تحميل المزيد"
+"Menu": "القائمة"
+"My Accounts": "حساباتي"
+"My Wallets": "محافظي"
+"Name and collection are not available. Please check back later.": "الاسم والمجموعة غير متاحين. يرجى التحقق لاحقًا."
+"Nothing to revoke on this chain": "لا توجد صلاحيات لإلغائها على هذه الشبكة"
+"Open Menu": "فتح القائمة"
+"Overrides": "تجاوزات الإعدادات"
+"Please try again later": "يرجى المحاولة مرة أخرى لاحقًا"
+"Saved Addresses": "العناوين المحفوظة"
+"Saved Wallets": "المحافظ المحفوظة"
+"Seasonal Theme Override": "تجاوز السمة الموسمية"
+"Sending to": "جارٍ الإرسال إلى"
+"confirming actions in Telegram": "تأكيد الإجراءات في Telegram"
+
+Unknown Transfer: تحويل غير معروف
+$dapp_sign_data_for_prefix: لـ
+
+"Pay %value%": "ادفع %value%"
+"Receive %value%": "استلم %value%"
+"Buy %token% via %provider%": "شراء %token% عبر %provider%"
+"Sell %token% via %provider%": "بيع %token% عبر %provider%"
+"Switch Amount Currency": "تغيير عملة المبلغ"
+"Pay With": "الدفع باستخدام"
+"Receive in": "الاستلام بعملة"
+"You Pay": "أنت تدفع"
+"You Receive": "أنت تستلم"
+"You pay": "أنت تدفع"
+Successfully Sent: تم الإرسال بنجاح
+Successfully Signed: تم التوقيع بنجاح
+3D Card: بطاقة ثلاثية الأبعاد
+Coming soon: قريبًا
+$dapp_identity_not_confirmed: هوية التطبيق **غير مؤكدة**.
+
+"Choose Asset": "اختر أصلًا"
+"Asset to Buy": "الأصل المراد شراؤه"
+"Asset to Sell": "الأصل المراد بيعه"
+"Fiat": "نقدية"
+"Stocks": "أسهم"
+"Popular Currencies": "العملات الشائعة"
+"Min": "الأدنى"
+Ruble: روبل
+$token_price_value: "سعر: %value%"
+Swaps like this usually take a few minutes. In rare cases, up to two hours.: تستغرق هذه المبادلة عادةً بضع دقائق. وفي حالات نادرة، قد تستغرق ما يصل إلى ساعتين.
+3D Gram Diamond: ماسة Gram ثلاثية الأبعاد
+Hold to enlarge. Drag to rotate.: اضغط مطولًا للتكبير. اسحب للتدوير.
+"Max": "الأقصى"
+
+or use web version: "أو استخدم إصدار الويب"
+By continuing, you agree to our %terms% and %privacy%.: "بالمتابعة، فإنك توافق على\n%terms% و%privacy% الخاصة بنا."
+$auth_privacy_policy: "سياسة الخصوصية"
+$auth_more: "المزيد"
+$auth_terms_of_use: "شروط الاستخدام"
+
+"Pinned": "المثبتة"
+"New Chat": "محادثة جديدة"
+"Search chats": "البحث في المحادثات"
+"Ask a question to start a new chat.": "اطرح سؤالًا لبدء محادثة جديدة."
+"No chats found": "لم يتم العثور على محادثات"
+"Rename Chat": "إعادة تسمية المحادثة"
+"Delete Chat?": "حذف المحادثة؟"
+"$agent_delete_chat_confirmation": "ستُحذف الرسائل في هذه المحادثة نهائيًا. ستبقى تقارير المشكلات المُرسلة لدى فريقنا."
+
+Invalid Address: عنوان غير صالح
+Domain Not Found: لم يتم العثور على المجال
+Multisig Sending Disabled: تم تعطيل إرسال Multisig
+Insufficient Liquidity: سيولة غير كافية
+Too Small Amount: كمية صغيرة جدًا
+
+News: "الأخبار"
+$agent_news_new: "الجديد"
+$agent_news_open_source: "فتح المصدر"
+$agent_news_sources: "المصادر"
+$agent_news_unavailable: "الأخبار غير متاحة حاليًا"
+$agent_news_read_more: "قراءة المزيد"
+$agent_news_discuss: "ناقش"
+$agent_news_continue_discussion: "متابعة النقاش"
+$agent_news_read_more_accessibility: "قراءة المزيد عن %headline%"
+$agent_news_continue_discussion_accessibility: "متابعة النقاش حول %headline%"
+$agent_news_ask_placeholder: "اسأل عن هذا الخبر"
+$agent_news_quote_accessibility: "خبر MyPulse: %headline%"
+Explorer mode: وضع المستكشف
+Open a link to a wallet, transfer, token or collectible to see its details here.: افتح رابطًا لمحفظة أو تحويل أو توكن أو مقتنى لعرض تفاصيله هنا.
+
+Long: "لونغ"
+Short: "شورت"
+Funding Rate: "معدل التمويل"
+Max Leverage: "أقصى رافعة مالية"
+24h Volume: "حجم التداول خلال 24 ساعة"
+Open Interest: "قيمة المراكز المفتوحة"
+$perps_funding_rate_hint: "المعدل المستخدم لحساب مدفوعات التمويل بين المتداولين أصحاب المراكز الطويلة والقصيرة. عندما يكون المعدل موجبًا، تدفع المراكز الطويلة للمراكز القصيرة. وعندما يكون سالبًا، تدفع المراكز القصيرة للمراكز الطويلة."
+$perps_max_leverage_hint: "أعلى رافعة مالية متاحة لهذا السوق."
+$perps_volume_24h_hint: "القيمة الإجمالية للتداولات في سوق العقود الآجلة هذا خلال آخر 24 ساعة. تشمل تداولات فتح المراكز وإغلاقها."
+$perps_open_interest_hint: "القيمة الإجمالية للعقود المفتوحة حاليًا في سوق العقود الآجلة هذا. بخلاف حجم التداول خلال 24 ساعة، لا تشمل المراكز التي أُغلقت بالفعل."
+
+"Leverage": "الرافعة المالية"
+"Position Size": "حجم المركز"
+"Liquidation Price": "سعر التصفية"
+"Trading Fee": "رسوم التداول"
+"Funding Payments": "دفعات التمويل"
+"Swap Fee": "رسوم المبادلة"
+"Review": "مراجعة"
+"$perps_order_long": "لونغ %asset%"
+"$perps_order_short": "شورت %asset%"
+"$perps_trading_fee_hint": "رسوم فتح هذا المركز."
+"$perps_position_size_hint": "حجم المركز — القيمة الإجمالية لمركزك مع احتساب الرافعة المالية."
+"$perps_position_size_details_hint": "القيمة الإجمالية لمركزك مع احتساب الرافعة المالية.\n\nعلى سبيل المثال، إذا استثمرت $100 برافعة مالية 5x، فإن حجم مركزك هو $500."
+"$perps_position_size_change_hint": "القيمة الإجمالية لمركزك مع احتساب الرافعة المالية.\nتُظهر القيم حجم مركزك قبل التغيير وبعده."
+"$perps_profit_hint": "الربح من إغلاق جزء من مركزك.\n\nعلى سبيل المثال، إذا أغلقت نصف مركزك، فسيظهر هنا ربح الجزء الذي أغلقته."
+"$perps_loss_hint": "الخسارة من إغلاق جزء من مركزك.\n\nعلى سبيل المثال، إذا أغلقت نصف مركزك، فستظهر هنا خسارة الجزء الذي أغلقته."
+"$perps_closing_value_hint": "المبلغ المتبقي بعد تصفية مركزك. بحسب نتيجة التصفية، قد يكون هذا المبلغ أقل مما استثمرته أو صفرًا."
+"$perps_fees_hint": "إجمالي الرسوم المفروضة على هذه المعاملة. بحسب المعاملة، قد تشمل رسوم التداول والمبادلة والشبكة."
+"$perps_liquidation_price_hint": "السعر التقديري الذي قد يُغلق عنده مركزك تلقائيًا بسبب عدم كفاية الأموال لإبقائه مفتوحًا."
+"Max. Slippage": "الحد الأقصى للانزلاق"
+"$perps_max_slippage_hint": "مدى اختلاف سعر الصفقة المسموح به عن السعر أعلاه. إذا تحرك السعر أكثر من ذلك، فلن يُنفَّذ الأمر."
+"$perps_slippage_receipt_hint": "مدى اختلاف سعر الصفقة عن %price%، وهو السعر الذي أكدته. تعني علامة السالب أن السعر كان أسوأ بالنسبة لك."
+"$perps_near_liquidation": "سعر %asset% قريب من سعر التصفية %price%. إذا وصل إليه، فسيُغلق المركز تلقائيًا وقد تخسر المال الذي استثمرته."
+"$perps_leverage_disclaimer": "تزيد الرافعة المالية الأعلى من الأرباح والخسائر المحتملة. حتى التغير البسيط في السعر بعكس اتجاه مركزك قد يؤدي إلى إغلاقه تلقائيًا."
+
+"Open Position": "فتح مركز"
+"$perps_asset_price": "سعر %asset%"
+"$perps_leverage_direction": "%direction% برافعة %leverage%×"
+"$perps_liquidation_acknowledgment": "بالتأكيد، أقر بأن هذا المركز قد يُصفّى وأنني قد أخسر المال الذي استثمرته."
+
+"Position Opened": "تم فتح المركز"
+"Fees": "الرسوم"
+"Transfer ID": "معرّف التحويل"
+
+"Equity": "قيمة المركز"
+"Profit and Loss": "الربح والخسارة"
+"Invested": "المبلغ المستثمر"
+"Entry Price": "سعر الدخول"
+"Edit Position": "تعديل المركز"
+"Close Position": "إغلاق المركز"
+"PerpsEditPositionAction": "تعديل المركز"
+"PerpsClosePositionAction": "إغلاق المركز"
+"$perps_invested_hint": "مبلغ أموالك الخاصة المستخدم في هذا المركز. على سبيل المثال، إذا استثمرت $100 برافعة مالية 5x، فإن المبلغ المستثمر هو $100 وحجم مركزك هو $500."
+"$perps_entry_price_hint": "متوسط السعر الذي فُتح عنده هذا المركز."
+"$perps_funding_payments_hint": "مدفوعات دورية بين المتداولين أصحاب المراكز الطويلة والقصيرة. بحسب معدل التمويل، قد تدفع أو تتلقى التمويل ما دام مركزك مفتوحًا."
+
+"$perps_edit_long": "تعديل لونغ %asset%"
+"$perps_edit_short": "تعديل شورت %asset%"
+"Current:": "الحالي:"
+"You Pay or Receive": "تدفع أو تستلم"
+"Reset to Current Amount": "إعادة إلى المبلغ الحالي"
+"Network Fee": "رسوم الشبكة"
+"$perps_network_fee_hint": "رسوم معالجة هذه المعاملة على البلوكشين."
+"$perps_edit_liquidation_hint": "التصفية — السعر الذي يُغلق عنده مركزك تلقائيًا."
+
+"Increase Position": "زيادة المركز"
+"Reduce Position": "تقليل المركز"
+"Current Value": "القيمة الحالية"
+"Closing Value": "القيمة عند الإغلاق"
+"Entry / Exit Price": "سعر الدخول / الخروج"
+"Time in Position": "مدة الاحتفاظ"
+"Entry / Liquidation Price": "سعر الدخول / التصفية"
+"You Paid": "دفعت"
+"You Received": "استلمت"
+"Position Increased": "تمت زيادة المركز"
+"Position Reduced": "تم تقليل المركز"
+"Position Closed": "تم إغلاق المركز"
+"Position Liquidated": "تمت تصفية المركز"
+"Profit": "الربح"
+"Loss": "الخسارة"
+"$perps_current_value_hint": "القيمة الحالية للمبلغ المستثمر، بما في ذلك ربح مركزك أو خسارته."
+"$perps_price_when_opened": "سعر %asset% عند الفتح"
+"$perps_price_now": "سعر %asset% الآن"
+"$perps_held": "مدة الاحتفاظ: %duration%"
+"$perps_liquidated_title": "تم إغلاق المركز تلقائيًا."
+"$perps_liquidated_message": "وصل سعر السوق إلى سعر التصفية، مما أدى إلى خسارة."
+
+"Open Positions": "المراكز المفتوحة"
+"My Positions": "مراكزي"
+"Show All Positions": "عرض جميع المراكز"
+"Futures": "العقود الآجلة"
+"Futures Market": "سوق العقود الآجلة"
+"Liquidation Risk": "خطر التصفية"
+"Refresh": "تحديث"
+"More Actions": "المزيد من الإجراءات"
+"$perps_no_positions": "لا توجد مراكز مفتوحة بعد. استكشف سوق العقود الآجلة للبدء."
+"$perps_explore_market": "تداول العملات المشفرة والأصول الواقعية"
+"PerpsExploreAgentDescription": "مساعدك بالذكاء الاصطناعي"
+"$perps_explore_futures": "افتح مراكز بيع وشراء"
+"$perps_explore_apps": "استكشف الإنترنت اللامركزي"
+
+"PerpsQuoteExpired": "تغيرت الأسعار أو مركزك. ارجع لمراجعة الأمر مجددًا."
+"PerpsReviewChanged": "تغير الأمر. ارجع لمراجعته مجددًا."
+"PerpsInsufficientUsdc": "رصيد USDC على Arbitrum غير كافٍ، بما في ذلك رسوم الجسر."
+"EvmUserOperationMismatch": "دفعة الغاز لا تطابق هذه المعاملة."
+"EvmGaslessFeeAboveLimit": "رسوم الشبكة مرتفعة جدًا حاليًا للدفع بهذا الرمز. حاول مرة أخرى لاحقًا."
+"EvmUserOperationPending": "تم إرسال المعاملة، لكن نتيجتها غير معروفة بعد. لا ترسلها مرة أخرى: تحقق من السجل بعد بضع دقائق."
+"PerpsInsufficientBalance": "رصيد USDC في حساب العقود الآجلة غير كافٍ بعد احتساب رسوم التداول."
+"PerpsInsufficientDeposit": "رصيد هذا الرمز غير كافٍ للإيداع."
+"PerpsMarketNeedsUnifiedAccount": "لا يمكن تمويل هذا السوق من محفظتك باستخدام نوع حساب Hyperliquid الحالي."
+"PerpsRequiresMultichainWallet": "انتقل إلى محفظة متعددة السلاسل أو أنشئ محفظة جديدة لبدء التداول."
+"$perps_wallet_multichain_needed": "يلزم وجود محفظة متعددة السلاسل"
+"$perps_wallet_multichain_message": "بدّل المحفظة أو أنشئ واحدة."
+"$perps_wallet_view_only": "محفظة للعرض فقط"
+"$perps_wallet_switch": "تبديل"
+"PerpsSwitchesToUnifiedAccount": "يحوّل هذا الأمر أيضًا حساب Hyperliquid الخاص بك إلى Unified، ليغطي رصيد USDC واحد جميع الأسواق."
+"PerpsAmountTooSmall": "هذا المبلغ أقل من الحد الأدنى للسوق."
+"$perps_minimum_amount": "الحد الأدنى للمبلغ: %amount% %symbol%."
+"$perps_minimum_reduction": "خفّض المبلغ بأكثر من %amount% USDC لتغطية رسوم الجسر."
+"$perps_required_balance": "المطلوب: %required% USDC بما في ذلك الرسوم. المتاح في رصيد العقود الآجلة: %available% USDC."
+"$perps_available_balance": "المتاح في رصيد العقود الآجلة: %available% USDC. قلّل المبلغ لتغطية رسوم التداول."
+"$perps_required_deposit": "المطلوب: %required% %symbol%. المتاح: %available% %symbol%."
+"$perps_available_deposit": "المتاح: %available% %symbol%."
+"PerpsUnchanged": "أدخل مبلغًا مختلفًا لتحديث المركز."
+"PerpsPositionChanged": "تغير هذا المركز. حدّث وحاول مجددًا."
+"PerpsPositionExists": "لديك مركز بالفعل في هذا السوق. عدّل المركز الحالي."
+"PerpsOperationPending": "لا تزال هناك عملية معلقة. تحقق من حالتها قبل التداول مجددًا."
+"PerpsUnsupportedAccount": "يتطلب تداول العقود الآجلة محفظة برمجية بعنوان على شبكة Arbitrum الرئيسية."
+"PerpsTradingUnavailable": "التداول غير متاح في هذا السوق حتى الآن."
+"PerpsInvalidLeverage": "اختر رافعة مالية يدعمها هذا السوق."
+"PerpsInvalidAmount": "أدخل مبلغًا صالحًا."
+"PerpsChangeLeverage": "تغيير الرافعة المالية"
+"PerpsChangeLeverageSeparately": "غيّر الرافعة المالية بشكل منفصل عن مبلغ المركز."
+"PerpsUnavailable": "العقود الآجلة غير متاحة. يرجى المحاولة لاحقًا."
+"PerpsIncompleteData": "تعذّر تحميل بعض المراكز. حدّث للحصول على الرصيد الكامل."
+"PerpsFeesAtExecution": "تُحدّد الرسوم النهائية عند التنفيذ"
+"PerpsWithdrawalPending": "تم تحديث المركز، لكن سحب USDC لم يكتمل. لا ترسل الأمر مجددًا."
+"PerpsOperationStatus": "حالة الأمر"
+"PerpsExecutionUnknown": "لم يتم تأكيد النتيجة بعد. تحقق من مركزك والتحويل قبل اتخاذ إجراء آخر."
+"PerpsProcessing": "جارٍ معالجة أمرك. قد يستغرق التحويل عبر الجسر والتسوية عدة دقائق."
+"PerpsCompleted": "اكتمل الأمر"
+"PerpsReconciled": "تم تحديث حسابك. ستظهر تفاصيل الصفقة عند توفر سجل التنفيذ."
+
+PerpsWithdrawReleased: "سحب الأموال المحررة"
+"PerpsWithdrawDescription": "حوّل USDC المتاحة من رصيد العقود الآجلة إلى هذه المحفظة على شبكة Arbitrum. تُطبق رسوم تحويل قدرها 0.20 USDC."
+PerpsPartialFill: "تم تنفيذ الأمر جزئيًا. المبلغ المنفذ موضح أدناه؛ راجع مركزك الحالي قبل تقديم أمر آخر."
+
+Receiver %blockchain% Address: عنوان %blockchain% للمتلقي
+
+
+Save to Photos: حفظ في الصور
+Image Saved: تم حفظ الصورة
+Allow access to Photos in Settings to save NFT images.: اسمح بالوصول إلى الصور في الإعدادات لحفظ صور NFT.
+Could not save the image. Please try again.: تعذر حفظ الصورة. يُرجى المحاولة مرة أخرى.
+
+"$perps_activity_opened": "فتح %asset%"
+"$perps_activity_increased": "زيادة %asset%"
+"$perps_activity_reduced": "تقليل %asset%"
+"$perps_activity_closed": "إغلاق %asset%"
+"$perps_activity_liquidated": "تصفية %asset%"
+"$perps_activity_opening": "جارٍ فتح %asset%"
+"$perps_activity_increasing": "جارٍ زيادة %asset%"
+"$perps_activity_reducing": "جارٍ تقليل %asset%"
+"$perps_activity_closing": "جارٍ إغلاق %asset%"
+"$perps_activity_open_action": "فتح %asset%"
+"$perps_activity_increase_action": "زيادة %asset%"
+"$perps_activity_reduce_action": "تقليل %asset%"
+"$perps_activity_close_action": "إغلاق %asset%"
+
+"PerpsInsufficientGas": "رصيد ETH على Arbitrum غير كافٍ لرسوم الشبكة. مبلغ USDC المخصص للمركز منفصل عن هذه الرسوم."
+"PerpsFundingMissingTitle": "لا يوجد USDC أو ETH على Arbitrum"
+"$perps_funding_missing": "استلم ما لا يقل عن %minUSDC% USDC و%feeETH% ETH للرسوم."
+"$perps_funding_usdc": "تحتاج إلى ما لا يقل عن %minUSDC% USDC على Arbitrum لفتح مركز."
+"$perps_funding_usdc_increase": "تحتاج إلى ما لا يقل عن %minUSDC% USDC على Arbitrum لزيادة هذا المركز."
+"PerpsFundingGasTitle": "رصيد ETH غير كافٍ للرسوم"
+"$perps_funding_gas": "تُدفع الرسوم على Arbitrum بعملة ETH. استلم %feeETH% ETH (%feeFiat%)."
+"Not Enough Funds": "الرصيد غير كافٍ"
+"Unsupported Token": "رمز غير مدعوم"
+"PerpsReviewUpdated": "تم تحديث الأسعار. راجع الأمر مجددًا قبل التأكيد."
+"PerpsOrderTooSmall": "الحد الأدنى لقيمة الأمر هو 10 دولارات أمريكية."
+"PerpsOrderNotFilled": "تعذّر تنفيذ الأمر بالسعر الذي تمت مراجعته. حدّث وحاول مجددًا."
+"PerpsInsufficientMargin": "الهامش غير كافٍ لهذا الأمر. حدّث مركزك وعدّل المبلغ."
+"PerpsOrderRejected": "رفضت منصة التداول هذا الأمر. حدّث مركزك وراجع الأمر مجددًا."
+"Order": "الأمر"
+"Order ID": "معرّف الأمر"
+"Date": "التاريخ"
+"PerpsAllowNewOrders": "السماح بأوامر جديدة"
+"PerpsAcknowledgeUnknown": "قد يُنفذ الأمر الأصلي لاحقًا. تحقق من مراكزك وتحويلاتك أولًا. السماح بأوامر جديدة لا يلغي الأمر الأصلي."
+"$perps_market_title": "عقود %asset% الآجلة"
+"Recent Market Activity": "نشاط السوق الأخير"
+"Trade Size": "حجم الصفقة"
+"PerpsExchangeFee": "رسوم منصة التداول"
+"PerpsServiceFee": "رسوم المحفظة"
+"PerpsBridgeFee": "رسوم الجسر"
+"PerpsFirstWithdrawalFee": "رسوم السحب الأول"
+"PerpsTotalFees": "إجمالي الرسوم بعملة USDC"
+"PerpsFeeEstimateHint": "الرسوم تقديرية وقد تتغير عند التنفيذ. تُدفع رسوم شبكة Arbitrum بشكل منفصل بعملة ETH."
+"PerpsUnallocatedCollateral": "ضمان غير مخصص"
+"PerpsReviewPositionSizeHint": "القيمة الإجمالية لمركزك مع احتساب الرافعة المالية.\n\nعلى سبيل المثال، إذا استثمرت %collateral% برافعة مالية %leverage%x، فإن حجم مركزك هو %position_size%.\n\nقد يختلف الحجم النهائي قليلًا: يقرّب السوق الحجم وينفّذ الأمر بالسعر الحالي."
+"PerpsPositionSizeEstimateHint": "حجم المركز تقديري. يقرّب السوق حجم الأمر، لذا قد يختلف حجم المركز النهائي."
+"PerpsUnallocatedCollateralHint": "قد يؤدي التقريب إلى حجم الصفقة المسموح في السوق إلى بقاء بعض USDC خارج المركز. تبقى هذه الأموال في حساب العقود الآجلة وليست رسومًا."
+"PerpsOnboardingTitle": "العقود الآجلة\nفي %app_name%!"
+"PerpsOnboardingDescription": "افتح مراكز شراء أو بيع ببضع نقرات."
+"PerpsOnboardingOpen": "تعرّف على طريقة العمل"
+"PerpsStoryIntroTitle": "تعرّف على العقود الآجلة الدائمة"
+"PerpsStoryIntroBody": "افتح مراكز على ارتفاع أسعار الأصول أو انخفاضها."
+"PerpsStoryLongTitle": "تتوقع ارتفاعًا؟ افتح مركز لونغ"
+"PerpsStoryLongBody": "عندما يرتفع السعر، تربح. وعندما ينخفض، تخسر."
+"PerpsStoryShortTitle": "تتوقع انخفاضًا؟ افتح مركز شورت"
+"PerpsStoryShortBody": "عندما ينخفض السعر، تربح. وعندما يرتفع، تخسر."
+"PerpsStoryLeverageTitle": "الرافعة المالية تضاعف النتيجة"
+"PerpsStoryLeverageBody": "الهامش هو أموالك في المركز. برافعة مالية 5×، يتيح لك مبلغ $10 التحكم في مركز بقيمة $50 — وتتضاعف الأرباح والخسائر أيضًا 5 مرات."
+"PerpsStoryLiquidationTitle": "قد يُغلق مركزك تلقائيًا"
+"PerpsStoryLiquidationBody": "هذه هي التصفية: إذا أدت الخسائر إلى بقاء هامش غير كافٍ، فقد يُغلق مركزك. راقب سعر التصفية."
+"PerpsStoryFundingTitle": "التمويل هو دفعة بين المتداولين"
+"PerpsStoryFundingBody": "عندما يكون معدل التمويل موجبًا، يدفع أصحاب مراكز لونغ لأصحاب مراكز شورت. وعندما يكون سالبًا، يدفع أصحاب مراكز شورت لأصحاب مراكز لونغ."
+"PerpsStoryStart": "ابدأ"
+
+"Withdrawal": "سحب"
+"Transfer": "تحويل"
+"From": "من"
+"To": "إلى"
+
+Delete Chat: حذف المحادثة
+Unread: غير مقروء
+$agent_connection_lost: تم قطع اتصال الوكيل.
+$agent_daily_limit_reached: تم بلوغ الحد اليومي للوكيل
+$media_viewer_date_at_time: "%date% في %time%"
+Picture: صورة
+
+Add to Reading List: إضافة إلى قائمة القراءة
+
+$enclave_data_missing_title: لم يتم العثور على بيانات المحفظة
+$enclave_data_missing_message: |
+  هذه ليست مشكلة في كلمة المرور. البيانات التي يحتفظ بها التطبيق على هذا الجهاز للتحقق من كلمة المرور وفتح محافظك مفقودة، لذلك لا يمكن لأي كلمة مرور فتحها هنا.
+
+  لا تعِد تثبيت التطبيق ولا تمسح بياناته من إعدادات النظام. صدّر السجلات بالزر أدناه وأرسلها إلى %support_link%: سنرى من خلالها ما حدث على هذا الجهاز.
+
+  إذا كانت لديك عبارات الاسترداد لمحافظك، يمكنك الخروج من جميع المحافظ واستيرادها من جديد.
+
+Install the TON App on your Ledger and try again.: قم بتثبيت تطبيق TON على Ledger الخاص بك وحاول مرة أخرى.
+Liked: أعجبك
+Disliked: لم يعجبك
+$agent_feedback_liked_toast: "سيجيب الوكيل بهذا الأسلوب أكثر."
+$agent_feedback_disliked_toast: "سنراجع هذا للمساعدة في تحسين الوكيل."
+$agent_message_copied: تم نسخ الرسالة.
+$agent_copied: "تم النسخ."
+$agent_news_empty: "لا توجد أخبار بعد"
+$agent_chats_unavailable: "تعذر تحميل المحادثات"
+
+"PerpsAvailable": "متاح"
+"PerpsWithdraw": "سحب"
+"PerpsBalanceWithdrawalTitle": "السحب إلى المحفظة"
+"PerpsWithdrawalFromHyperliquid": "من Hyperliquid"
+"PerpsWithdrawalToWallet": "إلى محفظة Arbitrum"
+"PerpsWithdrawalDestinationWallet": "إلى المحفظة"
+"PerpsWithdrawalComplete": "اكتمل السحب"
+"PerpsWithdrawalInWallet": "%amount% في محفظتك على Arbitrum."
+"PerpsBalanceWithdrawalNote": "يصل USDC إلى محفظتك على Arbitrum خلال بضع دقائق. يبقى 0.03 USDC على Hyperliquid لتغطية رسوم غاز السحب."
+"PerpsBalanceWithdrawalUpdated": "تغيّر رصيد العقود الآجلة. تحقّق من المبلغ قبل التأكيد."
+"PerpsWithdrawalStatus": "حالة السحب"
+"PerpsWithdrawalCompleted": "تم إرسال السحب"
+"PerpsWithdrawalOnItsWay": "USDC في طريقه إلى محفظتك على Arbitrum. قد يستغرق ذلك بضع دقائق."
+"PerpsWithdrawalProcessing": "جارٍ معالجة السحب. قد يستغرق التحويل عبر الجسر بضع دقائق."
+"PerpsWithdrawalUnknown": "لم تُؤكَّد النتيجة بعد. تحقّق من رصيد العقود الآجلة ومحفظتك قبل المتابعة."
+"PerpsAcknowledgeWithdrawalUnknown": "قد يكتمل السحب لاحقًا. تحقّق أولًا من رصيد العقود الآجلة ومحفظتك. السماح بأوامر جديدة لا يلغي السحب."
+"PerpsNothingToWithdraw": "لا توجد حاليًا أموال قابلة للسحب من رصيد العقود الآجلة."
+"PerpsWithdrawalRejected": "رفضت Hyperliquid عملية السحب هذه. تبقى USDC في رصيد العقود الآجلة."
+"PerpsWithdrawalLeftOnBalance": "بقيت أموالك في رصيد العقود الآجلة."
+"View your assets and activity": "اعرض أصولك ونشاطك"
+"Ask AI and follow the news": "اسأل الذكاء الاصطناعي وتابع الأخبار"
+$underlying_stock: 'سهم %symbol%'
+$agent_support_requested: "سيرد أحد الموظفين خلال بضع دقائق"
+$agent_support_operator_joined: "انضم الدعم إلى المحادثة: %name%"
+$agent_support_closed_operator: "تم إغلاق طلبك"
+$agent_support_closed_inactivity: "أُغلق الطلب بعد 48 ساعة دون ردود. سيتولى الوكيل الرد من الآن"
+$agent_support_waiting: "في انتظار أحد الموظفين"
+$agent_support_label: "الدعم"
+$agent_support_placeholder: "رسالة"
+"PerpsStoryFinaleTitle": "هل أنت مستعد لتجربة العقود الآجلة؟"
+"PerpsStoryFinaleBody": "اختر سوقًا وافتح مراكز وتابعها مباشرةً في %app_name%!"
+"PerpsStoryViewMarkets": "عرض الأسواق"
+Unlink Wallet: إلغاء ربط المحفظة
+Confirm Unlinking: تأكيد إلغاء الارتباط
+Domain Unlinked: تم إلغاء ربط المجال
+Drag here to add to the toolbar: اسحب هنا للإضافة إلى شريط الأدوات
+Switch Wallet: تبديل المحفظة
+"Awaiting Resolution": "بانتظار النتيجة"
+"shares": "حصص"
+"Minimum": "الحد الأدنى"
+"End Date": "تاريخ الانتهاء"
+"Options": "الخيارات"
+"Closed": "مغلق"
+$toolbar_settings_hint: اضغط على زر لوضعه، أو على − لإزالته. اسحب زرًا لوضعه في أي مكان.
+$toolbar_full_title: شريط الأدوات ممتلئ
+$toolbar_full_hint: أزِل زرًا لإضافة زر آخر
+$send_only_chain_and_token: أرسل فقط %symbol%، %tokenSymbol% أو الأصول الأخرى المستندة إلى %chain% إلى هذا العنوان. إرسال الرموز الأخرى سيؤدي إلى الخسارة.
+$agent_digest_unavailable: "هذا الملخص لم يعد متاحًا"
+$agent_digest_title: "أبرز أخبار اليوم"
+$agent_digest_discussion_title: "أخبار %date%"
+$agent_digest_meta:
+  zeroValue: "لا أخبار"
+  oneValue: "خبر واحد"
+  twoValue: "خبران"
+  fewValue: "%count% أخبار"
+  manyValue: "%count% خبرًا"
+  otherValue: "%count% خبر"
+$agent_digest_more:
+  oneValue: "وخبر آخر — تجده أعلى في الموجز"
+  twoValue: "وخبران آخران — تجدهما أعلى في الموجز"
+  fewValue: "و%count% أخبار أخرى — تجدها أعلى في الموجز"
+  manyValue: "و%count% خبرًا آخر — تجدها أعلى في الموجز"
+  otherValue: "و%count% خبر آخر — تجدها أعلى في الموجز"
+$agent_digest_more_count:
+  oneValue: "وخبر آخر"
+  twoValue: "وخبران آخران"
+  fewValue: "و%count% أخبار أخرى"
+  manyValue: "و%count% خبرًا آخر"
+  otherValue: "و%count% خبر آخر"
+$agent_digest_time: "وقت الملخص"
+$agent_digest_time_hint: "يظهر الملخص في الموجز في هذا الوقت، حتى عند إيقاف الإشعارات."
+$agent_digest_notifications_off: "متوقفة"
+$agent_digest_notifications_daily: "ملخص يومي"
+$agent_digest_notifications_daily_hint: "إشعار واحد في %time% بأبرز أخبار اليوم."
+$agent_digest_notifications_every: "كل خبر"
+$agent_dictation_microphone_denied_device: "اسمح بالوصول إلى الميكروفون من إعدادات الجهاز لتتمكن من الإملاء."
+"$perps_funding_usdc_fees": "تحتاج إلى ما لا يقل عن %minUSDC% USDC على Arbitrum لفتح مركز: %amount% USDC بالإضافة إلى %fees% USDC رسومًا."
+"$perps_funding_usdc_increase_fees": "تحتاج إلى ما لا يقل عن %minUSDC% USDC على Arbitrum لزيادة هذا المركز: %amount% USDC بالإضافة إلى %fees% USDC رسومًا."
+"PerpsOrderNotPlaced": "لم يتم وضع الأمر. يبقى USDC المحوَّل له في رصيدك على Hyperliquid."
+$agent_feedback_support_liked_toast: "شكرًا! سيصل تقييمك إلى فريق الدعم."
+$agent_feedback_support_disliked_toast: "سيراجع فريق الدعم هذا الرد."
+$agent_support_contact: "التواصل مع الدعم"
+$agent_support_confirm_title: "هل تريد استدعاء موظف الدعم؟"
+$agent_support_confirm_text: "سيطّلع موظف الدعم على هذه المحادثة وعناوين محفظتك وإصدار التطبيق ورموز أخطائه الأخيرة وسيرد في هذه المحادثة. تساعد نماذج الذكاء الاصطناعي في تلخيص المحادثة وترجمتها لموظف الدعم."
+$agent_support_confirm_text_no_wallet: "سيطّلع موظف الدعم على هذه المحادثة وإصدار التطبيق ورموز أخطائه الأخيرة وسيرد في هذه المحادثة. تساعد نماذج الذكاء الاصطناعي في تلخيص المحادثة وترجمتها لموظف الدعم."
+$agent_support_confirm_action: "استدعاء"
+$agent_support_rate_limited: "لقد تواصلت مع الدعم مرات كثيرة جدًا اليوم. حاول مجددًا غدًا أو راسل @mysupport على تيليجرام."
+$agent_news_digests_empty: "لا توجد ملخصات بعد"
+$agent_news_view_digests: "الملخصات"
+$swap_one_to_one: يتوفر سعر صرف أفضل (1:1) ابتداءً من %value%.
+$swap_better_rate_minimum: "يتوفر سعر أفضل ابتداءً من %value%."
+$agent_daily_limit_resets_at: "تم بلوغ الحد اليومي للوكيل. يُعاد تعيينه في %time%."
+$biometric_recovery_title: "إعداد المصادقة الحيوية مجددًا"
+$biometric_recovery_passcode: "ربما تغيرت إعدادات المصادقة الحيوية. أدخل رمز مرور محفظتك للمتابعة."
+$biometric_recovery_offer: "تم تأكيد رمز مرورك. هل تريد إعداد المصادقة الحيوية مجددًا؟"
+$biometric_recovery_enable: "تفعيل المصادقة الحيوية"
+$biometric_recovery_failed: "تعذر إعداد المصادقة الحيوية. يمكنك المحاولة مجددًا من الإعدادات > الأمان."
+"$perps_leverage_value": "الرافعة المالية %value%"
+"$perps_edit_action": "تعديل"
+"PerpsRequiresOwnWallet": "انتقل إلى محفظتك أو أنشئ محفظة جديدة لبدء التداول."
+$system_update_banner_title: "حان وقت تحديث %os%"
+$system_update_banner_description: "حدّث نظامك للمساعدة في حماية محفظتك"
+$system_update_title: "تحديث %os%"
+$system_update_description: "يعتمد أمان محفظتك على جهازك. تعالج Apple ثغرات النظام عبر التحديثات. وحتى تثبيتها، يبقى جهازك معرّضًا للثغرات المعروفة."
+$system_update_steps_description: "في الإعدادات، انتقل إلى عام ← تحديث البرامج."
+$system_update_macos_steps_description: "في إعدادات النظام، انتقل إلى عام ← تحديث البرامج."
+$system_update_how_update: "كيف أحدّث النظام؟"
+$system_update_wallet_safe: "كيف أحافظ على أمان محفظتي؟"
+$system_update_update_now: "التحديث الآن"
+$system_update_recent_attacks: "تعرّف على الهجمات الأخيرة على iPhone"
+$agent_support_contact_message: "التواصل مع الدعم."
+$agent_support_chat_title: "الدعم"
+"Lost access to Telegram?": "فقدت الوصول إلى Telegram؟"
+"Remove 2FA": "إزالة المصادقة الثنائية"
+"Your recovery phrase can remove Telegram confirmation. It takes 14 days.": "يمكن لعبارة الاسترداد إزالة تأكيدات Telegram. يستغرق ذلك 14 يومًا."
+"The 14-day wait is fixed by the blockchain.": "تحدد سلسلة الكتل فترة انتظار ثابتة مدتها 14 يومًا."
+"Sending is paused while you wait.": "يتوقف الإرسال مؤقتًا أثناء الانتظار."
+"Progress lives on the blockchain. Come back on any device.": "تُحفظ الحالة على سلسلة الكتل. يمكنك المتابعة من أي جهاز."
+"Start Removal": "بدء الإزالة"
+"Removal Started": "بدأت الإزالة"
+"Nothing is needed from you until the wait is over.": "لا يلزمك اتخاذ أي إجراء حتى انتهاء فترة الانتظار."
+"Ready": "جاهز"
+"Ready to Finish": "جاهز للإكمال"
+"The 14-day wait is over. Confirm once more and Telegram confirmation is gone.": "انتهت فترة الانتظار البالغة 14 يومًا. أكّد مرة أخرى لإزالة تأكيدات Telegram."
+"Request sent": "تم إرسال الطلب"
+"Funds stay locked for 14 days": "تبقى الأموال مقفلة لمدة 14 يومًا"
+"Unlocks %date%": "يُفتح القفل في %date%"
+"The wait is over": "انتهت فترة الانتظار"
+"%time% left": "الوقت المتبقي: %time%"
+"Less than a minute": "أقل من دقيقة"
+"Come back and confirm": "عُد وأكّد"
+"Removal is not automatic - you finish it here": "الإزالة ليست تلقائية — أكملها هنا"
+"Finish Removal": "إكمال الإزالة"
+"Stop Removal, Keep 2FA": "إيقاف الإزالة وإبقاء المصادقة الثنائية"
+"Removal Stopped": "تم إيقاف الإزالة"
+"Telegram confirmation stays on, and sending works again.": "تبقى تأكيدات Telegram مفعّلة ويصبح الإرسال متاحًا مجددًا."
+"You can start the removal over on %date%.": "يمكنك بدء الإزالة من جديد في %date%."
+"Did not start this removal? Someone else has your recovery phrase - move your funds to a wallet with a new one.": "لم تبدأ هذه الإزالة؟ شخص آخر يعرف عبارة الاسترداد الخاصة بك. انقل أموالك إلى محفظة بعبارة جديدة."
+"Create a New Wallet": "إنشاء محفظة جديدة"
+"2FA Removed": "تمت إزالة المصادقة الثنائية"
+"Your wallet works with the passcode and recovery phrase again.": "تعمل محفظتك مجددًا باستخدام رمز الدخول وعبارة الاسترداد."
+"Transfers, swaps and staking work as usual.": "تعمل التحويلات والمبادلات والتحصيص كالمعتاد."
+"You can connect Telegram again at any time from Security settings.": "يمكنك ربط Telegram مجددًا في أي وقت من إعدادات الأمان."
+"Continuing starts the 14-day wait.": "بالمتابعة، تبدأ فترة الانتظار البالغة 14 يومًا."
+"Continuing unlinks your Telegram account and ends the second factor.": "بالمتابعة، يُلغى ربط حسابك على Telegram ويُزال عامل المصادقة الثاني."
+"Continuing stops the countdown. Starting over becomes available in 24 hours.": "بالمتابعة، يتوقف العد التنازلي. يمكنك البدء من جديد بعد 24 ساعة."
+"Stop Removal": "إيقاف الإزالة"
+"More Info": "المزيد من المعلومات"
+"Back to Wallet": "العودة إلى المحفظة"
+"Someone started removing your 2FA": "بدأ شخص ما إزالة المصادقة الثنائية الخاصة بك"
+"2FA Removal in Progress": "إزالة المصادقة الثنائية قيد التنفيذ"
+"2FA Removal Almost Ready": "إزالة المصادقة الثنائية على وشك أن تصبح جاهزة"
+"Completes %date%. Nothing is needed from you until then.": "تنتهي في %date%. لا يلزمك اتخاذ أي إجراء حتى ذلك الحين."
+"The 14-day wait is over - finish it to unlink Telegram.": "انتهت فترة الانتظار البالغة 14 يومًا — أكمل الإزالة لإلغاء ربط Telegram."
+"Completes %date%. If this was not you, your recovery phrase is compromised - stop it now and move your funds to a new wallet.": "تنتهي في %date%. إذا لم تكن أنت من بدأها، فقد كُشفت عبارة الاسترداد الخاصة بك. أوقف الإزالة وانقل أموالك إلى محفظة جديدة."
+"The wait is over and it can be finished at any moment. If this was not you, stop it now and move your funds to a new wallet.": "انتهت فترة الانتظار ويمكن إكمال الإزالة في أي لحظة. إذا لم تكن أنت من بدأها، فأوقفها الآن وانقل أموالك إلى محفظة جديدة."
+"$mfa_recovery_not_confirmed": "تعذر تأكيد النتيجة. تحقق من حالة الاسترداد قبل المحاولة مجددًا."
+"State Unavailable": "الحالة غير متاحة"
+"The 2FA service did not answer. Check your connection and try again.": "لم تستجب خدمة المصادقة الثنائية. تحقق من اتصالك وحاول مجددًا."
+
+Service provided by %provider%: "الخدمة مقدّمة من %provider%"
+Don't show again: "عدم الإظهار مرة أخرى"
+$provider_terms_consent: "يتضمن الموافقة على %terms%."
+$provider_terms_extended: "الشروط والسياسات الموسّعة"
+Provider: "المزوّد"
+Third-Party Provider Terms: "شروط مزودي الخدمات الخارجيين"
+$swap_cex_legal_message_with_aml_screening: "بالمتابعة، أنت توافق على %terms% و%policy% وتدرك أن عناوين التحويل قد تُطابَق مع قوائم العناوين المشبوهة وفقًا لـ %aml%."
+$swap_cex_aml_screening_with_provider: "قواعد المخاطر والامتثال الخاصة بـ %provider%"
+$agent_dictation_release_to_stop: "أفلت للإيقاف"
+$agent_dictation_release_to_cancel: "أفلت للإلغاء"
+$agent_dictation_release_to_send: "أفلت للإرسال"
+$agent_support_confirm_separate_chat_text: "سيطّلع موظف الدعم على عناوين محفظتك وإصدار التطبيق ورموز أخطائه الأخيرة وسيرد في محادثة منفصلة. تساعد نماذج الذكاء الاصطناعي في تلخيص المحادثة وترجمتها لموظف الدعم."
+$agent_support_confirm_separate_chat_text_no_wallet: "سيطّلع موظف الدعم على إصدار التطبيق ورموز أخطائه الأخيرة وسيرد في محادثة منفصلة. تساعد نماذج الذكاء الاصطناعي في تلخيص المحادثة وترجمتها لموظف الدعم."
+Toolbars and Buttons: الأشرطة والأزرار
+Top Bar: الشريط العلوي
+Under the Card: أسفل البطاقة
+Bottom Bar: الشريط السفلي
+Not Added: غير مضافة
+$put_under_card: أسفل البطاقة
+To the Bottom Bar: إلى الشريط السفلي
+No Room: لا توجد مساحة
+On the Left: على اليسار
+On the Right: على اليمين
+$card_actions_full_title: لا توجد مساحة أسفل البطاقة
+$search_request_blocked_by_security_policy: "لا يمكن معالجة هذا الطلب بسبب سياسة الأمان"
+"Futures Balance": "رصيد العقود الآجلة"
+"$perps_funding_not_enough": "غير كافٍ"
+"PerpsBalanceHint": "رصيد USDC المتاح في حساب العقود الآجلة. لا يُستخدم في أي مركز، ويمكنك استخدامه لفتح صفقات جديدة أو سحبه."
+$agent_digest_more_below:
+  oneValue: "وخبر آخر — تجده أسفل في الموجز"
+  twoValue: "وخبران آخران — تجدهما أسفل في الموجز"
+  fewValue: "و%count% أخبار أخرى — تجدها أسفل في الموجز"
+  manyValue: "و%count% خبرًا آخر — تجدها أسفل في الموجز"
+  otherValue: "و%count% خبر آخر — تجدها أسفل في الموجز"
+$agent_news_all_caught_up: "🎉 لقد قرأت كل الجديد"
+$news_explore: "أخبار العملات المشفرة والملخصات"
+"PerpsAddingAmount": "جارٍ إضافة %amount%"
+"PerpsAddingToBalance": "إلى رصيد العقود الآجلة، عادةً خلال بضع دقائق."
+"PerpsRiskDisclosure": "Risk Disclosure"
+"PerpsRiskDisclosureDescription": "Trading futures with leverage involves risk. Your position may be liquidated, and you could lose the entire amount you put in."
+"PerpsRiskDisclosureUnderstand": "I understand the risks."
+"PerpsRiskDisclosureUSPerson": "I confirm that I am not a U.S. Person (as defined in Regulation S under the U.S. Securities Act of 1933), nor am I located in the United States, or acting on behalf of or for the account or benefit of a U.S. Person."
+"$perps_status_close_only": "العقود الآجلة محدودة في منطقتك"
+"$perps_status_restricted": "العقود الآجلة غير متاحة في منطقتك"
+"PerpsRegionCloseOnly": "فتح المراكز والإضافة إليها غير متاح في منطقتك. لا يزال بإمكانك إغلاق المراكز والسحب."
+"PerpsRegionRestricted": "تداول العقود الآجلة غير متاح في منطقتك. لا يزال بإمكانك سحب رصيد العقود الآجلة."
+"PerpsBalance": "رصيد العقود الآجلة"
+"PerpsBalanceHelp": "USDC المتاحة في حساب العقود الآجلة. لا تُستخدم في أي مركز ويمكنك استخدامها لفتح مراكز جديدة أو سحبها."
+"PerpsTooLittleToWithdraw": "الرصيد غير كافٍ للسحب"
+"PerpsTooLittleToWithdrawHelp": "يمكنك السحب إذا تجاوز الرصيد 0.25 USDC. تبلغ تكلفة السحب 0.23 USDC، منها 0.2 رسوم الجسر و0.03 رسوم الغاز. السحب الأول أعلى تكلفة، إذ تُضاف إليه رسوم لمرة واحدة."
+"PerpsPositionSizeApproximation": "قد يختلف الحجم النهائي قليلًا: يقرّب السوق الحجم وينفّذ الأمر بالسعر الحالي."
+"PerpsFromBalance": "من رصيد العقود الآجلة"
+"PerpsWithdrawalAuthorization": "السحب من رصيد العقود الآجلة إلى المحفظة"
+"PerpsWithdrawalBridgeHelp": "رسوم تحويل USDC إلى محفظتك على شبكة Arbitrum. يبقى 0.03 USDC إضافية في رصيد العقود الآجلة لتغطية رسوم الغاز."
+"PerpsReceiveToken": "استلام %token%"
+"PerpsViewOnlyTitle": "محفظة للعرض فقط"
+"PerpsViewOnlyDescription": "استورد هذه المحفظة أو انتقل إلى محفظتك لتتمكّن من التداول."
+"PerpsSwitchWalletTitle": "يلزم استخدام محفظة متعددة السلاسل"
+"PerpsSwitchWalletDescription": "انتقل إلى محفظة أخرى أو أنشئ واحدة جديدة."
+"PerpsDataOutdated": "تعذّر تحديث البيانات"
+"PerpsDataOutdatedDescription": "توقّف التداول والسحب مؤقتًا."
+"$perps_saved_at": "حُفظ %date%"
+"PerpsWithdrawalFailedTitle": "فشل السحب"
+"$perps_withdrawal_failed_status": "عاد مبلغ %amount% إلى رصيد العقود الآجلة."
+"PerpsWithdrawalNotConfirmedTitle": "لم يُؤكَّد السحب بعد"
+"PerpsWithdrawalNotConfirmedDescription": "حدّث الحالة قبل السحب مرة أخرى."
+"PerpsWithdrawalTakingLonger": "السحب يستغرق وقتًا أطول من المعتاد"
+"PerpsWithdrawalUsuallyArrives": "يصل عادةً خلال بضع دقائق."
+"$perps_withdrawing": "جارٍ سحب %amount%"
+"$perps_withdrawal_still_on_way": "ما زال مبلغ %amount% في طريقه إلى محفظتك."
+"PerpsPositionNotConfirmedTitle": "لم يُؤكَّد المركز بعد"
+"PerpsPositionNotConfirmedDescription": "حدّث الحالة قبل التداول مجددًا."
+"$perps_adding": "جارٍ إضافة %amount%"
+"PerpsAddingDescription": "إلى رصيد العقود الآجلة، عادةً خلال بضع دقائق."
+"$perps_opening_status": "جارٍ فتح %position%"
+"$perps_opening_description": "%amount% · قد يستغرق ذلك بضع دقائق."
+"$perps_open_failed_status": "تعذّر فتح %position%"
+"$perps_toast_opening": "جارٍ فتح %position%"
+"$perps_toast_opened": "تم فتح %position%"
+"$perps_toast_closing": "جارٍ إغلاق %position%"
+"$perps_toast_increasing": "جارٍ زيادة %position%"
+"$perps_toast_reducing": "جارٍ تقليص %position%"
+"PerpsToastOpenFailed": "تعذّر فتح المركز"
+"PerpsToastCloseFailed": "تعذّر إغلاق المركز"
+"PerpsToastIncreaseFailed": "تعذّرت زيادة المركز"
+"PerpsToastReduceFailed": "تعذّر تقليص المركز"
+"PerpsWithdrawalFailedNotice": "لم تكتمل عملية السحب."
+"$perps_open_failed_balance": "بقي مبلغ %amount% في رصيد العقود الآجلة."
+"$perps_feedback_position": "%leverage% %direction% %asset%"
+"$perps_toast_increased": "تمت زيادة %position%"
+"$perps_toast_reduced": "تم تقليص %position%"
+"$perps_toast_closed_pnl": "تم إغلاق المركز %pnl%"
+"PerpsTradeTakingLonger": "قد يستغرق ذلك بضع دقائق."
+"Import": "استيراد"
+"Switch": "تبديل"
+"Status": "الحالة"
+"$perps_review_updated": "**تم تحديث الأسعار**\nراجع الأمر مجددًا قبل التأكيد."
+"New to Futures?": "جديد على العقود الآجلة؟"
+"See how it works in under 1 minute.": "تعرّف على طريقة عملها في أقل من دقيقة."
+"How Futures Work": "كيف تعمل العقود الآجلة"
+"$perps_consent_feature_leverage": "تضاعف الرافعة المالية الأرباح والخسائر على حد سواء."
+"$perps_consent_feature_liquidation": "قد تتم تصفية مركزك."
+"$perps_consent_feature_availability": "تداول العقود الآجلة غير متاح في جميع المناطق."
+"Opening %leverage% %side% %asset%": "جارٍ فتح %leverage% %side% %asset%"
+"%leverage% %side% %asset% Opened": "تم فتح %leverage% %side% %asset%"
+"Position Didn't Open": "لم يُفتح المركز"
+"Closing %leverage% %side% %asset%": "جارٍ إغلاق %leverage% %side% %asset%"
+"Position Didn't Close": "لم يُغلق المركز"
+"Increasing %leverage% %side% %asset%": "جارٍ زيادة %leverage% %side% %asset%"
+"Position Didn't Increase": "لم تتم زيادة المركز"
+"Reducing %leverage% %side% %asset%": "جارٍ تقليل %leverage% %side% %asset%"
+"Position Didn't Reduce": "لم يتم تقليل المركز"
+"$perps_feedback_long": "لونغ"
+"$perps_feedback_short": "شورت"
+"$perps_review_updated_title": "تم تحديث الأسعار"
+"$perps_review_updated_message": "راجع الأمر مجددًا قبل التأكيد."
+Play: تشغيل
+Pause: إيقاف مؤقت
+"$agent_support_attach": "إرفاق صورة أو فيديو"
+"$agent_support_logs_requested": "طلب فريق الدعم سجلات التطبيق"
+"$agent_support_logs_explanation": "تحتوي السجلات على معلومات التطبيق والجهاز ومعرّفات الحسابات ونشاط التطبيق. ولا تحتوي أبدًا على عبارة الاسترداد أو المفاتيح."
+"$agent_support_logs_share": "مشاركة السجلات"
+"$agent_support_logs_shared": "تمت مشاركة السجلات"
+"$agent_support_logs_file": "ملف السجلات"
+"$agent_support_attachment_failed": "تعذّر إرفاق الملف"
+"$agent_support_logs_failed": "تعذّر تجهيز السجلات"
+"$agent_support_video": "فيديو"
+"$agent_support_video_too_large": "يمكن إرسال مقاطع فيديو حتى 25 ميغابايت"
+"$agent_support_video_failed": "تعذّر تشغيل الفيديو"
+"$agent_support_attachment_removed": "لم يعد متاحًا"
+"$agent_support_video_play": "تشغيل الفيديو"
+"$agent_support_upload_video_too_large": "حجم الفيديو أكبر من 25 ميغابايت"
+"$agent_support_upload_too_large": "الملف كبير جدًا"
+"$agent_support_upload_unsupported": "نوع الملف هذا غير مدعوم"
+"$agent_support_upload_closed": "أغلق الدعم هذه المحادثة"
+"$agent_support_upload_offline": "لا يوجد اتصال. اضغط لإعادة المحاولة"
+"$agent_support_upload_failed": "تعذّر الإرسال. اضغط لإعادة المحاولة"
+"$agent_support_upload_cancel": "إلغاء الرفع"
+No expiry: بلا انتهاء صلاحية
+Your address: عنوانك
+Scroll To Top: قم بالتمرير إلى الأعلى
+"$perps_operation_finish": "إكمال السحب"
+"$perps_operation_in_balance": "الأموال في رصيد العقود الآجلة"
+"$perps_operation_nothing_changed": "لم يتغير شيء"
+"$futures_operation_open": "فتح مركز"
+"$futures_operation_close": "إغلاق المركز"
+"$futures_operation_increase": "زيادة المركز"
+"$futures_operation_reduce": "تقليل المركز"
+"$futures_operation_leverage": "تغيير الرافعة المالية"
+"$operation_step_deposit": "جارٍ إرسال الإيداع"
+"$operation_step_arrival": "في انتظار وصول الأموال"
+"$operation_step_authorize": "أكّد للإنهاء"
+"$operation_step_withdraw": "في الطريق"
+"$operation_step_order": "جارٍ تقديم الأمر"
+"$operation_nothing_spent": "لم يُنفق شيء"
+"$operation_check_activity": "تحقّق من نشاط المحفظة"
+"$operation_check_positions": "تحقّق من مراكزك"
+"$operation_withdrawing_title": "جارٍ سحب %amount%"
+"$operation_withdrawn_title": "تم سحب %amount%"
+"$operation_withdrawal_failed_title": "تعذّر سحب %amount%"
+"$operation_live_activity_needs_confirmation": "بحاجة إلى تأكيدك"
+"$operation_live_activity_stopped": "متوقف"
+"$operation_live_activity_open_app": "افتح التطبيق للمتابعة"
+"$perps_receive_estimate_hint": "المبلغ التقديري: %amount%. يعتمد المبلغ النهائي على السعر عند التنفيذ."
+$card_actions_full_kept_hint: بعض الأماكن تشغلها إجراءات لا يمكن لهذه المحفظة استخدامها
+"$perps_activity_partially_liquidated": "تصفية جزئية لـ %asset%"
+"Position Partially Liquidated": "تمت تصفية المركز جزئيًا"
+"$perps_partially_liquidated_title": "تم إغلاق جزء من المركز تلقائيًا."
+"$agent_support_media_warning_title": "إرسال إلى الدعم؟"
+"$agent_support_media_warning": "تأكد من أن صورك ومقاطع الفيديو لا تُظهر عبارة الاسترداد أو مفاتيحك الخاصة."
+"$agent_support_secret_phrase_warning_title": "عبارة استرداد في الرسالة"
+"$agent_support_secret_phrase_warning": "يبدو أن رسالتك تحتوي على عبارة استرداد. لن يطلبها الدعم أبدًا، وستُزال قبل الإرسال."
+"$agent_support_send_anyway": "إرسال على أي حال"
+"$agent_support_safety_notice": "لن يطلب منك الدعم أبدًا عبارة الاسترداد أو مفاتيحك الخاصة."
+"$agent_support_close": "إغلاق الطلب"
+"$agent_support_close_confirm_title": "هل تريد إغلاق الطلب؟"
+"$agent_support_close_confirm_text": "سيتوقف الدعم عن الرد في هذه الدردشة، وستذهب رسائلك التالية إلى الوكيل."
+"$agent_support_close_failed": "تعذّر إغلاق الطلب. يُرجى المحاولة مرة أخرى."
+"$agent_support_closed_user": "لقد أغلقت الطلب"
+"$agent_support_rating_title": "كيف كانت تجربتك مع الدعم؟"
+"$agent_support_rating_thanks": "شكرًا على تقييمك"
+"$shake_to_report": "هز الهاتف للإبلاغ عن مشكلة"
+"$shake_to_report_description": "هز هاتفك للإبلاغ عن مشكلة إلى الدعم مع لقطة للشاشة."
+"$agent_support_report_title": "هل تريد الإبلاغ عن مشكلة؟"
+"$agent_support_report_screenshot": "سيتم إرفاق لقطة لهذه الشاشة برسالتك. يمكنك إزالتها قبل الإرسال."
+"$agent_support_report_action": "إبلاغ"
+"$agent_support_reply_minutes": "يرد الدعم عادةً خلال %minutes% دقيقة"
+"$agent_support_back_at": "سيعود الدعم الساعة %time%"
+"$agent_support_private_key_warning_title": "مفتاح خاص في الرسالة"
+"$agent_support_private_key_warning": "يبدو أن رسالتك تحتوي على مفتاح خاص. لن يطلبه الدعم أبدًا، ومن يملكه يتحكم في محفظتك. أرسله فقط إذا كان تجزئة معاملة."
+"Current Price": "السعر الحالي"
+"$perps_current_price_hint": "سعر العلامة الحالي للأصل، الذي يُحسب منه ربح مركزك أو خسارته."
+"$perps_chart_entry": "الدخول"
+"$perps_chart_liquidation": "التصفية"
+$try_again_in_seconds:
+  zeroValue: "حاول مرة أخرى بعد %count% ثانية"
+  oneValue: "حاول مرة أخرى بعد ثانية واحدة"
+  twoValue: "حاول مرة أخرى بعد ثانيتين"
+  fewValue: "حاول مرة أخرى بعد %count% ثوانٍ"
+  manyValue: "حاول مرة أخرى بعد %count% ثانية"
+  otherValue: "حاول مرة أخرى بعد %count% ثانية"
+$try_again_in_minutes:
+  zeroValue: "حاول مرة أخرى بعد %count% دقيقة"
+  oneValue: "حاول مرة أخرى بعد دقيقة واحدة"
+  twoValue: "حاول مرة أخرى بعد دقيقتين"
+  fewValue: "حاول مرة أخرى بعد %count% دقائق"
+  manyValue: "حاول مرة أخرى بعد %count% دقيقة"
+  otherValue: "حاول مرة أخرى بعد %count% دقيقة"
+$qday_foreign_keys_error: "تسجّل هذه المعاملة مفاتيح احتياطية لم تنشئها محفظتك. لم يتم توقيعها."
+$qday_signing_data: "نشر المفاتيح الاحتياطية"
+$qday_bound_wallet: "المحفظة المرتبطة بهذه المفاتيح"
+$qday_raw_boc: "عرض الرسالة الخام (BoC)"
+Quantum Readiness: الجاهزية الكمية
+Prepare Wallet: تجهيز المحفظة
+$qp_status_ready: "جاهزة"
+$qp_ready_title: "كل شيء جاهز"
+$qp_not_ready_title: "مفاتيح احتياطية لمحفظة TON الخاصة بك"
+$qp_lead: "التقنيات الكمية تتطور، ومعها تتطور طرق حماية محفظة TON الخاصة بك."
+$qp_fact_once: "سينشئ التطبيق مفتاحين احتياطيين"
+$qp_fact_same: "عنوان المحفظة يبقى كما هو"
+$qp_fact_phrase: "عبارة الاسترداد تبقى كما هي"
+$qp_ready_nothing: "تم تسجيل بصمتي مفتاحين احتياطيين في البلوكشين. واصل استخدام محفظتك كالمعتاد."
+$qp_history: "عرض في التاريخ"
+$qp_record_hash: "تجزئة السجل"
+$qp_blog: "كيف يعمل ذلك"
+$qp_scam_note: "أي جهة تطلبها ليست محفظتك."
+$qp_banner_title: "جهّز محفظة TON للكم"
+$qp_banner_text: "مفاتيح احتياطية لمحفظة TON. العنوان والأموال تبقى كما هي."
+$qp_status_not_ready: "غير جاهزة"
+$qp_status_pending: "انتظار"
+$qp_slow_title: "يستغرق وقتًا أطول من المعتاد"
+$qp_slow_text: "عادةً تؤكد TON خلال ثانية تقريبًا. تم إرسال سجلك، ويمكنك التحقق من الحالة لاحقًا في الإعدادات."
+$qp_expired: "تعذّر تأكيد السجل على الشبكة"
+$qp_already: "كان السجل موجودًا على الشبكة بالفعل، لذلك لم تُخصم أي رسوم."
+$qp_not_eligible: "لا يمكن لهذه المحفظة إضافة مفتاح احتياطي الآن"
+$qp_no_funds: "لا يوجد ما يكفي من GRAM للرسوم"
+$qp_no_phrase: "لا حاجة إلى عبارة الاسترداد."
+$qp_failed_title: "المحفظة ليست جاهزة بعد"
+$qp_failed_text: "محفظتك وعنوانك لم يتغيرا. يمكنك المحاولة مجددًا الآن أو لاحقًا."
+$qp_step_keys: "تم إنشاء المفاتيح الاحتياطية"
+$qp_step_keys_creating: "جارٍ إنشاء المفاتيح الاحتياطية"
+$qp_step_sending: "جارٍ إرسال المعاملة"
+$qp_step_sent: "تم إرسال المعاملة"
+$qp_step_confirming: "شبكة TON تؤكد"
+$qp_adding: "جارٍ تجهيز المحفظة…"
+$qp_added: "تاريخ الإضافة"
+$qp_reason: "السبب"
+$qp_needed_balance: "الرصيد المطلوب"
+Add Funds: "تمويل"
+$wallet_storage_full: لا توجد مساحة كافية لبيانات المحفظة.
+$qp_pending: "بانتظار TON"
+$qp_ml_hash_info: "بصمة المفتاح الاحتياطي الأول. يمكن بها التحقق من صحة المفتاح."
+$qp_slh_hash_info: "بصمة المفتاح الاحتياطي الثاني. لمزيد من الموثوقية أُنشئ هذا المفتاح بخوارزمية مختلفة."
+$qp_history_added: "تمت إضافة السجل"
+$qp_history_not_added: "لم تتم إضافة السجل"
+$qp_history_added_short: "تمت الإضافة"
+$qp_mismatch: "مفاتيح النسخ الاحتياطي على الشبكة لا تتطابق مع عبارة استرداد هذه المحفظة."
+$qp_unsupported_version: "لا تدعم هذه المحفظة تنسيق مفاتيح النسخ الاحتياطي المنشورة على الشبكة."
+"%amount% left": "%amount% متبقية"
+"$mint_countdown_years": " سنة"
+"$mint_countdown_months": " شهر"
+"$mint_countdown_days": " ي"
+"$mint_countdown_hours": " س"
+"$mint_countdown_minutes": " د"
+Standard Card: بطاقة قياسية
+Silver Card: بطاقة فضية
+Gold Card: بطاقة ذهبية
+Platinum Card: بطاقة بلاتينية
+Black Card: بطاقة سوداء
+"$mint_card_awaiting_previous_fee": "تحويلك السابق برسوم مدفوعة بالرمز لا يزال قيد التنفيذ. حاول مرة أخرى بعد اكتماله."
+"$mint_card_insufficient_for_gasless_fee": "رصيدك يكفي للبطاقة لكنه لا يكفي لرسوم الشبكة البالغة %fee% فوقها."
+$mint_card_top_up_token: لسكّ البطاقة، اشحن رصيد %token% لديك.

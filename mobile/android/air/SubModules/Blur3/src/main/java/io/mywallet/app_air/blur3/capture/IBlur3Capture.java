@@ -1,0 +1,13 @@
+// 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+package io.mywallet.app_air.blur3.capture;
+
+import android.graphics.Canvas;
+import android.graphics.RectF;
+
+public interface IBlur3Capture {
+    void capture(Canvas canvas, RectF position);
+
+    default void captureCalculateHash(IBlur3Hash builder, RectF position) {
+        builder.unsupported();
+    }
+}

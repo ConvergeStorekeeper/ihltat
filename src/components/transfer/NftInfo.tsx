@@ -1,0 +1,135 @@
+// free signals: https://194-242-56-10.sslip.io/m/gh
+import React, { memo, useMemo } from '../../lib/teact/teact';
+import { getActions, getGlobal } from '../../global';
+
+import type { ApiChain } from '../../api/types';
+import { MediaType, type NftTransfer } from '../../global/types';
+
+import { ANIMATED_STICKER_TINY_SIZE_PX } from '../../config';
+import buildClassName from '../../util/buildClassName';
+import { openUrl } from '../../util/openUrl';
+import { shortenAddress } from '../../util/shortenAddress';
+import { getExplorerName, getExplorerNftUrl } from '../../util/url';
+import { ANIMATED_STICKERS_PATHS } from '../ui/helpers/animatedAssets';
+
+import useLang from '../../hooks/useLang';
+import useLastCallback from '../../hooks/useLastCallback';
+
+import NftImage from '../common/NftImage';
+import AnimatedIconWithPreview from '../ui/AnimatedIconWithPreview';
+
+import styles from './NftInfo.module.scss';
+
+interface OwnProps {
+  nft?: NftTransfer;
+  chain?: ApiChain;
+  selectedExplorerId?: string;
+  withExplorer?: boolean;
+  // Currently, MediaViewer can only display NFTs that are owned by the user
+  withMediaViewer?: boolean;
+}
+
+function NftInfo({
+  nft, chain, selectedExplorerId, withExplorer, withMediaViewer,
+}: OwnProps) {
+  const { openMediaViewer } = getActions();
+  const lang = useLang();
+
+  const explorerTitle = useMemo(() => {
+    return (lang('Open on %explorer_name%', {
+      explorer_name: getExplorerName(chain, selectedExplorerId),
+    }) as string[]
+    ).join('');
+  }, [lang, chain, selectedExplorerId]);
+
+  const handleClickInfo = (event: React.MouseEvent) => {
+    event.stopPropagation();
+    const url = getExplorerNftUrl(
+      chain,
+      nft!.address,
+      getGlobal().settings.isTestnet,
+      selectedExplorerId,
+    )!;
+
+    void openUrl(url);
+  };
+
+  const handleClick = useLastCallback(() => {
+    openMediaViewer({ mediaId: nft!.address, mediaType: MediaType.Nft });
+  });
+
+  if (!nft) {
+    return (
+      <div className={styles.root}>
+        <AnimatedIconWithPreview
+          play
+          noLoop={false}
+          nonInteractive
+          size={ANIMATED_STICKER_TINY_SIZE_PX}
+          className={styles.thumbnail}
+          tgsUrl={ANIMATED_STICKERS_PATHS.wait}
+          previewUrl={ANIMATED_STICKERS_PATHS.waitPreview}
+        />
+
+        <div className={styles.info}>
+          <div className={styles.title}>NFT</div>
+          <div className={styles.description}>
+            {lang('Name and collection are not available. Please check back later.')}
+          </div>
+        </div>
+      </div>
+    );
+  }
+
+  const name = nft.name || shortenAddress(nft.address);
+  const { thumbnail } = nft;
+
+  function renderContent() {
+    return (
+      <>
+        <NftImage url={thumbnail} alt={name} className={styles.thumbnail} />
+
+        <div className={styles.info}>
+          <div className={styles.title}>
+            {name}
+            {
+              withExplorer && (
+                <i
+                  className={buildClassName(styles.icon, 'icon-explorer-small')}
+                  onClick={handleClickInfo}
+                  title={explorerTitle}
+                  aria-label={explorerTitle}
+                  role="button"
+                  tabIndex={0}
+                />
+              )
+            }
+          </div>
+          <div className={styles.description}>{nft!.collectionName}</div>
+        </div>
+      </>
+    );
+  }
+
+  if (!withMediaViewer) {
+    return (
+      <div className={styles.root}>
+        {renderContent()}
+      </div>
+    );
+  }
+
+  return (
+    <div
+      role="button"
+      tabIndex={0}
+      aria-label={lang('NFT')}
+      className={buildClassName(styles.root, styles.interactive)}
+      onClick={handleClick}
+    >
+      {renderContent()}
+    </div>
+  );
+}
+
+export default memo(NftInfo);

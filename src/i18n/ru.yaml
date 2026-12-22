@@ -1,0 +1,2895 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+$auth_intro: |
+  **Безопасно** храните криптовалюту и
+  совершайте платежи в блокчейне
+  **со скоростью света**.
+Create New Wallet: Создать новый кошелёк
+Import From %count% Secret Words: Восстановить из %count% секретных слов
+More about %app_name%: Подробнее о %app_name%
+Creating Wallet...: Создаём кошелёк...
+On the count of three...: Сосчитайте до трёх...
+$back_up_auth: Показать слова
+$back_up_security: Резервное копирование
+$2fa_security: 2FA с Telegram
+2FA with Telegram: 2FA с Telegram
+Confirm operations in Telegram as a second step.: Подтверждайте операции в Telegram вторым шагом.
+Confirm with: Подтвердить через
+Add an extra layer of security for your wallet in TON network.: Добавьте дополнительный уровень безопасности для кошелька в сети TON.
+Sign transfers and important actions with your passcode, then confirm them in Telegram.: Подписывайте переводы и важные действия кодом доступа, а затем подтверждайте их в Telegram.
+This helps protect your funds even if your recovery phrase or keys are compromised.: Это помогает защитить ваши средства, даже если сид-фраза или ключи скомпрометированы.
+"Connection Fee:": "Комиссия за подключение:"
+Connect Telegram: Подключить Telegram
+Add in Gram Wallet: Добавить в Gram Wallet
+Telegram will be used to confirm transfers and important actions.: Telegram будет использоваться для подтверждения переводов и важных действий.
+My Telegram Account: Мой аккаунт Telegram
+Without username: Без username
+Unlink Account: Отвязать аккаунт
+An extra security layer requires confirming actions in Telegram after signing.: Дополнительный уровень безопасности требует подтверждать действия в Telegram после подписания.
+Confirm Connection: Подтвердить подключение
+Confirm Disconnection: Подтвердить отключение
+Passwords must be equal.: Пароли не совпадают.
+To protect your wallet as much as possible, use a password with: Для обеспечения максимальной безопасности кошелька пароль должен содержать
+$auth_password_rule_8chars: не менее 8 символов
+$auth_password_rule_one_small_char: одну строчную букву
+$auth_password_rule_one_capital_char: одну заглавную букву
+$auth_password_rule_one_digit: одну цифру
+$auth_password_rule_one_special_char: один символ
+Create a password to protect it.: А теперь создайте надёжный пароль.
+Enter your password: Введите пароль
+Enter your password...: Введите пароль...
+...and repeat it: ...и ещё раз
+Cancel: Отмена
+Insecure Password: Ненадёжный пароль
+Your have entered an insecure password, which can be easily guessed by scammers.: Ваш пароль недостаточно надёжный и может быть скомпрометирован.
+Continue or change password to something more secure?: Продолжить или изменить пароль на более надёжный?
+Change: Изменить
+"%count% Secret Words":
+  manyValue: "%count% секретных слов"
+  fewValue: "%count% секретных слова"
+Secret Words: Секретных слов
+$auth_import_mnemonic_description: |
+  Вы можете восстановить доступ к кошельку, используя **%counts% секретных слова**, которые вы сохранили при создании кошелька.
+Let’s make sure your secrets words are recorded correctly.: Давайте убедимся, что все слова записаны правильно.
+$check_words_description: Теперь давайте проверим, правильно ли вы записали свои секретные слова.
+$mnemonic_list_description: Запишите эти слова в **правильном порядке** и храните их в **безопасном месте**.
+$private_key_description: Сохраните этот приватный ключ **правильно** и храните его в **безопасном месте**.
+$mnemonic_warning: |
+  Никому не сообщайте, не показывайте
+  и не вводите нигде.
+View Secret Words: Посмотреть секретные слова
+View %chain% Private Key: Посмотреть приватный ключ %chain%
+Can be imported to non-multichain wallets for %chain%.: Можно импортировать в кошельки %chain% без поддержки мультичейна.
+Can be imported to any multichain wallet supporting %chain%.: Можно импортировать в мультичейн кошельки с поддержкой %chain%.
+Let's Check: Давайте проверим
+Let's Check!: Давайте проверим!
+Safety Rules: Правила безопасности
+$safety_rules_private_key_one: |
+  На следующем экране вы увидите **приватный ключ %chain%**. Сохраните его правильно и **храните в безопасном месте**.
+$safety_rules_private_key_two: Он позволяет **открыть ваш кошелёк**, если вы потеряете пароль или доступ к этому устройству.
+$safety_rules_private_key_three: Если кто-то ещё увидит этот приватный ключ, ваши средства могут быть **украдены**. **Не отправляйте и не показывайте его никому**, даже разработчикам или технической поддержке.
+$safety_rules_one: |
+  Сейчас появятся **секретные слова**.
+  Запишите их в **правильном порядке** и сохраните в **надёжном месте**.
+$safety_rules_two: Они позволяют **получить доступ к кошельку**, если вы забудете свой пароль или потеряете доступ к этому устройству.
+$safety_rules_three: Если кто-то увидит эти слова, ваши средства **могут быть украдены**. **Никому их не отправляйте** — даже разработчикам и техподдержке.
+Continue: Продолжить
+Close: Закрыть
+Back: Назад
+Search...: Поиск...
+Main menu: Основное меню
+TON Proxy: TON Proxy
+Toggle TON Proxy: Переключить TON Proxy
+Back Up Secret Words: Резервная копия
+Settings: Настройки
+About %app_name%: О %app_name%
+Exit: Выйти
+Remove Wallet: Выход
+Remove Wallets: Удалить кошельки
+Something went wrong.: Упс, что-то пошло не так.
+Something went wrong: Упс, что-то пошло не так
+Logo: Логотип
+$about_description1: Безопасно храните криптовалюту, пользуйтесь децентрализованными приложениями и совершайте платежи в блокчейне **со скоростью света**.
+$about_description2: Кошелёк **управляется только вами**. Разработчики **не имеют доступа** к вашим средствам, истории браузера или любой другой информации.
+What is TON Proxy?: Что такое TON Proxy?
+$about_extension_description1: TON Proxy предоставляет доступ к **децентрализованному интернету** и сайтам TON.
+More info and demo.: Больше информации и демо-версия.
+$about_proxy_magic_description: Чтобы наслаждаться **децентрализованным интернетом** и **сайтами TON**, установите %extension_link%.
+$about_extension_link_text: "**расширение %app_name%**"
+Is it open source?: А исходный код открыт?
+$about_wallet_github: Да, вот наш %github_link%.
+$about_github_link_text: "**репозиторий в GitHub**"
+Is there a community?: Существует ли комьюнити?
+$about_wallet_community: А как же, добро пожаловать в наш %community_link%.
+$about_community_link_text: "**Telegram-канал**"
+Currency History: График курса
+Net Worth: Стоимость
+Price: Цена
+Enter Password: Введите пароль
+Send: Отправить
+Add Wallet: Добавить кошелёк
+Done: Готово
+Delete: Удалить
+Delete Saved Address: Удалить сохранённый адрес
+Are you sure you want to remove this address from your saved ones?: Уверены, что хотите удалить сохранённый адрес кошелька?
+Address removed from saved: Адрес кошелька удалён из сохранённых
+Warning!: Важно!
+$logout_without_backup_warning: Резервная копия кошелька не создана. Доступ к токенам и NFT будет ограничен, если вы выйдете из системы.
+$logout_accounts_without_backup_warning: Резервная копия не была создана для %links%. Если вы продолжите выход, доступ **может быть утерян**.
+$logout_current_wallet_warning: Кошелёк будет удалён только **на этом устройстве**.
+$logout_selected_wallet_warning: Выбранный кошелёк будет удалён только **на этом устройстве**.
+$logout_selected_wallets_warning: Выбранные кошельки будут удалены только **на этом устройстве**.
+$logout_all_wallets_warning: Все кошельки будут удалены только **на этом устройстве**.
+$secret_words_backup_reminder: Убедитесь, что у вас есть резервная копия ваших **секретных слов**.
+$all_secret_words_backup_reminder: Убедитесь, что у вас есть резервные копии всех ваших **секретных слов**.
+$secret_word_input_aria_label: "Секретное слово %number%"
+$logout_confirm: Выйти из **всех** кошельков
+Create Deposit Link: Ссылка на депозит
+$receive_invoice_description: |
+  Укажите сумму и назначение платежа,
+  если это необходимо.
+Amount: Сумма
+Comment: Комментарий
+Comment or Memo: Комментарий или Memo
+Share this URL to receive %token%: Поделитесь этой ссылкой, чтобы получить %token%
+Invoice Link Copied: Ссылка скопирована
+Theme: Тема
+Language: Язык
+Enable Animations: Включить анимацию
+Animations: Анимация
+Enable Seasonal Theming: Включить сезонное оформление
+Seasonal Theming: Сезонное оформление
+Enable Landscape Mode: Включить горизонтальный режим
+Disable Seasonal Theming: Отключить сезонное оформление
+You can always enable seasonal theming again in the appearance settings.: Вы всегда можете снова включить сезонное оформление в настройках внешнего вида.
+Base Currency: Базовая валюта
+Investor View: Режим инвестора
+Toggle Investor View: Переключить в режим инвестора
+Hide Tiny Transfers and Spam: Скрывать мелкие переводы и спам
+Toggle Hide Tiny Transfers and Spam: Переключить отображение мелких переводов и спама
+Network: Сеть
+Developer Options: Инструменты разработчика
+All Wallet Versions: Все версии кошелька
+Create TON-Only Wallet: Создать TON-кошелёк
+Confirmation: Подтверждение
+Signing Data: Данные для подписи
+Contract Initialization Data: Данные для инициализации контракта
+$dont_have_required_token: У вас нет необходимого токена для отправки, но его можно обменять.
+$unknown_token_address: Неизвестный адрес токена.
+$dont_have_required_nft: У вас нет необходимого NFT для отправки.
+$state_init_invalid: Неверные данные инициализации контракта.
+$signature_warning: Подписание данных влечёт риски. Используйте эту опцию, только если вы доверяете их источнику.
+Sign: Подписать
+Done!: Готово!
+Signing Confirmed: Подпись подтверждена
+Activity Details: Детали активности
+No activities found: Активность не найдена
+Comment Copied: Комментарий скопирован
+Copy Text: Скопировать текст
+Copy Description: Скопировать описание
+Description Copied: Описание скопировано
+Message Copied: Сообщение скопировано
+Sender: Отправитель
+Recipient: Получатель
+Spender: Получатель разрешения
+Token Approval: Разрешено управление
+Allowance: Лимит разрешения
+"%chain% Address Copied": "Адрес %chain% скопирован"
+Repeat: Повторить
+Switch Account: Сменить аккаунт
+Copy wallet address: Скопировать адрес
+View address on %explorer_name%: Посмотреть адрес в %explorer_name%
+You have just created a new wallet: Поздравляем! Вы только что создали новый кошелёк
+Assets: Активы
+Activity: Лента
+$home_activity: Активность
+NFT: NFT
+No NFTs yet: Пока у вас нет NFT
+No hidden NFTs.: Скрытых NFT нет.
+$nft_explore_offer: |
+  Вы можете посмотреть NFT
+  на маркетплейсе.
+Received: Получено
+Sent: Отправлено
+$transaction_from: от %address%
+$transaction_to: на %address%
+$transaction_on: на %address%
+Wallet is not backed up: Резервная копия кошелька не создана
+Testnet Version: Версия Testnet
+Error reading clipboard: Ошибка буфера обмена
+$fee_value: Комиссия %fee%
+$fee_value_with_colon: "Комиссия: %fee%"
+Pay fee with %stars_symbol%: Оплатить с %stars_symbol%
+Loading...: Загрузка...
+Recipient Address: Адрес получателя
+Wallet address or domain: Адрес кошелька или домен
+Incorrect address: Неверный адрес
+Incorrect address.: Неверный адрес.
+Paste: Вставить
+Insufficient balance: Недостаточный баланс
+Insufficient Balance: Недостаточный баланс
+$seed_phrase_scam_warning: |
+  На этом кошельке недостаточно средств для покрытия комиссии за вывод токенов.
+
+  Это похоже на распространённое **МОШЕННИЧЕСТВО**, где вас просят внести собственные средства для покрытия комиссий.
+
+  **Не вносите** свои средства, так как вы можете их потерять! Подробнее об этом и других схемах мошенничества в нашей %help_center_link%.
+$help_center_prepositional: Базе знаний
+Optional: При необходимости
+What went wrong?: Что пошло не так?
+$send_token_symbol: Отправить %symbol%
+Is it all ok?: Всё верно?
+Receiving Address: Адрес получателя
+Contract Address: Адрес контракта
+Fee: Комиссия
+Edit: Исправить
+Regenerate: Сгенерировать заново
+Confirm: Подтвердить
+Data Signed: Данные подписаны
+Details: Инфо
+View details: Посмотреть детали
+Change password visibility: Изменить видимость пароля
+Amount value: Значение
+Save Address: Сохранить адрес
+Name: Имя
+Save: Сохранить
+Copy: Скопировать
+Remove from Saved: Удалить из сохранённых
+View on Explorer: Открыть в эксплорере
+No suggestions, you're on your own!: Ничего не найдено :(
+Play Sounds: Включить звуки
+Focus on asset value rather than current balance: Фокус на стоимости активов вместо текущего баланса
+$tiny_transfers_help: Скрыть входящие переводы стоимостью менее $%value%. Имейте в виду — такие суммы часто отправляют спамеры и мошенники.
+Today: Сегодня
+Total: Итого
+Zoom Out: Весь период
+Yesterday: Вчера
+Now: Сейчас
+$receive_description: Отсканируйте QR или поделитесь этим адресом для пополнения кошелька.
+Wrong password, please try again.: Неправильный пароль, попробуйте ещё раз.
+Appearance: Внешний вид
+Light: Светлая
+Dark: Тёмная
+System: Системная
+$stake_asset: Застейкать %symbol%
+Add Stake: Добавить
+"🔒 %amount% %symbol% staked elsewhere": "🔒 %amount% %symbol% в другом стейкинге"
+"Unlock your %symbol% to access higher-yield staking.": "Выведите %symbol%, чтобы перейти на стейкинг с более высокой доходностью."
+"💎 Higher-yield staking available": "💎 Доступен более выгодный стейкинг"
+"Tap to restake your %symbol% with higher returns.": "Переложите %symbol%, чтобы получать больше дохода."
+"Restake Now": "Повысить доход"
+Earn from your tokens while holding them: Получайте пассивный доход от хранения %symbol%
+Est. %annual_yield%: Доходность %annual_yield%
+Current APY: Текущий APY
+Est. Yearly Earnings: Приблизительный доход в год
+Staking Details: Детали стейкинга
+Why this is safe: Почему это безопасно
+$safe_staking_description1: Стейкинг **полностью децентрализован** и управляется **официальными смарт-контрактами** TON Liquid Staking.
+$safe_staking_description2: Ваш депозит будет использован для валидации транзакций в блокчейне %chain% в рамках механизма **proof-of-stake**.
+$safe_staking_description3: Вы можете вывести депозит с заработанными процентами **в любой момент** — средства переведутся на ваш основной счёт **в течение двух дней**.
+$safe_staking_description_jetton1: Стейкинг токенов является **полностью децентрализованным** и управляется **опенсорсными** смарт-контрактами, разработанными %jvault_link% и прошедшими **аудит безопасности**.
+$safe_staking_description_jetton2: Вы можете вывести свои средства из стейкинга **в любое время**, и они **мгновенно** вернутся на ваш счет.
+$min_value: Мин. %value%
+Est. balance in a year: Ожидаемый баланс через год
+Confirm Staking: Подтвердить стейкинг
+View: Обзор
+Stake More: Добавить
+Staking: Стейкинг
+Currently Staked: Текущий депозит
+Total Staked: Всего в стейкинге
+Total Stakers: Всего стейкеров
+Unstake: Вывести
+Earning History: История начислений
+$total: "Всего: %value%"
+$unstake_asset: Вывести %symbol%
+Amount to unstake: Сумма к выводу
+Confirm Unstaking: Подтвердить вывод
+$unstaking_when_receive: Депозит будет выведен через %time%.
+$unstaking_when_receive_with_amount: "%amount% будут выведены через %time%."
+$unstaking_when_receive_with_amount_ethena: "%amount% будут доступны к выводу через %time%."
+$unstake_insufficient_balance: Вам необходимо иметь %balance% на вашем основном балансе, чтобы отправить заявку на вывод депозита.
+at %annual_yield%: при %annual_yield%
+Staked: Стейкинг
+$stake_action: Стейкинг
+Unstaked: Вывод стейка
+Unstaking: Вывод стейка
+$unstake_action: Вывод стейка
+The network fee has slightly changed, try sending again.: Комиссия за сеть немного изменилась, попробуйте отправить ещё раз.
+Transfer was unsuccessful. Try again later.: С переводом что-то пошло не так. Попробуйте ещё раз.
+Action Partially Completed: Действие выполнено частично
+$action_partially_completed_description: "Выполнено операций: %completed% из %total%. Остальные операции не выполнены. Проверьте историю операций, прежде чем повторить попытку."
+Check Your Activity: Проверьте историю операций
+$action_status_unknown_description: "Запрос мог быть выполнен. Перед повторной попыткой проверьте историю операций и баланс, чтобы не отправить его повторно."
+$action_will_continue_in_background: Действие продолжится в фоновом режиме.
+Invalid amount: Некорректная сумма
+Invalid address: Некорректный адрес
+Domain is not connected to a wallet: Домен не подключён к кошельку
+Unexpected error: Непредвиденная ошибка
+Unexpected Error: Непредвиденная ошибка
+Earn: Стейкинг
+Earning: Стейкинг
+You can save this address for quick access while sending.: Вы можете сохранить этот адрес для быстрого доступа при отправке.
+Stake Again: Повторить депозит
+Earned: Всего
+$staking_history_earned: Доход
+Select wallet to use on this app: Выберите кошелёк для использования с этим приложением
+Connect: Подключить
+Payload: Служебные данные
+$many_transactions:
+  zeroValue: Нет переводов
+  oneValue: "%count% перевод"
+  fewValue: "%count% перевода"
+  manyValue: "%count% переводов"
+Total Amount: Общая сумма
+$unstaking_short: Вывод
+Handle ton:// links: Обрабатывать ссылки ton://
+Back up wallet to have full access to it: Сделайте резервную копию кошелька, чтобы иметь к нему полный доступ
+Consider More Secure Version: Повысьте безопасность кошелька
+Install our native app or browser extension.: Установите наше приложение или браузерное расширение.
+Scam: Скам
+Scam comment is hidden.: Комментарий скрыт.
+Display: Показать
+Nested Transaction: Вложенная транзакция
+Disconnect All Apps: Отключить все приложения
+Already Connected: Уже подключено
+Return to the dapp to proceed, or reconnect.: Вернитесь в приложение, чтобы продолжить, или подключитесь снова.
+Dapp Disconnected: Приложение отключено
+Please reconnect your wallet from the dapp.: Пожалуйста, переподключите кошелёк через приложение.
+Dapp Not Responding: Приложение не отвечает
+You may need to reconnect your wallet from the dapp if this keeps happening.: Если это повторяется, возможно, потребуется переподключить кошелёк через приложение.
+Disconnect: Отключить
+Disconnect App: Отключить приложение
+Disconnect Apps: Отключить приложения
+Are you sure you want to disconnect?: Вы уверены, что хотите отключить %dappname%?
+Are you sure you want to disconnect all websites?: Вы уверены, что хотите отключить все сайты?
+Logged in with %app_name%: Подключены с помощью %app_name%
+No active connections: Нет активных подключений
+Other: Другие
+No price data: Нет данных о цене
+Price Copied: Цена скопирована
+Not staked: Не в стейкинге
+Portfolio: Портфель
+Performance, insights and P&L: Динамика, аналитика и P&L
+Overview: Обзор
+Total Balance: Общий баланс
+Net Change: Изменение стоимости портфеля
+No data: Нет данных
+Total Value: Общая стоимость
+Tracked asset value over time.: Стоимость отслеживаемых активов во времени.
+Total P&L: Общий P&L
+Daily P&L: P&L за сутки
+Portfolio Share: Структура портфеля
+Current allocation across tracked assets.: Текущее распределение отслеживаемых активов.
+Deep history analysis will be available in upcoming updates.: Глубокий анализ истории появится в следующих обновлениях.
+By Chain: По сетям
+$portfolio_other_chains: Другие
+No chain balances: Нет балансов по сетям
+Native: Нативные
+Stablecoins: Стейблкоины
+Altcoins: Альткоины
+Asset Mix: Состав активов
+No asset balances: Нет балансов активов
+No staked assets: Нет активов в стейкинге
+Entire Period: Весь период
+"Asset %asset%": "Актив %asset%"
+Error: Ошибка
+Unavailable: Недоступно
+Updating: Обновление
+Assets & Activity: Активы и лента
+Token Settings: Настройки токенов
+Add Token: Добавить токен
+Delete Token: Удалить токен
+Are you sure you want to delete?: Вы уверены, что хотите удалить %token%?
+Hide Tokens With No Cost: Скрыть токены без стоимости
+Localized Token Names: Локализованные названия
+Sort By Cost: Сортировать по стоимости
+Update %app_name%: Обновить %app_name%
+Connect Ledger: Подключить Ledger
+Connecting to your Ledger...: Подключение к Ledger...
+Failed to connect: Не удалось подключиться
+Ledger Connected!: Ledger подключён!
+Select Ledger Wallets: Выберите кошельки Ledger
+"%count% Selected": "%count% Выбрано"
+Add: Добавить
+Try Again: Повторить
+Driver: Драйвер
+Unlock it and open the %chain% App: Разблокируйте его и откройте приложение %chain%
+Maybe you need to check the password or change the driver.: Возможно, вам нужно проверить пароль или сменить драйвер.
+Confirm via Ledger: Подтвердить через Ledger
+$ledger_confirm_progress: "Подтвердите %current% из %total%"
+Declined: Отклонено
+Switch to the newly opened tab to connect Ledger.: Переключитесь на только что открытую вкладку, чтобы подключить Ledger.
+Once connected, switch back to this window to proceed.: После подключения вернитесь в это окно, чтобы продолжить.
+The time on your device is incorrect, sync it and try again.: Время на вашем устройстве некорректно, синхронизируйте его и попробуйте снова
+Name or Address...: Имя или адрес...
+Such error, many tabs: Неактивная вкладка
+$many_tabs_error_description: |
+  %app_name% поддерживает только одну активную вкладку с приложением.
+  Пожалуйста, перезагрузите эту страницу, чтобы продолжить использовать эту вкладку, или закройте её.
+Reload App: Перезагрузить приложение
+Token Not Found: Токен не найден
+Try another keyword or address.: Попробуйте другое ключевое слово или адрес.
+Decrypt: Расшифровать
+Encrypted Message: Зашифрованное сообщение
+Message is encrypted: Сообщение зашифровано
+Agree: Согласен
+$swap_action: Обмен
+$swap_batch_tx_duration_hint: Отправка может занять до 1 минуты
+$swap_activity_title: Обмен
+Swap: Обменять
+You Sell: Вы продаёте
+You Buy: Вы покупаете
+Swap Details: Детали обмена
+Blockchain Fee: Комиссия блокчейна
+Included: Вкл. в цену
+Price Impact: Влияние на цену
+Minimum Received: Минимально получите
+Slippage: Проскальзывание
+$swap_from_to: Обменять %from% %icon% %to%
+The exchange rate is below market value!: Курс обмена на %value% ниже рыночной стоимости!
+Invalid Pair: Обмен недоступен
+Unsupported Pair: Неподдерживаемая пара
+We do not recommend to perform an exchange, try to specify a lower amount.: Не рекомендуем выполнять обмен, попробуйте указать меньшую сумму.
+$swap_minimum_received_tooltip1: Это наименьшее количество новых токенов, которое вы получите от этого обмена, учитывая текущие условия рынка, допустимое проскальзывание и потенциальное влияние на цену.
+$swap_minimum_received_tooltip2: Это ожидаемое минимальное значение, но, если условия сильно изменятся во время обработки вашего обмена, итоговая сумма может быть меньше.
+$swap_price_impact_tooltip1: Это показывает, насколько ваша сделка может изменить цену токена.
+$swap_price_impact_tooltip2: Большие сделки могут сильнее повлиять на цену. В целом, меньшее значение лучше.
+Slippage is the difference between the expected and actual trade price caused by price changes during execution.: Проскальзывание — это разница между ожидаемой и фактической ценой сделки из-за изменения цены во время её выполнения.
+$swap_slippage_tooltip1: Здесь устанавливается, насколько цена может измениться, прежде чем ваш обмен будет обработан.
+$swap_slippage_tooltip2: Если во время обработки вашего обмена цена изменится больше, чем на это значение, ваш заказ будет отменён.
+Slippage not specified: Проскальзывание не указано
+Slippage too high: Проскальзывание слишком большое
+Not Enough %symbol%: Недостаточно %symbol%
+Use Responsibly: Используйте ответственно
+$auth_responsibly_description1: |
+  %app_name% — это **некастодиальный** кошелёк, что означает, что **только вы** имеете полный контроль и, самое главное, **полную ответственность** за свои средства.
+$auth_responsibly_description2: |
+  Ваши закрытые ключи хранятся на вашем устройстве и могут быть подвержены **хакерским атакам**. Если ваш компьютер заражен **вредоносной программой**, ваши средства могут быть украдены.
+$auth_responsibly_description3: |
+  Команда %app_name% **не несет ответственности** за сохранность ваших средств, как и производитель вашего компьютера или интернет-провайдер.
+$auth_responsibly_description4: |
+  **Никогда** не храните все свои средства в одном месте. **Разнообразьте** и используйте различное программное и аппаратное обеспечение. Всегда **проводите собственные исследования** и узнавайте больше о криптобезопасности.
+Start Wallet: Начать использование
+$auth_backup_warning_notice: |
+  Теперь вам нужно вручную **сделать резервную копию** секретных слов на случай, если вы забудете пароль или потеряете доступ к этому устройству.
+$ledger_verify_address: Всегда проверяйте вставленный адрес, используя Ledger.
+$ledger_not_ready: Ledger не подключён или приложение %chain% не открыто.
+Verify now: Проверить сейчас
+Invalid address format. Only URL Safe Base64 format is allowed.: Некорректный формат адреса. Разрешен только URL Safe Base64 формат.
+Swap Placed: Обмен размещён
+Swapping: Идёт обмен
+Swapped: Обмен
+Swap Again: Повторить обмен
+Terms of Use: Условия использования
+Privacy Policy: Политика конфиденциальности
+Insufficient liquidity: Недостаточно ликвидности
+$swap_quote_unavailable: Нет предложений
+$swap_service_unavailable: Обмен недоступен
+This address is new and never received transfers before.: Этот адрес новый и ранее не получал переводов.
+Create Backup: Создание резервной копии
+Sending: Отправка
+$send_action: Отправка
+Failed: Ошибка
+Refunded: Возвращено
+On Hold: Удержан
+Expired: Истёк
+In Progress: В процессе
+Waiting for Payment: Ожидание оплаты
+Processing Payment: Обработка платежа
+It may take a few seconds: Это может занять несколько секунд
+Blockchain: Блокчейн
+Your address on another blockchain: Ваш адрес в другом блокчейне
+Please provide an address of your wallet in %blockchain% blockchain to receive bought tokens.: Пожалуйста, укажите адрес вашего кошелька в блокчейне %blockchain% для получения купленных токенов.
+The time for sending coins is over.: Время отправки монет истекло.
+You have not sent the coins to the specified address.: Вы не отправили монеты на указанный адрес.
+$swap_cex_to_wallet_description: Отправьте %value% на этот адрес в блокчейне %blockchain% в течение %time%
+Exchange failed and coins were refunded to your wallet.: Обмен не удался и монеты были возвращены на ваш кошелёк.
+Swap Expired: Обмен истёк
+Address for %blockchain% transfer: Адрес для перевода %blockchain%
+$swap_cex_terms_of_use: условиями использования
+$swap_cex_privacy_policy: политикой конфиденциальности
+$swap_cex_legal_message: "Продолжая, вы соглашаетесь с %terms% и %policy%."
+$swap_cex_legal_message_with_aml: Продолжая, вы соглашаетесь с %terms% и %policy% и понимаете, что перевод может вызвать проверку согласно %aml%.
+Password must contain %length% digits.: Пароль должен содержать %length% цифры.
+Deposit Link: Ссылка для пополнения
+$swap_cex_from_wallet_description: "Токены скоро будут отправлены на ваш адрес в блокчейне %blockchain%:"
+Minimum amount: Минимум %value%
+Maximum amount: Максимум %value%
+Display Tray Icon: Иконка на панели задач
+Auto-Updates: Автообновления
+Biometric Authentication: Биометрическая аутентификация
+If you turn off biometric protection, you will need to create a password.: Если вы отключите биометрическую защиту, вам потребуется создать пароль.
+Enter your current password: Введите ваш текущий пароль
+Turn On Biometrics: Включение биометрии
+Enabling biometric confirmation will reset the password.: Включение биометрического подтверждения приведет к сбросу пароля.
+Biometric Registration: Подключение биометрии
+Step 1 of 2. Registration: Шаг 1 из 2. Регистрация
+Step 2 of 2. Verification: Шаг 2 из 2. Проверка
+Download Logs: Загрузить логи
+Copy Logs: Скопировать логи
+Logs Copied: Логи были скопированы
+Biometric setup failed.: Настроить биометрию не удалось.
+Biometric confirmation failed.: Подтвердить биометрию не удалось.
+Failed to disable biometrics.: Не удалось отключить биометрию.
+Biometric Confirmation: Подтверждение биометрии
+Create Password: Придумайте пароль
+Complete: Завершить
+Verification: Проверка
+Connect Biometrics: Подключить биометрию
+Use Password: Использовать пароль
+Biometrics Disabled: Биометрия отключена
+Biometrics Enabled: Биометрия включена
+A request is already pending: Подключение биометрии уже выполняется
+Please confirm action using biometrics: Пожалуйста, подтвердите действие с помощью биометрии
+Scan QR Code: Сканировать QR-код
+Open the QR scanner.: Открыть сканер QR-кода.
+"Open scanner in ${applicationName}": Открыть сканер в ${applicationName}
+"Scan a code with ${applicationName}": Сканировать код в ${applicationName}
+Scan QR: Сканировать QR
+"Scan QR with ${applicationName}": Сканировать QR-код в ${applicationName}
+Account: Аккаунт
+Accounts: Аккаунты
+Networks: Сети
+Blockchains: Блокчейны
+All Chains: Все блокчейны
+"You will still be able to receive and send tokens in hidden chains.": "Вы по-прежнему сможете получать и отправлять токены в скрытых блокчейнах."
+"Sort by Value": "Сортировать по стоимости"
+"Automatically sort and hide chains based on your portfolio.": "Автоматически сортировать и скрывать блокчейны на основе вашего портфеля."
+"Hidden chains will still be available to receive and send tokens, but won’t appear in the main list.": "Скрытые блокчейны по-прежнему будут доступны для получения и отправки токенов, но не появятся в основном списке."
+"Move Up": "Переместить вверх"
+"Move Down": "Переместить вниз"
+Tokens: Токены
+Receive Funds: Получить средства
+Open the receive screen.: Открыть экран получения средств.
+"Receive with ${applicationName}": Получить средства в ${applicationName}
+"Add crypto with ${applicationName}": Пополнить в ${applicationName}
+"Open receive in ${applicationName}": Открыть получение в ${applicationName}
+Send Token: Отправить токен
+Open Token: Открыть токен
+"Open ${target} in ${applicationName}": Открыть ${target} в ${applicationName}
+"Show ${target} in ${applicationName}": Показать ${target} в ${applicationName}
+Open the token screen.: Открыть экран токена.
+Open the send screen.: Открыть экран отправки.
+"Send token with ${applicationName}": Отправить токен в ${applicationName}
+"Send crypto with ${applicationName}": Отправить криптовалюту в ${applicationName}
+"Open send in ${applicationName}": Открыть отправку в ${applicationName}
+Permission denied. Please grant camera permission to use the QR code scanner.: Доступ запрещён. Пожалуйста, дайте камере разрешение на использование сканера QR-кода.
+This QR Code is not supported: Этот QR-код не поддерживается
+An error on the server side. Please try again.: Ошибка на стороне сервера. Пожалуйста, попробуйте ещё раз.
+Address Saved: Адрес сохранён
+US Dollar: Доллар США
+Euro: Евро
+Russian Ruble: Российский рубль
+Chinese Yuan: Китайский юань
+$max_balance: "Максимум: %balance%"
+$available_balance: "Доступно: %balance%"
+$send_recipient_invalid: Некорректный
+$send_recipient_not_compatible: Несовместим
+$send_recipient_self_transfer: Нельзя отправить себе
+$unstake_information_instantly: Вы получите свой депозит мгновенно
+Select Token: Выбрать токен
+$token_picker_hidden: Скрытые
+MY: Мои
+Popular: Популярные
+Not Found: Не найдено
+Wallet is ready!: Кошелёк готов!
+Wallet is imported!: Кошелёк импортирован!
+Create a code to protect it: Создайте код для его защиты
+Enter your code again: Введите свой код ещё раз
+Codes don’t match: Коды не совпадают
+Code set successfully: Код успешно установлен
+Use Touch ID: Используйте Touch ID
+Use Face ID: Используйте Face ID
+Connect Touch ID: Подключить Touch ID
+Connect Face ID: Подключить Face ID
+Not Now: Не сейчас
+Touch ID: Touch ID
+Face ID: Face ID
+Turn Off Touch ID: Отключить Touch ID
+Turn Off Face ID: Отключить Face ID
+Turn Off Biometrics: Отключить биометрию
+Enter code: Введите код
+Enter code or use Face ID: Введите код или используйте Face ID
+Enter code or use Touch ID: Введите код или используйте Touch ID
+Enter code or use biometrics: Введите код или используйте биометрию
+Wrong code, please try again: Неверный код, попробуйте ещё раз
+Scan your fingerprint: Отсканируйте свой отпечаток пальца
+Incorrect code, please try again.: Неверный код, пожалуйста, попробуйте снова.
+Correct: Правильно
+Confirm Action: Подтвердить действие
+Confirm Swap: Подтвердите обмен
+Confirm Rewards Claim: Подтвердите вывод наград
+"%amount% to %address%": "%amount% на %address%"
+"%amount_from% to %amount_to%": "%amount_from% на %amount_to%"
+Failed to enable biometrics.: Не удалось включить биометрию.
+Please try to confirm your biometrics again: Пожалуйста, попробуйте ещё раз
+Unknown error: Неизвестная ошибка
+Are you sure you want to disable Face ID?: Вы уверены, что хотите отключить Face ID?
+Are you sure you want to disable Touch ID?: Вы уверены, что хотите отключить Touch ID?
+Are you sure you want to disable biometrics?: Вы уверены, что хотите отключить биометрию?
+"Yes": Да
+No Activity: Нет активности
+Loading Activity: Загрузка активности
+Loading More Activity: Загрузка предыдущей активности
+Your activity history is loading.: Загружаем историю вашей активности.
+Taking Longer Than Usual: Загрузка занимает больше времени
+Activity history is taking longer to load. Please check back shortly.: История активности загружается дольше обычного. Проверьте ещё раз чуть позже.
+Activity Unavailable: Активность недоступна
+Activity history is temporarily unavailable. We’ll try again shortly.: История активности временно недоступна. Мы скоро попробуем снова.
+Fund: Пополнить
+Buy with Card: Покупка с карты
+Buy with Crypto: Покупка за криптовалюту
+Add funds to swap: Пополните баланс для обмена
+Direct swap unavailable: Прямой обмен недоступен
+"Direct exchange unavailable": "Прямой обмен недоступен"
+"To receive %buy_token%, first receive %token%, then exchange it for %buy_token%.": "Чтобы получить %buy_token%, сначала получите %token%, а затем обменяйте на %buy_token%."
+Swap on an external service: Обмен через сторонний сервис
+Buy with a card or receive crypto to fund this swap.: Купите криптовалюту с карты или получите перевод, чтобы пополнить баланс для обмена.
+Buy crypto or choose another token to sell.: Купите криптовалюту или выберите другой токен для продажи.
+Your balances are small. Add funds or choose another token to swap.: На ваших балансах мало средств. Пополните баланс или выберите другой токен для обмена.
+To buy %buy_token%, first buy %token%, then swap it for %buy_token%.: Чтобы купить %buy_token%, сначала купите %token%, а затем обменяйте на %buy_token%.
+Open %provider% to swap this pair in the browser.: Откройте %provider%, чтобы обменять эту пару в браузере.
+"Better rate is available if you add %amount% %symbol% for network fee.": "Чтобы обменять по более выгодному курсу, добавьте %amount% %symbol% на комиссию сети."
+Buy %token%: Купить %token%
+Open %provider%: Открыть %provider%
+Cannot load widget: Невозможно загрузить виджет
+Cannot open this page in the app: Не удалось открыть эту страницу в приложении
+Explore: Обзор
+$lockdown_mode_enabled_title: Режим изоляции включён
+$lockdown_mode_walletconnect_unavailable: "WalletConnect недоступен в режиме изоляции. Чтобы использовать его, отключите режим изоляции для %app_name% в Настройки > Конфиденциальность и безопасность > Режим изоляции > Настроить веб-браузинг."
+No partners yet: Ещё нет партнеров
+Clear: Очистить
+Biometric confirmation failed: Ошибка авторизации
+$unstake_up_to_information: Мгновенно – до %value%
+$all_balance: "Все: %balance%"
+$unstaking_not_enough_balance: Вам необходимо иметь %value% на вашем основном балансе, чтобы продолжить вывод.
+$ledger_verify_address_on_device: Пожалуйста, проверьте адрес в вашем Ledger.
+Wallet Versions: Версии кошельков
+$read_more_about_wallet_version: Узнайте больше о типах контрактов кошельков на %link%.
+$current_wallet_version: Ваша текущая версия кошелька %version%.
+You have tokens on other versions of your wallet. You can import them from here.: У вас есть токены на других версиях вашего кошелька. Вы можете импортировать их отсюда.
+$wallet_switch_version_1: Вы также можете %action%.
+$wallet_switch_version_2: переключиться на другую версию кошелька
+or import from: или импортировать
+or enter manually: или введите вручную
+Insufficient fee: Недостаточно для комиссии
+$insufficient_fee: "Недостаточно для комиссии: %fee%"
+$dapp_insufficient_network_fee_warning: Недостаточно %token% для оплаты сетевой комиссии
+Required: Обязательно
+Comment is too long.: Комментарий слишком длинный.
+Memo: Memo
+Memo Copied: Memo был скопирован
+$hide_tokens_no_cost_help: Скрыть токены стоимостью менее $%value%. Имейте в виду — такие токены часто отправляют спамеры и мошенники. На этом же экране ниже вы можете скрыть отдельные токены.
+No internet connection. Please check your connection and try again.: Отсутствует подключение к интернету. Пожалуйста, проверьте своё соединение и попробуйте снова.
+To use this feature, first enable Face ID in your phone settings.: Чтобы использовать эту функцию, сначала активируйте идентификацию лица в настройках телефона.
+To use this feature, first enable biometrics in your phone settings.: Чтобы использовать эту функцию, сначала активируйте биометрию в настройках телефона.
+Open Settings: Открыть настройки
+No Price: Нет цены
+$dapp_dns_set_wallet_payload: Изменение привязанного кошелька домена %domain% на %address%
+$dapp_dns_delete_wallet_payload: Удаление привязанного кошелька домена %domain%
+$dapp_dns_change_record_payload: Изменение %category% записи домена %domain% на %value%
+$dapp_dns_delete_record_payload: Удаление %category% записи домена %domain%
+$dapp_token_bridge_pay_swap_payload: Подтверждение обмена через кроссчейн-мост
+$dapp_liquid_staking_deposit_payload: Депозит в ликвидный стейкинг
+$dapp_liquid_staking_vote_payload: Голосование "%vote%" за предложение %votingAddress%
+$dapp_single_nominator_change_validator_payload: Изменение адреса валидатора стейкинг-контракта SingleNominator на %address%
+$dapp_single_nominator_withdraw_payload: Вывод %amount% из стейкинг-контракта SingleNominator
+$dapp_vesting_add_whitelist_payload: Добавление адреса %address% в whitelist вестинг-кошелька
+$dapp_teleitem_start_auction_payload: Запуск аукциона %name% с минимальной ставкой %amount%
+$dapp_teleitem_cancel_auction_payload: Отмена аукциона %name%
+$dapp_teleitem_deploy_payload: Первая ставка за %name% с минимальной ставкой %amount%
+$dapp_teleitem_bid_info_payload: Ставка на аукционе %amount%
+$dapp_teleitem_return_bid_payload: Возврат ставки с аукциона
+Time synchronization issue. Please ensure your device's time settings are correct.: Проблема с синхронизацией времени. Пожалуйста, убедитесь, что настройки времени на вашем устройстве верны.
+Data Copied: Данные скопированы
+URL Copied: URL Copied
+Private Key Copied: Private Key Copied
+Contract Initialization Data Copied: Contract Initialization Data Copied
+$state_init_deploys_wallet: Создаст по адресу получателя кошелёк %version%, если там ещё ничего нет.
+$state_init_deploys_contract: Создаст по адресу получателя смарт-контракт, если там ещё ничего нет.
+$state_init_not_deployable: Сеть проигнорирует эти данные, ничего создано не будет.
+Open NFT Collection: Открыть коллекцию NFT
+Previous: Предыдущий
+Next: Следующий
+Insufficient %token% for fee.%fee%: Недостаточно %token% для комиссии.%fee%
+Send NFT: Отправить NFT
+Send Collectible: Отправить NFT
+Send Collectibles: Отправить NFT
+$nfts_burned:
+  zeroValue: "%count% NFT сожжено"
+  oneValue: "%count% NFT сожжен"
+  fewValue: "%count% NFT сожжено"
+  manyValue: "%count% NFT сожжено"
+  otherValue: "%count% NFT сожжено"
+No NFT selected: NFT не выбран
+Cannot be sent: Нельзя отправить
+NFT is for sale: NFT на продаже
+More actions: Больше действий
+Open on %explorer_name%: Открыть на %explorer_name%
+Swap is not supported in Testnet.: Обмен не поддерживается в Testnet.
+Swap is not yet supported by Ledger.: Обмен ещё не поддерживается Ledger.
+Buying with card is not supported in Testnet.: Покупка с помощью карты не поддерживается в Testnet.
+Staking is not supported in Testnet.: Стейкинг не поддерживается в Testnet.
+Get Support: Поддержка
+$transfer_link_expired: Ссылка для перевода устарела
+$transfer_text_and_bin_exclusive: Нельзя использовать параметры text и bin одновременно
+$unsupported_deeplink_parameter: Эта ссылка содержит неподдерживаемые параметры.
+$unsupported_chain: Неподдерживаемый блокчейн.
+$token_chain_not_supported_by_wallet: "Текущий кошелёк не поддерживает %chain%. Создайте мультичейн-кошелёк, чтобы использовать этот токен."
+Successfully: Успешно
+Estimated Time: Примерное время
+$utxo_confirmations:
+  oneValue: "%count% из %max% подтверждения"
+  fewValue: "%count% из %max% подтверждений"
+  manyValue: "%count% из %max% подтверждений"
+  otherValue: "%count% из %max% подтверждения"
+$utxo_estimated_time: "~ %duration%"
+Unstake More: Вывести ещё
+Are you sure you want to burn this NFT? It will be lost forever.: Вы уверены, что хотите сжечь этот NFT? Он будет потерян навсегда.
+$multi_burn_nft_warning: |
+  Вы собираетесь сжечь %amount% NFT. Процесс может занять ~%duration%. Пожалуйста, не закрывайте приложение и не переключайтесь между кошельками, пока он не завершится.
+
+  Эти NFT будут потеряны навсегда.
+$duration_minutes:
+  zeroValue: "%count% минут"
+  oneValue: "%count% минуту"
+  fewValue: "%count% минуты"
+  manyValue: "%count% минут"
+$multi_send_nft_warning: Процесс может занять ~%duration% мин. Пожалуйста, не закрывайте приложение и не переключайтесь на другие аккаунты, пока он не завершится.
+Burn NFT: Сжечь NFT
+Burn Collectibles: Сжечь NFT
+Burn: Сжечь
+Private Key: Приватный ключ
+"%amount% NFTs":
+  zeroValue: Нет NFT
+  oneValue: "%amount% NFT"
+  fewValue: "%amount% NFT"
+  manyValue: "%amount% NFT"
+  otherValue: "%amount% NFT"
+1 NFT: 1 NFT
+1 NFT Selected: 1 NFT выбран
+"%amount% NFTs Selected":
+  zeroValue: NFT не выбраны
+  oneValue: "%amount% NFT выбран"
+  fewValue: "%amount% NFT выбрано"
+  manyValue: "%amount% NFT выбрано"
+  otherValue: "%amount% NFT выбрано"
+For sale. Cannot be sent and burned: На продаже. Нельзя отправить и сжечь
+Select: Выбрать
+Send All: Отправить все
+Burn All: Сжечь все
+Select All: Выбрать все
+Collection: Коллекция
+Unnamed Collection: Безымянная коллекция
+Transaction ID Copied: Идентификатор транзакции скопирован
+External Exchange ID Copied: ID внешнего обмена скопирован
+$swap_cex_support: "Если что-то пошло не так, обратитесь в %support% и сообщите этот **ID внешнего обмена**:"
+$swap_cex_hold_support: "Пожалуйста, обратитесь в %support% и сообщите этот **ID внешнего обмена**, чтобы пройти проверку провайдера:"
+$swap_cex_provider_support: "поддержку %provider%"
+Email: Email
+$swap_cex_support_footer_email: "Если что-то пошло не так, обратитесь в %support% по адресу %email% и сообщите ID обмена."
+$swap_cex_hold_support_footer_email: "Для прохождения проверки провайдера обратитесь в %support% по адресу %email% и сообщите ID обмена."
+$swap_cex_support_footer: "Если что-то пошло не так, обратитесь в %support% и сообщите ID обмена."
+$swap_cex_hold_support_footer: "Для прохождения проверки провайдера обратитесь в %support% и сообщите ID обмена."
+Your %blockchain% Address: Ваш адрес %blockchain%
+My %blockchain% Address: Мой адрес %blockchain%
+"%blockchain% Address": "Адрес %blockchain%"
+$view_only_wallet_receive_warning: |
+  **Режим просмотра: это НЕ ваш кошелёк**
+  Перед отправкой средств внимательно всё проверьте.
+Vesting: Вестинг
+Vesting Balance: Баланс вестинга
+Ready to Unfreeze: Готово к разморозке
+You will receive your unfrozen coins in a few minutes.: Вы получите размороженные монеты через несколько минут.
+Vesting Schedule: Расписание вестинга
+Loyal User Airdrop: Вознаграждение лояльных пользователей
+Unfrozen: Разморожено
+Missed: Пропущено
+Frozen: Заморожено
+until %date%: до %date%
+$until_date_capitalized: До %date%
+"%volume% in %amount% parts": "%volume% в %amount% частях"
+Unfreeze: Разморозить
+Claim: Вывести
+Confirm Unfreezing: Подтвердите разморозку
+Insufficient Balance for Fee: Недостаточный баланс для комиссии
+$fee_value_bold: "**Комиссия:** %fee%"
+"%app_name% Features": Функции %app_name%
+Security: Безопасность
+To avoid entering the passcode every time, you can use biometrics.: Чтобы не вводить код каждый раз, вы можете использовать биометрию.
+To avoid entering the password every time, you can use biometrics.: Чтобы не вводить пароль каждый раз, вы можете использовать биометрию.
+Change Passcode: Изменить код
+Change Password: Изменить пароль
+Confirm Password: Подтвердите пароль
+The passcode will be changed for all your wallets.: Код будет изменён для всех ваших кошельков.
+The password will be changed for all your wallets.: Пароль будет изменён для всех ваших кошельков.
+Password Changed!: Пароль изменён!
+Passcode Changed!: Код изменён!
+New code set successfully: Новый код успешно установлен
+Enter your new code: Введите новый код
+Re-enter your new code: Введите новый код ещё раз
+Install on Desktop: Установить на компьютер
+Install on Mobile: Установить на мобильное устройство
+Install App: Установить приложение
+Hide: Скрыть
+Hide and Report: Скрыть и пожаловаться
+Hide and Report NFT: Скрыть NFT и пожаловаться
+Report: Пожаловаться
+Report NFT: Пожаловаться на NFT
+This NFT will remain hidden on this device and be reported.: Этот NFT останется скрытым на этом устройстве, и на него будет отправлена жалоба.
+Only Hide: Только скрыть
+Do you also want to report this NFT as inappropriate? It will be then permanently removed on this device.: Вы также хотите пожаловаться на этот NFT как на неприемлемый? После этого он будет навсегда удалён на этом устройстве.
+This NFT will be permanently hidden on this device and reported.: Этот NFT будет навсегда скрыт на этом устройстве, и на него будет отправлена жалоба.
+Hidden NFTs: Скрытые NFT
+Hidden By Me: Скрыто мной
+Probably Scam: Вероятно, скам
+$settings_nft_probably_scam_description: Эти NFT были автоматически отключены Защитой от мошенничества. Вы можете вернуть нужные на Главную страницу, если считаете, что они были включены в этот список по ошибке.
+Unhide: Показать
+Hide All: Скрыть всё
+Hide NFT: Скрыть NFT
+Reload Page: Перезагрузить страницу
+Open in Safari: Открыть в Safari
+Open in Browser: Открыть в браузере
+CopyURL: Скопировать URL
+Share: Поделиться
+Unhide NFT: Показать NFT
+The NFT has been hidden: NFT скрыт
+The NFT is no longer hidden: NFT больше не скрыт
+$unhide_nft_warning: Вы уверены, что хотите показать %name%? Этот NFT выглядит подозрительно и может не соответствовать своему названию и описанию.
+Hide NFTs: Скрыть NFTs
+Are you sure you want to hide this NFT collection containing %number% NFTs?: Вы уверены, что хотите скрыть эту коллекцию NFT, содержащую %number% NFT?
+Are you sure you want to hide these %number% NFTs?: Вы уверены, что хотите скрыть эти %number% NFT?
+Show: Показать
+Confirm Sending: Подтвердите отправку
+Confirm Burning: Подтвердите сжигание
+Confirm Passcode: Подтвердите код
+Enter your code: Введите ваш код
+$hardware_blind_sign_not_enabled: Чтобы продолжить, включите опцию «Слепое подписание» в настройках %chain% App на Ledger.
+Switch to W5: Версия W5
+Not Scam: Не скам
+Untitled: Без названия
+Multichain: Мультичейн
+$swap_too_small_amount: Слишком маленькая сумма
+$swap_slippage_violation: Эмуляция обмена не прошла из-за превышения проскальзывания. Попробуйте ещё раз.
+$not_enough_symbol_lowercase: Недостаточно %symbol%
+Enter Secret Words: Введите секретные слова
+Turn this off so you can manually download updates and verify signatures.: Отключите это, чтобы вручную загружать обновления и проверять подписи.
+InvalidMnemonic: Ваши введённые слова недействительны
+NFT Menu: Меню NFT
+Connection Type: Тип подключения
+Ledger is not supported on this device: Ledger не поддерживается на этом устройстве
+Connect your Ledger: Подключите ваш Ledger
+$app_lock_description: Когда включена блокировка приложения, на карточке на главной странице появляется значок замка. Используйте его для блокировки %app_name%.
+App Lock: Блокировка приложения
+Auto-Lock: Автоблокировка
+Disabled: Отключено
+30 seconds: 30 секунд
+3 minutes: 3 минуты
+10 minutes: 10 минут
+If away for 30 sec: При бездействии 30 сек
+If away for 3 min: При бездействии 3 мин
+If away for 10 min: При бездействии 10 мин
+Unlock: Разблокировать
+This address mimics another address that you previously interacted with.: Этот адрес имитирует другой адрес, с которым вы ранее взаимодействовали.
+Biometric authentication failed: Ошибка биометрической аутентификации
+Authentication is already configured: Аутентификация уже настроена
+Reset biometrics in security settings, or use a passcode.: Сбросьте биометрию в настройках безопасности или используйте код.
+Add Tokens: Добавить токены
+No tokens yet: Токенов пока нет
+$no_tokens_description: Получите токены из другого кошелька или просто включите нужные токены в настройках для мониторинга.
+Exchange Rate: Обменный курс
+Install Card: Установить карту
+Reset Card: Сбросить карту
+Return Test Card: Вернуть тестовую карту
+Return this test card to the reserve? The purchase price will not be refunded.: Вернуть эту тестовую карту в резерв? Деньги за покупку не вернутся.
+Apply Palette: Применить палитру
+Reset Palette: Сбросить палитру
+Notifications & Sounds: Уведомления и звуки
+Sounds: Звуки
+Push Notifications: Уведомления
+Select up to %count% wallets for notifications: Выберите до %count% кошельков
+Accumulated Rewards: Накопленные награды
+$swap_reverse_prohibited: Указание суммы покупки невозможно для этой пары токенов
+Blockchain Fee Details: Детали комиссии блокчейна
+Final Fee: Итоговая комиссия
+Excess: Сдача
+$fee_details: |
+  %full_fee% будет мгновенно списано с вашего кошелька для оплаты комиссии. Часть этой суммы будет возвращена вам **в** %excess_symbol% как сдача в течение нескольких минут.
+
+  Так работает блокчейн %chain_name%.
+$fee_details_reserve: "Для отправки на кошельке должно быть %full_fee%. Спишется только итоговая комиссия, остальное останется на кошельке."
+Got It: Понятно
+Wallet: Кошелёк
+Trending: В тренде
+No Data: Нет данных
+Toggle fullscreen: Переключить полноэкранный режим
+Transaction ID: ID транзакции
+Outgoing Transaction ID: ID исходящей транзакции
+Incoming Transaction ID: ID входящей транзакции
+Help Center: База знаний
+"%app_name% Tips": "Советы %app_name%"
+Open %nft_marketplace%: Открыть %nft_marketplace%
+Link Copied: Ссылка скопирована
+Share Link: Поделиться ссылкой
+$dapp_return_details: |
+  %fee_amount% будет мгновенно списано с вашего кошелька для оплаты комиссии.
+
+  %received_amount% будет возвращено вам в течение нескольких минут.
+$dapp_return_disclaimer: Отображаемая сумма возврата не гарантируется и может быть подменена мошенническими приложениями. Отмените операцию, если вы не уверены в надёжности этого сервиса.
+Additional Amount Sent: Дополнительно будет отправлено
+Show Sensitive Data: Показать конфиденциальные данные
+Hide Sensitive Data: Скрыть конфиденциальные данные
+Copy Address: Скопировать адрес
+Copy Transaction ID: Скопировать ID транзакции
+Requesting Unstake: Запрос вывода стейка
+Requested Unstake: Запрошен вывод стейка
+Unstake Requested: Запрошен вывод стейка
+$request_unstake_action: Запрос вывода стейка
+Calling Contract: Вызов контракта
+Called Contract: Вызван контракт
+$call_contract_action: Вызов контракта
+Deploying Contract: Развёртывание контракта
+Deployed Contract: Развёрнут контракт
+$deploy_contract_action: Развёртывание контракта
+Minting: Минтинг
+Minted: Сминчено
+$mint_action: Минтинг
+Burning: Сжигание
+Burned: Сожжено
+$burn_action: Сжигание
+Futures Deposit: Депозит во фьючерсы
+$futures_deposit_action: Депозит во фьючерсы
+Futures Withdrawal: Вывод из фьючерсов
+$futures_withdraw_action: Вывод из фьючерсов
+Updating Address: Обновление адреса
+Updated Address: Обновлён адрес
+$update_address_action: Обновление адреса
+Updating Site: Обновление сайта
+Updated Site: Обновлён сайт
+$update_site_action: Обновление сайта
+Updating Subdomains: Обновление поддоменов
+Updated Subdomains: Обновлены поддомены
+$update_subdomains_action: Обновление поддоменов
+Updating Storage: Обновление хранилища
+Updated Storage: Обновлено хранилище
+$update_storage_action: Обновление хранилища
+Deleting Domain Record: Удаление записи домена
+Deleted Domain Record: Удалена запись домена
+$delete_domain_record_action: Удаление записи домена
+Renewing Domain: Продление домена
+Renewed Domain: Продлён домен
+$renew_domain_action: Продление домена
+Providing Liquidity: Предоставление ликвидности
+Provided Liquidity: Предоставление ликвидности
+$provide_liquidity_action: Предоставление ликвидности
+Withdrawing Liquidity: Вывод ликвидности
+Withdrawn Liquidity: Вывод ликвидности
+$withdraw_liquidity_action: Вывод ликвидности
+Bounced: Отскок
+Bouncing: Отскок
+$bounce_action: Отскок
+NFT Auction Bid: Ставка на аукционе NFT
+Started Auction: Аукцион запущен
+Starting Auction: Запуск аукциона
+$start_nft_auction_action: Запустить аукцион
+Cancelled Auction: Аукцион отменён
+Cancelling Auction: Отмена аукциона
+$cancel_nft_auction_action: Отменить аукцион
+Bidding at NFT Auction: Ставка на аукционе NFT
+Buying NFT: Покупка NFT
+Bought NFT: Куплен NFT
+$buy_nft_action: Покупка NFT
+Sold NFT: Продан NFT
+Selling NFT: Продажа NFT
+$sell_nft_action: Продажа NFT
+Receiving: Получение
+$receive_action: Получение
+Change Palette: Изменить палитру
+Palette: Палитра
+Unlock New Palettes: Открыть новые палитры
+Get a unique My Wallet Card to unlock new palettes.: Получите уникальную карту My Wallet, чтобы открыть новые палитры.
+Mint Cards: Создать карту
+Card has been upgraded!: Карта улучшена!
+"MintCardQuoteExpired": "Платёж не отправлен. Проверьте цену и наличие карты ещё раз."
+$mint_card_result: NFT-карта будет **создана** и **автоматически установлена** в течение минуты.
+Unique: Уникальность
+Get a card with unique background and personalized palette for wallet interface.: У карты появится уникальный фон, а в кошельке разблокируется новый акцентный цвет.
+Get custom accent color for wallet interface.: Откройте новый акцентный цвет в кошельке.
+Easily send your upgraded card to friends.: Легко отправляйте улучшенную карту друзьям.
+Sell or auction your card on marketplaces.: Продавайте карту на маркетплейсах и аукционах.
+Transferable: Можно передать
+Easily send your upgraded card to any of your friends.: Улучшенную карту можно легко отправить любому другу.
+Tradable: Можно продать
+Sell or auction your card on third-party NFT marketplaces.: Карту можно продать или выставить на аукцион на сторонних NFT-площадках.
+Upgrade for %amount% %currency%: Улучшить за %amount% %currency%
+"%amount% left": Осталось %amount%
+"%amount% sold": Продано %amount%
+This card has been sold out: Эта карта распродана
+"Mint starts in %time%": "Минт начнётся через %time%"
+"Congrats! Your first %card% comes at %percent% off.": "Поздравляем! Ваша первая %card% — со скидкой %percent%."
+"%amount% unique cards total":
+  oneValue: "Всего %amount% уникальная карта"
+  fewValue: "Всего %amount% уникальные карты"
+  manyValue: "Всего %amount% уникальных карт"
+  otherValue: "Всего %amount% уникальной карты"
+Import Existing Wallet: Импортировать существующий
+View Any Address: Просмотр адреса
+View Mode: Режим просмотра
+"%counts% Secret Words": "%counts% секретных слова"
+Address or Domain: Адрес или домен
+$import_view_account_note: Добавьте **любой** адрес, чтобы **наблюдать** за его действиями.
+$view_mode: Просмотр
+Import Wallet: Импорт кошелька
+Please top up your %token% balance.: Пожалуйста, пополните ваш %token%-баланс.
+Remember Passcode: Запоминать код
+Remember Password: Запоминать пароль
+App will not ask for signature for %minutes% minutes after last entry.: Приложение не будет запрашивать подпись в течение %minutes% минут после последнего ввода.
+Auto-Exit: Автовыход
+Log out of all wallets after failed attempts.: Выйти из всех кошельков после неудачных попыток.
+"%count% attempts": "%count% попыток"
+Preview: Предпросмотр
+$preview_not_guaranteed: Предпросмотр **не гарантирует** результат и **может быть подделан** сервисом.
+Unverified Source: Непроверенный источник
+DappurlTrustStatusInvalidTitle: Несовпадение домена
+$DappurlTrustStatusInvalidHelp: Источник не совпадает с проверенным доменом приложения. Продолжайте только если доверяете этому сайту.
+DappurlTrustStatusDangerousTitle: Потенциально опасный сайт
+$DappurlTrustStatusDangerousHelp: Домен помечен проверками безопасности как опасный. Подключение может подвергнуть риску ваши средства. Продолжайте только если полностью уверены.
+$reopen_in_iab: Пожалуйста, используйте %app_name% %mobileAppButton% или %browserExtensionButton%, чтобы избежать этого предупреждения.
+$reopen_in_iab_explore: Пожалуйста, используйте раздел %exploreTab% при просмотре приложений, чтобы избежать этого предупреждения.
+My Wallet Browser: браузере My Wallet
+mobile app: мобильное приложение
+browser extension: расширение браузера
+Exit all wallets: Выйти из всех кошельков
+Can't confirm?: Не удаётся войти?
+$safe_staking_ethena_description1: Стейкинг полностью **децентрализован** и управляется официальными, прошедшими аудит **смарт-контрактами от Ethena**.
+$safe_staking_ethena_description2: Ваш депозит в USDe используется в **торговых и инвестиционных стратегиях** Ethena, автоматически и прозрачно принося доход.
+$safe_staking_ethena_description3: Вы можете **вывести депозит** вместе с начисленными процентами в любой момент — средства вернутся на ваш основной счёт через **7 дней**, согласно стандартному периоду вывода Ethena.
+Unstake %amount%: Вывести %amount%
+Request Unstaking: Запросить вывод
+$unstaking_when_receive_ethena: Вы сможете получить свой депозит через **7 дней**.
+Confirm Upgrading: Подтвердить улучшение
+How does it work?: Как это работает?
+Multisend: Мультиотправка
+Renew All: Продлить все
+Renew: Продлить
+Renew Domain: Продлить домен
+Renew Domains: Продлить домены
+Some domains are about to expire: Некоторые домены скоро истекают
+$domain_expire: "**%domain%** истекает %days%"
+"%token% Staking": Стейкинг %token%
+Add Tab: Добавить вкладку
+Customize Tabs: Настроить вкладки
+Remove Tab: Удалить вкладку
+Reset: Сбросить
+Tabs: Вкладки
+Tap or drag to add tabs.: Нажмите или перетащите, чтобы добавить вкладки.
+$iab_tabs_count:
+  zeroValue: "%count% вкладок"
+  oneValue: "%count% вкладка"
+  fewValue: "%count% вкладки"
+  manyValue: "%count% вкладок"
+$iab_more_tabs_count:
+  zeroValue: "+ %count% вкладок"
+  oneValue: "+ %count% вкладка"
+  fewValue: "+ %count% вкладки"
+  manyValue: "+ %count% вкладок"
+Close Tab: Закрыть вкладку
+Close All: "Закрыть все"
+$browser_more_tabs:
+  oneValue: "%title% и ещё %count%"
+  otherValue: "%title% и ещё %count%"
+$domains_amount %count%:
+  zeroValue: Нет доменов
+  oneValue: "%count% домен"
+  fewValue: "%count% домена"
+  manyValue: "%count% доменов"
+Stake: Стейкинг
+Manage Tokens: Управление токенами
+Claim Rewards: Получить награды
+Configure DNS: Настроить DNS
+Link to Wallet: Привязать к кошельку
+Change Wallet: Изменить кошелёк
+Change Linked Wallet: Изменить привязанный кошелёк
+Domain Renewed: Домен продлён
+Domains Renewed: Домены продлены
+Linked Wallet: Привязанный кошелёк
+Domain Linked: Домен привязан
+Link: Привязать
+Confirm Renewing: Подтвердить продление
+Confirm Linking: Подтвердить привязку
+$domains_expire:
+  zeroValue: Нет доменов, истекающих %days%
+  oneValue: "**%domain% домен** истекает %days%"
+  fewValue: "**%domain% домена** истекают %days%"
+  manyValue: "**%domain% доменов** истекают %days%"
+$in_days:
+  zeroValue: через %count% дней
+  oneValue: через %count% день
+  fewValue: через %count% дня
+  manyValue: через %count% дней
+$domain_was_expired: "**%domain%** истёк"
+$domains_was_expired:
+  zeroValue: Нет истёкших доменов
+  oneValue: "**%domain% домен** истёк"
+  fewValue: "**%domain% домена** истекло"
+  manyValue: "**%domain% доменов** истекло"
+Reload: Обновить
+Copy Link: Копировать ссылку
+Check eligibility for max APY: Проверить доступность макс. APY
+Check eligibility: Проверить доступность
+$expired_many: Истекли
+$one_domain_expires %days%: Истекает %days%
+$multiple_domains_expire %days%: Истекают %days%
+Message: Сообщение
+Binary Data: Бинарные данные
+The binary data content is unclear. Sign it only if you trust the service.: Содержимое бинарных данных неясно. Подписывайте, только если доверяете сервису.
+Cell Schema: Схема ячейки
+Parsed Cell: Разобранная ячейка
+Cell Metadata: Метаданные ячейки
+Bits: Биты
+References: Ссылки
+Hash: Хеш
+Parsing Error: Ошибка разбора
+Cell Fields: Поля ячейки
+Cell Data: Данные ячейки
+Sign Data: Подписать данные
+Please confirm signature on your Ledger: Пожалуйста, подтвердите подпись на вашем Ledger
+Utilities: Утилиты
+Games: Игры
+Entertainment: Развлечения
+Toggle to landscape layout: Переключить на альбомный режим
+Toggle to portrait layout: Переключить на портретный режим
+Attributes: Атрибуты
+Show All: Показать все
+Description: Описание
+No additional data.: Нет дополнительных данных.
+"%chain% Domain Copied": "Домен %chain% скопирован"
+$in_currency: в %currency%
+Rename Wallet: Переименовать кошелёк
+You can rename this wallet for easier identification.: Измените название кошелька, чтобы легче его находить среди остальных.
+Telegram Gifts: Подарки Telegram
+Collectibles: NFT
+Bluetooth unavailable: Bluetooth недоступен
+$bluetooth_enable_guide: Включите Bluetooth в настройках устройства и разрешите приложению доступ к Bluetooth.
+Canceled by the user: Отменено пользователем
+The proof for signing provided by the app is too large: Доказательство для подписи, предоставленное приложением, слишком велико
+$domain_like_scam_warning: |
+  Введённый адрес, скорее всего, принадлежит **МОШЕННИКАМ**. Это **НЕ** адрес какой-либо биржи или вашего кошелька токенов.
+
+  Это длинный **домен**, который **мошенники** используют, чтобы убедить людей, что они отправляют токены на известный адрес.
+
+  **Отмените** этот перевод и **никогда** не доверяйте незнакомцам. Узнайте больше об этом и других схемах мошенничества в нашей %help_center_link%.
+Allow Suspicious Actions: Разрешить подозрительные действия
+$allow_suspicious_actions_description: Разрешить отправку на подозрительные адреса и взаимодействие с потенциально небезопасными контрактами.
+Multisig Wallet Detected: Обнаружен мультисиг-кошелёк
+$multisig_warning_text: "**Вывести средства** из этого кошелька через %app_name% **невозможно**. Убедитесь, что он действительно ваш — иначе это может быть скам. %multisig_warning_link%"
+$multisig_warning_link: Нажмите, чтобы узнать больше
+Multisig sending disabled: Нельзя с мультисига
+$try_new_air_version: Попробуйте нативное приложение — легче, быстрее и создано для вашего устройства. Вы можете вернуться в любое время.
+$accept_terms_with_link: Я соглашаюсь %link%
+use the wallet responsibly: использовать кошелёк ответственно
+"%app_name% Resources": Ресурсы %app_name%
+"Resources": Ресурсы
+Watch Video about Features: Советы и обучающие видео
+Enjoy Monthly Updates in Blog: Блог
+Learn New Things in Help Center: База знаний
+Frequent Questions & Answers: Частые вопросы и ответы
+Paste from Clipboard: Вставить из буфера обмена
+Use biometric authentication or create a password to protect it.: Используйте биометрическую аутентификацию или создайте пароль для защиты.
+Go to Words: Перейти к cловам
+Copy to Clipboard: Скопировать
+$mnemonic_check_words_list: "Пожалуйста, выберите правильные слова %word_numbers%:"
+$mnemonic_check_error: Слова не совпадают, попробуйте снова.
+Open Wallet: Открыть кошелёк
+All Set!: Всё готово!
+$wallet_create_done: Готово! Вы создали кошелёк.
+$wallet_import_done:
+  zeroValue: Готово! Вы импортировали кошелёк.
+  oneValue: Готово! Вы импортировали кошелёк.
+  fewValue: Готово! Вы импортировали %count% кошелька.
+  manyValue: Готово! Вы импортировали %count% кошельков.
+$wallet_done_description: Теперь вы можете безопасно хранить, получать и отправлять монеты и другие цифровые активы.
+Security Warning: Предупреждение безопасности
+Go back to Words: Вернуться к словам
+I’m sure. Continue: Я уверен. Продолжить
+$copy_mnemonic_warning: Хранение слов в цифровой среде, включая **буфер обмена**, небезопасно. Убедитесь, что вы сохранили свои секретные слова в безопасном месте.
+$screenshot_mnemonic_warning: Хранение слов в цифровой среде, включая **скриншот**, небезопасно. Убедитесь, что вы сохранили свои секретные слова в безопасном месте.
+Other apps will be able to read your secret words!: Другие приложения смогут прочитать ваши секретные слова!
+I’m sure. Copy anyway: Я уверен. Всё равно скопировать
+$auth_biometric_info: Вы можете подключить свои биометрические данные для **большего удобства.**
+Open wallet without checking: Открыть кошелёк без проверки
+Make sure you have your secret words securely saved.: Убедитесь, что вы сохранили свои секретные слова в безопасном месте.
+Without it, you won't be able to access your wallet.: Без неё вы не сможете получить доступ к своему кошельку.
+$ledger_connection_broken: Соединение с Ledger прервано. Пожалуйста, переподключитесь и попробуйте снова.
+$ledger_wrong_device: Текущий аккаунт создан из других секретных слов или парольной фразы Ledger, либо хранится на другом устройстве Ledger
+Show More: Показать ещё
+Show Less: Показать меньше
+Search app or enter address: Поиск или адрес
+Search or Ask: Искать или спросить
+Connected Apps: Подключённые приложения
+Connected Sites: Подключённые приложения
+Popular Apps: Популярные приложения
+Popular Sites: Популярные приложения
+$wallets_amount:
+  zeroValue: Нет кошельков
+  oneValue: "%count% кошелёк"
+  fewValue: "%count% кошелька"
+  manyValue: "%count% кошельков"
+  otherValue: "%count% кошельков"
+$total_balance: "Всего: %balance%"
+No wallets: Нет кошельков
+View as List: Вид списком
+View as Cards: Вид картами
+Reorder: Изменить порядок
+Reorder Tabs: Изменить порядок вкладок
+Rename: Переименовать
+Customize: Настроить
+Manage Wallets: Управление кошельками
+i18n_dragToSort: Перетащите для сортировки
+My: Мои
+All: Все
+$view_accounts: Просмотр
+Add your first one to begin.: Добавьте свой первый кошелек, чтобы начать.
+You don’t have any wallets yet: У вас ещё нет кошельков
+Add Ledger Wallet: Добавить кошелёк Ledger
+Add View Wallet: Добавить кошелёк для просмотра
+No Ledger wallets yet: Кошельков Ledger пока нет
+No view wallets yet: Кошельков в режиме просмотра пока нет
+View wallets can receive assets, but you cannot use them to send or sign transactions.: Кошельки в режиме просмотра могут получать активы, но их нельзя использовать для отправки или подписания транзакций.
+Add the first one to track balances and activity for any address.: Добавьте первый, чтобы отслеживать баланс и активность любого адреса.
+Customize Wallet: Настроить кошелёк
+"Select the card stored in this wallet:": "Выберите карту, сохранённую в этом кошельке:"
+This card will be installed for this wallet and will be displayed on the home screen and in the wallets list.: Эта карта будет установлена для кошелька и отображаться на главном экране и в списке кошельков.
+Get More Cards: Получить больше карт
+Browse My Wallet Cards available for purchase.: Просмотрите доступные для покупки карты My Wallet.
+You don’t have any cards to customize yet: У вас пока нет карт для настройки.
+My Wallet Cards can be installed for wallets and displayed on the home screen and in the wallet list.: Карты My Wallet можно устанавливать для кошельков и отображать на главном экране и в списке кошельков.
+Get First Card: Получить первую карту
+Palette and Card: Палитра и карта
+Customize the wallet’s card appearance and color accents the way you like.: Настройте внешний вид карты кошелька и цветовые акценты по своему вкусу.
+Address doesn't exist: Адрес не существует
+The address is not a token minter address: Этот адрес не является адресом минтера токена
+$joining_comma: ", "
+$joining_and: " и "
+$joining_or: " или "
+View in App: Открыть в приложении
+Save Account: Сохранить аккаунт
+$invalid_address_format: Неверный формат адреса
+$no_valid_view_addresses: Нет доступных адресов для просмотра
+Account Saved: Аккаунт успешно сохранён
+Share Wallet Link: Ссылка на кошелёк
+Address: Адрес
+Domain: Домен
+Remove: Удалить
+$missing_offramp_deposit_address: Отсутствует адрес для депозита при выводе.
+Buy: Купить
+Sell: Продать
+Sell on Card: Продать на карту
+Sell %symbol%: Продать %symbol%
+$connect_dapp_description: Подключённые приложения могут видеть только адрес вашего кошелька и не смогут перемещать ваши активы без вашего разрешения.
+$connect_dapp_title: Подключить к %name%?
+$connect_dapp_no_compatible_wallets_found: Для этого подключения нужен мультичейн-кошелёк. Текущий кошелёк поддерживает только TON, а других мультичейн-кошельков нет. Нажмите кнопку ниже, чтобы создать новый мультичейн-кошелёк.
+Choose Wallet: Выбрать кошелёк
+Wallet to use on %host%: Кошелёк для %host%
+Selected Wallet: Выбранный кошелёк
+Wallet to use for payment: Кошелёк для оплаты
+$wallet_connect_pay_no_options: Для этого кошелька нет доступных способов оплаты.
+$wallet_connect_pay_try_another_wallet: Попробуйте выбрать другой кошелёк.
+Connect Wallet: Подключить кошелёк
+Create Multichain Wallet: Создать мультичейн-кошелёк
+Select multichain wallet: Выберите мультичейн-кошелёк
+Connect Anyway: Всё равно подключить
+Insufficient Fee: Недостаточно для комиссии
+Waiting for a View deeplink to display a wallet address.: Ожидание диплинка View для отображения адреса кошелька.
+Adding wallets is not available in explorer mode: Добавление кошельков недоступно в режиме обозревателя
+$explorer_mode_warning: "Режим обозревателя: ожидание диплинка View для открытия адреса"
+This command is not supported in explorer mode: Эта команда не поддерживается в режиме обозревателя
+$saved_addresses_header: Сохраненные
+confirm an action in My Wallet: подтвердить действие в My Wallet
+Migration was rolled back: Миграция была откачена
+Rollback Enclave Migration: Откатить миграцию аутентификации
+Unable to migrate wallet data. Please contact support.: Не удалось перенести данные кошелька. Пожалуйста, обратитесь в службу поддержки.
+Failed to retrieve password from biometrics: Не удалось получить пароль из биометрии
+Migration failed. Please try again.: Миграция не удалась. Пожалуйста, попробуйте снова.
+Timed out waiting for account to be ready: Таймаут ожидания готовности аккаунта
+$connected_apps:
+  otherValue: "%count% подключено"
+Night Mode, Palette, Card: Ночной режим, палитра, карта
+Back Up, Passcode, Auto-Lock: Резервная копия, код, автоблокировка
+Back Up, Password, Auto-Lock: Резервная копия, пароль, автоблокировка
+Base Currency, Token Order, Hidden NFTs: Базовая валюта, порядок токенов, NFT
+Your assets on other contracts: Ваши активы на других контрактах
+Wallets, Sounds: Кошельки, звуки
+Help: Помощь
+About: О приложении
+Wallets: Кошельки
+Open: Открыть
+Open in %app_name%: Открыть в %app_name%
+Blog: Блог
+Apps: Приложения
+Permissions: Разрешения
+Token approvals and wallet permissions: Одобрения токенов и разрешения кошелька
+Approvals & Delegations: Одобрения и делегирования
+Plugins: Плагины
+No Permissions: Нет разрешений
+Unlimited: Без ограничений
+Approved to %name%: Одобрено для %name%
+Wallet Delegation: Делегирование кошелька
+Wallet Delegation to %name%: Делегирование кошелька %name%
+Revoke Delegation: Отозвать делегирование
+Are you sure you want to revoke delegation for %name%?: Вы уверены, что хотите отозвать делегирование для %name%?
+Revoke: Отозвать
+Revoke Approval: Отозвать разрешение
+Are you sure you want to revoke approval for %token%?: Вы уверены, что хотите отозвать разрешение для %token%?
+Confirm Revoking: Подтверждение отзыва
+Unknown Plugin: Неизвестный плагин
+$nft_not_found: NFT не найден
+You will be able to save it again via Transfer Info with this address.: Вы сможете сохранить его снова через Информацию о Переводе с этим адресом.
+Transfer Info: Информация о переводе
+Transfer not found: Перевод не найден
+Failed to fetch transfer: Не удалось получить перевод
+Transfer in progress: Перевод выполняется
+Please confirm transfer on your Ledger: Пожалуйста, подтвердите перевод на вашем Ledger
+Please confirm action on your Ledger: Пожалуйста, подтвердите действие на вашем Ledger
+Not all transfers were sent successfully: Не все переводы были отправлены успешно
+Please confirm transfer using biometrics: Пожалуйста, подтвердите перевод с помощью биометрии
+$transfer_inactive_contract_error: |
+  Вы ввели адрес в формате "EQ...", но адрес не активен, поэтому перевод не будет выполнен.
+  Если вы точно хотите отправить на этот адрес, то введите адрес в формате "UQ...".
+$transaction_not_found: Перевод не найден.
+$could_not_determine_address: Не удалось определить адрес кошелька из перевода
+WrongAddress: Приложение запросило действие из другого кошелька.
+WrongNetwork: Приложение запросило действие из другой сети.
+Another transfer was sent from this wallet simultaneously. Please try again.: Одновременно из этого кошелька был отправлен другой перевод. Пожалуйста, попробуйте ещё раз.
+Confirm action with your password: Подтвердите действие вашим паролем
+$dapps-description: Вы можете входить в приложения, которые поддерживают %app_name%. Они могут просматривать адрес кошелька, баланс и запрашивать действия.
+Please verify the action.: Пожалуйста, проверьте действие.
+$service_token_transfer_warning: Вы собираетесь перевести важный сервисный токен, необходимый для вывода вашего депозита или выполнения сервисных действий. Пожалуйста, убедитесь, что это то действие, которое вы намерены совершить.
+$ledger_outdated: Это действие не поддерживается вашей версией приложения Ledger %chain%. Пожалуйста, обновите его с помощью Ledger Live.
+$hardware_payload_warning: "**Сторонний сервис запрашивает доступ к вашему кошельку.** Это может привести к потере средств. Отмените действие, если вы не уверены в надёжности этого сервиса."
+Pin: Закрепить
+Unpin: Открепить
+My Assets: Мои активы
+Owner: Владелец
+Show All Wallets: Показать все кошельки
+Ask a Question: Задать вопрос
+Agent: Агент
+Learn more: Подробнее
+Data shared with Agent: Данные, передаваемые агенту
+$agent_consent_allow_button: Разрешить
+$agent_consent_feature_answers: Получайте ответы о %app_name%, токенах и активности кошелька.
+$agent_consent_feature_actions: "Подготавливайте поддерживаемые действия: отправку, получение и стейкинг."
+$agent_consent_feature_context: Используйте контекст кошелька, чтобы ответы могли учитывать релевантные активы и адреса.
+$agent_consent_disclosure_text: Нажимая «Разрешить», вы разрешаете %app_name% отправлять ваши сообщения агенту и релевантный контекст кошелька в %app_name% Agent (agent.mywallet.io) и нашим сторонним поставщикам ИИ — OpenAI и Anthropic — для обработки ваших запросов. Контекст кошелька может включать адреса кошелька, балансы, токены, активность и детали запрошенных действий. При голосовом вводе запись отправляется в Inworld и при необходимости в ElevenLabs через OpenRouter для распознавания текста. Данные используются только для предоставления ответов агента и подготовки запрошенных вами действий.
+$agent_consent_search_disclosure_text: Для поиска в интернете в OpenAI и при необходимости в Serper передаются только поисковые запросы; контекст кошелька и история чата не передаются.
+$settings_token_change_threshold: Порог изменения в %
+$settings_token_change_threshold_description: Скрывает изменения за 24 часа, которые ниже выбранного порога.
+$settings_token_change_threshold_off: Выкл.
+Blockchain Badges: Значки блокчейнов
+$settings_blockchain_badges_description: Показывать значки блокчейнов для всех токенов. По умолчанию они отображаются только для стейблкоинов и токенизированных акций, доступных в нескольких блокчейнах.
+Show on Card: Показывать на карте
+Top Address: Основной адрес
+Highest-Balance Address: Адрес с наибольшим балансом
+3 Highest-Balance Addresses: 3 адреса с наибольшим балансом
+3 Top Addresses: 3 основных адреса
+Collectibles Section: Раздел NFT
+$settings_wallet_card_description: Настройте, что отображается на карте кошелька.
+Retry: Повторить
+$agent_chat_running: Работает в фоне
+$agent_connection_interrupted: Соединение с агентом прервано. Попробуйте ещё раз.
+$agent_history_unavailable: Не удалось загрузить историю чата. Попробуйте ещё раз.
+$agent_secret_words_removed: "[секретные слова удалены и не отправлены]"
+$agent_activity_analyzing_request: Анализирую запрос…
+$agent_analyzing: Анализирую
+$agent_activity_wallet: Получаю данные кошелька…
+$agent_activity_transactions: Проверяю операции кошелька…
+$agent_activity_portfolio: Загружаю данные портфеля…
+$agent_activity_assets: Ищу активы…
+$agent_activity_addresses: Проверяю сохранённые адреса…
+$agent_activity_planning: Планирую ответ…
+$agent_activity_planning_completed: План ответа готов
+$agent_activity_web_searching: Ищу информацию в интернете…
+$agent_activity_web_searching_completed: Подходящие источники найдены
+$agent_activity_help_searching: Ищу в Базе знаний…
+$agent_activity_help_searching_completed: База знаний проверена
+$agent_activity_web_reading_sources: Изучаю найденные источники…
+$agent_activity_web_reading_sources_completed: "Источники изучены: %count%"
+$agent_activity_web_reading_sources_completed_generic: Источники изучены
+$agent_activity_market_data: Проверяю рыночные данные…
+$agent_activity_market_data_completed: Рыночные данные проверены
+$agent_activity_checking_freshness: Проверяю актуальность данных…
+$agent_activity_checking_freshness_completed: Актуальность данных проверена
+$agent_activity_computing: Выполняю расчёты…
+$agent_activity_computing_completed: Расчёты выполнены
+$agent_activity_writing: Формирую ответ…
+$agent_activity_writing_completed: Ответ готов
+$agent_activity_preparing_response: Готовлю ответ…
+$agent_market_analysis_title: Анализ рынка
+Analyze it: Проанализировать
+Check allocation: Оценить структуру
+Compare with last month: "Сравнить с прошлым месяцем"
+Best & worst performers: "Лучшие и худшие активы"
+Biggest profit today: "Максимальная прибыль сегодня"
+$agent_prompt_portfolio_share: "Оцени диверсификацию моего портфеля и укажи, нет ли чрезмерной концентрации в отдельных активах."
+$agent_prompt_portfolio_compare: "Сравни текущую стоимость моего портфеля со стоимостью месяц назад."
+$agent_prompt_portfolio_performers: "Какие активы моего портфеля показали лучший и худший результат по прибыли и убыткам за выбранный период (%period%)?"
+$agent_prompt_portfolio_best_day: "В какой день за выбранный период (%period%) мой портфель принёс наибольшую прибыль?"
+$agent_prompt_token_price: "Сделай анализ цены %token%."
+$agent_hint_capabilities_title: Что ты умеешь?
+$agent_hint_portfolio_title: Динамика портфеля
+$agent_hint_portfolio_prompt: Проанализируй динамику моего портфеля.
+$agent_hint_swap_title: Как работают обмены?
+$agent_hint_swap_prompt: Объясни, как работает обмен токенов.
+$agent_hint_staking_title: Что такое стейкинг?
+$agent_hint_staking_prompt: Объясни стейкинг с нуля, как человеку, который раньше не пользовался криптовалютой.
+$agent_hint_security_title: Защита кошелька
+$agent_hint_security_prompt: Как защитить кошелёк?
+$agent_hint_receive_title: Получить токены
+$agent_hint_receive_prompt: Помоги мне получить токены.
+$agent_hint_assets_title: Мои активы
+$agent_hint_assets_prompt: Покажи мои активы
+$agent_hint_total_title: Общий баланс
+$agent_hint_total_prompt: Какой у меня общий баланс?
+$agent_hint_spending_title: Траты за неделю
+$agent_hint_spending_prompt: На что ушли деньги за неделю?
+$agent_hint_last_transfer_title: Последний перевод
+$agent_hint_last_transfer_prompt: Покажи мой последний перевод
+$agent_hint_fund_title: Пополнить кошелёк
+$agent_hint_fund_prompt: Как пополнить кошелёк?
+$agent_hint_market_today_title: Рынок сегодня
+$agent_hint_market_today_prompt: Что сегодня на рынке?
+$agent_hint_news_today_title: Новости дня
+$agent_hint_news_today_prompt: Какие главные новости дня?
+$agent_hint_bitcoin_title: Что с биткоином?
+$agent_hint_bitcoin_prompt: Что происходит с биткоином?
+$agent_hint_price_title: Сколько стоит 0,5 ETH?
+$agent_hint_staking_yield_title: Доходность стейкинга
+$agent_hint_staking_yield_prompt: Где доходность стейкинга выше?
+$agent_hint_staking_options_title: Варианты стейкинга
+$agent_hint_staking_options_prompt: Какие есть варианты стейкинга?
+$agent_hint_multisend_title: Перевод нескольким
+$agent_hint_multisend_prompt: Как перевести сразу нескольким людям?
+$agent_hint_tips_title: Советы по кошельку
+$agent_hint_tips_prompt: Дай несколько советов по работе с кошельком
+$agent_hint_fun_fact_title: Забавный факт
+$agent_hint_fun_fact_prompt: Расскажи забавный факт о крипте
+$agent_hint_action_swap_title: Обменять токены
+$agent_hint_action_send_title: Отправить токены
+$agent_hint_action_stake_title: Начать стейкинг
+$agent_notice_content_over_budget: Результат слишком большой для полного отображения.
+$agent_notice_web_search_no_results: Не удалось найти подходящую информацию по вашему запросу.
+$agent_error_session: Сессия агента истекла. Откройте агента заново и повторите попытку.
+$agent_error_limit: Запрос не выполнен из-за ограничения агента.
+$agent_error_tool: Операцию кошелька выполнить не удалось. Попробуйте ещё раз.
+$agent_error_conversation_updated: Диалог обновился. Повторите запрос.
+$agent_error_generic: Агент не смог выполнить запрос. Попробуйте ещё раз.
+$agent_error_recording_too_large: "Запись слишком длинная. Диктуйте не больше минуты за раз."
+$agent_error_audio_unreadable: "Не удалось обработать запись. Запишите её ещё раз."
+$agent_error_transcription_unavailable: "Голосовой ввод сейчас недоступен. Попробуйте позже."
+$agent_dictation_start: "Диктовать"
+$agent_dictation_finish: "Завершить диктовку"
+$agent_dictation_recognizing: "Распознаю…"
+$agent_dictation_no_speech: "Не удалось расслышать речь. Говорите ближе к микрофону и попробуйте снова."
+$agent_dictation_time_left: "Осталось %seconds% с"
+$agent_dictation_time_left_short: "%seconds% с"
+$agent_dictation_limit_reached: "Диктовка остановлена через минуту — это максимальная длина записи."
+$agent_stop_answer: "Остановить ответ"
+$agent_dictation_microphone_denied_browser: "Разрешите доступ к микрофону в настройках браузера, чтобы диктовать."
+$agent_dictation_microphone_denied_system: "Разрешите доступ к микрофону в настройках системы, чтобы диктовать."
+$agent_dictation_hold_hint: "Удерживайте, чтобы диктовать. Вверх — запись без рук."
+$agent_dictation_too_short: "Слишком коротко — удерживайте, пока говорите."
+$agent_dictation_deleted: "Запись удалена"
+$agent_error_invalid_response: Не удалось прочитать ответ агента. Попробуйте ещё раз.
+$agent_error_update_required: Обновите приложение, чтобы продолжить.
+$agent_wallet_page_navigation: Страницы данных кошелька
+$agent_wallet_page_indicator: "%current% из %total%"
+Clear Chat: Очистить чат
+Unsupported link: Эта ссылка не поддерживается
+My Wallet Features: Возможности My Wallet
+Notifications: Уведомления
+Wrong passcode, please try again: Неверный код, пожалуйста, попробуйте ещё раз.
+Use biometric authentication or create a passcode to protect it.: Используйте биометрическую аутентификацию или создайте код для защиты.
+Use Passcode: Использовать код
+Create Passcode: Создать код
+Create a passcode to protect it.: Создать код для защиты.
+Enter Passcode: Введите код
+If you turn off biometric protection, you will need to create a passcode.: Если вы отключите биометрическую защиту, вам нужно будет создать код.
+Enabling biometric confirmation will reset the passcode.: Включение биометрической подтверждения сбросит код.
+Confirm action with your passcode: Подтвердите действие вашим кодом
+No Image: Нет изображения
+Different blockchain. Cannot be selected: Другой блокчейн. Невозможно выбрать
+Chains: Сети
+enclave_use_biometrics: Использовать биометрию
+Copy Storage Data: Скопировать данные хранилища
+Rollback Migration: Откатить миграцию
+Enclave session expired: Сессия истекла
+Failed to setup auth: Не удалось настроить аутентификацию
+Failed to setup biometric auth: Не удалось настроить биометрическую аутентификацию
+No enclave session token available: Нет токена сессии
+Missing authorization: Отсутствует авторизация
+$address_suggestion_no_chain: Нет %chain%
+Subwallets: Субкошельки
+Other addresses for this wallet: Другие адреса для этого кошелька
+Current Wallet: Текущий кошелёк
+Add Subwallet: Добавить субкошелёк
+Create Subwallet: Создать субкошелёк
+Add All Found: Добавить все найденные
+You have tokens on other subwallets. You can switch to them here.: У вас есть токены на других субкошельках. Вы можете переключиться на них здесь.
+Subwallet Created: Субкошелёк создан
+Subwallet Added: Субкошелёк добавлен
+Subwallet Switched: Субкошелёк переключён
+Top 1: Топ-1
+Top 3: Топ-3
+Top 5: Топ-5
+Top 10: Топ-10
+Top 30: Топ-30
+Manage Assets: Управление активами
+Pulse: Пульс
+Ask anything: Задайте вопрос
+Edit Message: Редактировать сообщение
+Toggle Hints: Переключить подсказки
+Scroll To Bottom: Прокрутить вниз
+$agent_clear_chat_confirm: Вы уверены, что хотите очистить историю чата?
+Report a Problem: Сообщить о проблеме
+$agent_report_problem_description: Последние сообщения этого чата будут отправлены нашей команде, чтобы помочь исправить проблему.
+$agent_report_problem_sent: Спасибо! Сообщение о проблеме отправлено.
+$agent_report_problem_failed: Не удалось отправить сообщение о проблеме. Попробуйте ещё раз.
+$agent_report_problem_rate_limited: Вы недавно отправили несколько сообщений о проблемах. Попробуйте позже.
+Like: Нравится
+Dislike: Не нравится
+$agent_feedback_failed: Не удалось сохранить оценку. Попробуйте ещё раз.
+$unknown_swap_token: Неизвестный токен в ссылке обмена. Были использованы токены по умолчанию.
+$action_not_available_view_mode: Это действие недоступно для кошельков в режиме просмотра
+Deposit: Пополнить
+Trade: Торговля
+Show All %collection_name%: Показать все %collection_name%
+Scanning for subwallets...: Поиск субкошельков...
+Your assets on other TON contracts: Ваши активы на других TON-контрактах
+No existing subwallets found: Существующие субкошельки не найдены
+You can create a new subwallet if you need another address on the same secret words.: Вы можете создать новый субкошелёк, если вам нужен другой адрес на тех же секретных словах.
+You have tokens on other subwallets. Each subwallet has its own address.: У вас есть токены на других субкошельках. Каждый субкошелёк имеет свой адрес.
+Scanning...: Сканирование...
+Show All Assets: Показать все активы
+Show All Collectibles: Показать все NFT
+Show All Actions: Показать все действия
+No collectibles yet: NFT пока нет
+Hide Tab: Скрыть вкладку
+Show Collectibles: Показать NFT
+Show Assets: Показать активы
+Top %amount%: Топ-%amount%
+No subwallets yet.: Пока нет субкошельков.
+$subwallets_found:
+  zeroValue: "Найдено: %count%"
+  oneValue: "Найден: %count%"
+  fewValue: "Найдено: %count%"
+  manyValue: "Найдено: %count%"
+$subwallet_scan_no_native_balances: Нет нативных балансов
+$subwallet_scan_other_tokens_suffix:
+  zeroValue: " + ещё %count% других токенов"
+  oneValue: " + ещё %count% другой токен"
+  fewValue: " + ещё %count% других токена"
+  manyValue: " + ещё %count% других токенов"
+Send, receive, and trade tokens and collectibles.: Отправляйте, получайте и торгуйте токенами и NFT.
+$overview_cell_size_small: Маленький
+$overview_cell_size_medium: Средний
+$overview_cell_size_big: Большой
+Set Name: Задать имя
+Wallet Created: Кошелёк создан
+Wallet Imported: Кошелёк импортирован
+View Wallet Added: Кошелёк для просмотра добавлен
+Scroll Left: Прокрутить влево
+Scroll Right: Прокрутить вправо
+Sent NFT: Отправлен NFT
+Sending NFT: Отправка NFT
+$send_nft_action: Отправка NFT
+Received NFT: Получен NFT
+Receiving NFT: Получение NFT
+$receive_nft_action: Получение NFT
+Minted NFT: Сминчен NFT
+Minting NFT: Минтинг NFT
+$mint_nft_action: Минтинг NFT
+Burned NFT: Сожжён NFT
+Burning NFT: Сжигание NFT
+$burn_nft_action: Сжигание NFT
+New Wallet: Новый кошелёк
+From new secret words: Из новых секретных слов
+New Subwallet: Новый субкошелёк
+From current secret words: Из текущих секретных слов
+$secret_words: Секретные слова
+Restore wallet from 12 or 24 words: Восстановить кошелёк из 12 или 24 слов
+Connect your hardware wallet: Подключить аппаратный кошелёк
+Watch wallet in read-only mode: Просмотреть кошелёк в режиме только для чтения
+More: Больше
+at: в
+I agree to %term%: Я соглашаюсь %term%
+See Words: К словам
+Wrong Phrase: Неверная фраза
+Permission Denied: Доступ запрещён
+USB: USB
+Bluetooth: Bluetooth
+Locked: Заблокировано
+Enter passcode or use fingerprint: Введите код или используйте отпечаток пальца
+Use PIN: Использовать PIN
+Try again in %duration%: Попробуйте снова через %duration%
+Try again in %duration% and %unit%: Попробуйте снова через %duration% и %unit%
+Screen Recording Detected: Обнаружена запись экрана
+$screen_recording_info: |
+  Вы сейчас записываете экран.
+  Этот экран может содержать конфиденциальную информацию.
+  Пожалуйста, убедитесь, что вы осведомлены о том, что будет опубликовано.
+Screen Recording: Запись экрана
+Disable Screen Record Warning: Отключить предупреждение о записи экрана
+I Understand, Proceed: Понимаю, продолжить
+Waiting for Network: Ожидание сети
+My Wallet: My Wallet
+$no_activity_history: |
+  История операций в этом кошельке пока отсутствует.
+Standalone: Отдельный
+"Enter wallet name:": "Введите имя кошелька:"
+All Telegram Gifts: Все подарки Telegram
+Add Crypto: Пополнить
+Share QR Code: Поделиться QR кодом
+$send_only_ton: Отправляйте только GRAM или активы на базе TON на этот адрес. Отправка других токенов приведёт к их потере.
+$send_only_chain: Отправляйте только %symbol% или активы на базе %chain% на этот адрес. Отправка других токенов приведёт к их потере.
+$send_only_token_chain: Отправляйте на этот адрес только %tokenSymbol% или другие активы сети %chain%. Отправка других токенов приведёт к их потере.
+$send_only_chain_no_tokens: Отправляйте только %symbol% на этот адрес. Отправка других токенов приведёт к их потере.
+Buying with card is not supported for this account.: Покупка с карты не поддерживается для этого аккаунта.
+Swapped at: Обмен выполнен в
+Price per: Цена за
+Swap ID: ID обмена
+Swap ID for %provider%: ID обмена %provider%
+Copy Swap ID: Скопировать ID обмена
+Swap ID Copied: ID обмена скопирован
+from: от
+to: на
+Currency: Валюта
+Select Token to Send: Выберите токен для отправки
+Send to: Отправить на
+Add a message, if needed: Добавьте сообщение, если нужно
+Collapse: Свернуть
+Expand: Развернуть
+Standalone NFT: Отдельный NFT
+$nft_select: "Выбрать"
+$nft_batch_on_sale: Выбранные коллекции выставлены на продажу.
+$nft_batch_different_chains: Выбранные коллекции находятся в разных сетях.
+$nft_expired: "Истёк"
+Linked Address: Связанный адрес
+Enter Address: Введите адрес
+D: 1 д
+W: 1 нед
+M: 1 мес
+3M: 3 мес
+Y: 1 г
+$amount_K: "%amount%K"
+$amount_M: "%amount%M"
+Happening Now: Сейчас в тренде
+No Dapps Found!: Приложений не найдено!
+Edit Wallet Name: Редактировать имя кошелька
+Wallet Name: Имя кошелька
+App Icon: Иконка приложения
+Rounded Toolbars: Закруглённые панели инструментов
+Toolbar: Панель инструментов
+Toolbars: Панели
+Side Gutters: Боковые отступы
+Gradient Navigation Bar: Градиентная панель навигации
+Tokens on Home Screen: Токены на главном экране
+Current Wallet Version: Текущая версия кошелька
+Tokens on Other Versions: Токены в других версиях
+Show Secret Words: Показать секретные слова
+Passcode: Код доступа
+Lock the app after: Автоматическая блокировка через
+Never: Никогда
+"%count% seconds": "%count% секунд"
+"%count% minutes": "%count% минут"
+Unstake Request: Запрос на вывод стейка
+History: История
+Earn up to %apy% per year from your tokens: Заработайте до %apy% в год с ваших токенов
+Insufficient %symbol% Balance: Недостаточно %symbol% на балансе
+Instant Withdrawal: Мгновенный вывод
+Instantly: Мгновенно
+Up to %amount%: До %amount%
+$up_to_amount_lowercase: до %amount%
+Current APR: Текущий APR
+in: в
+Network Error: Ошибка сети
+Enter Amount: Введите сумму
+"Swap %from% to %to%": Обменять %from% на %to%
+"%from% to %to%": "%from% на %to%"
+"Max %amount%": Максимум %amount%
+"Authorize %token% fee": Авторизовать комиссию %token%
+Pending previous fee: Ожидание предыдущей комиссии
+AML/KYC: AML/KYC
+Receive to: Получить на
+Enter %token% address: Введите адрес %token%
+"Send %token% this address:": "Отправить %token% на этот адрес:"
+Swap is not supported on this account.: Обмен не поддерживается на этом аккаунте.
+"%amount% will be returned": "%amount% будет возвращено"
+Connecting your wallet: Подключение кошелька
+Action is not possible on a view-only wallet.: Действие невозможно на кошельке только для просмотра.
+No matching chains: Нет совместимых сетей
+Logged in with My Wallet: Вход выполнен через My Wallet
+You have no apps connected to this wallet.: У вас нет приложений, подключённых к этому кошельку.
+Asset: Актив
+Sent to: Отправлено на
+via %agg%: через %agg%
+Switch to Legacy Version: Классическая версия
+Received from: Получено от
+Your Secret Words: Секретные слова
+day:
+  zeroValue: "%count% дней"
+  oneValue: "%count% день"
+  fewValue: "%count% дня"
+  manyValue: "%count% дней"
+hour:
+  zeroValue: "%count% часов"
+  oneValue: "%count% час"
+  fewValue: "%count% часа"
+  manyValue: "%count% часов"
+minute:
+  zeroValue: "%count% минут"
+  oneValue: "%count% минута"
+  fewValue: "%count% минуты"
+  manyValue: "%count% минут"
+second:
+  zeroValue: "%count% секунд"
+  oneValue: "%count% секунда"
+  fewValue: "%count% секунды"
+  manyValue: "%count% секунд"
+Confirm Actions:
+  zeroValue: "Подтвердить %count% действий"
+  oneValue: Подтвердить действие
+  otherValue: Подтвердить действия
+"A ~ Z": "А ~ Я"
+"Biometric authentication not available.": "Биометрическая аутентификация недоступна."
+Payment Address: Платёжный адрес
+"Wallet to use on": "Кошелёк для использования"
+"Clipboard empty": "Буфер обмена пуст"
+"Confirm Connect": "Подтвердить подключение"
+"Connected apps can only see your wallet address and will not be able to move your assets without permission.": "Подключённые приложения видят только адрес вашего кошелёка и не могут перемещать активы без разрешения."
+"Connect to %name%?": "Подключиться к %name%?"
+"Don’t show tokens on your account with value less than $0.01. You can also selectively enable and disable particular tokens using the list below.": "Не показывать токены на вашем аккаунте стоимостью менее $0.01. Вы также можете выборочно включать и отключать отдельные токены в списке ниже."
+"Don’t show transactions of less than $0.01. Such small transactions are often used for spam and scam.": "Не показывать транзакции менее $0.01. Такие небольшие транзакции часто используются для спама и мошенничества."
+"Enter your Wallet Passcode": "Введите код кошелька"
+"Import failed": "Не удалось импортировать"
+"Install Palette": "Установить палитру"
+Ledger: Ledger
+"Moving to staking balance": "Перевод в баланс стейкинга"
+My Wallet uses biometric authentication to unlock and authorize transactions: My Wallet использует биометрию для разблокировки и подтверждения транзакций
+"Network error": "Сетевая ошибка"
+"No Camera Access": "Нет доступа к камере"
+"Not all transactions were sent successfully.": "Не все транзакции были отправлены успешно."
+OK: ОК
+"Open in Explorer": "Открыть в эксплорере"
+"Open in...": "Открыть в..."
+"Passcode changed": "Код изменён"
+"Please make sure your internet connection is working and try again.": "Убедитесь, что интернет‑соединение работает, и повторите попытку."
+"Please set a passcode on your device, and then try to use biometric authentication.": "Установите код доступа на устройстве и попробуйте снова использовать биометрию."
+Please try again: Повторите попытку
+"Please wait...": "Пожалуйста, подождите..."
+"Preview is currently unavailable.": "Предпросмотр сейчас недоступен."
+Read-only account: Аккаунт только для просмотра
+"Request for unstaking": "Запрос на вывод из стейкинга"
+Set a passcode: Установить код
+"Show All %name%": "Показать все %name%"
+"TON Wallet Versions": "Версии кошелька TON"
+"Tap to reveal": "Нажмите, чтобы показать"
+"The current version of Ledger only supports English-language comments without special characters.": "Текущая версия Ledger поддерживает только комментарии на английском без специальных символов."
+"There is no activity history for this wallet yet.": "История операций для этого кошелька пока отсутствует."
+"This is how the TON Blockchain works.": "Так работает блокчейн TON."
+"This type of transaction is not yet supported by Ledger.": "Этот тип транзакции пока не поддерживается Ledger."
+"Transaction to this smart contract is not yet supported by Ledger.": "Транзакция на этот смарт‑контракт пока не поддерживается Ledger."
+"Transferring NFT is not yet supported by Ledger.": "Перевод NFT пока не поддерживается Ledger."
+Connect your Ledger via Bluetooth: Подключите ваш Ledger по Bluetooth
+Discovering wallets: Поиск кошельков
+Bluetooth Access Denied: Доступ к Bluetooth запрещён
+Bluetooth access is needed to connect Ledger.: Для подключения Ledger нужен доступ к Bluetooth.
+Address not resolved: Не удалось определить адрес
+Sending more than one NFT isn't supported by Ledger: Отправка более одного NFT не поддерживается Ledger
+"Updating…": "Обновление…"
+"Waiting for network…": "Ожидание сети…"
+Wallet is Locked: Кошелёк заблокирован
+Warning: Предупреждение
+Wear: Надеть
+Passcodes don't match. Please try again.: Коды доступа не совпадают. Повторите попытку.
+Secret phrase was copied to clipboard: Секретная фраза скопирована
+Copy Anyway: Скопировать
+12 Words: 12 слов
+24 Words: 24 слова
+"Words don’t match, please try again.": Слова не совпадают, попробуйте ещё раз.
+Load 5 More Wallets: Загрузить ещё 5 кошельков
+$n_wallets_selected:
+  zeroValue: "%count% выбрано"
+  oneValue: "%count% выбран"
+  otherValue: "%count% выбрано"
+Are you sure you want to unpin %tab%?: "Вы уверены, что хотите открепить вкладку %tab%?"
+add: добавить
+send: отправить
+swap: oбменять
+earn: стейкинг
+Actions: Действия
+$actions_description: Быстрый доступ к наиболее часто используемым действиям.
+Rate: Курс
+$rate_description: Просмотр текущего курса любого выбранного токена.
+Rate with Chart: Курс с графиком
+$rate_with_chart_description: Просмотр текущего курса и наблюдение за динамикой для выбранного токена.
+Style: Стиль
+Neutral: Нейтральный
+Vivid: Яркий
+Chart Period: Период
+$period_all: Все время
+$period_day: 1 день
+$period_week: 1 неделя
+$period_month: 1 месяц
+$period_3months: 3 месяца
+$period_year: 1 год
+Token: Токен
+All Tokens: Все токены
+Customize Widget: Настроить виджет
+Ask Agent: Спросить агента
+Chats: Чаты
+Recent Searches: Недавние поисковые запросы
+Clear All: Очистить все
+Suggestions: Предложения
+Suggest: Предложения
+Popular and connected apps: Популярные и подключённые приложения
+Site: Сайт
+Sites: Сайты
+App: Приложение
+Collectible: NFT
+Action: Действие
+Tokens and Stocks: Токены и акции
+View Wallet: Просмотреть кошелёк
+Connected Dapp: Подключённое приложение
+$ago: "%time% назад"
+$visited_ago: "Посещено: %time% назад"
+Notifications are disabled: Уведомления отключены
+Enable in Settings: Включить в Настройках
+Open Link: Открыть ссылку
+Open in App: Открыть в приложении
+Search in Google: Поиск в Google
+Stock: Акция
+Recent Chat: Недавний чат
+Recent Chats: Недавние чаты
+Recent Search: Недавний поиск
+Google: Google
+Open Website: Открыть сайт
+Open Collectible: Открыть NFT
+Open Collection: Открыть коллекцию
+Open App: Открыть приложение
+Open Chat: Открыть чат
+$universal_search_recent: Недавние
+$universal_search_start_conversation: Начать разговор
+$universal_search_dictate: Диктовать
+$universal_search_clear_text: Очистить текст
+$universal_search_switch_section_contents: Переключить содержимое раздела
+$remove_wallets:
+  zeroValue: "Удалить кошелек"
+  oneValue: "Удалить кошелек"
+  fewValue: "Удалить %count% кошелька"
+  otherValue: "Удалить %count% кошельков"
+Encryption is not possible. The recipient is not a wallet or has no outgoing transactions.: Шифрование невозможно. Получатель не является кошельком или не имеет исходящих транзакций.
+just now: только что
+"No": "Нет"
+Search: Поиск
+State init supplied without message body: Инициализация состояния передана без тела сообщения
+Swap Failed: Обмен не выполнен
+The wallet is ready: Кошелёк готов
+Unexpected error. Please let the support know.: Непредвиденная ошибка. Пожалуйста, сообщите в поддержку.
+Unlock it and open the TON App: Разблокируйте устройство и откройте приложение TON
+Use 4-digit Passcode: Использовать 4-значный код
+Use 6-digit Passcode: Использовать 6-значный код
+$authorize_token_fee_capitalized: Подтвердить комиссию %token%
+Awaiting Previous Fee: Ожидание предыдущей комиссии
+Lock: Заблокировать
+My Wallet Cards can be installed for wallets and displayed on the home screen an in the wallet list.: Карты My Wallet можно устанавливать для кошельков и отображать на главном экране и в списке кошельков.
+Receive: Получить
+Scan: Сканировать
+
+
+
+$web_permission_prompt: Разрешить %origin% доступ к %permissions%?
+$web_permission_allow: Разрешить
+$web_permission_deny: Не разрешать
+$web_permission_camera: камере
+$web_permission_microphone: микрофону
+$web_permission_location: геолокации
+$web_permission_device_features: функциям устройства
+$web_permission_this_site: этому сайту
+
+$enclave_use_biometrics: Используйте биометрию
+$enclave_enter_passcode_or_use_biometrics: Введите пароль или используйте отпечаток пальца
+$enclave_use_pin: Использовать PIN
+$enclave_cancel: Отмена
+
+push_title_wallet: "%wallet_title%"
+push_activity_token_sent: Отправлено %amount% %symbol%
+push_activity_token_received: Получено %amount% %symbol%
+push_activity_nft_sent: Отправлен NFT
+push_activity_nft_sent_named: "Отправлен NFT: %name%"
+push_activity_nft_received: Получен NFT
+push_activity_nft_received_named: "Получен NFT: %name%"
+push_activity_contract_called: Вызов смарт-контракта выполнен
+push_activity_contract_deployed: Смарт-контракт развернут
+push_activity_token_minted: Выпущено %amount% %symbol%
+push_activity_token_burned: Сожжено %amount% %symbol%
+push_activity_nft_minted: Выпущен NFT
+push_activity_nft_minted_named: "Выпущен NFT: %name%"
+push_activity_liquidity_deposited: Добавлена ликвидность
+push_activity_liquidity_withdrawn: Выведена ликвидность
+push_activity_stake_deposit: Застейкано %amount% %symbol%
+push_activity_stake_withdrawal: Выведено из стейкинга %amount% %symbol%
+push_activity_stake_withdrawal_request: Запрошен вывод из стейкинга
+push_activity_auction_bid: Сделана ставка на аукционе %amount% %symbol%
+push_activity_dns_changed: DNS-запись обновлена
+push_activity_dns_deleted: DNS-запись удалена
+push_activity_dns_renewed: DNS продлен
+push_activity_subscription_started: Подписка оформлена
+push_activity_subscription_payment_received: Получен платеж по подписке %amount% %symbol%
+push_activity_subscription_canceled: Подписка отменена
+push_activity_swap_completed: Обмен %from_symbol% → %to_symbol% выполнен
+push_activity_swap_failed: Обмен %from_symbol% → %to_symbol% не выполнен
+push_activity_swap_expired: Обмен %from_symbol% → %to_symbol% истек
+push_activity_swap_pending: Обмен %from_symbol% → %to_symbol% %status%
+push_activity_staking_profit: Доход от стейкинга %amount% GRAM
+push_activity_staking_loyalty_profit: Доход от стейкинга за лояльность %amount% GRAM
+push_domain_title_renew: Продлите ваш домен
+push_domain_expired_yesterday: Срок действия вашего домена %domain% истек вчера. Пожалуйста, продлите его как можно скорее, чтобы не потерять доступ
+push_domain_expired_days_ago: Срок действия вашего домена %domain% истек %days% дней назад. Пожалуйста, продлите его как можно скорее, чтобы не потерять доступ
+push_domain_expired_days_ago_number:
+  zeroValue: Срок действия вашего домена %domain% истек %days% дней назад. Пожалуйста, продлите его как можно скорее, чтобы не потерять доступ
+  oneValue: Срок действия вашего домена %domain% истек %days% день назад. Пожалуйста, продлите его как можно скорее, чтобы не потерять доступ
+  fewValue: Срок действия вашего домена %domain% истек %days% дня назад. Пожалуйста, продлите его как можно скорее, чтобы не потерять доступ
+  manyValue: Срок действия вашего домена %domain% истек %days% дней назад. Пожалуйста, продлите его как можно скорее, чтобы не потерять доступ
+  otherValue: Срок действия вашего домена %domain% истек %days% дней назад. Пожалуйста, продлите его как можно скорее, чтобы не потерять доступ
+push_domain_expires_today: Срок действия вашего домена %domain% истекает сегодня. Пожалуйста, продлите его, чтобы не потерять доступ
+push_domain_expires_tomorrow: Срок действия вашего домена %domain% истекает завтра. Пожалуйста, продлите его, чтобы не потерять доступ
+push_domain_expires_in_days: Срок действия вашего домена %domain% истекает через %days% дней. Пожалуйста, продлите его, чтобы не потерять доступ
+push_domain_expires_in_days_number:
+  zeroValue: Срок действия вашего домена %domain% истекает через %days% дней. Пожалуйста, продлите его, чтобы не потерять доступ
+  oneValue: Срок действия вашего домена %domain% истекает через %days% день. Пожалуйста, продлите его, чтобы не потерять доступ
+  fewValue: Срок действия вашего домена %domain% истекает через %days% дня. Пожалуйста, продлите его, чтобы не потерять доступ
+  manyValue: Срок действия вашего домена %domain% истекает через %days% дней. Пожалуйста, продлите его, чтобы не потерять доступ
+  otherValue: Срок действия вашего домена %domain% истекает через %days% дней. Пожалуйста, продлите его, чтобы не потерять доступ
+
+$more_nfts:
+  zeroValue: Нет NFT
+  oneValue: "+1 NFT"
+  otherValue: "+%count% NFT"
+
+$subwallets_hint: Используйте субкошельки для получения дополнительных адресов без создания новых секретных слов.
+$subwallets_created_wallets: Если вы ранее создавали субкошельки, они появятся в списке ниже.
+$subwallets_none: Субкошельков пока нет.
+Limited history: Ограниченная история
+Tracked asset value over time: Стоимость отслеживаемых активов со временем
+Cumulative profit and loss over time: Совокупная прибыль и убытки со временем
+Day-by-day profit and loss: Прибыль и убытки по дням
+Current allocation across tracked assets: Текущее распределение по отслеживаемым активам
+This action is not supported in explorer mode.: Это действие не поддерживается в режиме обозревателя.
+$relative_today: сегодня
+$relative_tomorrow: завтра
+P&L Change: Изменение P&L
+Choose Token: Выберите токен
+You don't have any eligible tokens for this payment: У вас нет подходящих токенов для этого платежа
+Buy, swap, or receive a supported token to continue.: Купите, обменяйте или получите поддерживаемый токен, чтобы продолжить.
+Copy Wallet Link: Скопировать ссылку
+Are you sure you want to cancel the payment?: Вы уверены, что хотите отменить оплату?
+Cancel Payment: Отменить оплату
+Paid: Оплачено
+Payment: Оплата
+$chart_months_short: янв.,февр.,мар.,апр.,мая,июн.,июл.,авг.,сент.,окт.,нояб.,дек.
+$chart_week_days: воскресенье,понедельник,вторник,среда,четверг,пятница,суббота
+$chart_week_days_short: вс,пн,вт,ср,чт,пт,сб
+Unsupported Chain: Сеть не поддерживается
+Please upgrade to multichain to use this app.: Выберите или создайте новый мультичейн-кошелёк, чтобы подключиться к приложению.
+Rounded Corners: Скруглённые углы
+Blur: Размытие
+Top Tabs: Верхние вкладки
+Liquid Glass: Liquid Glass
+App Font: Шрифт приложения
+Rounded Balance Font: Округлый шрифт баланса
+My Wallet Cards NFT: My Wallet Cards NFT
+Selling to card is not supported in Testnet.: Продажа на карту не поддерживается в Testnet.
+Selling to card is not supported for this account.: Продажа на карту не поддерживается для этого аккаунта.
+"Why is %tokenName% %direction% %timeframe%?": "Почему цена %tokenName% %direction% %timeframe%?"
+up: выросла
+down: снизилась
+today: сегодня
+this week: на этой неделе
+this month: в этом месяце
+Info: Информация
+Market: Маркет
+Market Cap: Рыночная капитализация
+Created: Создан
+Expanded: Развернуто
+Collapsed: Свернуто
+Circulating / Total Supply: Оборотное / общее предложение
+Circulating Supply: Оборотное предложение
+Total Supply: Общее предложение
+Volume · 24h: Объём · 24 ч
+Token Info Mock: Мок данных о токене
+Design: По дизайну
+Localized Description: Локализованное описание
+Long / Sparse: Длинные / неполные данные
+Loading: Загрузка
+Missing Description: Нет описания
+Missing Token Info: Информация о токене отсутствует
+Website: Веб-сайт
+Documentation: Документация
+Source Code: Исходный код
+Translated from English: Переведено с английского
+Show Original: Показать оригинал
+Show Translation: Показать перевод
+Original Text: Исходный текст
+$token_info_market_cap_hint: Общая рыночная стоимость находящегося в обращении предложения токена.
+$token_info_supply_hint: Количество токенов в обращении по сравнению с общим предложением.
+$token_info_volume_hint: Общая стоимость торгов за последние 24 часа.
+$token_info_expand_hint: Разворачивает информацию о токене.
+$token_info_collapse_hint: Сворачивает информацию о токене.
+$token_info_open_in_browser_hint: Открывает в браузере.
+$token_info_fallback_description: Публичная информация отсутствует
+$token_info_no_description: Описание отсутствует
+$swap_cex_aml_kyc_policy_with_provider: AML/KYC %provider%
+$enclave_migration_damaged_title: Данные кошелька повреждены
+$enclave_migration_damaged_message: |
+  Дело не в пароле. Сохранённые данные одного из ваших кошельков не читаются, поэтому обновление остановилось, а остальные кошельки остались в прежнем формате.
+
+  Не переустанавливайте приложение и не очищайте его данные: это удалит кошельки, которые ещё целы. Пожалуйста, свяжитесь с %support_link%, и мы поможем их восстановить.
+$enclave_recovery_required_tooltip: Сохранённые данные этого кошелька не читаются. Не удаляйте этот кошелёк, не очищайте данные приложения и напишите в поддержку.
+$logout_recovery_required_warning: Сохранённые данные этого кошелька не читаются, показать секретные слова невозможно. Удаление уничтожит единственную оставшуюся копию на этом устройстве, и без секретных слов кошелёк не восстановить.
+$logout_recovery_required_accounts_warning: Сохранённые данные %links% не читаются, показать секретные слова невозможно. Удаление уничтожит единственную оставшуюся копию этих кошельков на этом устройстве, и без секретных слов их не восстановить.
+$enclave_migration_interrupted_title: Обновление было прервано
+$enclave_migration_interrupted_message: |
+  Предыдущая попытка обновить данные кошелька остановилась на середине, и продолжить её с этого экрана нельзя. Повторный ввод здесь не поможет.
+
+  Не переустанавливайте приложение и не очищайте его данные: ваши кошельки по-прежнему хранятся на этом устройстве. Пожалуйста, свяжитесь с %support_link%, и мы поможем завершить обновление.
+Unexpected: Непредвиденная ошибка
+Bitcoin: Биткоин
+$dapp_transfer_tokens_burn: Сжигание %amount%
+EIP-712 typed data: Типизированные данные EIP-712
+Primary type: Основной тип
+Deprecated Website: Устаревший сайт
+This version is deprecated. Re-import your wallets on %new_domain% or %download_app%.: Эта версия устарела. Повторно импортируйте кошельки на %new_domain% или %download_app%.
+download the app: скачайте приложение
+Open %new_domain%: Открыть %new_domain%
+$enclave_migration_unexpected_title: Не удалось завершить обновление
+$enclave_migration_unexpected_message: |
+  Обновление данных кошелька остановилось из-за непредвиденной ошибки, и приложение не может определить её причину. Ничего не удалено: все ваши кошельки по-прежнему хранятся на этом устройстве.
+
+  Закройте это сообщение и попробуйте снова — ещё одна попытка не повредит вашим кошелькам. Если обновление продолжит останавливаться, не переустанавливайте приложение и не очищайте его данные. Отправьте этот код в %support_link%: %error_code%
+$enclave_migration_retry_title: Обновление не завершено
+$enclave_migration_retry_message: |
+  Обновление данных кошелька остановилось до завершения. Ничего не удалено: все ваши кошельки по-прежнему хранятся на этом устройстве.
+
+  Закройте это сообщение и попробуйте снова — ещё одна попытка не повредит вашим кошелькам. Если обновление продолжит останавливаться, не переустанавливайте приложение и не очищайте его данные. Отправьте этот код в %support_link%: %error_code%
+$enclave_migration_storage_full_title: Недостаточно места
+$enclave_migration_storage_full_message: |
+  Для обновления данных кошелька требуется больше свободного места, чем осталось на этом устройстве, поэтому обновление остановилось. Ничего не удалено: все ваши кошельки по-прежнему хранятся на этом устройстве.
+
+  Освободите немного места и снова откройте приложение. Не переустанавливайте приложение и не очищайте его данные: это удалит кошельки, которые по-прежнему целы.
+Hide Unverified NFTs: Скрывать непроверенные NFT
+Unverified: Непроверенные
+$agent_capacity_limit_title: Агент временно недоступен
+$agent_capacity_limit_known: Новые запросы можно будет отправить через %duration%.
+$agent_capacity_degraded_title: Агент может отвечать нестабильно
+$agent_capacity_limit_unknown: Можно попробовать ещё раз, но ответ может не загрузиться.
+$agent_retry_request: Повторить запрос
+$agent_rate_limit_title: Слишком много запросов к агенту
+$agent_rate_limit_body: Попробуйте снова через %duration%.
+$agent_user_quota_exhausted_title: Недостаточно квоты агента
+$agent_user_quota_exhausted_body: Для этого запроса недостаточно квоты. Дневной лимит — %limit% ед., сброс через %duration%.
+$agent_time_hours: "%value% ч"
+$agent_time_minutes: "%value% мин"
+$agent_time_seconds: "%value% с"
+Switched to %account%: Вы переключились на %account%
+See All: Показать все
+Add an **extra layer of security** for your wallet in TON network.: Добавьте **дополнительный уровень безопасности** для кошелька в сети TON.
+Agent is unavailable: Агент недоступен
+Another transaction was sent from this wallet simultaneously. Please try again.: Одновременно из этого кошелька была отправлена другая транзакция. Пожалуйста, попробуйте ещё раз.
+Telegram Wallet contract was not found at this address.: Контракт Telegram Wallet не найден по этому адресу.
+Telegram Wallet public key does not match this seed. The wallet may have rotated its key.: Публичный ключ Telegram Wallet не совпадает с этой seed-фразой. Возможно, кошелёк изменил свой ключ.
+Buying with card is not supported for this chain.: Покупка с карты не поддерживается для этой сети.
+Confirm with Telegram: Подтвердить через Telegram
+Couldn't open support chat. Please try again.: Не удалось открыть чат поддержки. Пожалуйста, попробуйте ещё раз.
+Couldn't prepare logs for export. Please try again.: Не удалось подготовить логи к экспорту. Пожалуйста, попробуйте ещё раз.
+Disconnect Dapps: Отключить приложения
+EIP-712 domain: Домен EIP-712
+Earn is not supported on this account.: Стейкинг не поддерживается на этом аккаунте.
+Export Logs: Экспортировать логи
+Failed to load chat: Не удалось загрузить чат
+Gram: Gram
+MFA NFT transfers support up to 4 NFTs at a time.: Переводы NFT с MFA поддерживают до 4 NFT за раз.
+More Details: Подробнее
+Open Telegram: Открыть Telegram
+Open addresses: Открывает адреса
+SDK is not ready. Please try again.: SDK не готов. Пожалуйста, попробуйте ещё раз.
+Selected NFTs must use the same network: Выбранные NFT должны быть в одной сети
+Selling is not supported for this token.: Продажа этого токена не поддерживается.
+Shows more information: Показывает дополнительную информацию
+Sign transfers and important actions with your passcode, **then confirm them in Telegram**.: Подписывайте переводы и важные действия кодом доступа, **а затем подтверждайте их в Telegram**.
+Telegram Account: Аккаунт Telegram
+This action cannot be undone.: Это действие нельзя отменить.
+This action is no longer available.: Это действие больше недоступно.
+This helps **protect your funds** even if your recovery phrase or keys are compromised.: Это помогает **защитить ваши средства**, даже если сид-фраза или ключи скомпрометированы.
+Transaction is not ready: Транзакция не готова
+Unsupported Wallet Version: Версия кошелька не поддерживается
+Unsupported version: Версия не поддерживается
+Waiting For Payment: Ожидает оплаты
+Today's Movers: Главные движения за день
+Popular Tokens: Популярные токены
+Tokenized Stocks: Токенизированные акции
+Tokenized Gold: Токенизированное золото
+Index Funds: Индексные фонды
+Search token or stock: Поиск токена или акции
+
+$agent_source_bea_attribution: This product uses the Bureau of Economic Analysis (BEA) Data API but is not endorsed or certified by BEA.
+
+"Activity Failed to Load": "Не удалось загрузить активность"
+"Address was copied!": "Адрес скопирован!"
+"Allow App Lock": "Разрешить блокировку приложения"
+"An error occurred": "Произошла ошибка"
+"App Fee Details": "Подробности комиссии приложения"
+"Backend": "Сервер"
+"Chat options": "Параметры чата"
+"Copied": "Скопировано"
+"Customize the wallet's home screen and color accents the way you like.": "Настройте главный экран кошелька и цветовые акценты по своему вкусу."
+"Dangerous": "Опасные действия"
+"Failed to Load": "Не удалось загрузить"
+"HardwareOutdated": "Приложение на вашем Ledger устарело. Обновите его через Ledger Live."
+"Icon": "Значок"
+"Loading more": "Загружаем ещё"
+"Menu": "Меню"
+"My Accounts": "Мои аккаунты"
+"My Wallets": "Мои кошельки"
+"Name and collection are not available. Please check back later.": "Название и коллекция недоступны. Проверьте позже."
+"Nothing to revoke on this chain": "В этой сети нет разрешений для отзыва"
+"Open Menu": "Открыть меню"
+"Overrides": "Переопределения"
+"Please try again later": "Повторите попытку позже"
+"Saved Addresses": "Сохранённые адреса"
+"Saved Wallets": "Сохранённые кошельки"
+"Seasonal Theme Override": "Переопределение сезонной темы"
+"Sending to": "Отправка на"
+"confirming actions in Telegram": "подтверждать действия в Telegram"
+
+Unknown Transfer: Неизвестный перевод
+$dapp_sign_data_for_prefix: для
+
+"Pay %value%": "Оплатить %value%"
+"Receive %value%": "Получить %value%"
+"Buy %token% via %provider%": "Купить %token% через %provider%"
+"Sell %token% via %provider%": "Продать %token% через %provider%"
+"Switch Amount Currency": "Изменить валюту суммы"
+"Pay With": "Оплатить с помощью"
+"Receive in": "Получить в"
+"You Pay": "Вы платите"
+"You Receive": "Вы получаете"
+"You pay": "Вы платите"
+Successfully Sent: Успешно отправлено
+Successfully Signed: Успешно подписано
+3D Card: 3D карта
+Coming soon: Скоро
+$dapp_identity_not_confirmed: Подлинность приложения **не подтверждена**.
+
+"Choose Asset": "Выберите актив"
+"Asset to Buy": "Актив для покупки"
+"Asset to Sell": "Актив для продажи"
+"Fiat": "Фиат"
+"Stocks": "Акции"
+"Popular Currencies": "Популярные валюты"
+"Min": "Мин."
+Ruble: Рубль
+$token_price_value: "Цена: %value%"
+Swaps like this usually take a few minutes. In rare cases, up to two hours.: Обычно такой обмен занимает несколько минут. В редких случаях — до двух часов.
+3D Gram Diamond: 3D-бриллиант Gram
+Hold to enlarge. Drag to rotate.: Удерживайте, чтобы увеличить. Перетаскивайте, чтобы вращать.
+"Max": "Макс."
+
+or use web version: или используйте веб-версию
+By continuing, you agree to our %terms% and %privacy%.: "Продолжая, вы принимаете %terms% и %privacy%."
+$auth_privacy_policy: политику конфиденциальности
+$auth_more: Подробнее
+$auth_terms_of_use: "условия\nиспользования"
+
+"Pinned": "Закреплённые"
+"New Chat": "Новый чат"
+"Search chats": "Поиск чатов"
+"Ask a question to start a new chat.": "Задайте вопрос, чтобы начать новый чат."
+"No chats found": "Чаты не найдены"
+"Rename Chat": "Переименовать чат"
+"Delete Chat?": "Удалить чат?"
+"$agent_delete_chat_confirmation": "Сообщения в этом чате будут удалены безвозвратно. Отправленные отчёты о проблемах останутся у нашей команды."
+
+Invalid Address: Некорректный адрес
+Domain Not Found: Домен не найден
+Multisig Sending Disabled: Нельзя с мультисига
+Insufficient Liquidity: Недостаточно ликвидности
+Too Small Amount: Слишком маленькая сумма
+
+News: "Новости"
+$agent_news_new: "Новые"
+$agent_news_open_source: "Открыть источник"
+$agent_news_sources: "Источники"
+$agent_news_unavailable: "Новости сейчас недоступны"
+$agent_news_read_more: "Подробнее"
+$agent_news_discuss: "Обсудить"
+$agent_news_continue_discussion: "Продолжить обсуждение"
+$agent_news_read_more_accessibility: "Подробнее о новости «%headline%»"
+$agent_news_continue_discussion_accessibility: "Продолжить обсуждение новости «%headline%»"
+$agent_news_ask_placeholder: "Спросите об этой новости"
+$agent_news_quote_accessibility: "Новость MyPulse: %headline%"
+Explorer mode: Режим обозревателя
+Open a link to a wallet, transfer, token or collectible to see its details here.: Откройте ссылку на кошелёк, перевод, токен или NFT, чтобы посмотреть здесь детали.
+
+Long: "Лонг"
+Short: "Шорт"
+Funding Rate: "Ставка финансирования"
+Max Leverage: "Макс. плечо"
+24h Volume: "Объём за 24 ч"
+Open Interest: "Открытый интерес"
+$perps_funding_rate_hint: "Ставка, по которой рассчитываются платежи финансирования между трейдерами с длинными и короткими позициями. При положительной ставке держатели длинных позиций платят держателям коротких. При отрицательной — наоборот."
+$perps_max_leverage_hint: "Максимальное плечо, доступное для этого рынка."
+$perps_volume_24h_hint: "Общая стоимость сделок на этом фьючерсном рынке за последние 24 часа. Включает сделки как на открытие, так и на закрытие позиций."
+$perps_open_interest_hint: "Общая стоимость контрактов, открытых в данный момент на этом фьючерсном рынке. В отличие от объёма за 24 часа, не включает уже закрытые позиции."
+
+"Leverage": "Кредитное плечо"
+"Position Size": "Размер позиции"
+"Liquidation Price": "Цена ликвидации"
+"Trading Fee": "Торговая комиссия"
+"Funding Payments": "Платежи финансирования"
+"Swap Fee": "Комиссия обмена"
+"Review": "Проверить"
+"$perps_order_long": "Лонг %asset%"
+"$perps_order_short": "Шорт %asset%"
+"$perps_trading_fee_hint": "Комиссия за открытие этой позиции."
+"$perps_position_size_hint": "Размер позиции — общая стоимость позиции с учётом кредитного плеча."
+"$perps_position_size_details_hint": "Общая стоимость вашей позиции с учётом плеча.\n\nНапример, если вы вкладываете $100 с плечом 5x, размер позиции составляет $500."
+"$perps_position_size_change_hint": "Общая стоимость вашей позиции с учётом плеча.\nЗначения показывают размер позиции до и после изменения."
+"$perps_profit_hint": "Прибыль от закрытия части вашей позиции.\n\nНапример, если вы закрываете половину позиции, здесь показана прибыль от закрытой части."
+"$perps_loss_hint": "Убыток от закрытия части вашей позиции.\n\nНапример, если вы закрываете половину позиции, здесь показан убыток от закрытой части."
+"$perps_closing_value_hint": "Сумма, оставшаяся после ликвидации вашей позиции. В зависимости от результата ликвидации эта сумма может быть меньше вложенной или равна нулю."
+"$perps_fees_hint": "Общая сумма комиссий за эту транзакцию. В зависимости от транзакции сюда могут входить торговая комиссия, комиссия за обмен и сетевая комиссия."
+"$perps_liquidation_price_hint": "Расчётная цена, при которой ваша позиция может быть автоматически закрыта из-за недостатка средств для её поддержания."
+"Max. Slippage": "Макс. проскальзывание"
+"$perps_max_slippage_hint": "Насколько цена сделки может отличаться от цены выше. Если цена уйдёт дальше, ордер не исполнится."
+"$perps_slippage_receipt_hint": "Насколько цена сделки отличалась от %price% — цены, которую вы подтвердили. Минус — цена оказалась хуже для вас."
+"$perps_near_liquidation": "Цена %asset% близка к цене ликвидации %price%. Если она её достигнет, позиция закроется автоматически и вы можете потерять вложенные средства."
+"$perps_leverage_disclaimer": "Высокое плечо увеличивает потенциальную прибыль и убытки. Даже небольшое изменение цены против вашей позиции может привести к её автоматическому закрытию."
+
+"Open Position": "Открыть позицию"
+"$perps_asset_price": "Цена %asset%"
+"$perps_leverage_direction": "%leverage%x %direction%"
+"$perps_liquidation_acknowledgment": "Подтверждая, я понимаю, что позиция может быть ликвидирована и я могу потерять вложенные средства."
+
+"Position Opened": "Позиция открыта"
+"Fees": "Комиссии"
+"Transfer ID": "ID перевода"
+
+"Equity": "Стоимость позиции"
+"Profit and Loss": "Прибыль и убыток"
+"Invested": "Вложено"
+"Entry Price": "Цена входа"
+"Edit Position": "Изменить позицию"
+"Close Position": "Закрыть позицию"
+"PerpsEditPositionAction": "Изменить"
+"PerpsClosePositionAction": "Закрыть"
+"$perps_invested_hint": "Сумма ваших собственных средств, вложенных в эту позицию. Например, если вы вкладываете $100 с плечом 5x, вложенная сумма составляет $100, а размер позиции — $500."
+"$perps_entry_price_hint": "Средняя цена открытия этой позиции."
+"$perps_funding_payments_hint": "Периодические платежи между трейдерами с длинными и короткими позициями. В зависимости от ставки финансирования вы можете платить или получать финансирование, пока ваша позиция открыта."
+
+"$perps_edit_long": "Изменить лонг %asset%"
+"$perps_edit_short": "Изменить шорт %asset%"
+"Current:": "Сейчас:"
+"You Pay or Receive": "Вы платите или получаете"
+"Reset to Current Amount": "Вернуть текущую сумму"
+"Network Fee": "Комиссия сети"
+"$perps_network_fee_hint": "Комиссия за обработку этой транзакции в блокчейне."
+"$perps_edit_liquidation_hint": "Ликвидация — цена, при которой позиция автоматически закрывается."
+
+"Increase Position": "Увеличить позицию"
+"Reduce Position": "Уменьшить позицию"
+"Current Value": "Текущая стоимость"
+"Closing Value": "Стоимость при закрытии"
+"Entry / Exit Price": "Цена входа / выхода"
+"Time in Position": "Время в позиции"
+"Entry / Liquidation Price": "Цена входа / ликвидации"
+"You Paid": "Вы заплатили"
+"You Received": "Вы получили"
+"Position Increased": "Позиция увеличена"
+"Position Reduced": "Позиция уменьшена"
+"Position Closed": "Позиция закрыта"
+"Position Liquidated": "Позиция ликвидирована"
+"Profit": "Прибыль"
+"Loss": "Убыток"
+"$perps_current_value_hint": "Текущая стоимость вложенной суммы с учётом прибыли или убытка по позиции."
+"$perps_price_when_opened": "Цена %asset% при открытии"
+"$perps_price_now": "Цена %asset% сейчас"
+"$perps_held": "Время в позиции: %duration%"
+"$perps_liquidated_title": "Позиция закрыта автоматически."
+"$perps_liquidated_message": "Рыночная цена достигла цены ликвидации, что привело к убытку."
+
+"Open Positions": "Открытые позиции"
+"My Positions": "Мои позиции"
+"Show All Positions": "Все позиции"
+"Futures": "Фьючерсы"
+"Futures Market": "Рынок фьючерсов"
+"Liquidation Risk": "Риск ликвидации"
+"Refresh": "Обновить"
+"More Actions": "Другие действия"
+"$perps_no_positions": "Пока нет открытых позиций. Начните с изучения рынка фьючерсов."
+"$perps_explore_market": "Покупка и продажа активов"
+"PerpsExploreAgentDescription": "Ваш ИИ-помощник"
+"$perps_explore_futures": "Короткие и длинные позиции"
+"$perps_explore_apps": "Приложения и браузер"
+
+"PerpsQuoteExpired": "Цены или позиция изменились. Вернитесь и проверьте ордер ещё раз."
+"PerpsReviewChanged": "Ордер изменился. Вернитесь и проверьте его ещё раз."
+"PerpsInsufficientUsdc": "Недостаточно USDC в Arbitrum с учётом комиссии моста."
+"EvmUserOperationMismatch": "Оплата газа не совпадает с этой транзакцией."
+"EvmGaslessFeeAboveLimit": "Сейчас комиссия сети слишком высокая, чтобы оплатить её этим токеном. Попробуйте позже."
+"EvmUserOperationPending": "Транзакция отправлена, но её результат пока неизвестен. Не отправляйте её повторно: проверьте историю через несколько минут."
+"PerpsInsufficientBalance": "Недостаточно USDC на балансе фьючерсов с учётом торговых комиссий."
+"PerpsInsufficientDeposit": "Недостаточно этого токена для депозита."
+"PerpsMarketNeedsUnifiedAccount": "Этот рынок нельзя пополнить из кошелька при текущем типе аккаунта Hyperliquid."
+"PerpsRequiresMultichainWallet": "Переключитесь на мультичейн-кошелёк или создайте новый, чтобы начать торговать."
+"$perps_wallet_multichain_needed": "Нужен мультичейн-кошелёк"
+"$perps_wallet_multichain_message": "Переключитесь на него или создайте новый."
+"$perps_wallet_view_only": "Кошелёк только для просмотра"
+"$perps_wallet_switch": "Сменить"
+"PerpsSwitchesToUnifiedAccount": "Этот ордер также переведёт ваш аккаунт Hyperliquid в режим Unified, и один баланс USDC будет покрывать все рынки."
+"PerpsAmountTooSmall": "Эта сумма ниже минимальной для рынка."
+"$perps_minimum_amount": "Минимальная сумма: %amount% %symbol%."
+"$perps_minimum_reduction": "Уменьшите сумму более чем на %amount% USDC, чтобы покрыть комиссию моста."
+"$perps_required_balance": "Нужно: %required% USDC с учётом комиссий. Доступно на балансе фьючерсов: %available% USDC."
+"$perps_available_balance": "Доступно на балансе фьючерсов: %available% USDC. Уменьшите сумму с учётом торговых комиссий."
+"$perps_required_deposit": "Нужно: %required% %symbol%. Доступно: %available% %symbol%."
+"$perps_available_deposit": "Доступно: %available% %symbol%."
+"PerpsUnchanged": "Введите другую сумму, чтобы изменить позицию."
+"PerpsPositionChanged": "Позиция изменилась. Обновите данные и попробуйте ещё раз."
+"PerpsPositionExists": "У вас уже есть позиция на этом рынке. Измените существующую позицию."
+"PerpsOperationPending": "Операция ещё выполняется. Проверьте её статус перед новой сделкой."
+"PerpsUnsupportedAccount": "Для торговли фьючерсами нужен программный кошелёк с адресом в основной сети Arbitrum."
+"PerpsTradingUnavailable": "Торговля на этом рынке пока недоступна."
+"PerpsInvalidLeverage": "Выберите кредитное плечо, доступное на этом рынке."
+"PerpsInvalidAmount": "Введите корректную сумму."
+"PerpsChangeLeverage": "Изменить плечо"
+"PerpsChangeLeverageSeparately": "Изменяйте кредитное плечо отдельно от суммы позиции."
+"PerpsUnavailable": "Фьючерсы недоступны. Попробуйте позже."
+"PerpsIncompleteData": "Не удалось загрузить некоторые позиции. Обновите данные, чтобы увидеть полный баланс."
+"PerpsFeesAtExecution": "Комиссии будут определены при исполнении"
+"PerpsWithdrawalPending": "Позиция обновлена, но вывод USDC ещё не завершён. Не отправляйте ордер повторно."
+"PerpsOperationStatus": "Статус ордера"
+"PerpsExecutionUnknown": "Результат ещё не подтверждён. Проверьте позицию и перевод перед следующим действием."
+"PerpsProcessing": "Ордер обрабатывается. Перевод через мост и расчёты могут занять несколько минут."
+"PerpsCompleted": "Ордер исполнен"
+"PerpsReconciled": "Данные счёта обновлены. Подробности сделки появятся, когда будет доступна запись об исполнении."
+
+PerpsWithdrawReleased: "Вывести высвобождённые средства"
+PerpsWithdrawDescription: "Перевести доступные USDC с баланса фьючерсов в этот кошелёк в сети Arbitrum. Комиссия за пересылку — 0,20 USDC."
+PerpsPartialFill: "Ордер исполнен частично. Ниже указана исполненная сумма. Проверьте текущую позицию перед новым ордером."
+
+Receiver %blockchain% Address: Адрес %blockchain% получателя
+
+
+Save to Photos: Сохранить в Фото
+Image Saved: Изображение сохранено
+Allow access to Photos in Settings to save NFT images.: Разрешите доступ к Фото в настройках, чтобы сохранять изображения NFT.
+Could not save the image. Please try again.: Не удалось сохранить изображение. Попробуйте ещё раз.
+
+"$perps_activity_opened": "Открытие %asset%"
+"$perps_activity_increased": "Увеличение %asset%"
+"$perps_activity_reduced": "Уменьшение %asset%"
+"$perps_activity_closed": "Закрытие %asset%"
+"$perps_activity_liquidated": "Ликвидация %asset%"
+"$perps_activity_opening": "Идёт открытие %asset%"
+"$perps_activity_increasing": "Идёт увеличение %asset%"
+"$perps_activity_reducing": "Идёт уменьшение %asset%"
+"$perps_activity_closing": "Идёт закрытие %asset%"
+"$perps_activity_open_action": "Открытие %asset%"
+"$perps_activity_increase_action": "Увеличение %asset%"
+"$perps_activity_reduce_action": "Уменьшение %asset%"
+"$perps_activity_close_action": "Закрытие %asset%"
+
+"PerpsInsufficientGas": "Недостаточно ETH в Arbitrum для комиссии сети. USDC для позиции не покрывают эту комиссию."
+"PerpsFundingMissingTitle": "Нет USDC или ETH в Arbitrum"
+"$perps_funding_missing": "Получите не менее %minUSDC% USDC и %feeETH% ETH для оплаты комиссий."
+"$perps_funding_usdc": "Чтобы открыть позицию, нужно не менее %minUSDC% USDC в Arbitrum."
+"$perps_funding_usdc_increase": "Чтобы увеличить эту позицию, нужно не менее %minUSDC% USDC в Arbitrum."
+"PerpsFundingGasTitle": "Недостаточно ETH для комиссии"
+"$perps_funding_gas": "Комиссии в Arbitrum оплачиваются в ETH. Получите %feeETH% ETH (%feeFiat%)."
+"Not Enough Funds": "Недостаточно средств"
+"Unsupported Token": "Токен не поддерживается"
+"PerpsReviewUpdated": "Цены обновились. Проверьте ордер ещё раз перед подтверждением."
+"PerpsOrderTooSmall": "Минимальная стоимость ордера — $10."
+"PerpsOrderNotFilled": "Не удалось исполнить ордер по указанной цене. Обновите данные и попробуйте ещё раз."
+"PerpsInsufficientMargin": "Недостаточно обеспечения для этого ордера. Обновите позицию и измените сумму."
+"PerpsOrderRejected": "Биржа отклонила ордер. Обновите позицию и проверьте ордер ещё раз."
+"Order": "Ордер"
+"Order ID": "ID ордера"
+"Date": "Дата"
+"PerpsAllowNewOrders": "Разрешить новые ордера"
+"PerpsAcknowledgeUnknown": "Исходный ордер ещё может исполниться. Сначала проверьте позиции и переводы. Разрешение новых ордеров не отменяет исходный."
+"$perps_market_title": "Фьючерсы %asset%"
+"Recent Market Activity": "Последние операции на рынке"
+"Trade Size": "Объём сделки"
+"PerpsExchangeFee": "Комиссия биржи"
+"PerpsServiceFee": "Комиссия кошелька"
+"PerpsBridgeFee": "Комиссия моста"
+"PerpsFirstWithdrawalFee": "Комиссия за первый вывод"
+"PerpsTotalFees": "Всего комиссий в USDC"
+"PerpsFeeEstimateHint": "Комиссии приблизительны и могут измениться при исполнении. Комиссия сети Arbitrum оплачивается отдельно в ETH."
+"PerpsUnallocatedCollateral": "Нераспределённое обеспечение"
+"PerpsReviewPositionSizeHint": "Общая стоимость вашей позиции с учётом плеча.\n\nНапример, если вы вкладываете %collateral% с плечом %leverage%x, размер позиции составляет %position_size%.\n\nИтоговый размер может немного отличаться: рынок округляет его и исполняет ордер по текущей цене."
+"PerpsPositionSizeEstimateHint": "Размер позиции указан приблизительно. Рынок округляет размер ордера, поэтому итоговый размер позиции может отличаться."
+"PerpsUnallocatedCollateralHint": "Из-за округления до допустимого размера сделки часть USDC может остаться вне позиции. Эти средства остаются на вашем фьючерсном счёте и не являются комиссией."
+"PerpsOnboardingTitle": "Фьючерсы\nв %app_name%!"
+"PerpsOnboardingDescription": "Торгуйте на росте\nи падении цен."
+"PerpsOnboardingOpen": "Как это работает"
+"PerpsStoryIntroTitle": "Встречайте\nбессрочные фьючерсы"
+"PerpsStoryIntroBody": "Теперь вы можете открывать позиции как на рост, так и на падение цены актива."
+"PerpsStoryLongTitle": "Ждёте роста? Это Long"
+"PerpsStoryLongBody": "Цена растёт — вы зарабатываете, падает — теряете."
+"PerpsStoryShortTitle": "Ждёте падения? Это Short"
+"PerpsStoryShortBody": "Здесь наоборот: цена падает — вы зарабатываете, растёт — теряете."
+"PerpsStoryLeverageTitle": "Плечо усиливает результат"
+"PerpsStoryLeverageBody": "Маржа — это ваши деньги в позиции. С плечом 5× сумма $10 позволяет открыть позицию на $50 — прибыль и убытки также увеличиваются в 5 раз."
+"PerpsStoryLiquidationTitle": "Позиция может закрыться сама"
+"PerpsStoryLiquidationBody": "Это ликвидация: если из-за убытков маржи становится недостаточно, позицию могут закрыть. Следите за ценой ликвидации."
+"PerpsStoryFundingTitle": "Funding — платёж между трейдерами"
+"PerpsStoryFundingBody": "При положительной ставке финансирования держатели Long платят держателям Short. При отрицательной — держатели Short платят держателям Long."
+"PerpsStoryStart": "Начать"
+
+"Withdrawal": "Вывод"
+"Transfer": "Перевод"
+"From": "Откуда"
+"To": "Куда"
+
+Delete Chat: Удалить чат
+Unread: Непрочитано
+$agent_connection_lost: Соединение с агентом прервано.
+$agent_daily_limit_reached: Дневной лимит агента исчерпан
+$media_viewer_date_at_time: "%date% в %time%"
+Picture: Изображение
+
+Add to Reading List: Добавить в список для чтения
+
+$enclave_data_missing_title: Данные кошелька не найдены
+$enclave_data_missing_message: |
+  Дело не в пароле. На этом устройстве пропали данные, по которым приложение проверяет пароль и открывает ваши кошельки, поэтому здесь не подойдёт ни один пароль.
+
+  Не переустанавливайте приложение и не очищайте его данные в настройках системы. Выгрузите логи кнопкой ниже и отправьте их в %support_link%: по ним мы увидим, что произошло на этом устройстве.
+
+  Если у вас есть секретные слова кошельков, можно выйти из всех кошельков и импортировать их заново.
+
+Install the TON App on your Ledger and try again.: Установите приложение TON на Ledger и попробуйте снова.
+Liked: Понравилось
+Disliked: Не понравилось
+$agent_feedback_liked_toast: "Агент будет чаще отвечать так."
+$agent_feedback_disliked_toast: "Мы изучим этот ответ, чтобы улучшить агента."
+$agent_message_copied: Сообщение скопировано.
+$agent_copied: "Скопировано."
+$agent_news_empty: "Новостей пока нет"
+$agent_chats_unavailable: "Не удалось загрузить чаты"
+
+"PerpsAvailable": "Доступно"
+"PerpsWithdraw": "Вывести"
+"PerpsBalanceWithdrawalTitle": "Вывод в кошелёк"
+"PerpsWithdrawalFromHyperliquid": "С Hyperliquid"
+"PerpsWithdrawalToWallet": "В кошелёк Arbitrum"
+"PerpsWithdrawalDestinationWallet": "На кошелёк"
+"PerpsWithdrawalComplete": "Вывод завершён"
+"PerpsWithdrawalInWallet": "%amount% уже в кошельке на Arbitrum."
+"PerpsBalanceWithdrawalNote": "USDC поступят в кошелёк Arbitrum в течение нескольких минут. 0,03 USDC останутся на Hyperliquid для оплаты газа за вывод."
+"PerpsBalanceWithdrawalUpdated": "Баланс фьючерсов изменился. Проверьте сумму перед подтверждением."
+"PerpsWithdrawalStatus": "Статус вывода"
+"PerpsWithdrawalCompleted": "Вывод отправлен"
+"PerpsWithdrawalOnItsWay": "USDC уже в пути в ваш кошелёк Arbitrum. Это может занять несколько минут."
+"PerpsWithdrawalProcessing": "Вывод обрабатывается. Перевод через мост может занять несколько минут."
+"PerpsWithdrawalUnknown": "Результат ещё не подтверждён. Проверьте баланс фьючерсов и кошелёк перед следующим действием."
+"PerpsAcknowledgeWithdrawalUnknown": "Вывод ещё может завершиться. Сначала проверьте баланс фьючерсов и кошелёк. Разрешение новых ордеров его не отменяет."
+"PerpsNothingToWithdraw": "Сейчас на балансе фьючерсов нечего выводить."
+"PerpsWithdrawalRejected": "Hyperliquid отклонил этот вывод. USDC остаются на балансе фьючерсов."
+"PerpsWithdrawalLeftOnBalance": "Ваши средства остались на балансе фьючерсов."
+"View your assets and activity": "Портфолио и история операций"
+"Ask AI and follow the news": "Новости и чаты с ИИ"
+$underlying_stock: 'Акция %symbol%'
+$agent_support_requested: "Оператор ответит через пару минут"
+$agent_support_operator_joined: "К чату подключилась поддержка: %name%"
+$agent_support_closed_operator: "Ваше обращение закрыто"
+$agent_support_closed_inactivity: "Обращение закрыто: 48 часов без ответа. Дальше отвечает агент"
+$agent_support_waiting: "Ждём оператора"
+$agent_support_label: "Поддержка"
+$agent_support_placeholder: "Сообщение"
+"PerpsStoryFinaleTitle": "Готовы попробовать фьючерсы?"
+"PerpsStoryFinaleBody": "Выбирайте рынок, открывайте позиции и следите за ними прямо в %app_name%!"
+"PerpsStoryViewMarkets": "Посмотреть рынки"
+Unlink Wallet: Отвязать кошелёк
+Confirm Unlinking: Подтвердить отвязку
+Domain Unlinked: Домен отвязан
+Drag here to add to the toolbar: Перетащите сюда, чтобы добавить на панель
+Switch Wallet: Сменить кошелёк
+"Awaiting Resolution": "Ожидает результата"
+"shares": "акции"
+"Minimum": "Минимум"
+"End Date": "Дата окончания"
+"Options": "Варианты"
+"Closed": "Закрыто"
+$toolbar_settings_hint: Нажмите на кнопку, чтобы поставить её, или на −, чтобы убрать. Перетаскиванием кнопку можно поставить на любое место.
+$toolbar_full_title: Панель заполнена
+$toolbar_full_hint: Уберите кнопку, чтобы добавить другую
+$send_only_chain_and_token: Отправляйте на этот адрес только %symbol%, %tokenSymbol% или другие активы сети %chain%. Отправка других токенов приведёт к их потере.
+$agent_digest_unavailable: "Эта сводка больше недоступна"
+$agent_digest_title: "Главное за день"
+$agent_digest_discussion_title: "Новости %date%"
+$agent_digest_meta:
+  oneValue: "%count% новость"
+  fewValue: "%count% новости"
+  manyValue: "%count% новостей"
+  otherValue: "%count% новостей"
+$agent_digest_more:
+  oneValue: "и ещё %count% новость — они выше в ленте"
+  fewValue: "и ещё %count% новости — они выше в ленте"
+  manyValue: "и ещё %count% новостей — они выше в ленте"
+  otherValue: "и ещё %count% новостей — они выше в ленте"
+$agent_digest_more_count:
+  oneValue: "и ещё %count% новость"
+  fewValue: "и ещё %count% новости"
+  manyValue: "и ещё %count% новостей"
+  otherValue: "и ещё %count% новостей"
+$agent_digest_time: "Время сводки"
+$agent_digest_time_hint: "Сводка появится в ленте в это время, даже если уведомления выключены."
+$agent_digest_notifications_off: "Выключены"
+$agent_digest_notifications_daily: "Сводка раз в день"
+$agent_digest_notifications_daily_hint: "Одно уведомление в %time% с главными новостями дня."
+$agent_digest_notifications_every: "Каждая новость"
+$agent_dictation_microphone_denied_device: "Разрешите доступ к микрофону в настройках устройства, чтобы диктовать."
+"$perps_funding_usdc_fees": "Чтобы открыть позицию, нужно не менее %minUSDC% USDC в Arbitrum: %amount% USDC и %fees% USDC на комиссии."
+"$perps_funding_usdc_increase_fees": "Чтобы увеличить эту позицию, нужно не менее %minUSDC% USDC в Arbitrum: %amount% USDC и %fees% USDC на комиссии."
+"PerpsOrderNotPlaced": "Ордер не был размещён. USDC, переведённые для него, остаются на балансе Hyperliquid."
+$agent_feedback_support_liked_toast: "Спасибо! Оценка уйдёт команде поддержки."
+$agent_feedback_support_disliked_toast: "Команда поддержки разберёт этот ответ."
+$agent_support_contact: "Связаться с поддержкой"
+$agent_support_confirm_title: "Позвать оператора?"
+$agent_support_confirm_text: "Оператор поддержки увидит этот чат, адреса кошелька, версию приложения и коды недавних ошибок и ответит в этом чате. Модели ИИ помогают кратко изложить и перевести переписку для оператора."
+$agent_support_confirm_text_no_wallet: "Оператор поддержки увидит этот чат, версию приложения и коды недавних ошибок и ответит в этом чате. Модели ИИ помогают кратко изложить и перевести переписку для оператора."
+$agent_support_confirm_action: "Позвать"
+$agent_support_rate_limited: "Сегодня вы слишком часто обращались в поддержку. Попробуйте завтра или напишите @mysupport в Telegram."
+$agent_news_digests_empty: "Сводок пока нет"
+$agent_news_view_digests: "Сводки"
+$swap_one_to_one: Более выгодный курс (1:1) доступен от %value%.
+$swap_better_rate_minimum: "Более выгодный курс доступен от %value%."
+$agent_daily_limit_resets_at: "Дневной лимит агента исчерпан. Обновится в %time%."
+$biometric_recovery_title: "Настройте биометрию заново"
+$biometric_recovery_passcode: "Возможно, настройки биометрии изменились. Введите код-пароль кошелька, чтобы продолжить."
+$biometric_recovery_offer: "Код-пароль подтверждён. Хотите настроить биометрию заново?"
+$biometric_recovery_enable: "Включить биометрию"
+$biometric_recovery_failed: "Не удалось настроить биометрию. Попробуйте ещё раз в разделе «Настройки > Безопасность»."
+"$perps_leverage_value": "Плечо %value%"
+"$perps_edit_action": "Изменить"
+"PerpsRequiresOwnWallet": "Переключитесь на свой кошелёк или создайте новый, чтобы начать торговать."
+$system_update_banner_title: "Пора обновить %os%"
+$system_update_banner_description: "Обновите систему, чтобы лучше защитить кошелёк"
+$system_update_title: "Обновите %os%"
+$system_update_description: "Безопасность кошелька зависит от вашего устройства. Apple устраняет уязвимости системы в обновлениях. Пока вы их не установите, устройство остаётся уязвимым для известных атак."
+$system_update_steps_description: "В «Настройках» откройте «Основные» → «Обновление ПО»."
+$system_update_macos_steps_description: "В «Системных настройках» откройте «Основные» → «Обновление ПО»."
+$system_update_how_update: "Как обновить систему?"
+$system_update_wallet_safe: "Как защитить кошелёк?"
+$system_update_update_now: "Обновить сейчас"
+$system_update_recent_attacks: "Узнать о недавних атаках на iPhone"
+$agent_support_contact_message: "Связаться с поддержкой."
+$agent_support_chat_title: "Поддержка"
+"Lost access to Telegram?": "Потеряли доступ к Telegram?"
+"Remove 2FA": "Отключить 2FA"
+"Your recovery phrase can remove Telegram confirmation. It takes 14 days.": "Фраза восстановления позволяет отключить подтверждения через Telegram. Это займёт 14 дней."
+"The 14-day wait is fixed by the blockchain.": "Период ожидания в 14 дней установлен блокчейном."
+"Sending is paused while you wait.": "Во время ожидания отправка недоступна."
+"Progress lives on the blockchain. Come back on any device.": "Статус хранится в блокчейне. Продолжить можно на любом устройстве."
+"Start Removal": "Начать отключение"
+"Removal Started": "Отключение начато"
+"Nothing is needed from you until the wait is over.": "До окончания ожидания от вас ничего не требуется."
+"Ready": "Готово"
+"Ready to Finish": "Можно завершить"
+"The 14-day wait is over. Confirm once more and Telegram confirmation is gone.": "14 дней ожидания прошли. Подтвердите ещё раз, чтобы отключить подтверждения через Telegram."
+"Request sent": "Запрос отправлен"
+"Funds stay locked for 14 days": "Средства заблокированы на 14 дней"
+"Unlocks %date%": "Разблокировка: %date%"
+"The wait is over": "Ожидание завершено"
+"%time% left": "Осталось: %time%"
+"Less than a minute": "Меньше минуты"
+"Come back and confirm": "Вернитесь и подтвердите"
+"Removal is not automatic - you finish it here": "Отключение не завершится автоматически — завершите его здесь"
+"Finish Removal": "Завершить отключение"
+"Stop Removal, Keep 2FA": "Остановить и сохранить 2FA"
+"Removal Stopped": "Отключение остановлено"
+"Telegram confirmation stays on, and sending works again.": "Подтверждения через Telegram сохранены, отправка снова доступна."
+"You can start the removal over on %date%.": "Начать отключение заново можно %date%."
+"Did not start this removal? Someone else has your recovery phrase - move your funds to a wallet with a new one.": "Не вы начали отключение? Кто-то ещё знает вашу фразу восстановления. Переведите средства на кошелёк с новой фразой."
+"Create a New Wallet": "Создать новый кошелёк"
+"2FA Removed": "2FA отключена"
+"Your wallet works with the passcode and recovery phrase again.": "Кошелёк снова работает с кодом доступа и фразой восстановления."
+"Transfers, swaps and staking work as usual.": "Переводы, обмены и стейкинг работают как обычно."
+"You can connect Telegram again at any time from Security settings.": "Вы можете снова подключить Telegram в любое время в настройках безопасности."
+"Continuing starts the 14-day wait.": "Продолжив, вы запустите период ожидания в 14 дней."
+"Continuing unlinks your Telegram account and ends the second factor.": "Продолжив, вы отвяжете свой аккаунт Telegram и отключите второй фактор."
+"Continuing stops the countdown. Starting over becomes available in 24 hours.": "Продолжив, вы остановите обратный отсчёт. Начать заново можно будет через 24 часа."
+"Stop Removal": "Остановить отключение"
+"More Info": "Подробнее"
+"Back to Wallet": "Назад в кошелёк"
+"Someone started removing your 2FA": "Кто-то начал отключать вашу 2FA"
+"2FA Removal in Progress": "Идёт отключение 2FA"
+"2FA Removal Almost Ready": "Отключение 2FA почти завершено"
+"Completes %date%. Nothing is needed from you until then.": "Завершится %date%. До этого от вас ничего не требуется."
+"The 14-day wait is over - finish it to unlink Telegram.": "14 дней ожидания прошли — завершите отключение, чтобы отвязать Telegram."
+"Completes %date%. If this was not you, your recovery phrase is compromised - stop it now and move your funds to a new wallet.": "Завершится %date%. Если это были не вы, ваша фраза восстановления скомпрометирована. Остановите отключение и переведите средства на новый кошелёк."
+"The wait is over and it can be finished at any moment. If this was not you, stop it now and move your funds to a new wallet.": "Ожидание завершено, и отключение можно завершить в любой момент. Если это были не вы, остановите его сейчас и переведите средства на новый кошелёк."
+"$mfa_recovery_not_confirmed": "Не удалось подтвердить результат. Проверьте статус восстановления перед повторной попыткой."
+"State Unavailable": "Статус недоступен"
+"The 2FA service did not answer. Check your connection and try again.": "Сервис 2FA не ответил. Проверьте подключение и попробуйте снова."
+
+Service provided by %provider%: "Сервис предоставлен %provider%"
+Don't show again: "Больше не показывать"
+$provider_terms_consent: "Включает согласие с %terms%."
+$provider_terms_extended: "расширенными условиями и политиками"
+Provider: "Провайдер"
+Third-Party Provider Terms: "Условия сторонних провайдеров"
+$swap_cex_legal_message_with_aml_screening: "Продолжая, вы соглашаетесь с %terms% и %policy% и понимаете, что адреса перевода могут быть проверены по спискам подозрительных адресов согласно %aml%."
+$swap_cex_aml_screening_with_provider: "правилам рисков и комплаенса %provider%"
+$agent_dictation_release_to_stop: "Отпустите для остановки"
+$agent_dictation_release_to_cancel: "Отпустите для отмены"
+$agent_dictation_release_to_send: "Отпустите для отправки"
+$agent_support_confirm_separate_chat_text: "Оператор поддержки увидит адреса кошелька, версию приложения и коды недавних ошибок и ответит в отдельном чате. Модели ИИ помогают кратко изложить и перевести переписку для оператора."
+$agent_support_confirm_separate_chat_text_no_wallet: "Оператор поддержки увидит версию приложения и коды недавних ошибок и ответит в отдельном чате. Модели ИИ помогают кратко изложить и перевести переписку для оператора."
+Toolbars and Buttons: Панели и кнопки
+Top Bar: Верхняя панель
+Under the Card: Под картой
+Bottom Bar: Нижняя панель
+Not Added: Не добавлены
+$put_under_card: Под карту
+To the Bottom Bar: На нижнюю панель
+No Room: Нет места
+On the Left: Слева
+On the Right: Справа
+$card_actions_full_title: Под картой нет места
+$search_request_blocked_by_security_policy: "Запрос не может быть обработан из-за политики безопасности"
+"Futures Balance": "Баланс фьючерсов"
+"$perps_funding_not_enough": "недостаточно"
+"PerpsBalanceHint": "Свободные USDC на вашем фьючерсном счёте. Они не задействованы ни в одной позиции — их можно использовать для открытия новых сделок или вывести."
+$agent_digest_more_below:
+  oneValue: "и ещё %count% новость — они ниже в ленте"
+  fewValue: "и ещё %count% новости — они ниже в ленте"
+  manyValue: "и ещё %count% новостей — они ниже в ленте"
+  otherValue: "и ещё %count% новостей — они ниже в ленте"
+$agent_news_all_caught_up: "🎉 Вы прочитали всё новое"
+$news_explore: "Новости крипторынка и сводки"
+"PerpsAddingAmount": "Пополняем на %amount%"
+"PerpsAddingToBalance": "На баланс фьючерсов, обычно за несколько минут."
+"PerpsRiskDisclosure": "Предупреждение о рисках"
+"PerpsRiskDisclosureDescription": "Торговля фьючерсами с кредитным плечом связана с риском. Ваша позиция может быть ликвидирована, и вы можете потерять всю вложенную сумму."
+"PerpsRiskDisclosureUnderstand": "Я понимаю риски."
+"PerpsRiskDisclosureUSPerson": "Я подтверждаю, что не являюсь лицом США (в значении, определённом в Положении S Закона США о ценных бумагах 1933 года), не нахожусь на территории США и не действую от имени, за счёт или в интересах лица США."
+"$perps_status_close_only": "Фьючерсы ограничены в вашем регионе"
+"$perps_status_restricted": "Фьючерсы недоступны в вашем регионе"
+"PerpsRegionCloseOnly": "Открывать и увеличивать позиции в вашем регионе нельзя. Вы по-прежнему можете закрывать позиции и выводить средства."
+"PerpsRegionRestricted": "Торговля фьючерсами недоступна в вашем регионе. Вы по-прежнему можете вывести баланс фьючерсов."
+"PerpsBalance": "Баланс фьючерсов"
+"PerpsBalanceHelp": "Свободные USDC на фьючерсном счёте. Они не заняты в позициях: на них можно открывать новые сделки или вывести."
+"PerpsTooLittleToWithdraw": "Мало для вывода"
+"PerpsTooLittleToWithdrawHelp": "Вывод доступен свыше 0.25 USDC. Он стоит 0.23 USDC: комиссия моста 0.2 и ещё 0.03 на газ. Первый вывод дороже: к нему добавляется разовая комиссия."
+"PerpsPositionSizeApproximation": "Итоговый размер может немного отличаться: рынок округляет его и исполняет ордер по текущей цене."
+"PerpsFromBalance": "С баланса фьючерсов"
+"PerpsWithdrawalAuthorization": "Вывод с баланса фьючерсов в кошелёк"
+"PerpsWithdrawalBridgeHelp": "Комиссия за перевод USDC в ваш кошелёк в сети Arbitrum. Ещё 0.03 USDC остаются на балансе фьючерсов для оплаты газа."
+"PerpsReceiveToken": "Получить %token%"
+"PerpsViewOnlyTitle": "Кошелёк только для просмотра"
+"PerpsViewOnlyDescription": "Импортируйте его или переключитесь на свой."
+"PerpsSwitchWalletTitle": "Нужен мультичейн-кошелёк"
+"PerpsSwitchWalletDescription": "Переключитесь на него или создайте новый."
+"PerpsDataOutdated": "Данные не обновились"
+"PerpsDataOutdatedDescription": "Торговля и вывод на паузе."
+"$perps_saved_at": "Сохранено %date%"
+"PerpsWithdrawalFailedTitle": "Вывод не прошёл"
+"$perps_withdrawal_failed_status": "%amount% снова на балансе фьючерсов."
+"PerpsWithdrawalNotConfirmedTitle": "Вывод ещё не подтверждён"
+"PerpsWithdrawalNotConfirmedDescription": "Обновите статус, прежде чем выводить снова."
+"PerpsWithdrawalTakingLonger": "Вывод идёт дольше обычного"
+"PerpsWithdrawalUsuallyArrives": "Обычно приходят за несколько минут."
+"$perps_withdrawing": "Выводим %amount%"
+"$perps_withdrawal_still_on_way": "%amount% ещё в пути к кошельку."
+"PerpsPositionNotConfirmedTitle": "Позиция ещё не подтверждена"
+"PerpsPositionNotConfirmedDescription": "Обновите статус, прежде чем открывать новую."
+"$perps_adding": "Переводим %amount%"
+"PerpsAddingDescription": "На баланс фьючерсов, пара минут."
+"$perps_opening_status": "Открываем %position%"
+"$perps_opening_description": "%amount% · Может занять несколько минут."
+"$perps_open_failed_status": "Не открылась позиция %position%"
+"$perps_toast_opening": "Открываем %position%"
+"$perps_toast_opened": "Позиция %position% открыта"
+"$perps_toast_closing": "Закрываем %position%"
+"$perps_toast_increasing": "Увеличиваем %position%"
+"$perps_toast_reducing": "Уменьшаем %position%"
+"PerpsToastOpenFailed": "Позиция не открылась"
+"PerpsToastCloseFailed": "Позиция не закрылась"
+"PerpsToastIncreaseFailed": "Позиция не увеличилась"
+"PerpsToastReduceFailed": "Позиция не уменьшилась"
+"PerpsWithdrawalFailedNotice": "Вывод не прошёл."
+"$perps_open_failed_balance": "%amount% остались на балансе фьючерсов."
+
+"$perps_feedback_position": "%leverage% %direction% %asset%"
+"$perps_toast_increased": "Позиция %position% увеличена"
+"$perps_toast_reduced": "Позиция %position% уменьшена"
+"$perps_toast_closed_pnl": "Позиция закрыта %pnl%"
+"PerpsTradeTakingLonger": "Может занять несколько минут."
+"Import": "Импорт"
+"Switch": "Сменить"
+"Status": "Статус"
+"$perps_review_updated": "**Цены обновились**\nПроверьте ордер ещё раз перед подтверждением."
+"New to Futures?": "Впервые во фьючерсах?"
+"See how it works in under 1 minute.": "Узнайте, как это работает, меньше чем за минуту."
+"How Futures Work": "Как работают фьючерсы"
+"$perps_consent_feature_leverage": "Кредитное плечо увеличивает как прибыль, так и убытки."
+"$perps_consent_feature_liquidation": "Ваша позиция может быть ликвидирована."
+"$perps_consent_feature_availability": "Торговля фьючерсами доступна не во всех регионах."
+"Opening %leverage% %side% %asset%": "Открываем %leverage% %side% %asset%"
+"%leverage% %side% %asset% Opened": "Открыт %leverage% %side% %asset%"
+"Position Didn't Open": "Позиция не открылась"
+"Closing %leverage% %side% %asset%": "Закрываем %leverage% %side% %asset%"
+"Position Didn't Close": "Позиция не закрылась"
+"Increasing %leverage% %side% %asset%": "Увеличиваем %leverage% %side% %asset%"
+"Position Didn't Increase": "Позиция не увеличилась"
+"Reducing %leverage% %side% %asset%": "Уменьшаем %leverage% %side% %asset%"
+"Position Didn't Reduce": "Позиция не уменьшилась"
+"$perps_feedback_long": "Лонг"
+"$perps_feedback_short": "Шорт"
+"$perps_review_updated_title": "Цены обновились"
+"$perps_review_updated_message": "Проверьте ордер ещё раз перед подтверждением."
+Play: Воспроизвести
+Pause: Пауза
+"$agent_support_attach": "Прикрепить фото или видео"
+"$agent_support_logs_requested": "Поддержка запросила логи приложения"
+"$agent_support_logs_explanation": "Логи содержат сведения о приложении и устройстве, идентификаторы аккаунтов и действия в приложении. Секретной фразы и ключей в них нет."
+"$agent_support_logs_share": "Отправить логи"
+"$agent_support_logs_shared": "Логи отправлены"
+"$agent_support_logs_file": "Файл логов"
+"$agent_support_attachment_failed": "Не удалось прикрепить файл"
+"$agent_support_logs_failed": "Не удалось подготовить логи"
+"$agent_support_video": "Видео"
+"$agent_support_video_too_large": "Можно отправить видео до 25 МБ"
+"$agent_support_video_failed": "Не удалось воспроизвести видео"
+"$agent_support_attachment_removed": "Больше недоступно"
+"$agent_support_video_play": "Воспроизвести видео"
+"$agent_support_upload_video_too_large": "Видео больше 25 МБ"
+"$agent_support_upload_too_large": "Файл слишком большой"
+"$agent_support_upload_unsupported": "Этот тип файлов не поддерживается"
+"$agent_support_upload_closed": "Поддержка закрыла этот чат"
+"$agent_support_upload_offline": "Нет соединения. Нажмите, чтобы повторить"
+"$agent_support_upload_failed": "Не удалось отправить. Нажмите, чтобы повторить"
+"$agent_support_upload_cancel": "Отменить загрузку"
+No expiry: Бессрочно
+Your address: Ваш адрес
+Scroll To Top: Прокрутить вверх
+"$perps_operation_finish": "Завершить вывод"
+"$perps_operation_in_balance": "Средства на балансе фьючерсов"
+"$perps_operation_nothing_changed": "Ничего не изменилось"
+"$futures_operation_open": "Открытие позиции"
+"$futures_operation_close": "Закрытие позиции"
+"$futures_operation_increase": "Увеличение позиции"
+"$futures_operation_reduce": "Уменьшение позиции"
+"$futures_operation_leverage": "Изменение плеча"
+"$operation_step_deposit": "Отправляем депозит"
+"$operation_step_arrival": "Ждём зачисления средств"
+"$operation_step_authorize": "Подтвердите, чтобы завершить"
+"$operation_step_withdraw": "В пути"
+"$operation_step_order": "Размещаем ордер"
+"$operation_nothing_spent": "Ничего не потрачено"
+"$operation_check_activity": "Проверьте историю кошелька"
+"$operation_check_positions": "Проверьте свои позиции"
+"$operation_withdrawing_title": "Вывод %amount%"
+"$operation_withdrawn_title": "Выведено %amount%"
+"$operation_withdrawal_failed_title": "Не удалось вывести %amount%"
+"$operation_live_activity_needs_confirmation": "Нужно ваше подтверждение"
+"$operation_live_activity_stopped": "Остановлено"
+"$operation_live_activity_open_app": "Откройте приложение, чтобы продолжить"
+"$perps_receive_estimate_hint": "Оценка: %amount%. Итоговая сумма зависит от цены исполнения."
+$card_actions_full_kept_hint: Часть мест занята действиями, недоступными на этом кошельке
+"$perps_activity_partially_liquidated": "Частичная ликвидация %asset%"
+"Position Partially Liquidated": "Позиция частично ликвидирована"
+"$perps_partially_liquidated_title": "Часть позиции закрыта автоматически."
+"$agent_support_media_warning_title": "Отправить в поддержку?"
+"$agent_support_media_warning": "Убедитесь, что на фото и видео не видно вашей секретной фразы или приватных ключей."
+"$agent_support_secret_phrase_warning_title": "Секретная фраза в сообщении"
+"$agent_support_secret_phrase_warning": "Похоже, в сообщении есть секретная фраза. Поддержка никогда её не попросит, а перед отправкой фраза будет удалена."
+"$agent_support_send_anyway": "Всё равно отправить"
+"$agent_support_safety_notice": "Поддержка никогда не попросит вашу секретную фразу или приватные ключи."
+"$agent_support_close": "Закрыть обращение"
+"$agent_support_close_confirm_title": "Закрыть обращение?"
+"$agent_support_close_confirm_text": "Поддержка перестанет отвечать в этом чате, а ваши следующие сообщения получит агент."
+"$agent_support_close_failed": "Не удалось закрыть обращение. Попробуйте ещё раз."
+"$agent_support_closed_user": "Вы закрыли обращение"
+"$agent_support_rating_title": "Как вам помогла поддержка?"
+"$agent_support_rating_thanks": "Спасибо за оценку"
+"$shake_to_report": "Встряхнуть, чтобы сообщить о проблеме"
+"$shake_to_report_description": "Встряхните телефон, чтобы сообщить о проблеме в поддержку со снимком экрана."
+"$agent_support_report_title": "Сообщить о проблеме?"
+"$agent_support_report_screenshot": "К сообщению будет приложен снимок этого экрана. Его можно удалить перед отправкой."
+"$agent_support_report_action": "Сообщить"
+"$agent_support_reply_minutes": "Поддержка обычно отвечает в течение %minutes% мин"
+"$agent_support_back_at": "Поддержка вернётся в %time%"
+"$agent_support_private_key_warning_title": "Приватный ключ в сообщении"
+"$agent_support_private_key_warning": "Похоже, в сообщении есть приватный ключ. Поддержка никогда его не попросит, а тот, у кого он есть, распоряжается вашим кошельком. Отправляйте, только если это хеш транзакции."
+"Current Price": "Текущая цена"
+"$perps_current_price_hint": "Текущая маркировочная цена актива, по которой рассчитывается прибыль или убыток вашей позиции."
+"$perps_chart_entry": "Вход"
+"$perps_chart_liquidation": "Ликв."
+$try_again_in_seconds:
+  zeroValue: "Попробуйте снова через %count% секунд"
+  oneValue: "Попробуйте снова через %count% секунду"
+  fewValue: "Попробуйте снова через %count% секунды"
+  manyValue: "Попробуйте снова через %count% секунд"
+$try_again_in_minutes:
+  zeroValue: "Попробуйте снова через %count% минут"
+  oneValue: "Попробуйте снова через %count% минуту"
+  fewValue: "Попробуйте снова через %count% минуты"
+  manyValue: "Попробуйте снова через %count% минут"
+$qday_foreign_keys_error: "Эта транзакция регистрирует запасные ключи, которые создал не ваш кошелёк. Она не подписана."
+$qday_signing_data: "Публикация запасных ключей"
+$qday_bound_wallet: "Кошелёк, к которому привязаны ключи"
+$qday_raw_boc: "Показать сообщение в формате BoC"
+Quantum Readiness: Квантовая готовность
+Prepare Wallet: Подготовить кошелёк
+$qp_status_ready: "Готово"
+$qp_ready_title: "Всё готово"
+$qp_not_ready_title: "Запасные ключи для\u00A0вашего TON-кошелька"
+$qp_lead: "Квантовые технологии развиваются. А вместе с ними — и способы защиты вашего TON-кошелька."
+$qp_fact_once: "Приложение создаст два запасных ключа"
+$qp_fact_same: "Адрес кошелька останется прежним"
+$qp_fact_phrase: "Секретная фраза не изменится"
+$qp_ready_nothing: "Отпечатки двух запасных ключей записаны в блокчейн. Продолжайте пользоваться кошельком как обычно."
+$qp_history: "Показать в истории"
+$qp_record_hash: "Хеш записи"
+$qp_blog: "Как это работает"
+$qp_scam_note: "Если кто-то просит её для квантовой защиты, это мошенники."
+$qp_banner_title: "Подготовьте TON-кошелёк к\u00A0квантовому переходу"
+$qp_banner_text: "Запасные ключи для вашего TON-кошелька. Адрес и средства останутся прежними."
+$qp_status_not_ready: "Не готово"
+$qp_status_pending: "Ожидание"
+$qp_slow_title: "Дольше обычного"
+$qp_slow_text: "Обычно TON подтверждает примерно за секунду. Запись отправлена, статус можно проверить позже в настройках."
+$qp_expired: "Не удалось подтвердить запись в сети"
+$qp_already: "Запись уже была в сети, комиссия не понадобилась."
+$qp_not_eligible: "Этот кошелёк сейчас не может добавить запасной ключ"
+$qp_no_funds: "Не хватает GRAM на комиссию"
+$qp_no_phrase: "Вводить секретную фразу не нужно."
+$qp_failed_title: "Кошелёк пока не готов"
+$qp_failed_text: "Кошелёк и адрес не изменились. Можно попробовать ещё раз сейчас или позже."
+$qp_step_keys: "Запасные ключи созданы"
+$qp_step_keys_creating: "Создаём запасные ключи"
+$qp_step_sending: "Отправляем транзакцию"
+$qp_step_sent: "Транзакция отправлена"
+$qp_step_confirming: "Сеть TON подтверждает"
+$qp_adding: "Готовим кошелёк…"
+$qp_added: "Добавлено"
+$qp_reason: "Причина"
+$qp_needed_balance: "Нужно на балансе"
+Add Funds: "Пополнить"
+$wallet_storage_full: Недостаточно места для данных кошелька.
+$qp_pending: "Ждём сеть TON"
+$qp_ml_hash_info: "Отпечаток первого запасного ключа. По нему можно проверить подлинность ключа."
+$qp_slh_hash_info: "Отпечаток второго запасного ключа. Для дополнительной надёжности этот ключ создан с помощью другого алгоритма."
+$qp_history_added: "Запись добавлена"
+$qp_history_not_added: "Запись не добавлена"
+$qp_history_added_short: "Добавлена"
+$qp_mismatch: "Резервные ключи в сети не совпадают с ключами из секретной фразы этого кошелька."
+$qp_unsupported_version: "Кошелёк не поддерживает формат резервных ключей, опубликованных в сети."
+"Most active users get %percent% off their first %card%. Trade or stake to qualify for next time!": "%card%: самые активные пользователи получают скидку %percent% на первую карту. Торгуйте или стейкайте, чтобы получить её в следующий раз!"
+"$mint_countdown_years": " г"
+"$mint_countdown_months": " мес"
+"$mint_countdown_days": " д"
+"$mint_countdown_hours": " ч"
+"$mint_countdown_minutes": " мин"
+Standard Card: Стандартная карта
+Silver Card: Серебряная карта
+Gold Card: Золотая карта
+Platinum Card: Платиновая карта
+Black Card: Чёрная карта
+"$mint_card_awaiting_previous_fee": "Ваш предыдущий перевод с комиссией в токене ещё в пути. Попробуйте снова, когда он завершится."
+"$mint_card_insufficient_for_gasless_fee": "На балансе хватает на карту, но не на комиссию сети %fee% сверху."
+$mint_card_top_up_token: Для минта карты нужно пополнить баланс %token%.

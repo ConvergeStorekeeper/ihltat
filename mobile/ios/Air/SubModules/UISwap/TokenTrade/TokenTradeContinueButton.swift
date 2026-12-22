@@ -1,0 +1,4 @@
+import UIComponents
+
+typealias TokenTradeContinueButton = NativeTradeContinueButton
+typealias TokenTradeButtonTitleView = NativeTradeButtonTitleView

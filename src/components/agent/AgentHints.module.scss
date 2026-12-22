@@ -1,0 +1,86 @@
+@use "../../styles/mixins";
+
+// The suggestions of an empty chat rise into place over the composer and drop away as the chat starts, as on mobile
+.wrapper {
+  transform: translateY(1.625rem);
+
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  align-items: flex-start;
+
+  // Together with the list padding this lines the hints up with the bubble body, past the tail
+  padding-inline-start: 0.5rem;
+
+  opacity: 0;
+
+  &:global(.open) {
+    transform: none;
+    opacity: 1;
+  }
+
+  @include mixins.transition("opacity 250ms ease-in-out, transform 250ms ease-in-out");
+}
+
+// As the chat's first question comes, the hints leave where they stood, out of the list's flow, so that the question
+// neither pushes them away nor moves on them
+.wrapperLeaving {
+  position: absolute;
+}
+
+// The Agent's spinning top, at half its speed
+.icon {
+  width: 2.625rem;
+  height: 2.625rem;
+  margin-bottom: 0.75rem;
+  margin-inline-start: 0.125rem;
+}
+
+// The flat mark, where the 3D top is not drawn, leans slowly from side to side
+.iconMark {
+  transform-origin: 50% 85%;
+  animation: agent-hints-mark-wobble 2.1s ease-in-out infinite alternate;
+
+  :global(html.animation-level-0) & {
+    animation: none;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    animation: none;
+  }
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  align-items: flex-start;
+
+  max-width: 100%;
+}
+
+@keyframes agent-hints-mark-wobble {
+  0% {
+    transform: rotate(-9deg);
+  }
+
+  100% {
+    transform: rotate(9deg);
+  }
+}
+
+// Contact Support's headset leads its label, as the arrow leads a follow-up's, in the label's first color. It stands on
+// the middle of the label's capitals, which sit 2 px under the middle of its line.
+.supportIcon {
+  flex-shrink: 0;
+
+  width: 1rem;
+  height: 1rem;
+  margin-top: 0.125rem;
+
+  color: #005DAF;
+
+  :global(html.theme-dark) & {
+    color: #6DADE6;
+  }
+}

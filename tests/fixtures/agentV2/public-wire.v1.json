@@ -1,0 +1,6033 @@
+{
+  "schemaVersion": 1,
+  "fixtures": [
+    {
+      "schema": "AgentSupportStreamEventV2",
+      "valid": [
+        { "type": "ready" },
+        { "type": "support_changed", "threadId": "11111111-1111-4111-8111-111111111111" },
+        { "type": "heartbeat" }
+      ],
+      "invalid": [
+        { "type": "support_changed" },
+        { "type": "support_changed", "threadId": "invalid" },
+        { "type": "support_changed", "threadId": "11111111-1111-4111-8111-111111111111", "text": "Private reply" }
+      ]
+    },
+    {
+      "schema": "AgentNewsFeedRequestV2",
+      "valid": [
+        {
+          "locale": "ru"
+        },
+        {
+          "locale": "en",
+          "cursor": "2026-10-19T09:00:00.000Z:42=="
+        },
+        {
+          "locale": "ru",
+          "digestHour": 21,
+          "timeZone": "Europe/Moscow"
+        },
+        {
+          "locale": "ru",
+          "digestHour": 21,
+          "digestMinute": 45,
+          "timeZone": "Asia/Kolkata"
+        }
+      ],
+      "invalid": [
+        {
+          "locale": "de"
+        },
+        {
+          "locale": "en",
+          "cursor": ""
+        },
+        {
+          "locale": "ru",
+          "limit": 10
+        },
+        {
+          "locale": "ru",
+          "digestHour": 21
+        },
+        {
+          "locale": "ru",
+          "timeZone": "Europe/Moscow"
+        },
+        {
+          "locale": "ru",
+          "digestHour": 24,
+          "timeZone": "Europe/Moscow"
+        },
+        {
+          "locale": "ru",
+          "digestHour": 21,
+          "digestMinute": 10,
+          "timeZone": "Europe/Moscow"
+        },
+        {
+          "locale": "ru",
+          "digestMinute": 15,
+          "timeZone": "Europe/Moscow"
+        }
+      ]
+    },
+    {
+      "schema": "AgentNewsFeedPageV2",
+      "valid": [
+        {
+          "protocolVersion": 4,
+          "locale": "en",
+          "items": [
+            {
+              "eventId": 42,
+              "deliveredAt": "2026-10-19T09:00:00.000Z",
+              "headline": "TON network update",
+              "body": "The latest **network update** is available.\n\nRead the release notes for details.",
+              "imageUrl": "https://pulse.mytonwallet.org/images/42.jpg",
+              "sources": [
+                {
+                  "name": "TON Blog",
+                  "url": "https://blog.ton.org/network-update"
+                },
+                {
+                  "url": "https://mytonwallet.io/news/network-update"
+                }
+              ],
+              "discussion": {
+                "threadId": "33333333-3333-4333-8333-333333333333",
+                "icon": "📰"
+              },
+              "discussionNaming": {
+                "title": "Network update",
+                "icon": "📰",
+                "followups": ["What changed?"]
+              }
+            },
+            {
+              "eventId": 41,
+              "deliveredAt": "2026-10-19T08:00:00.000Z",
+              "headline": "Wallet update",
+              "body": "A new wallet release is available.",
+              "sources": [
+                {
+                  "url": "https://mytonwallet.io/news/wallet-update"
+                }
+              ]
+            }
+          ],
+          "digests": [
+            {
+              "id": "en:2026-10-19T09:00:00.000Z",
+              "deliveredAt": "2026-10-19T09:00:00.000Z",
+              "top": [
+                {
+                  "eventId": 42,
+                  "headline": "TON network update",
+                  "imageUrl": "https://pulse.mytonwallet.org/images/42.jpg"
+                },
+                {
+                  "eventId": 43,
+                  "headline": "Bitcoin reaches a new high"
+                }
+              ],
+              "total": 2,
+              "discussion": {
+                "threadId": "44444444-4444-4444-8444-444444444444",
+                "icon": "🗞️"
+              },
+              "discussionFollowups": ["What changed in the TON network?", "Why did Bitcoin reach a new high?"]
+            }
+          ]
+        },
+        {
+          "protocolVersion": 4,
+          "locale": "en",
+          "items": [],
+          "digests": [
+            {
+              "id": "en:2026-10-20T09:00:00.000Z",
+              "deliveredAt": "2026-10-20T09:00:00.000Z",
+              "top": [
+                { "eventId": 44, "headline": "TON network update" },
+                { "eventId": 45, "headline": "Bitcoin reaches a new high" },
+                { "eventId": 46, "headline": "A new wallet release" }
+              ],
+              "total": 3,
+              "discussionFollowups": [
+                "What changed in the TON network?",
+                "Why did Bitcoin reach a new high?",
+                "What does the new wallet release add?"
+              ]
+            }
+          ]
+        },
+        {
+          "protocolVersion": 4,
+          "locale": "ru",
+          "items": []
+        }
+      ],
+      "invalid": [
+        {
+          "protocolVersion": 4,
+          "locale": "en",
+          "items": [
+            {
+              "eventId": 42,
+              "deliveredAt": "2026-10-19T09:00:00.000Z",
+              "headline": "TON network update",
+              "body": "The latest network update is available.",
+              "sources": [],
+              "discussion": {
+                "threadId": "not-a-thread"
+              }
+            }
+          ]
+        },
+        {
+          "protocolVersion": 4,
+          "locale": "ru",
+          "items": [],
+          "nextCursor": ""
+        },
+        {
+          "protocolVersion": 4,
+          "locale": "en",
+          "items": [],
+          "digests": [
+            {
+              "id": "en:2026-10-19T09:00:00.000Z",
+              "deliveredAt": "2026-10-19T09:00:00.000Z",
+              "top": [{ "eventId": 42, "headline": "TON network update" }],
+              "total": 1,
+              "discussionFollowups": []
+            }
+          ]
+        },
+        {
+          "protocolVersion": 4,
+          "locale": "en",
+          "items": [],
+          "digests": [
+            {
+              "id": "en:2026-10-20T09:00:00.000Z",
+              "deliveredAt": "2026-10-20T09:00:00.000Z",
+              "top": [
+                { "eventId": 44, "headline": "TON network update" },
+                { "eventId": 45, "headline": "Bitcoin reaches a new high" },
+                { "eventId": 46, "headline": "A new wallet release" },
+                { "eventId": 47, "headline": "Fees fall on the network" }
+              ],
+              "total": 4,
+              "discussionFollowups": [
+                "What changed in the TON network?",
+                "Why did Bitcoin reach a new high?",
+                "What does the new wallet release add?",
+                "Why did the fees fall?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schema": "AgentUserQuotaResponseV2",
+      "valid": [
+        {
+          "protocolVersion": 4,
+          "quota": {
+            "limit": 20,
+            "used": 7,
+            "remaining": 13,
+            "resetAt": "2026-07-30T00:00:00.000Z"
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "quota": {
+            "limit": 20,
+            "used": 20,
+            "remaining": 0,
+            "resetAt": "2026-07-30T00:00:00.000Z"
+          }
+        }
+      ],
+      "invalid": [
+        {
+          "protocolVersion": 4,
+          "quota": {
+            "limit": 0,
+            "used": 0,
+            "remaining": 0,
+            "resetAt": "2026-07-30T00:00:00.000Z"
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "quota": {
+            "limit": 20,
+            "used": 7,
+            "remaining": 13,
+            "resetAt": "tomorrow"
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "quota": {
+            "limit": 20,
+            "used": 7,
+            "remaining": 13,
+            "resetAt": "2026-07-30T00:00:00.000Z",
+            "scope": "wallet"
+          }
+        }
+      ]
+    },
+    {
+      "schema": "AgentStakeActionV2",
+      "valid": [
+        {
+          "id": "92919191-9191-4191-8191-919191919191",
+          "schemaVersion": 2,
+          "kind": "stake",
+          "labelCode": "open_staking",
+          "effect": "open_staking",
+          "contextBinding": {
+            "sessionId": "92929292-9292-4292-8292-929292929292",
+            "revision": 4,
+            "activeAccountRef": "account_current"
+          },
+          "productId": "liquid",
+          "asset": {
+            "tokenId": "ton:native",
+            "chain": "ton",
+            "symbol": "TON",
+            "name": "Toncoin",
+            "decimals": 9
+          },
+          "amount": {
+            "kind": "exact",
+            "value": "10"
+          },
+          "localDraftRequired": false,
+          "requiresConfirmation": false
+        },
+        {
+          "id": "92919191-9191-4191-8191-919191919192",
+          "schemaVersion": 2,
+          "kind": "stake",
+          "labelCode": "open_staking",
+          "effect": "open_staking",
+          "contextBinding": {
+            "sessionId": "92929292-9292-4292-8292-929292929292",
+            "revision": 4,
+            "activeAccountRef": "account_current"
+          },
+          "productId": "ethena",
+          "asset": {
+            "tokenId": "ton:EQAIb6KmdfdDR7CN1GBqVJuP25iCnLKCvBlJ07Evuu2dzP5f",
+            "chain": "ton",
+            "symbol": "USDe",
+            "decimals": 6
+          },
+          "amount": {
+            "kind": "all"
+          },
+          "localDraftRequired": false,
+          "requiresConfirmation": false
+        }
+      ],
+      "invalid": [
+        {
+          "id": "92919191-9191-4191-8191-919191919193",
+          "schemaVersion": 2,
+          "kind": "stake",
+          "labelCode": "open_staking",
+          "effect": "open_staking",
+          "contextBinding": {
+            "sessionId": "92929292-9292-4292-8292-929292929292",
+            "revision": 4,
+            "activeAccountRef": "account_current"
+          },
+          "productId": "liquid",
+          "asset": {
+            "tokenId": "ton:native",
+            "chain": "ton",
+            "symbol": "TON",
+            "decimals": 9
+          },
+          "amount": {
+            "kind": "exact",
+            "value": "all"
+          },
+          "localDraftRequired": false,
+          "requiresConfirmation": false
+        }
+      ]
+    },
+    {
+      "schema": "AgentSwapActionV2",
+      "valid": [
+        {
+          "id": "93939393-9393-4393-8393-939393939393",
+          "schemaVersion": 2,
+          "kind": "swap",
+          "labelCode": "open_swap",
+          "effect": "open_swap",
+          "contextBinding": {
+            "sessionId": "95959595-9595-4595-8595-959595959595",
+            "revision": 5,
+            "activeAccountRef": "account_current"
+          },
+          "sourceAsset": {
+            "tokenId": "ton:native",
+            "chain": "ton",
+            "symbol": "TON",
+            "name": "Toncoin",
+            "decimals": 9
+          },
+          "destinationAsset": {
+            "tokenId": "ton:EQCxE6mUtQJKFnGfaROTKOt1lZbDiiX1kCixRv7Nw2Id_sDs",
+            "chain": "ton",
+            "symbol": "USDT",
+            "name": "Tether USD",
+            "decimals": 6
+          },
+          "amount": {
+            "value": "10",
+            "valueType": "decimal",
+            "side": "source"
+          },
+          "localDraftRequired": false,
+          "requiresConfirmation": false,
+          "url": "https://my.tt/swap?in=toncoin&out=usdton&amount=10"
+        },
+        {
+          "id": "93939393-9393-4393-8393-939393939393",
+          "schemaVersion": 2,
+          "kind": "swap",
+          "labelCode": "open_swap",
+          "effect": "open_swap",
+          "contextBinding": {
+            "sessionId": "95959595-9595-4595-8595-959595959595",
+            "revision": 5,
+            "activeAccountRef": "account_current"
+          },
+          "destinationAsset": {
+            "tokenId": "tron:native",
+            "chain": "tron",
+            "symbol": "TRX",
+            "name": "Tron",
+            "decimals": 6
+          },
+          "localDraftRequired": false,
+          "requiresConfirmation": false,
+          "url": "https://my.tt/swap?out=trx"
+        }
+      ],
+      "invalid": [
+        {
+          "id": "93939393-9393-4393-8393-939393939393",
+          "schemaVersion": 2,
+          "kind": "swap",
+          "labelCode": "open_swap",
+          "effect": "open_swap",
+          "contextBinding": {
+            "sessionId": "95959595-9595-4595-8595-959595959595",
+            "revision": 5,
+            "activeAccountRef": "account_current"
+          },
+          "sourceAsset": {
+            "tokenId": "ton:native",
+            "chain": "ton",
+            "symbol": "TON"
+          },
+          "destinationAsset": {
+            "tokenId": "ton:EQCxE6mUtQJKFnGfaROTKOt1lZbDiiX1kCixRv7Nw2Id_sDs",
+            "chain": "ton",
+            "symbol": "USDT"
+          },
+          "amount": {
+            "value": "10",
+            "valueType": "decimal",
+            "side": "source"
+          },
+          "localDraftRequired": false,
+          "requiresConfirmation": false
+        },
+        {
+          "id": "93939393-9393-4393-8393-939393939393",
+          "schemaVersion": 1,
+          "kind": "swap",
+          "labelCode": "open_swap",
+          "effect": "open_swap",
+          "contextBinding": {
+            "sessionId": "95959595-9595-4595-8595-959595959595",
+            "revision": 5,
+            "activeAccountRef": "account_current"
+          },
+          "sourceAsset": {
+            "tokenId": "ton:native",
+            "chain": "ton",
+            "symbol": "TON"
+          },
+          "destinationAsset": {
+            "tokenId": "ton:EQCxE6mUtQJKFnGfaROTKOt1lZbDiiX1kCixRv7Nw2Id_sDs",
+            "chain": "ton",
+            "symbol": "USDT"
+          },
+          "amount": {
+            "value": "10",
+            "valueType": "decimal",
+            "side": "source"
+          },
+          "url": "https://my.tt/swap?in=toncoin&out=usdton&amount=10",
+          "localDraftRequired": false,
+          "requiresConfirmation": false
+        },
+        {
+          "id": "93939393-9393-4393-8393-939393939393",
+          "schemaVersion": 2,
+          "kind": "swap",
+          "labelCode": "open_swap",
+          "effect": "open_swap",
+          "contextBinding": {
+            "sessionId": "95959595-9595-4595-8595-959595959595",
+            "revision": 5,
+            "activeAccountRef": "account_current"
+          },
+          "destinationAsset": {
+            "tokenId": "tron:native",
+            "chain": "tron",
+            "symbol": "TRX",
+            "name": "Tron",
+            "decimals": 6
+          },
+          "localDraftRequired": false,
+          "requiresConfirmation": false,
+          "url": "https://my.tt/swap?out=trx",
+          "amount": {
+            "value": "1",
+            "valueType": "decimal",
+            "side": "source"
+          }
+        }
+      ]
+    },
+    {
+      "schema": "AgentAvailabilityResponseV2",
+      "valid": [
+        {
+          "protocolVersion": 4,
+          "state": "available"
+        },
+        {
+          "protocolVersion": 4,
+          "state": "capacity_exhausted"
+        },
+        {
+          "protocolVersion": 4,
+          "state": "capacity_exhausted",
+          "resetAt": "2026-07-29T18:00:00.000Z"
+        }
+      ],
+      "invalid": [
+        {
+          "protocolVersion": 4,
+          "state": "available",
+          "resetAt": "2026-07-29T18:00:00.000Z"
+        },
+        {
+          "protocolVersion": 4,
+          "state": "capacity_exhausted",
+          "resetAt": "not-a-timestamp"
+        },
+        {
+          "protocolVersion": 4,
+          "state": "capacity_exhausted",
+          "provider": "anthropic"
+        }
+      ]
+    },
+    {
+      "schema": "AgentCapabilities",
+      "valid": [
+        {
+          "protocolVersion": 4,
+          "supportedActions": [],
+          "features": []
+        },
+        {
+          "protocolVersion": 4,
+          "supportedActions": [
+            "send",
+            "receive",
+            "openDapp"
+          ],
+          "features": [
+            "followups",
+            "walletDirectory"
+          ]
+        },
+        {
+          "protocolVersion": 4,
+          "supportedActions": [
+            "openDapp"
+          ],
+          "features": [
+            "followups"
+          ],
+          "builtinDapps": [
+            {
+              "name": "Buy with card",
+              "url": "mtw://buy-with-card?chain=ton&provider=moonpay"
+            }
+          ]
+        },
+        {
+          "protocolVersion": 4,
+          "supportedActions": [],
+          "features": [
+            "followups",
+            "walletDirectory",
+            "sendRecipientWithoutAsset"
+          ]
+        }
+      ],
+      "invalid": [
+        {
+          "protocolVersion": 4,
+          "supportedActions": []
+        },
+        {
+          "protocolVersion": 4,
+          "supportedActions": [
+            "legacyWidget"
+          ],
+          "features": []
+        },
+        {
+          "protocolVersion": 4,
+          "supportedActions": [],
+          "features": [
+            "runActivity"
+          ]
+        },
+        {
+          "protocolVersion": 4,
+          "supportedActions": [],
+          "features": [],
+          "supportedEventTypes": [
+            "run_start"
+          ]
+        }
+      ]
+    },
+    {
+      "schema": "AgentMessageErrorV2",
+      "valid": [
+        {
+          "code": "agent_capacity_exhausted",
+          "retryable": true
+        },
+        {
+          "code": "agent_capacity_exhausted",
+          "retryable": true,
+          "retryAfterMs": 60000,
+          "resetAt": "2026-07-29T18:00:00.000Z"
+        },
+        {
+          "code": "news_unavailable",
+          "retryable": true
+        }
+      ],
+      "invalid": [
+        {
+          "code": "agent_capacity_exhausted",
+          "userMessage": "Agent request limit reached",
+          "retryable": false
+        },
+        {
+          "code": "provider_error",
+          "userMessage": "Agent is temporarily unavailable.",
+          "retryable": true,
+          "resetAt": "2026-07-29T18:00:00.000Z"
+        },
+        {
+          "code": "news_unavailable",
+          "retryable": false
+        }
+      ]
+    },
+    {
+      "schema": "AgentErrorEvent",
+      "valid": [
+        {
+          "type": "error",
+          "protocolVersion": 4,
+          "runId": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+          "sequence": 2,
+          "code": "agent_capacity_exhausted",
+          "retryable": true,
+          "messageId": "bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb",
+          "retryAfterMs": 60000
+        }
+      ],
+      "invalid": [
+        {
+          "type": "error",
+          "protocolVersion": 4,
+          "runId": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+          "sequence": 2,
+          "code": "agent_capacity_exhausted",
+          "userMessage": "Agent request limit reached",
+          "retryable": false
+        },
+        {
+          "type": "error",
+          "protocolVersion": 4,
+          "runId": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+          "sequence": 2,
+          "code": "provider_error",
+          "userMessage": "Agent is temporarily unavailable.",
+          "retryable": true,
+          "retryAfterMs": 60000
+        }
+      ]
+    },
+    {
+      "schema": "AgentDeviceTokenIssueRequestV2",
+      "valid": [
+        {
+          "protocolVersion": 4,
+          "deviceId": "11111111-1111-4111-8111-111111111111"
+        },
+        {
+          "protocolVersion": 4,
+          "deviceId": "11111111-1111-4111-8111-111111111111",
+          "context": {
+            "platform": "ios",
+            "client": "native",
+            "appName": "My Wallet",
+            "appVersion": "26.10.5"
+          }
+        }
+      ],
+      "invalid": [
+        {
+          "protocolVersion": 4,
+          "deviceId": "not-a-uuid",
+          "clientOperationId": "22222222-2222-4222-8222-222222222222"
+        },
+        {
+          "protocolVersion": 4,
+          "deviceId": "11111111-1111-4111-8111-111111111111",
+          "context": {
+            "platform": "ios",
+            "lang": "en"
+          }
+        }
+      ]
+    },
+    {
+      "schema": "AgentThreadCreateRequestV2",
+      "valid": [
+        {
+          "protocolVersion": 4
+        },
+        {
+          "protocolVersion": 4,
+          "news": {
+            "eventId": 1,
+            "locale": "ru"
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "news": {
+            "eventId": 2147483647,
+            "locale": "en"
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "digest": {
+            "id": "ru:2026-11-04T08:00:00.000Z"
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "digest": {
+            "id": "ru:2026-11-04T08:00:00.000Z",
+            "followup": "Что изменилось в сети TON?"
+          }
+        }
+      ],
+      "invalid": [
+        {
+          "protocolVersion": 4,
+          "digest": {
+            "id": "ru:2026-11-04T08:00:00.000Z",
+            "followup": "What else happened?\n"
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "news": {
+            "eventId": 0,
+            "locale": "ru"
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "news": {
+            "eventId": 2147483648,
+            "locale": "en"
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "news": {
+            "eventId": 1.5,
+            "locale": "en"
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "news": {
+            "eventId": "42",
+            "locale": "en"
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "news": {
+            "eventId": 42,
+            "locale": "de"
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "news": {
+            "eventId": 42
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "news": {
+            "locale": "ru"
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "news": {
+            "eventId": 42,
+            "locale": "en",
+            "headline": "Untrusted title"
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "news": {
+            "eventId": 42,
+            "locale": "ru"
+          },
+          "digest": {
+            "id": "ru:2026-11-04T08:00:00.000Z"
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "digest": {}
+        },
+        {
+          "protocolVersion": 4,
+          "digest": {
+            "id": "ru:2026-11-04T08:00:00.000Z",
+            "headline": "Untrusted title"
+          }
+        }
+      ]
+    },
+    {
+      "schema": "AgentThreadNewsCardV2",
+      "valid": [
+        {
+          "eventId": 42,
+          "headline": "TON network update",
+          "excerpt": "The update improves network performance.",
+          "body": "The latest **network update** is available.\n\nRead the release notes for details.",
+          "sources": [
+            {
+              "name": "TON Blog",
+              "url": "https://blog.ton.org/network-update"
+            },
+            {
+              "url": "https://mytonwallet.io/news/network-update"
+            }
+          ],
+          "imageUrl": "https://pulse.mytonwallet.org/images/42.jpg",
+          "publishedAt": "2026-10-19T09:00:00.000Z",
+          "source": "MyPulse News"
+        },
+        {
+          "eventId": 42,
+          "headline": "TON network update",
+          "excerpt": "The update improves network performance.",
+          "imageUrl": "https://pulse.mytonwallet.org/images/42.jpg",
+          "publishedAt": "2026-10-19T09:00:00.000Z",
+          "source": "MyPulse News"
+        },
+        {
+          "eventId": 42,
+          "headline": "TON network update",
+          "publishedAt": "2026-10-19T09:00:00.000Z"
+        },
+        {
+          "eventId": 42,
+          "headline": "TON network update",
+          "excerpt": "The update improves network performance.",
+          "body": "",
+          "sources": [],
+          "imageUrl": "https://pulse.mytonwallet.org/images/42.jpg",
+          "publishedAt": "2026-10-19T09:00:00.000Z",
+          "source": "MyPulse News"
+        }
+      ],
+      "invalid": [
+        {
+          "headline": "TON network update",
+          "publishedAt": "2026-10-19T09:00:00.000Z"
+        },
+        {
+          "eventId": 42,
+          "headline": "TON network update",
+          "excerpt": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "imageUrl": "https://pulse.mytonwallet.org/images/42.jpg",
+          "publishedAt": "2026-10-19T09:00:00.000Z",
+          "source": "MyPulse News"
+        },
+        {
+          "eventId": 42,
+          "headline": "TON network update",
+          "excerpt": "The update improves network performance.",
+          "body": 42,
+          "sources": [
+            {
+              "name": "TON Blog",
+              "url": "https://blog.ton.org/network-update"
+            },
+            {
+              "url": "https://mytonwallet.io/news/network-update"
+            }
+          ],
+          "imageUrl": "https://pulse.mytonwallet.org/images/42.jpg",
+          "publishedAt": "2026-10-19T09:00:00.000Z",
+          "source": "MyPulse News"
+        },
+        {
+          "eventId": 42,
+          "headline": "TON network update",
+          "excerpt": "The update improves network performance.",
+          "body": "The latest **network update** is available.\n\nRead the release notes for details.",
+          "sources": [
+            {
+              "url": ""
+            }
+          ],
+          "imageUrl": "https://pulse.mytonwallet.org/images/42.jpg",
+          "publishedAt": "2026-10-19T09:00:00.000Z",
+          "source": "MyPulse News"
+        },
+        {
+          "eventId": 42,
+          "headline": "TON network update",
+          "excerpt": "The update improves network performance.",
+          "body": "The latest **network update** is available.\n\nRead the release notes for details.",
+          "sources": [
+            {
+              "url": "https://blog.ton.org/network-update",
+              "name": ""
+            }
+          ],
+          "imageUrl": "https://pulse.mytonwallet.org/images/42.jpg",
+          "publishedAt": "2026-10-19T09:00:00.000Z",
+          "source": "MyPulse News"
+        },
+        {
+          "eventId": 42,
+          "headline": "TON network update",
+          "excerpt": "The update improves network performance.",
+          "body": "The latest **network update** is available.\n\nRead the release notes for details.",
+          "sources": [
+            {
+              "url": "https://blog.ton.org/network-update",
+              "unknown": true
+            }
+          ],
+          "imageUrl": "https://pulse.mytonwallet.org/images/42.jpg",
+          "publishedAt": "2026-10-19T09:00:00.000Z",
+          "source": "MyPulse News"
+        }
+      ]
+    },
+    {
+      "schema": "AgentThreadDigestCardV2",
+      "valid": [
+        {
+          "id": "ru:2026-11-04T08:00:00.000Z",
+          "windowEnd": "2026-11-04T08:00:00.000Z",
+          "total": 24,
+          "top": [
+            {
+              "eventId": 42,
+              "headline": "TON network update",
+              "imageUrl": "https://pulse.mytonwallet.org/images/42.jpg"
+            },
+            {
+              "eventId": 43,
+              "headline": "Bitcoin reaches a new high"
+            }
+          ]
+        }
+      ],
+      "invalid": [
+        {
+          "id": "ru:2026-11-04T08:00:00.000Z",
+          "windowEnd": "2026-11-04T08:00:00.000Z",
+          "total": 24,
+          "top": []
+        },
+        {
+          "id": "ru:2026-11-04T08:00:00.000Z",
+          "windowEnd": "2026-11-04T08:00:00.000Z",
+          "total": 0,
+          "top": [
+            {
+              "eventId": 42,
+              "headline": "TON network update"
+            },
+            {
+              "eventId": 43,
+              "headline": "Bitcoin reaches a new high"
+            }
+          ]
+        },
+        {
+          "id": "ru:2026-11-04T08:00:00.000Z",
+          "windowEnd": "2026-11-04T08:00:00.000Z",
+          "total": 24,
+          "top": [
+            {
+              "eventId": 42
+            }
+          ]
+        },
+        {
+          "id": "ru:2026-11-04T08:00:00.000Z",
+          "total": 24,
+          "top": [
+            {
+              "eventId": 42,
+              "headline": "TON network update"
+            },
+            {
+              "eventId": 43,
+              "headline": "Bitcoin reaches a new high"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schema": "AgentThreadSummaryV2",
+      "valid": [
+        {
+          "id": "33333333-3333-4333-8333-333333333333",
+          "revision": 1,
+          "createdAt": "2026-07-12T00:00:00.000Z",
+          "updatedAt": "2026-07-12T00:00:00.000Z",
+          "lastActivityAt": "2026-07-12T00:00:00.000Z",
+          "messageCount": 0
+        },
+        {
+          "id": "33333333-3333-4333-8333-333333333333",
+          "revision": 4,
+          "createdAt": "2026-07-12T00:00:00.000Z",
+          "updatedAt": "2026-07-12T00:00:00.000Z",
+          "lastActivityAt": "2026-07-12T00:00:00.000Z",
+          "messageCount": 2,
+          "title": "Taxes 2026",
+          "hasCustomTitle": true,
+          "isPinned": true
+        },
+        {
+          "id": "33333333-3333-4333-8333-333333333333",
+          "revision": 1,
+          "createdAt": "2026-07-12T00:00:00.000Z",
+          "updatedAt": "2026-07-12T00:00:00.000Z",
+          "lastActivityAt": "2026-07-12T00:00:00.000Z",
+          "messageCount": 0,
+          "news": {
+            "eventId": 42,
+            "headline": "TON network update",
+            "excerpt": "The update improves network performance.",
+            "imageUrl": "https://pulse.mytonwallet.org/images/42.jpg",
+            "publishedAt": "2026-10-19T09:00:00.000Z",
+            "source": "MyPulse News"
+          }
+        },
+        {
+          "id": "33333333-3333-4333-8333-333333333333",
+          "revision": 1,
+          "createdAt": "2026-07-12T00:00:00.000Z",
+          "updatedAt": "2026-07-12T00:00:00.000Z",
+          "lastActivityAt": "2026-07-12T00:00:00.000Z",
+          "messageCount": 0,
+          "news": {
+            "eventId": 42,
+            "headline": "TON network update",
+            "publishedAt": "2026-10-19T09:00:00.000Z"
+          }
+        },
+        {
+          "id": "33333333-3333-4333-8333-333333333333",
+          "revision": 2,
+          "createdAt": "2026-10-19T09:00:00.000Z",
+          "updatedAt": "2026-10-19T09:00:00.000Z",
+          "lastActivityAt": "2026-10-19T09:00:00.000Z",
+          "messageCount": 1,
+          "title": "TON network update",
+          "news": {
+            "eventId": 42,
+            "headline": "TON network update",
+            "excerpt": "The update improves network performance.",
+            "body": "The latest **network update** is available.\n\nRead the release notes for details.",
+            "sources": [
+              {
+                "name": "TON Blog",
+                "url": "https://blog.ton.org/network-update"
+              },
+              {
+                "url": "https://mytonwallet.io/news/network-update"
+              }
+            ],
+            "imageUrl": "https://pulse.mytonwallet.org/images/42.jpg",
+            "publishedAt": "2026-10-19T09:00:00.000Z",
+            "source": "MyPulse News"
+          }
+        },
+        {
+          "id": "33333333-3333-4333-8333-333333333333",
+          "revision": 5,
+          "createdAt": "2026-07-12T00:00:00.000Z",
+          "updatedAt": "2026-07-12T00:00:00.000Z",
+          "lastActivityAt": "2026-07-12T00:00:00.000Z",
+          "messageCount": 1,
+          "support": {
+            "state": "closed",
+            "lastOperatorMessageAt": "2026-10-28T09:00:00.000Z"
+          }
+        },
+        {
+          "id": "33333333-3333-4333-8333-333333333333",
+          "revision": 2,
+          "createdAt": "2026-11-04T09:00:00.000Z",
+          "updatedAt": "2026-11-04T09:00:00.000Z",
+          "lastActivityAt": "2026-11-04T09:00:00.000Z",
+          "messageCount": 1,
+          "digest": {
+            "id": "ru:2026-11-04T08:00:00.000Z",
+            "windowEnd": "2026-11-04T08:00:00.000Z",
+            "total": 24,
+            "top": [
+              {
+                "eventId": 42,
+                "headline": "TON network update",
+                "imageUrl": "https://pulse.mytonwallet.org/images/42.jpg"
+              },
+              {
+                "eventId": 43,
+                "headline": "Bitcoin reaches a new high"
+              }
+            ]
+          }
+        }
+      ],
+      "invalid": [
+        {
+          "id": "33333333-3333-4333-8333-333333333333",
+          "revision": 1,
+          "metadataRevision": 1,
+          "titleSource": "none",
+          "isPinned": false,
+          "isDefault": true,
+          "status": "active",
+          "title": "Legacy title",
+          "createdAt": "2026-07-12T00:00:00.000Z",
+          "updatedAt": "2026-07-12T00:00:00.000Z",
+          "lastActivityAt": "2026-07-12T00:00:00.000Z",
+          "messageCount": 0
+        },
+        {
+          "id": "33333333-3333-4333-8333-333333333333",
+          "revision": 1,
+          "createdAt": "2026-07-12T00:00:00.000Z",
+          "updatedAt": "2026-07-12T00:00:00.000Z",
+          "lastActivityAt": "2026-07-12T00:00:00.000Z",
+          "messageCount": 0,
+          "news": {
+            "headline": "TON network update",
+            "publishedAt": "2026-10-19T09:00:00.000Z"
+          }
+        },
+        {
+          "id": "33333333-3333-4333-8333-333333333333",
+          "revision": 1,
+          "createdAt": "2026-07-12T00:00:00.000Z",
+          "updatedAt": "2026-07-12T00:00:00.000Z",
+          "lastActivityAt": "2026-07-12T00:00:00.000Z",
+          "messageCount": 0,
+          "news": {
+            "eventId": 42,
+            "headline": "TON network update",
+            "excerpt": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+            "imageUrl": "https://pulse.mytonwallet.org/images/42.jpg",
+            "publishedAt": "2026-10-19T09:00:00.000Z",
+            "source": "MyPulse News"
+          }
+        }
+      ]
+    },
+    {
+      "schema": "AgentThreadListResponseV2",
+      "valid": [
+        {
+          "protocolVersion": 4,
+          "threads": [
+            {
+              "thread": {
+                "id": "33333333-3333-4333-8333-333333333333",
+                "revision": 4,
+                "createdAt": "2026-07-12T00:00:00.000Z",
+                "updatedAt": "2026-07-12T00:00:00.000Z",
+                "lastActivityAt": "2026-07-12T00:00:00.000Z",
+                "messageCount": 2,
+                "title": "Taxes 2026",
+                "hasCustomTitle": true,
+                "isPinned": true
+              },
+              "preview": "Your tax report is ready."
+            },
+            {
+              "thread": {
+                "id": "34343434-3434-4434-8434-343434343434",
+                "revision": 3,
+                "createdAt": "2026-07-12T00:00:00.000Z",
+                "updatedAt": "2026-07-12T00:00:00.000Z",
+                "lastActivityAt": "2026-07-12T00:00:00.000Z",
+                "messageCount": 2,
+                "title": "How do I buy TON?"
+              }
+            }
+          ],
+          "nextCursor": "eyJpc1Bpbm5lZCI6ZmFsc2UsImxhc3RBY3Rpdml0eUF0IjoiMjAyNi0wNy0xMlQwMDowMDowMC4wMDAwMDBaIiwiaWQiOiIzNDM0MzQzNC0zNDM0LTQ0MzQtODQzNC0zNDM0MzQzNDM0MzQifQ"
+        },
+        {
+          "protocolVersion": 4,
+          "threads": []
+        }
+      ],
+      "invalid": [
+        {
+          "protocolVersion": 4,
+          "threads": [
+            {
+              "thread": {
+                "id": "34343434-3434-4434-8434-343434343434",
+                "revision": 3,
+                "createdAt": "2026-07-12T00:00:00.000Z",
+                "updatedAt": "2026-07-12T00:00:00.000Z",
+                "lastActivityAt": "2026-07-12T00:00:00.000Z",
+                "messageCount": 2,
+                "title": "How do I buy TON?",
+                "isPinned": false
+              }
+            }
+          ]
+        },
+        {
+          "protocolVersion": 4,
+          "threads": [],
+          "nextCursor": "not a cursor"
+        },
+        {
+          "protocolVersion": 4,
+          "threads": [
+            {
+              "thread": {
+                "id": "34343434-3434-4434-8434-343434343434",
+                "revision": 3,
+                "createdAt": "2026-07-12T00:00:00.000Z",
+                "updatedAt": "2026-07-12T00:00:00.000Z",
+                "lastActivityAt": "2026-07-12T00:00:00.000Z",
+                "messageCount": 2,
+                "title": "How do I buy TON?"
+              },
+              "preview": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schema": "AgentThreadDeleteResponseV2",
+      "valid": [
+        {
+          "protocolVersion": 4,
+          "threadId": "33333333-3333-4333-8333-333333333333",
+          "duplicate": false
+        }
+      ],
+      "invalid": [
+        {
+          "protocolVersion": 4,
+          "threadId": "33333333-3333-4333-8333-333333333333"
+        }
+      ]
+    },
+    {
+      "schema": "AgentThreadSupportCloseRequestV2",
+      "valid": [
+        { "protocolVersion": 4 }
+      ],
+      "invalid": [
+        {},
+        { "protocolVersion": 4, "reason": "user" }
+      ]
+    },
+    {
+      "schema": "AgentThreadSupportCloseResponseV2",
+      "valid": [
+        {
+          "protocolVersion": 4,
+          "thread": {
+            "id": "33333333-3333-4333-8333-333333333333",
+            "revision": 9,
+            "createdAt": "2026-07-12T00:00:00.000Z",
+            "updatedAt": "2026-11-20T09:06:00.000Z",
+            "lastActivityAt": "2026-11-20T09:06:00.000Z",
+            "messageCount": 2,
+            "support": { "state": "closed", "lastOperatorMessageAt": "2026-11-20T09:05:00.000Z" }
+          }
+        }
+      ],
+      "invalid": [
+        { "protocolVersion": 4 }
+      ]
+    },
+    {
+      "schema": "AgentTranscriptionRequestV2",
+      "valid": [
+        {
+          "protocolVersion": 4,
+          "audio": "YXVkaW8=",
+          "format": "webm"
+        },
+        {
+          "protocolVersion": 4,
+          "audio": "YXVkaW8=",
+          "format": "m4a",
+          "lang": "ru"
+        },
+        {
+          "protocolVersion": 4,
+          "audio": "YXVkaW8=",
+          "format": "ogg_opus",
+          "lang": "zh-Hant-TW"
+        }
+      ],
+      "invalid": [
+        {
+          "audio": "YXVkaW8=",
+          "format": "webm"
+        },
+        {
+          "protocolVersion": 2,
+          "audio": "YXVkaW8=",
+          "format": "webm"
+        },
+        {
+          "protocolVersion": 4,
+          "audio": "",
+          "format": "webm"
+        },
+        {
+          "protocolVersion": 4,
+          "audio": "not base64",
+          "format": "webm"
+        },
+        {
+          "protocolVersion": 4,
+          "audio": "YXVkaW8",
+          "format": "webm"
+        },
+        {
+          "protocolVersion": 4,
+          "audio": "YXVkaW8=",
+          "format": "mp3"
+        },
+        {
+          "protocolVersion": 4,
+          "audio": "YXVkaW8=",
+          "format": "webm",
+          "lang": "ru_RU"
+        },
+        {
+          "protocolVersion": 4,
+          "audio": "YXVkaW8=",
+          "format": "webm",
+          "language": "ru"
+        }
+      ]
+    },
+    {
+      "schema": "AgentTranscriptionResponseV2",
+      "valid": [
+        {
+          "protocolVersion": 4,
+          "outcome": "transcribed",
+          "text": "Send a message"
+        },
+        {
+          "protocolVersion": 4,
+          "outcome": "no_speech"
+        }
+      ],
+      "invalid": [
+        {
+          "protocolVersion": 4,
+          "outcome": "transcribed"
+        },
+        {
+          "protocolVersion": 4,
+          "outcome": "transcribed",
+          "text": ""
+        },
+        {
+          "protocolVersion": 4,
+          "outcome": "transcribed",
+          "text": "   "
+        },
+        {
+          "protocolVersion": 4,
+          "outcome": "transcribed",
+          "text": "Send a message",
+          "provider": "inworld"
+        },
+        {
+          "protocolVersion": 4,
+          "outcome": "no_speech",
+          "text": ""
+        }
+      ]
+    },
+    {
+      "schema": "AgentApiErrorV2",
+      "valid": [
+        {
+          "protocolVersion": 4,
+          "error": {
+            "code": "recording_too_large",
+            "retryable": false
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "error": {
+            "code": "support_rating_unavailable",
+            "retryable": false
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "error": {
+            "code": "audio_unreadable",
+            "retryable": false
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "error": {
+            "code": "transcription_unavailable",
+            "retryable": true
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "error": {
+            "code": "news_unavailable",
+            "retryable": true
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "error": {
+            "code": "digest_unavailable",
+            "retryable": false
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "error": {
+            "code": "support_escalation_rate_limited",
+            "retryable": false
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "error": {
+            "code": "support_ticket_open_elsewhere",
+            "retryable": false,
+            "threadId": "33333333-3333-4333-8333-333333333333"
+          }
+        }
+      ],
+      "invalid": [
+        {
+          "protocolVersion": 4,
+          "error": {
+            "code": "recording_too_large",
+            "retryable": true
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "error": {
+            "code": "audio_unreadable",
+            "retryable": true
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "error": {
+            "code": "transcription_unavailable",
+            "retryable": false
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "error": {
+            "code": "news_unavailable",
+            "retryable": false
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "error": {
+            "code": "digest_unavailable",
+            "retryable": true
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "error": {
+            "code": "support_escalation_rate_limited",
+            "retryable": true
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "error": {
+            "code": "support_ticket_open_elsewhere",
+            "retryable": false
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "error": {
+            "code": "support_ticket_open_elsewhere",
+            "retryable": true,
+            "threadId": "33333333-3333-4333-8333-333333333333"
+          }
+        }
+      ]
+    },
+    {
+      "schema": "AgentProblemReportRequestV2",
+      "valid": [
+        {
+          "protocolVersion": 4,
+          "clientOperationId": "44444444-4444-4444-8444-444444444444"
+        },
+        {
+          "protocolVersion": 4,
+          "clientOperationId": "44444444-4444-4444-8444-444444444444",
+          "messageId": "55555555-5555-4555-8555-555555555555",
+          "comment": "The balance in the answer is wrong"
+        }
+      ],
+      "invalid": [
+        {
+          "protocolVersion": 4,
+          "clientOperationId": "44444444-4444-4444-8444-444444444444",
+          "comment": ""
+        },
+        {
+          "protocolVersion": 4,
+          "clientOperationId": "44444444-4444-4444-8444-444444444444",
+          "comment": "   "
+        },
+        {
+          "protocolVersion": 4,
+          "clientOperationId": "44444444-4444-4444-8444-444444444444",
+          "comment": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+        },
+        {
+          "protocolVersion": 4,
+          "clientOperationId": "44444444-4444-4444-8444-444444444444",
+          "messageId": "not-a-uuid"
+        },
+        {
+          "protocolVersion": 4,
+          "clientOperationId": "44444444-4444-4444-8444-444444444444",
+          "transcript": []
+        }
+      ]
+    },
+    {
+      "schema": "AgentAnswerFeedbackRequestV2",
+      "valid": [
+        {
+          "protocolVersion": 4,
+          "feedback": "like"
+        },
+        {
+          "protocolVersion": 4,
+          "feedback": null
+        }
+      ],
+      "invalid": [
+        {
+          "protocolVersion": 4
+        },
+        {
+          "protocolVersion": 4,
+          "feedback": "helpful"
+        }
+      ]
+    },
+    {
+      "schema": "AgentAnswerFeedbackResponseV2",
+      "valid": [
+        {
+          "protocolVersion": 4,
+          "feedback": "dislike"
+        },
+        {
+          "protocolVersion": 4
+        }
+      ],
+      "invalid": [
+        {
+          "protocolVersion": 4,
+          "feedback": null
+        }
+      ]
+    },
+    {
+      "schema": "AgentThreadSupportRatingRequestV2",
+      "valid": [
+        { "protocolVersion": 4, "value": "like" },
+        { "protocolVersion": 4, "value": "dislike" }
+      ],
+      "invalid": [
+        { "protocolVersion": 4 },
+        { "protocolVersion": 4, "value": null },
+        { "protocolVersion": 4, "value": "neutral" }
+      ]
+    },
+    {
+      "schema": "AgentThreadSupportRatingResponseV2",
+      "valid": [
+        {
+          "protocolVersion": 4,
+          "thread": {
+            "id": "33333333-3333-4333-8333-333333333333",
+            "revision": 9,
+            "createdAt": "2026-07-12T00:00:00.000Z",
+            "updatedAt": "2026-11-20T09:06:00.000Z",
+            "lastActivityAt": "2026-11-20T09:06:00.000Z",
+            "messageCount": 2,
+            "support": { "state": "closed", "lastOperatorMessageAt": "2026-11-20T09:05:00.000Z", "rating": "dislike" }
+          }
+        }
+      ],
+      "invalid": [
+        { "protocolVersion": 4 },
+        {
+          "protocolVersion": 4,
+          "thread": {
+            "id": "33333333-3333-4333-8333-333333333333",
+            "revision": 9,
+            "createdAt": "2026-07-12T00:00:00.000Z",
+            "updatedAt": "2026-11-20T09:06:00.000Z",
+            "lastActivityAt": "2026-11-20T09:06:00.000Z",
+            "messageCount": 2,
+            "support": { "state": "closed", "rating": "neutral" }
+          }
+        }
+      ]
+    },
+    {
+      "schema": "AgentProblemReportResponseV2",
+      "valid": [
+        {
+          "protocolVersion": 4,
+          "reportId": "44444444-4444-4444-8444-444444444444",
+          "duplicate": false
+        }
+      ],
+      "invalid": [
+        {
+          "protocolVersion": 4,
+          "reportId": "44444444-4444-4444-8444-444444444444"
+        },
+        {
+          "protocolVersion": 4,
+          "reportId": "not-a-uuid",
+          "duplicate": true
+        }
+      ]
+    },
+    {
+      "schema": "AgentToolName",
+      "valid": [
+        "wallet.data.query",
+        "wallet.directory.query"
+      ],
+      "invalid": [
+        "wallet.balances.list",
+        "asset.search",
+        "addressBook.resolve",
+        "action.receive.prepare",
+        "action.stake.prepare",
+        "fee.diesel.estimate",
+        "staking.offer.read",
+        "action.swap.prepare"
+      ]
+    },
+    {
+      "schema": "AgentReceiveActionV2",
+      "valid": [
+        {
+          "id": "44444444-4444-4444-8444-444444444444",
+          "kind": "receive",
+          "labelCode": "open_receive",
+          "effect": "open_receive",
+          "contextBinding": {
+            "sessionId": "55555555-5555-4555-8555-555555555555",
+            "revision": 3,
+            "activeAccountRef": "account-current",
+            "activeNetwork": "ton"
+          },
+          "localDraftRequired": false,
+          "requiresConfirmation": false
+        }
+      ],
+      "invalid": [
+        {
+          "id": "44444444-4444-4444-8444-444444444444",
+          "kind": "receive",
+          "labelCode": "open_receive",
+          "effect": "open_receive",
+          "sourceToolCallId": "55555555-5555-4555-8555-555555555555",
+          "localDraftRequired": false,
+          "requiresConfirmation": false
+        }
+      ]
+    },
+    {
+      "schema": "AgentReceiveActionV3",
+      "valid": [
+        {
+          "id": "46464646-4646-4646-8646-464646464646",
+          "schemaVersion": 3,
+          "kind": "receive",
+          "labelCode": "open_receive",
+          "effect": "open_receive",
+          "contextBinding": {
+            "sessionId": "47474747-4747-4747-8747-474747474747",
+            "revision": 4,
+            "activeAccountRef": "account-current",
+            "activeNetwork": "tron"
+          },
+          "targetNetwork": "ton",
+          "localDraftRequired": false,
+          "requiresConfirmation": false
+        }
+      ],
+      "invalid": [
+        {
+          "id": "46464646-4646-4646-8646-464646464646",
+          "schemaVersion": 3,
+          "kind": "receive",
+          "labelCode": "open_receive",
+          "effect": "open_receive",
+          "contextBinding": {
+            "sessionId": "47474747-4747-4747-8747-474747474747",
+            "revision": 4,
+            "activeAccountRef": "account-current",
+            "activeNetwork": "tron"
+          },
+          "localDraftRequired": false,
+          "requiresConfirmation": false
+        }
+      ]
+    },
+    {
+      "schema": "AgentActionProposal",
+      "valid": [
+        {
+          "id": "49494949-4949-4949-8949-494949494949",
+          "kind": "send",
+          "labelCode": "open_send",
+          "effect": "open_send",
+          "contextBinding": {
+            "sessionId": "47474747-4747-4747-8747-474747474747",
+            "revision": 4,
+            "activeAccountRef": "account-current",
+            "activeNetwork": "ton"
+          },
+          "asset": {
+            "tokenId": "ton:native",
+            "chain": "ton"
+          },
+          "recipient": {
+            "kind": "savedAddress",
+            "addressRef": "address-mom"
+          },
+          "localDraftRequired": false,
+          "requiresConfirmation": false
+        },
+        {
+          "id": "53535353-5353-4353-8353-535353535353",
+          "kind": "send",
+          "labelCode": "open_send",
+          "effect": "open_send",
+          "contextBinding": {
+            "sessionId": "47474747-4747-4747-8747-474747474747",
+            "revision": 4,
+            "activeAccountRef": "account-current",
+            "activeNetwork": "ton"
+          },
+          "asset": {
+            "tokenId": "ton:native",
+            "chain": "ton"
+          },
+          "recipient": {
+            "kind": "address",
+            "chain": "ton",
+            "address": "EQ-user-supplied"
+          },
+          "localDraftRequired": false,
+          "requiresConfirmation": false
+        },
+        {
+          "id": "54545454-5454-4454-8454-545454545454",
+          "kind": "send",
+          "labelCode": "open_send",
+          "effect": "open_send",
+          "contextBinding": {
+            "sessionId": "47474747-4747-4747-8747-474747474747",
+            "revision": 4,
+            "activeAccountRef": "account-current",
+            "activeNetwork": "ton"
+          },
+          "asset": {
+            "tokenId": "ton:native",
+            "chain": "ton"
+          },
+          "recipient": {
+            "kind": "domain",
+            "chain": "ton",
+            "domain": "mom.ton"
+          },
+          "localDraftRequired": false,
+          "requiresConfirmation": false
+        },
+        {
+          "id": "55555555-5555-4555-8555-555555555555",
+          "kind": "send",
+          "labelCode": "open_send",
+          "effect": "open_send",
+          "contextBinding": {
+            "sessionId": "47474747-4747-4747-8747-474747474747",
+            "revision": 4,
+            "activeAccountRef": "account-current",
+            "activeNetwork": "ton"
+          },
+          "asset": {
+            "tokenId": "ton:native",
+            "chain": "ton"
+          },
+          "localDraftRequired": false,
+          "requiresConfirmation": false
+        },
+        {
+          "id": "56565656-5656-4656-8656-565656565656",
+          "kind": "send",
+          "labelCode": "open_send",
+          "effect": "open_send",
+          "contextBinding": {
+            "sessionId": "47474747-4747-4747-8747-474747474747",
+            "revision": 4,
+            "activeAccountRef": "account-current",
+            "activeNetwork": "ton"
+          },
+          "localDraftRequired": false,
+          "requiresConfirmation": false,
+          "recipient": {
+            "kind": "savedAddress",
+            "addressRef": "address-mom"
+          },
+          "comment": "Coffee"
+        },
+        {
+          "id": "5a5a5a5a-5a5a-4a5a-8a5a-5a5a5a5a5a5a",
+          "kind": "send",
+          "labelCode": "open_send",
+          "effect": "open_send",
+          "contextBinding": {
+            "sessionId": "47474747-4747-4747-8747-474747474747",
+            "revision": 4,
+            "activeAccountRef": "account-current",
+            "activeNetwork": "ton"
+          },
+          "asset": {
+            "tokenId": "ton:native",
+            "chain": "ton"
+          },
+          "recipient": {
+            "kind": "savedAddress",
+            "addressRef": "address-mom"
+          },
+          "localDraftRequired": false,
+          "requiresConfirmation": false,
+          "isMaxAmount": true
+        }
+      ],
+      "invalid": [
+        {
+          "id": "49494949-4949-4949-8949-494949494949",
+          "kind": "send",
+          "labelCode": "review_transfer",
+          "effect": "open_send",
+          "contextBinding": {
+            "sessionId": "47474747-4747-4747-8747-474747474747",
+            "revision": 4,
+            "activeAccountRef": "account-current",
+            "activeNetwork": "ton"
+          },
+          "asset": {
+            "tokenId": "ton:native",
+            "chain": "ton"
+          },
+          "recipient": {
+            "kind": "savedAddress",
+            "addressRef": "address-mom"
+          },
+          "localDraftRequired": false,
+          "requiresConfirmation": false
+        },
+        {
+          "id": "57575757-5757-4757-8757-575757575757",
+          "kind": "send",
+          "labelCode": "open_send",
+          "effect": "open_send",
+          "contextBinding": {
+            "sessionId": "47474747-4747-4747-8747-474747474747",
+            "revision": 4,
+            "activeAccountRef": "account-current",
+            "activeNetwork": "ton"
+          },
+          "localDraftRequired": false,
+          "requiresConfirmation": false,
+          "amount": "2"
+        },
+        {
+          "id": "5a5a5a5a-5a5a-4a5a-8a5a-5a5a5a5a5a5a",
+          "kind": "send",
+          "labelCode": "open_send",
+          "effect": "open_send",
+          "contextBinding": {
+            "sessionId": "47474747-4747-4747-8747-474747474747",
+            "revision": 4,
+            "activeAccountRef": "account-current",
+            "activeNetwork": "ton"
+          },
+          "asset": {
+            "tokenId": "ton:native",
+            "chain": "ton"
+          },
+          "recipient": {
+            "kind": "savedAddress",
+            "addressRef": "address-mom"
+          },
+          "localDraftRequired": false,
+          "requiresConfirmation": false,
+          "isMaxAmount": true,
+          "amount": "2"
+        },
+        {
+          "id": "5a5a5a5a-5a5a-4a5a-8a5a-5a5a5a5a5a5a",
+          "kind": "send",
+          "labelCode": "open_send",
+          "effect": "open_send",
+          "contextBinding": {
+            "sessionId": "47474747-4747-4747-8747-474747474747",
+            "revision": 4,
+            "activeAccountRef": "account-current",
+            "activeNetwork": "ton"
+          },
+          "recipient": {
+            "kind": "savedAddress",
+            "addressRef": "address-mom"
+          },
+          "localDraftRequired": false,
+          "requiresConfirmation": false,
+          "isMaxAmount": true
+        }
+      ]
+    },
+    {
+      "schema": "AgentPersistedActionV2",
+      "valid": [
+        {
+          "id": "48484848-4848-4848-8848-484848484848",
+          "schemaVersion": 3,
+          "kind": "receive",
+          "labelCode": "open_receive",
+          "effect": "open_receive",
+          "targetNetwork": "tron",
+          "localDraftRequired": false,
+          "requiresConfirmation": false,
+          "title": "Review action"
+        },
+        {
+          "id": "50505050-5050-4050-8050-505050505050",
+          "kind": "send",
+          "labelCode": "open_send",
+          "effect": "live_only",
+          "localDraftRequired": false,
+          "requiresConfirmation": false,
+          "title": "Review action"
+        },
+        {
+          "id": "52525252-5252-4252-8252-525252525252",
+          "schemaVersion": 2,
+          "url": "https://my.tt/swap?in=toncoin&out=usdton&amount=10",
+          "kind": "swap",
+          "labelCode": "open_swap",
+          "effect": "open_swap",
+          "sourceAsset": {
+            "tokenId": "ton:native",
+            "chain": "ton",
+            "symbol": "TON",
+            "decimals": 9
+          },
+          "destinationAsset": {
+            "tokenId": "ton:EQCxE6mUtQJKFnGfaROTKOt1lZbDiiX1kCixRv7Nw2Id_sDs",
+            "chain": "ton",
+            "symbol": "USDT",
+            "decimals": 6
+          },
+          "amount": {
+            "value": "10",
+            "valueType": "decimal",
+            "side": "source"
+          },
+          "localDraftRequired": false,
+          "requiresConfirmation": false,
+          "title": "Review action"
+        },
+        {
+          "id": "93939393-9393-4393-8393-939393939393",
+          "schemaVersion": 2,
+          "kind": "swap",
+          "labelCode": "open_swap",
+          "effect": "open_swap",
+          "destinationAsset": {
+            "tokenId": "tron:native",
+            "chain": "tron",
+            "symbol": "TRX",
+            "name": "Tron",
+            "decimals": 6
+          },
+          "localDraftRequired": false,
+          "requiresConfirmation": false,
+          "url": "https://my.tt/swap?out=trx",
+          "title": "Buy TRX"
+        }
+      ],
+      "invalid": [
+        {
+          "id": "48484848-4848-4848-8848-484848484848",
+          "schemaVersion": 3,
+          "kind": "receive",
+          "labelCode": "open_receive",
+          "effect": "open_receive",
+          "localDraftRequired": false,
+          "requiresConfirmation": false
+        },
+        {
+          "id": "51515151-5151-4151-8151-515151515151",
+          "kind": "send",
+          "labelCode": "review_transfer",
+          "effect": "live_only",
+          "localDraftRequired": false,
+          "requiresConfirmation": false,
+          "title": "Review action"
+        }
+      ]
+    },
+    {
+      "schema": "AgentPersistedSendFormActionV1",
+      "valid": [
+        {
+          "id": "50505050-5050-4050-8050-505050505050",
+          "kind": "send",
+          "labelCode": "open_send",
+          "effect": "live_only",
+          "localDraftRequired": false,
+          "requiresConfirmation": false
+        }
+      ],
+      "invalid": [
+        {
+          "id": "51515151-5151-4151-8151-515151515151",
+          "kind": "send",
+          "labelCode": "review_transfer",
+          "effect": "live_only",
+          "localDraftRequired": false,
+          "requiresConfirmation": false
+        }
+      ]
+    },
+    {
+      "schema": "AgentFeatureCapabilitiesResponseV2",
+      "valid": [
+        {
+          "protocolVersion": 4,
+          "walletQuery": {
+            "status": "available",
+            "filterCatalog": {
+              "version": 1,
+              "digest": "0000000000000000000000000000000000000000000000000000000000000000",
+              "requiresClientTimeZone": true
+            }
+          },
+          "problemReport": {
+            "status": "available"
+          },
+          "supportHandoff": {
+            "status": "available"
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "walletQuery": {
+            "status": "disabled"
+          },
+          "problemReport": {
+            "status": "disabled"
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "walletQuery": {
+            "status": "disabled"
+          },
+          "problemReport": {
+            "status": "available"
+          },
+          "supportHandoff": {
+            "status": "disabled"
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "walletQuery": { "status": "disabled" },
+          "problemReport": { "status": "available" },
+          "supportHandoff": {
+            "status": "available",
+            "replyTime": { "isOnShift": true, "typicalFirstReplySeconds": 540, "nextShiftStartsAt": null }
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "walletQuery": { "status": "disabled" },
+          "problemReport": { "status": "available" },
+          "supportHandoff": {
+            "status": "available",
+            "replyTime": {
+              "isOnShift": false, "typicalFirstReplySeconds": null, "nextShiftStartsAt": "2026-12-01T06:00:00.000Z"
+            }
+          }
+        }
+      ],
+      "invalid": [
+        {
+          "protocolVersion": 4,
+          "walletQuery": { "status": "disabled" },
+          "problemReport": { "status": "available" },
+          "supportHandoff": { "status": "available", "replyTime": { "isOnShift": true } }
+        },
+        {
+          "protocolVersion": 4
+        },
+        {
+          "protocolVersion": 4,
+          "walletQuery": "available",
+          "problemReport": {
+            "status": "available"
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "walletQuery": {
+            "status": "available"
+          },
+          "problemReport": {
+            "status": "available"
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "walletQuery": {
+            "status": "disabled"
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "walletQuery": {
+            "status": "disabled"
+          },
+          "problemReport": {
+            "status": "enabled"
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "walletQuery": {
+            "status": "disabled"
+          },
+          "problemReport": {
+            "status": "disabled"
+          },
+          "supportHandoff": {
+            "status": "enabled"
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "walletQuery": {
+            "status": "disabled"
+          },
+          "problemReport": {
+            "status": "disabled"
+          },
+          "supportedTools": []
+        }
+      ]
+    },
+    {
+      "schema": "AgentSemanticContentV1",
+      "valid": [
+        {
+          "kind": "notice",
+          "schemaVersion": 1,
+          "code": "agent_unavailable"
+        },
+        {
+          "kind": "notice",
+          "schemaVersion": 1,
+          "code": "content_over_budget"
+        },
+        {
+          "kind": "notice",
+          "schemaVersion": 1,
+          "code": "web_search_no_results"
+        }
+      ],
+      "invalid": [
+        {
+          "kind": "notice",
+          "schemaVersion": 1,
+          "code": "wallet_data_unavailable",
+          "message": "Wallet data is unavailable"
+        },
+        {
+          "kind": "notice",
+          "schemaVersion": 1,
+          "code": "receive_details_required"
+        },
+        {
+          "kind": "notice",
+          "schemaVersion": 1,
+          "code": "empty_result",
+          "arguments": {
+            "receiveFields": [
+              "asset",
+              "network"
+            ]
+          }
+        },
+        {
+          "kind": "notice",
+          "schemaVersion": 1,
+          "code": "market_quote"
+        },
+        {
+          "kind": "notice",
+          "schemaVersion": 1,
+          "code": "analysis_unavailable"
+        },
+        {
+          "kind": "notice",
+          "schemaVersion": 1,
+          "code": "empty_result",
+          "arguments": {
+            "analysisFailure": "compute_failed"
+          }
+        },
+        {
+          "kind": "notice",
+          "schemaVersion": 1,
+          "code": "empty_result",
+          "arguments": {
+            "marketQuote": {
+              "status": "not_found",
+              "asOf": "2026-08-12T10:00:00.000Z"
+            }
+          }
+        },
+        {
+          "kind": "notice",
+          "schemaVersion": 1,
+          "code": "market_quote",
+          "arguments": {
+            "marketQuote": {
+              "status": "unavailable",
+              "reason": "quote_unavailable",
+              "retryable": true
+            }
+          }
+        },
+        {
+          "kind": "notice",
+          "schemaVersion": 1,
+          "code": "swap_ready",
+          "arguments": {
+            "swapFailure": "client_swap_unavailable"
+          }
+        },
+        {
+          "kind": "notice",
+          "schemaVersion": 1,
+          "code": "clarification_required",
+          "arguments": {
+            "field": "asset",
+            "repairReason": "ambiguous_request"
+          }
+        },
+        {
+          "kind": "notice",
+          "schemaVersion": 1,
+          "code": "market_analysis_unavailable"
+        },
+        {
+          "kind": "notice",
+          "schemaVersion": 1,
+          "code": "market_quote",
+          "arguments": {
+            "marketQuote": {
+              "status": "resolved",
+              "asset": {
+                "tokenId": "ton:native",
+                "chain": "ton",
+                "symbol": "TON",
+                "name": "Toncoin"
+              },
+              "price": "3.25",
+              "quoteCurrency": "USD",
+              "percentChange24h": "-1.5",
+              "asOf": "2026-08-12T10:00:00.000Z"
+            }
+          }
+        },
+        {
+          "kind": "notice",
+          "schemaVersion": 1,
+          "code": "market_quote",
+          "arguments": {
+            "marketQuote": {
+              "status": "price_unavailable",
+              "asset": {
+                "tokenId": "ton:EQAREREREREREREREREREREREREREREREREREREREREeYT",
+                "chain": "ton",
+                "symbol": "UNK"
+              },
+              "asOf": "2026-08-12T10:00:00.000Z"
+            }
+          }
+        },
+        {
+          "kind": "notice",
+          "schemaVersion": 1,
+          "code": "market_quote",
+          "arguments": {
+            "marketQuote": {
+              "status": "ambiguous",
+              "candidates": [
+                {
+                  "tokenId": "ton:EQCxE6mUtQJKFnGfaROTKOt1lZbDiiX1kCixRv7Nw2Id_sDs",
+                  "chain": "ton",
+                  "symbol": "USDT"
+                },
+                {
+                  "tokenId": "tron:TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
+                  "chain": "tron",
+                  "symbol": "USDT"
+                }
+              ],
+              "hasMore": true,
+              "asOf": "2026-08-12T10:00:00.000Z"
+            }
+          }
+        },
+        {
+          "kind": "notice",
+          "schemaVersion": 1,
+          "code": "market_quote",
+          "arguments": {
+            "marketQuote": {
+              "status": "not_found",
+              "asOf": "2026-08-12T10:00:00.000Z"
+            }
+          }
+        },
+        {
+          "kind": "notice",
+          "schemaVersion": 1,
+          "code": "market_quote",
+          "arguments": {
+            "marketQuote": {
+              "status": "unavailable",
+              "reason": "quote_unavailable"
+            }
+          }
+        },
+        {
+          "kind": "notice",
+          "schemaVersion": 1,
+          "code": "swap_ready",
+          "arguments": {
+            "swapReady": {
+              "sourceAsset": {
+                "tokenId": "ton:native",
+                "chain": "ton",
+                "symbol": "TON"
+              },
+              "destinationAsset": {
+                "tokenId": "ton:EQCxE6mUtQJKFnGfaROTKOt1lZbDiiX1kCixRv7Nw2Id_sDs",
+                "chain": "ton",
+                "symbol": "USDT"
+              },
+              "amount": {
+                "value": "10",
+                "valueType": "decimal",
+                "side": "source"
+              },
+              "quote": {
+                "status": "unavailable",
+                "reason": "price_unavailable",
+                "observedAt": "2026-08-18T12:01:00.000Z"
+              }
+            }
+          }
+        },
+        {
+          "kind": "notice",
+          "schemaVersion": 1,
+          "code": "wallet_data_unavailable"
+        },
+        {
+          "kind": "notice",
+          "schemaVersion": 1,
+          "code": "analysis_unavailable",
+          "arguments": {
+            "analysisFailure": "stale_evidence"
+          }
+        },
+        {
+          "kind": "notice",
+          "schemaVersion": 1,
+          "code": "wallet_data_unavailable",
+          "arguments": {
+            "walletQueryFailure": "result_not_presentable"
+          }
+        },
+        {
+          "kind": "notice",
+          "schemaVersion": 1,
+          "code": "receive_details_required",
+          "arguments": {
+            "receiveFields": [
+              "asset",
+              "network"
+            ]
+          }
+        },
+        {
+          "kind": "notice",
+          "schemaVersion": 1,
+          "code": "receive_unavailable",
+          "arguments": {
+            "receiveFailure": "chain_unsupported",
+            "requestedChain": "tron",
+            "activeChain": "ton"
+          }
+        },
+        {
+          "kind": "notice",
+          "schemaVersion": 1,
+          "code": "clarification_required",
+          "arguments": {
+            "field": "quote_currency"
+          }
+        },
+        {
+          "kind": "notice",
+          "schemaVersion": 1,
+          "code": "clarification_required",
+          "arguments": {
+            "field": "query",
+            "repairReason": "unrecognized_input"
+          }
+        },
+        {
+          "kind": "notice",
+          "schemaVersion": 1,
+          "code": "swap_details_required",
+          "arguments": {
+            "swapDetails": {
+              "field": "destination_asset",
+              "candidates": [
+                {
+                  "tokenId": "ton:EQCxE6mUtQJKFnGfaROTKOt1lZbDiiX1kCixRv7Nw2Id_sDs",
+                  "chain": "ton",
+                  "symbol": "USDT"
+                },
+                {
+                  "tokenId": "tron:TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
+                  "chain": "tron",
+                  "symbol": "USDT"
+                }
+              ],
+              "hasMore": false
+            }
+          }
+        },
+        {
+          "kind": "notice",
+          "schemaVersion": 1,
+          "code": "swap_unavailable",
+          "arguments": {
+            "swapFailure": "client_swap_unavailable"
+          }
+        },
+        {
+          "kind": "walletQuery",
+          "schemaVersion": 1,
+          "queryKind": "accounts",
+          "outcome": "partial",
+          "hasMore": false,
+          "rows": [
+            {
+              "accountLabel": "Main",
+              "accessMode": "regular",
+              "portfolioTotalStatus": "partial",
+              "portfolioTotal": {
+                "value": "125.5",
+                "baseCurrency": "USD",
+                "unpricedCount": 1
+              }
+            },
+            {
+              "accountLabel": "Watch",
+              "accessMode": "view_only",
+              "portfolioTotalStatus": "unavailable"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schema": "AgentWalletDataQueryArgs",
+      "valid": [
+        {
+          "operation": "transactions.list",
+          "accountSelector": {
+            "kind": "current"
+          },
+          "chains": [],
+          "filters": {
+            "schemaVersion": 1,
+            "catalogDigest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "clauses": []
+          },
+          "riskMode": "exclude",
+          "pageSize": 10
+        },
+        {
+          "operation": "account.inventory",
+          "accountSelector": {
+            "kind": "explicitAll"
+          },
+          "chains": [],
+          "includePortfolioTotals": true
+        },
+        {
+          "operation": "portfolio.aggregate",
+          "accountSelector": {
+            "kind": "explicitAll"
+          },
+          "accountFilter": {
+            "viewOnly": "exclude"
+          },
+          "chains": [],
+          "range": "3m",
+          "groupBy": [
+            "account",
+            "asset",
+            "network"
+          ],
+          "riskMode": "all",
+          "visibilityMode": "all"
+        },
+        {
+          "operation": "portfolio.aggregate",
+          "accountSelector": {
+            "kind": "current"
+          },
+          "chains": [],
+          "range": "1m",
+          "groupBy": [
+            "account",
+            "asset",
+            "network"
+          ],
+          "riskMode": "all",
+          "visibilityMode": "all",
+          "historySource": "backend"
+        },
+        {
+          "operation": "value.series",
+          "accountSelector": {
+            "kind": "current"
+          },
+          "chains": [],
+          "metric": "portfolio_value",
+          "assetSelectors": [],
+          "range": "1m",
+          "maxPoints": 64
+        },
+        {
+          "operation": "transactions.list",
+          "accountSelector": {
+            "kind": "current"
+          },
+          "chains": [
+            "ton",
+            "chain1",
+            "chain2",
+            "chain3",
+            "chain4",
+            "chain5",
+            "chain6",
+            "chain7",
+            "chain8",
+            "chain9",
+            "chain10",
+            "chain11",
+            "chain12",
+            "chain13",
+            "chain14",
+            "chain15",
+            "chain16"
+          ],
+          "filters": {
+            "schemaVersion": 1,
+            "catalogDigest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "clauses": [
+              {
+                "field": "transaction.chain",
+                "operator": "in",
+                "values": [
+                  "ton",
+                  "chain1",
+                  "chain2",
+                  "chain3",
+                  "chain4",
+                  "chain5",
+                  "chain6",
+                  "chain7",
+                  "chain8",
+                  "chain9",
+                  "chain10",
+                  "chain11",
+                  "chain12",
+                  "chain13",
+                  "chain14",
+                  "chain15",
+                  "chain16"
+                ]
+              }
+            ]
+          },
+          "riskMode": "exclude",
+          "pageSize": 10
+        },
+        {
+          "operation": "transactions.list",
+          "accountSelector": {
+            "kind": "current"
+          },
+          "chains": [
+            "ton",
+            "chain1",
+            "chain2",
+            "chain3",
+            "chain4",
+            "chain5",
+            "chain6",
+            "chain7",
+            "chain8",
+            "chain9",
+            "chain10",
+            "chain11",
+            "chain12",
+            "chain13",
+            "chain14",
+            "chain15",
+            "chain16",
+            "chain17",
+            "chain18",
+            "chain19",
+            "chain20",
+            "chain21",
+            "chain22",
+            "chain23",
+            "chain24",
+            "chain25",
+            "chain26",
+            "chain27",
+            "chain28",
+            "chain29",
+            "chain30",
+            "chain31",
+            "chain32"
+          ],
+          "filters": {
+            "schemaVersion": 1,
+            "catalogDigest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "clauses": [
+              {
+                "field": "transaction.chain",
+                "operator": "in",
+                "values": [
+                  "ton",
+                  "chain1",
+                  "chain2",
+                  "chain3",
+                  "chain4",
+                  "chain5",
+                  "chain6",
+                  "chain7",
+                  "chain8",
+                  "chain9",
+                  "chain10",
+                  "chain11",
+                  "chain12",
+                  "chain13",
+                  "chain14",
+                  "chain15",
+                  "chain16",
+                  "chain17",
+                  "chain18",
+                  "chain19",
+                  "chain20",
+                  "chain21",
+                  "chain22",
+                  "chain23",
+                  "chain24",
+                  "chain25",
+                  "chain26",
+                  "chain27",
+                  "chain28",
+                  "chain29",
+                  "chain30",
+                  "chain31",
+                  "chain32"
+                ]
+              }
+            ]
+          },
+          "riskMode": "exclude",
+          "pageSize": 10
+        },
+        {
+          "operation": "transactions.list",
+          "accountSelector": {
+            "kind": "current"
+          },
+          "chains": [
+            "ton",
+            "chain1",
+            "chain2",
+            "chain3",
+            "chain4",
+            "chain5",
+            "chain6",
+            "chain7",
+            "chain8",
+            "chain9",
+            "chain10",
+            "chain11",
+            "chain12",
+            "chain13",
+            "chain14",
+            "chain15",
+            "chain16",
+            "chain17",
+            "chain18",
+            "chain19",
+            "chain20",
+            "chain21",
+            "chain22",
+            "chain23",
+            "chain24",
+            "chain25",
+            "chain26",
+            "chain27",
+            "chain28",
+            "chain29",
+            "chain30",
+            "chain31",
+            "chain32",
+            "chain33",
+            "chain34",
+            "chain35",
+            "chain36",
+            "chain37",
+            "chain38",
+            "chain39",
+            "chain40",
+            "chain41",
+            "chain42",
+            "chain43",
+            "chain44",
+            "chain45",
+            "chain46",
+            "chain47",
+            "chain48",
+            "chain49",
+            "chain50",
+            "chain51",
+            "chain52",
+            "chain53",
+            "chain54",
+            "chain55",
+            "chain56",
+            "chain57",
+            "chain58",
+            "chain59",
+            "chain60",
+            "chain61",
+            "chain62",
+            "chain63",
+            "chain64"
+          ],
+          "filters": {
+            "schemaVersion": 1,
+            "catalogDigest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "clauses": [
+              {
+                "field": "transaction.chain",
+                "operator": "in",
+                "values": [
+                  "ton",
+                  "chain1",
+                  "chain2",
+                  "chain3",
+                  "chain4",
+                  "chain5",
+                  "chain6",
+                  "chain7",
+                  "chain8",
+                  "chain9",
+                  "chain10",
+                  "chain11",
+                  "chain12",
+                  "chain13",
+                  "chain14",
+                  "chain15",
+                  "chain16",
+                  "chain17",
+                  "chain18",
+                  "chain19",
+                  "chain20",
+                  "chain21",
+                  "chain22",
+                  "chain23",
+                  "chain24",
+                  "chain25",
+                  "chain26",
+                  "chain27",
+                  "chain28",
+                  "chain29",
+                  "chain30",
+                  "chain31",
+                  "chain32",
+                  "chain33",
+                  "chain34",
+                  "chain35",
+                  "chain36",
+                  "chain37",
+                  "chain38",
+                  "chain39",
+                  "chain40",
+                  "chain41",
+                  "chain42",
+                  "chain43",
+                  "chain44",
+                  "chain45",
+                  "chain46",
+                  "chain47",
+                  "chain48",
+                  "chain49",
+                  "chain50",
+                  "chain51",
+                  "chain52",
+                  "chain53",
+                  "chain54",
+                  "chain55",
+                  "chain56",
+                  "chain57",
+                  "chain58",
+                  "chain59",
+                  "chain60",
+                  "chain61",
+                  "chain62",
+                  "chain63",
+                  "chain64"
+                ]
+              }
+            ]
+          },
+          "riskMode": "exclude",
+          "pageSize": 10
+        }
+      ],
+      "invalid": [
+        {
+          "schemaVersion": 5,
+          "semanticFrame": {
+            "operation": "transactions.list",
+            "accountSelector": {
+              "kind": "current"
+            },
+            "assetSelectors": [],
+            "chains": [],
+            "filters": {
+              "schemaVersion": 1,
+              "catalogDigest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "clauses": []
+            }
+          },
+          "accountSelector": {
+            "kind": "current"
+          },
+          "reads": [
+            {
+              "id": "transactions",
+              "kind": "transactions",
+              "mode": "list",
+              "selector": null,
+              "filters": {
+                "schemaVersion": 1,
+                "catalogDigest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                "clauses": []
+              },
+              "pageSize": 10
+            }
+          ]
+        },
+        {
+          "projection": "portfolio_value_series",
+          "accountSelector": {
+            "kind": "explicitAll"
+          },
+          "assetSelectors": [],
+          "chains": []
+        },
+        {
+          "operation": "portfolio.aggregate",
+          "accountSelector": {
+            "kind": "current"
+          },
+          "accountFilter": {
+            "viewOnly": "exclude"
+          },
+          "chains": [],
+          "range": "3m",
+          "groupBy": [
+            "account",
+            "asset",
+            "network"
+          ],
+          "riskMode": "all",
+          "visibilityMode": "all"
+        }
+      ]
+    },
+    {
+      "schema": "AgentWalletDataQueryResult",
+      "valid": [
+        {
+          "operation": "transactions.list",
+          "status": "resolved",
+          "resolvedScope": {
+            "kind": "current",
+            "accounts": [
+              {
+                "accountRef": "account-1",
+                "accountLabel": "Main"
+              }
+            ]
+          },
+          "generatedAt": "2026-07-31T00:00:00.000Z",
+          "freshness": {
+            "asOf": "2026-07-31T00:00:00.000Z",
+            "source": "network",
+            "isStale": false
+          },
+          "coverage": {
+            "status": "complete",
+            "emptyReason": "no_matching_rows",
+            "accountsRequested": 1,
+            "accountsIncluded": 1,
+            "rowsOmitted": 0,
+            "limitations": [],
+            "sourceOutcomes": [
+              {
+                "domain": "transactions",
+                "status": "complete_empty",
+                "attempts": 1,
+                "accountsRequested": 1,
+                "accountsIncluded": 1
+              }
+            ]
+          },
+          "policySummary": {
+            "riskMode": "exclude",
+            "spamMatches": {
+              "count": 0,
+              "accuracy": "exact"
+            },
+            "hiddenMatches": {
+              "count": 0,
+              "accuracy": "exact"
+            }
+          },
+          "appliedFilterDigest": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "transactions": []
+        },
+        {
+          "operation": "account.inventory",
+          "status": "resolved",
+          "resolvedScope": {
+            "kind": "explicitAll",
+            "accounts": [
+              {
+                "accountRef": "account-1",
+                "accountLabel": "Main"
+              }
+            ]
+          },
+          "generatedAt": "2026-07-31T00:00:00.000Z",
+          "freshness": {
+            "asOf": "2026-07-31T00:00:00.000Z",
+            "source": "network",
+            "isStale": false
+          },
+          "coverage": {
+            "status": "complete",
+            "accountsRequested": 1,
+            "accountsIncluded": 1,
+            "rowsOmitted": 0,
+            "limitations": [],
+            "sourceOutcomes": [
+              {
+                "domain": "accounts",
+                "status": "complete",
+                "attempts": 1,
+                "accountsRequested": 1,
+                "accountsIncluded": 1
+              }
+            ]
+          },
+          "accounts": [
+            {
+              "rowId": "account-1",
+              "kind": "account",
+              "accountRef": "account-1",
+              "accountLabel": "Main",
+              "accountType": "regular",
+              "isCurrent": true,
+              "state": "active",
+              "isViewOnly": false,
+              "chains": [
+                "ton"
+              ],
+              "portfolioTotalStatus": "complete",
+              "portfolioTotal": {
+                "value": "125.5",
+                "baseCurrency": "USD",
+                "unpricedCount": 0
+              }
+            }
+          ]
+        },
+        {
+          "operation": "portfolio.aggregate",
+          "status": "resolved",
+          "resolvedScope": {
+            "kind": "current",
+            "accounts": [
+              {
+                "accountRef": "account-1",
+                "accountLabel": "Main"
+              }
+            ]
+          },
+          "generatedAt": "2026-07-31T00:00:00.000Z",
+          "freshness": {
+            "asOf": "2026-07-31T00:00:00.000Z",
+            "source": "network",
+            "isStale": false
+          },
+          "coverage": {
+            "status": "partial",
+            "accountsRequested": 1,
+            "accountsIncluded": 1,
+            "rowsOmitted": 0,
+            "limitations": [
+              "unpriced_positions"
+            ],
+            "sourceOutcomes": [
+              {
+                "domain": "portfolio",
+                "status": "complete",
+                "attempts": 1,
+                "accountsRequested": 1,
+                "accountsIncluded": 1
+              }
+            ]
+          },
+          "policySummary": {
+            "riskMode": "all",
+            "visibilityMode": "all",
+            "spamMatches": {
+              "count": 0,
+              "accuracy": "exact"
+            },
+            "hiddenMatches": {
+              "count": 0,
+              "accuracy": "exact"
+            }
+          },
+          "total": {
+            "value": "100",
+            "baseCurrency": "USD",
+            "unpricedCount": 1
+          },
+          "rangePnl": {
+            "semantics": "portfolio_pnl",
+            "range": "3m",
+            "amount": "12.5",
+            "percent": "7.25",
+            "baseCurrency": "USD",
+            "startAt": "2026-05-01T00:00:00.000Z",
+            "endAt": "2026-07-31T00:00:00.000Z"
+          },
+          "allocations": [
+            {
+              "asset": {
+                "tokenId": "ton:native",
+                "chain": "ton",
+                "symbol": "TON",
+                "decimals": 9
+              },
+              "value": "100",
+              "baseCurrency": "USD",
+              "percent": "100"
+            }
+          ],
+          "positions": [
+            {
+              "rowId": "position-ton",
+              "kind": "position",
+              "accountRef": "account-1",
+              "accountLabel": "Main",
+              "positionKind": "fungible",
+              "chain": "ton",
+              "label": "TON",
+              "asset": {
+                "tokenId": "ton:native",
+                "chain": "ton",
+                "symbol": "TON",
+                "decimals": 9
+              },
+              "quantity": "10",
+              "decimals": 9,
+              "valuationStatus": "valued",
+              "fiatValue": "100",
+              "baseCurrency": "USD"
+            },
+            {
+              "rowId": "position-mystery",
+              "kind": "position",
+              "accountRef": "account-1",
+              "accountLabel": "Main",
+              "positionKind": "fungible",
+              "chain": "ton",
+              "label": "MYSTERY",
+              "asset": {
+                "tokenId": "ton:EQAiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIp3C",
+                "chain": "ton",
+                "symbol": "MYSTERY",
+                "decimals": 9
+              },
+              "quantity": "2",
+              "decimals": 9,
+              "valuationStatus": "unpriced"
+            }
+          ],
+          "aggregates": [
+            {
+              "rowId": "account-main",
+              "kind": "aggregate",
+              "groupKind": "account",
+              "label": "Main",
+              "value": "100",
+              "baseCurrency": "USD",
+              "unpricedCount": 1
+            }
+          ],
+          "series": []
+        },
+        {
+          "operation": "portfolio.aggregate",
+          "status": "resolved",
+          "resolvedScope": {
+            "kind": "current",
+            "accounts": [
+              {
+                "accountRef": "account-1",
+                "accountLabel": "Main"
+              }
+            ]
+          },
+          "generatedAt": "2026-07-31T00:00:00.000Z",
+          "freshness": {
+            "asOf": "2026-07-31T00:00:00.000Z",
+            "source": "network",
+            "isStale": false
+          },
+          "coverage": {
+            "status": "partial",
+            "accountsRequested": 1,
+            "accountsIncluded": 1,
+            "rowsOmitted": 0,
+            "limitations": [
+              "unpriced_positions"
+            ],
+            "sourceOutcomes": [
+              {
+                "domain": "portfolio",
+                "status": "complete",
+                "attempts": 1,
+                "accountsRequested": 1,
+                "accountsIncluded": 1
+              }
+            ]
+          },
+          "policySummary": {
+            "riskMode": "all",
+            "visibilityMode": "all",
+            "spamMatches": {
+              "count": 0,
+              "accuracy": "exact"
+            },
+            "hiddenMatches": {
+              "count": 0,
+              "accuracy": "exact"
+            }
+          },
+          "total": {
+            "value": "100",
+            "baseCurrency": "USD",
+            "unpricedCount": 1
+          },
+          "allocations": [
+            {
+              "asset": {
+                "tokenId": "ton:native",
+                "chain": "ton",
+                "symbol": "TON",
+                "decimals": 9
+              },
+              "value": "100",
+              "baseCurrency": "USD",
+              "percent": "100"
+            }
+          ],
+          "positions": [
+            {
+              "rowId": "position-ton",
+              "kind": "position",
+              "accountRef": "account-1",
+              "accountLabel": "Main",
+              "positionKind": "fungible",
+              "chain": "ton",
+              "label": "TON",
+              "asset": {
+                "tokenId": "ton:native",
+                "chain": "ton",
+                "symbol": "TON",
+                "decimals": 9
+              },
+              "quantity": "10",
+              "decimals": 9,
+              "valuationStatus": "valued",
+              "fiatValue": "100",
+              "baseCurrency": "USD"
+            },
+            {
+              "rowId": "position-mystery",
+              "kind": "position",
+              "accountRef": "account-1",
+              "accountLabel": "Main",
+              "positionKind": "fungible",
+              "chain": "ton",
+              "label": "MYSTERY",
+              "asset": {
+                "tokenId": "ton:EQAiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIp3C",
+                "chain": "ton",
+                "symbol": "MYSTERY",
+                "decimals": 9
+              },
+              "quantity": "2",
+              "decimals": 9,
+              "valuationStatus": "unpriced"
+            }
+          ],
+          "aggregates": [
+            {
+              "rowId": "account-main",
+              "kind": "aggregate",
+              "groupKind": "account",
+              "label": "Main",
+              "value": "100",
+              "baseCurrency": "USD",
+              "unpricedCount": 1
+            }
+          ],
+          "series": [],
+          "historyAccounts": [
+            {
+              "accountRef": "account-1",
+              "wallets": [
+                "ton:EQ-public-wallet"
+              ]
+            }
+          ]
+        },
+        {
+          "operation": "value.series",
+          "status": "resolved",
+          "resolvedScope": {
+            "kind": "current",
+            "accounts": [
+              {
+                "accountRef": "account_current",
+                "accountLabel": "Main"
+              }
+            ]
+          },
+          "generatedAt": "2026-08-20T00:00:00.000Z",
+          "freshness": {
+            "asOf": "2026-08-20T00:00:00.000Z",
+            "source": "cache",
+            "isStale": false
+          },
+          "coverage": {
+            "status": "complete",
+            "accountsRequested": 1,
+            "accountsIncluded": 1,
+            "rowsOmitted": 0,
+            "limitations": [],
+            "sourceOutcomes": [
+              {
+                "domain": "value_series",
+                "status": "complete",
+                "attempts": 1
+              }
+            ]
+          },
+          "baseCurrency": "USD",
+          "historyAccounts": [
+            {
+              "accountRef": "account_current",
+              "wallets": [
+                "ton:EQ-public-wallet"
+              ]
+            }
+          ],
+          "series": []
+        },
+        {
+          "operation": "account.inventory",
+          "status": "resolved",
+          "resolvedScope": {
+            "kind": "explicitAll",
+            "accounts": [
+              {
+                "accountRef": "account-1",
+                "accountLabel": "Main"
+              }
+            ]
+          },
+          "generatedAt": "2026-07-31T00:00:00.000Z",
+          "freshness": {
+            "asOf": "2026-07-31T00:00:00.000Z",
+            "source": "network",
+            "isStale": false
+          },
+          "coverage": {
+            "status": "complete",
+            "accountsRequested": 1,
+            "accountsIncluded": 1,
+            "rowsOmitted": 0,
+            "limitations": [],
+            "sourceOutcomes": [
+              {
+                "domain": "accounts",
+                "status": "complete",
+                "attempts": 1,
+                "accountsRequested": 1,
+                "accountsIncluded": 1
+              }
+            ]
+          },
+          "accounts": [
+            {
+              "rowId": "account-1",
+              "kind": "account",
+              "accountRef": "account-1",
+              "accountLabel": "Main",
+              "accountType": "regular",
+              "isCurrent": true,
+              "state": "active",
+              "isViewOnly": false,
+              "chains": [
+                "ton",
+                "chain1",
+                "chain2",
+                "chain3",
+                "chain4",
+                "chain5",
+                "chain6",
+                "chain7",
+                "chain8",
+                "chain9",
+                "chain10",
+                "chain11",
+                "chain12",
+                "chain13",
+                "chain14",
+                "chain15",
+                "chain16",
+                "chain17",
+                "chain18",
+                "chain19",
+                "chain20",
+                "chain21",
+                "chain22",
+                "chain23",
+                "chain24",
+                "chain25",
+                "chain26",
+                "chain27",
+                "chain28",
+                "chain29",
+                "chain30",
+                "chain31",
+                "chain32",
+                "chain33",
+                "chain34",
+                "chain35",
+                "chain36",
+                "chain37",
+                "chain38",
+                "chain39",
+                "chain40",
+                "chain41",
+                "chain42",
+                "chain43",
+                "chain44",
+                "chain45",
+                "chain46",
+                "chain47",
+                "chain48",
+                "chain49",
+                "chain50",
+                "chain51",
+                "chain52",
+                "chain53",
+                "chain54",
+                "chain55",
+                "chain56",
+                "chain57",
+                "chain58",
+                "chain59",
+                "chain60",
+                "chain61",
+                "chain62",
+                "chain63",
+                "chain64"
+              ],
+              "portfolioTotalStatus": "complete",
+              "portfolioTotal": {
+                "value": "125.5",
+                "baseCurrency": "USD",
+                "unpricedCount": 0
+              },
+              "publicAddresses": [
+                {
+                  "chain": "ton",
+                  "address": "public-address-0",
+                  "disclosureReason": "wallet_location"
+                },
+                {
+                  "chain": "chain1",
+                  "address": "public-address-1",
+                  "disclosureReason": "wallet_location"
+                },
+                {
+                  "chain": "chain2",
+                  "address": "public-address-2",
+                  "disclosureReason": "wallet_location"
+                },
+                {
+                  "chain": "chain3",
+                  "address": "public-address-3",
+                  "disclosureReason": "wallet_location"
+                },
+                {
+                  "chain": "chain4",
+                  "address": "public-address-4",
+                  "disclosureReason": "wallet_location"
+                },
+                {
+                  "chain": "chain5",
+                  "address": "public-address-5",
+                  "disclosureReason": "wallet_location"
+                },
+                {
+                  "chain": "chain6",
+                  "address": "public-address-6",
+                  "disclosureReason": "wallet_location"
+                },
+                {
+                  "chain": "chain7",
+                  "address": "public-address-7",
+                  "disclosureReason": "wallet_location"
+                },
+                {
+                  "chain": "chain8",
+                  "address": "public-address-8",
+                  "disclosureReason": "wallet_location"
+                },
+                {
+                  "chain": "chain9",
+                  "address": "public-address-9",
+                  "disclosureReason": "wallet_location"
+                },
+                {
+                  "chain": "chain10",
+                  "address": "public-address-10",
+                  "disclosureReason": "wallet_location"
+                },
+                {
+                  "chain": "chain11",
+                  "address": "public-address-11",
+                  "disclosureReason": "wallet_location"
+                },
+                {
+                  "chain": "chain12",
+                  "address": "public-address-12",
+                  "disclosureReason": "wallet_location"
+                },
+                {
+                  "chain": "chain13",
+                  "address": "public-address-13",
+                  "disclosureReason": "wallet_location"
+                },
+                {
+                  "chain": "chain14",
+                  "address": "public-address-14",
+                  "disclosureReason": "wallet_location"
+                },
+                {
+                  "chain": "chain15",
+                  "address": "public-address-15",
+                  "disclosureReason": "wallet_location"
+                },
+                {
+                  "chain": "chain16",
+                  "address": "public-address-16",
+                  "disclosureReason": "wallet_location"
+                },
+                {
+                  "chain": "chain17",
+                  "address": "public-address-17",
+                  "disclosureReason": "wallet_location"
+                },
+                {
+                  "chain": "chain18",
+                  "address": "public-address-18",
+                  "disclosureReason": "wallet_location"
+                },
+                {
+                  "chain": "chain19",
+                  "address": "public-address-19",
+                  "disclosureReason": "wallet_location"
+                },
+                {
+                  "chain": "chain20",
+                  "address": "public-address-20",
+                  "disclosureReason": "wallet_location"
+                },
+                {
+                  "chain": "chain21",
+                  "address": "public-address-21",
+                  "disclosureReason": "wallet_location"
+                },
+                {
+                  "chain": "chain22",
+                  "address": "public-address-22",
+                  "disclosureReason": "wallet_location"
+                },
+                {
+                  "chain": "chain23",
+                  "address": "public-address-23",
+                  "disclosureReason": "wallet_location"
+                },
+                {
+                  "chain": "chain24",
+                  "address": "public-address-24",
+                  "disclosureReason": "wallet_location"
+                },
+                {
+                  "chain": "chain25",
+                  "address": "public-address-25",
+                  "disclosureReason": "wallet_location"
+                },
+                {
+                  "chain": "chain26",
+                  "address": "public-address-26",
+                  "disclosureReason": "wallet_location"
+                },
+                {
+                  "chain": "chain27",
+                  "address": "public-address-27",
+                  "disclosureReason": "wallet_location"
+                },
+                {
+                  "chain": "chain28",
+                  "address": "public-address-28",
+                  "disclosureReason": "wallet_location"
+                },
+                {
+                  "chain": "chain29",
+                  "address": "public-address-29",
+                  "disclosureReason": "wallet_location"
+                },
+                {
+                  "chain": "chain30",
+                  "address": "public-address-30",
+                  "disclosureReason": "wallet_location"
+                },
+                {
+                  "chain": "chain31",
+                  "address": "public-address-31",
+                  "disclosureReason": "wallet_location"
+                },
+                {
+                  "chain": "chain32",
+                  "address": "public-address-32",
+                  "disclosureReason": "wallet_location"
+                },
+                {
+                  "chain": "chain33",
+                  "address": "public-address-33",
+                  "disclosureReason": "wallet_location"
+                },
+                {
+                  "chain": "chain34",
+                  "address": "public-address-34",
+                  "disclosureReason": "wallet_location"
+                },
+                {
+                  "chain": "chain35",
+                  "address": "public-address-35",
+                  "disclosureReason": "wallet_location"
+                },
+                {
+                  "chain": "chain36",
+                  "address": "public-address-36",
+                  "disclosureReason": "wallet_location"
+                },
+                {
+                  "chain": "chain37",
+                  "address": "public-address-37",
+                  "disclosureReason": "wallet_location"
+                },
+                {
+                  "chain": "chain38",
+                  "address": "public-address-38",
+                  "disclosureReason": "wallet_location"
+                },
+                {
+                  "chain": "chain39",
+                  "address": "public-address-39",
+                  "disclosureReason": "wallet_location"
+                },
+                {
+                  "chain": "chain40",
+                  "address": "public-address-40",
+                  "disclosureReason": "wallet_location"
+                },
+                {
+                  "chain": "chain41",
+                  "address": "public-address-41",
+                  "disclosureReason": "wallet_location"
+                },
+                {
+                  "chain": "chain42",
+                  "address": "public-address-42",
+                  "disclosureReason": "wallet_location"
+                },
+                {
+                  "chain": "chain43",
+                  "address": "public-address-43",
+                  "disclosureReason": "wallet_location"
+                },
+                {
+                  "chain": "chain44",
+                  "address": "public-address-44",
+                  "disclosureReason": "wallet_location"
+                },
+                {
+                  "chain": "chain45",
+                  "address": "public-address-45",
+                  "disclosureReason": "wallet_location"
+                },
+                {
+                  "chain": "chain46",
+                  "address": "public-address-46",
+                  "disclosureReason": "wallet_location"
+                },
+                {
+                  "chain": "chain47",
+                  "address": "public-address-47",
+                  "disclosureReason": "wallet_location"
+                },
+                {
+                  "chain": "chain48",
+                  "address": "public-address-48",
+                  "disclosureReason": "wallet_location"
+                },
+                {
+                  "chain": "chain49",
+                  "address": "public-address-49",
+                  "disclosureReason": "wallet_location"
+                },
+                {
+                  "chain": "chain50",
+                  "address": "public-address-50",
+                  "disclosureReason": "wallet_location"
+                },
+                {
+                  "chain": "chain51",
+                  "address": "public-address-51",
+                  "disclosureReason": "wallet_location"
+                },
+                {
+                  "chain": "chain52",
+                  "address": "public-address-52",
+                  "disclosureReason": "wallet_location"
+                },
+                {
+                  "chain": "chain53",
+                  "address": "public-address-53",
+                  "disclosureReason": "wallet_location"
+                },
+                {
+                  "chain": "chain54",
+                  "address": "public-address-54",
+                  "disclosureReason": "wallet_location"
+                },
+                {
+                  "chain": "chain55",
+                  "address": "public-address-55",
+                  "disclosureReason": "wallet_location"
+                },
+                {
+                  "chain": "chain56",
+                  "address": "public-address-56",
+                  "disclosureReason": "wallet_location"
+                },
+                {
+                  "chain": "chain57",
+                  "address": "public-address-57",
+                  "disclosureReason": "wallet_location"
+                },
+                {
+                  "chain": "chain58",
+                  "address": "public-address-58",
+                  "disclosureReason": "wallet_location"
+                },
+                {
+                  "chain": "chain59",
+                  "address": "public-address-59",
+                  "disclosureReason": "wallet_location"
+                },
+                {
+                  "chain": "chain60",
+                  "address": "public-address-60",
+                  "disclosureReason": "wallet_location"
+                },
+                {
+                  "chain": "chain61",
+                  "address": "public-address-61",
+                  "disclosureReason": "wallet_location"
+                },
+                {
+                  "chain": "chain62",
+                  "address": "public-address-62",
+                  "disclosureReason": "wallet_location"
+                },
+                {
+                  "chain": "chain63",
+                  "address": "public-address-63",
+                  "disclosureReason": "wallet_location"
+                },
+                {
+                  "chain": "chain64",
+                  "address": "public-address-64",
+                  "disclosureReason": "wallet_location"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "operation": "portfolio.aggregate",
+          "status": "resolved",
+          "resolvedScope": {
+            "kind": "current",
+            "accounts": [
+              {
+                "accountRef": "account-1",
+                "accountLabel": "Main"
+              }
+            ]
+          },
+          "generatedAt": "2026-07-31T00:00:00.000Z",
+          "freshness": {
+            "asOf": "2026-07-31T00:00:00.000Z",
+            "source": "network",
+            "isStale": false
+          },
+          "coverage": {
+            "status": "partial",
+            "accountsRequested": 1,
+            "accountsIncluded": 1,
+            "rowsOmitted": 0,
+            "limitations": [
+              "unpriced_positions"
+            ],
+            "sourceOutcomes": [
+              {
+                "domain": "portfolio",
+                "status": "complete",
+                "attempts": 1,
+                "accountsRequested": 1,
+                "accountsIncluded": 1
+              }
+            ]
+          },
+          "policySummary": {
+            "riskMode": "all",
+            "visibilityMode": "all",
+            "spamMatches": {
+              "count": 0,
+              "accuracy": "exact"
+            },
+            "hiddenMatches": {
+              "count": 0,
+              "accuracy": "exact"
+            }
+          },
+          "total": {
+            "value": "100",
+            "baseCurrency": "USD",
+            "unpricedCount": 1
+          },
+          "allocations": [
+            {
+              "asset": {
+                "tokenId": "ton:native",
+                "chain": "ton",
+                "symbol": "TON",
+                "decimals": 9
+              },
+              "value": "100",
+              "baseCurrency": "USD",
+              "percent": "100"
+            }
+          ],
+          "positions": [
+            {
+              "rowId": "position-ton",
+              "kind": "position",
+              "accountRef": "account-1",
+              "accountLabel": "Main",
+              "positionKind": "fungible",
+              "chain": "ton",
+              "label": "TON",
+              "asset": {
+                "tokenId": "ton:native",
+                "chain": "ton",
+                "symbol": "TON",
+                "decimals": 9
+              },
+              "quantity": "10",
+              "decimals": 9,
+              "valuationStatus": "valued",
+              "fiatValue": "100",
+              "baseCurrency": "USD"
+            },
+            {
+              "rowId": "position-mystery",
+              "kind": "position",
+              "accountRef": "account-1",
+              "accountLabel": "Main",
+              "positionKind": "fungible",
+              "chain": "ton",
+              "label": "MYSTERY",
+              "asset": {
+                "tokenId": "ton:EQAiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIp3C",
+                "chain": "ton",
+                "symbol": "MYSTERY",
+                "decimals": 9
+              },
+              "quantity": "2",
+              "decimals": 9,
+              "valuationStatus": "unpriced"
+            }
+          ],
+          "aggregates": [
+            {
+              "rowId": "account-main",
+              "kind": "aggregate",
+              "groupKind": "account",
+              "label": "Main",
+              "value": "100",
+              "baseCurrency": "USD",
+              "unpricedCount": 1
+            }
+          ],
+          "series": [],
+          "historyAccounts": [
+            {
+              "accountRef": "account-1",
+              "wallets": [
+                "ton:public-address-0",
+                "chain1:public-address-1",
+                "chain2:public-address-2",
+                "chain3:public-address-3",
+                "chain4:public-address-4",
+                "chain5:public-address-5",
+                "chain6:public-address-6",
+                "chain7:public-address-7",
+                "chain8:public-address-8",
+                "chain9:public-address-9",
+                "chain10:public-address-10",
+                "chain11:public-address-11",
+                "chain12:public-address-12",
+                "chain13:public-address-13",
+                "chain14:public-address-14",
+                "chain15:public-address-15",
+                "chain16:public-address-16",
+                "chain17:public-address-17",
+                "chain18:public-address-18",
+                "chain19:public-address-19",
+                "chain20:public-address-20",
+                "chain21:public-address-21",
+                "chain22:public-address-22",
+                "chain23:public-address-23",
+                "chain24:public-address-24",
+                "chain25:public-address-25",
+                "chain26:public-address-26",
+                "chain27:public-address-27",
+                "chain28:public-address-28",
+                "chain29:public-address-29",
+                "chain30:public-address-30",
+                "chain31:public-address-31",
+                "chain32:public-address-32",
+                "chain33:public-address-33",
+                "chain34:public-address-34",
+                "chain35:public-address-35",
+                "chain36:public-address-36",
+                "chain37:public-address-37",
+                "chain38:public-address-38",
+                "chain39:public-address-39",
+                "chain40:public-address-40",
+                "chain41:public-address-41",
+                "chain42:public-address-42",
+                "chain43:public-address-43",
+                "chain44:public-address-44",
+                "chain45:public-address-45",
+                "chain46:public-address-46",
+                "chain47:public-address-47",
+                "chain48:public-address-48",
+                "chain49:public-address-49",
+                "chain50:public-address-50",
+                "chain51:public-address-51",
+                "chain52:public-address-52",
+                "chain53:public-address-53",
+                "chain54:public-address-54",
+                "chain55:public-address-55",
+                "chain56:public-address-56",
+                "chain57:public-address-57",
+                "chain58:public-address-58",
+                "chain59:public-address-59",
+                "chain60:public-address-60",
+                "chain61:public-address-61",
+                "chain62:public-address-62",
+                "chain63:public-address-63",
+                "chain64:public-address-64"
+              ]
+            }
+          ]
+        },
+        {
+          "operation": "value.series",
+          "status": "resolved",
+          "resolvedScope": {
+            "kind": "current",
+            "accounts": [
+              {
+                "accountRef": "account_current",
+                "accountLabel": "Main"
+              }
+            ]
+          },
+          "generatedAt": "2026-08-20T00:00:00.000Z",
+          "freshness": {
+            "asOf": "2026-08-20T00:00:00.000Z",
+            "source": "cache",
+            "isStale": false
+          },
+          "coverage": {
+            "status": "complete",
+            "accountsRequested": 1,
+            "accountsIncluded": 1,
+            "rowsOmitted": 0,
+            "limitations": [],
+            "sourceOutcomes": [
+              {
+                "domain": "value_series",
+                "status": "complete",
+                "attempts": 1
+              }
+            ]
+          },
+          "baseCurrency": "USD",
+          "historyAccounts": [
+            {
+              "accountRef": "account_current",
+              "wallets": [
+                "ton:public-address-0",
+                "chain1:public-address-1",
+                "chain2:public-address-2",
+                "chain3:public-address-3",
+                "chain4:public-address-4",
+                "chain5:public-address-5",
+                "chain6:public-address-6",
+                "chain7:public-address-7",
+                "chain8:public-address-8",
+                "chain9:public-address-9",
+                "chain10:public-address-10",
+                "chain11:public-address-11",
+                "chain12:public-address-12",
+                "chain13:public-address-13",
+                "chain14:public-address-14",
+                "chain15:public-address-15",
+                "chain16:public-address-16",
+                "chain17:public-address-17",
+                "chain18:public-address-18",
+                "chain19:public-address-19",
+                "chain20:public-address-20",
+                "chain21:public-address-21",
+                "chain22:public-address-22",
+                "chain23:public-address-23",
+                "chain24:public-address-24",
+                "chain25:public-address-25",
+                "chain26:public-address-26",
+                "chain27:public-address-27",
+                "chain28:public-address-28",
+                "chain29:public-address-29",
+                "chain30:public-address-30",
+                "chain31:public-address-31",
+                "chain32:public-address-32",
+                "chain33:public-address-33",
+                "chain34:public-address-34",
+                "chain35:public-address-35",
+                "chain36:public-address-36",
+                "chain37:public-address-37",
+                "chain38:public-address-38",
+                "chain39:public-address-39",
+                "chain40:public-address-40",
+                "chain41:public-address-41",
+                "chain42:public-address-42",
+                "chain43:public-address-43",
+                "chain44:public-address-44",
+                "chain45:public-address-45",
+                "chain46:public-address-46",
+                "chain47:public-address-47",
+                "chain48:public-address-48",
+                "chain49:public-address-49",
+                "chain50:public-address-50",
+                "chain51:public-address-51",
+                "chain52:public-address-52",
+                "chain53:public-address-53",
+                "chain54:public-address-54",
+                "chain55:public-address-55",
+                "chain56:public-address-56",
+                "chain57:public-address-57",
+                "chain58:public-address-58",
+                "chain59:public-address-59",
+                "chain60:public-address-60",
+                "chain61:public-address-61",
+                "chain62:public-address-62",
+                "chain63:public-address-63",
+                "chain64:public-address-64"
+              ]
+            }
+          ],
+          "series": []
+        },
+        {
+          "operation": "account.inventory",
+          "status": "resolved",
+          "resolvedScope": {
+            "kind": "current",
+            "accounts": [
+              {
+                "accountRef": "account-current",
+                "accountLabel": "Main"
+              }
+            ]
+          },
+          "generatedAt": "2026-07-31T00:00:00.000Z",
+          "freshness": {
+            "asOf": "2026-07-31T00:00:00.000Z",
+            "source": "network",
+            "isStale": false
+          },
+          "coverage": {
+            "status": "complete",
+            "accountsRequested": 1,
+            "accountsIncluded": 1,
+            "rowsOmitted": 0,
+            "limitations": [],
+            "sourceOutcomes": [
+              {
+                "domain": "accounts",
+                "status": "complete",
+                "attempts": 1,
+                "accountsRequested": 1,
+                "accountsIncluded": 1
+              }
+            ]
+          },
+          "accounts": [
+            {
+              "rowId": "support-account",
+              "kind": "account",
+              "accountRef": "account-current",
+              "accountLabel": "Main",
+              "accountType": "regular",
+              "isCurrent": true,
+              "state": "active",
+              "isViewOnly": false,
+              "chains": [
+                "ton"
+              ],
+              "publicAddresses": [
+                {
+                  "chain": "ton",
+                  "address": "EQ-support-wallet",
+                  "disclosureReason": "support_handoff"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "invalid": [
+        {
+          "schemaVersion": 4,
+          "status": "resolved",
+          "resolvedScope": {
+            "kind": "current",
+            "accounts": []
+          },
+          "datasets": []
+        },
+        {
+          "schemaVersion": 5,
+          "status": "resolved",
+          "projection": "holdings",
+          "resolvedScope": {
+            "kind": "current",
+            "accounts": []
+          },
+          "datasets": []
+        }
+      ]
+    },
+    {
+      "schema": "AgentToolCall",
+      "valid": [
+        {
+          "id": "51515151-5151-4151-8151-515151515151",
+          "name": "wallet.directory.query",
+          "maxResultBytes": 32768,
+          "arguments": {
+            "schemaVersion": 1,
+            "purpose": "send_wallet_resolution"
+          },
+          "scopes": [
+            "wallet.directory.read"
+          ],
+          "timeoutMs": 30000,
+          "directorySession": {
+            "sessionId": "52525252-5252-4252-8252-525252525252",
+            "revision": 4,
+            "activeAccountRef": "account_current"
+          },
+          "directoryGrant": {
+            "schemaVersion": 1,
+            "kind": "send_wallet_resolution",
+            "sourceCapabilityId": "wallet.send-prepare",
+            "messageId": "53535353-5353-4353-8353-535353535353",
+            "sessionId": "52525252-5252-4252-8252-525252525252",
+            "revision": 4
+          },
+          "intentSource": {
+            "kind": "userMessage",
+            "messageId": "53535353-5353-4353-8353-535353535353"
+          }
+        }
+      ],
+      "invalid": [
+        {
+          "id": "51515151-5151-4151-8151-515151515151",
+          "name": "wallet.directory.query",
+          "maxResultBytes": 32768,
+          "arguments": {
+            "schemaVersion": 1,
+            "purpose": "send_wallet_resolution"
+          },
+          "scopes": [
+            "wallet.directory.read"
+          ],
+          "timeoutMs": 30000,
+          "walletContextSession": {
+            "sessionId": "52525252-5252-4252-8252-525252525252",
+            "revision": 4,
+            "accountScope": "current",
+            "activeAccountRef": "account_current",
+            "activeNetwork": "ton"
+          }
+        },
+        {
+          "id": "61616161-6161-4161-8161-616161616161",
+          "name": "staking.offer.read",
+          "version": 1,
+          "maxResultBytes": 16384,
+          "arguments": {
+            "schemaVersion": 1,
+            "productId": "stakee gram",
+            "asset": {
+              "tokenId": "ton:native",
+              "chain": "ton",
+              "symbol": "GRAM"
+            }
+          },
+          "scopes": [
+            "staking.data.read"
+          ],
+          "timeoutMs": 15000,
+          "walletContextSession": {
+            "sessionId": "62626262-6262-4262-8262-626262626262",
+            "revision": 3,
+            "accountScope": "current",
+            "activeAccountRef": "account_current",
+            "activeNetwork": "ton"
+          }
+        },
+        {
+          "id": "61616161-6161-4161-8161-616161616161",
+          "name": "staking.offer.read",
+          "version": 1,
+          "maxResultBytes": 16384,
+          "arguments": {
+            "schemaVersion": 1,
+            "productId": "stakee-gram",
+            "asset": {
+              "tokenId": "ton:native",
+              "chain": "ton",
+              "symbol": "GRAM"
+            }
+          },
+          "scopes": [
+            "staking.data.read"
+          ],
+          "timeoutMs": 15000,
+          "walletContextSession": {
+            "sessionId": "62626262-6262-4262-8262-626262626262",
+            "revision": 3,
+            "accountScope": "current",
+            "activeAccountRef": "account_current",
+            "activeNetwork": "ton"
+          },
+          "intentSource": {
+            "kind": "userMessage",
+            "messageId": "63636363-6363-4363-8363-636363636363"
+          }
+        },
+        {
+          "id": "44444444-4444-4444-8444-444444444444",
+          "name": "market.asset.quote",
+          "version": 1,
+          "maxResultBytes": 16384,
+          "arguments": {
+            "schemaVersion": 1,
+            "quoteCurrency": "USD",
+            "selector": {
+              "kind": "asset",
+              "asset": {
+                "tokenId": "ton:native",
+                "chain": "ton",
+                "symbol": "TON"
+              }
+            }
+          },
+          "scopes": [
+            "market.data.read"
+          ],
+          "timeoutMs": 15000,
+          "walletContextSession": {
+            "sessionId": "55555555-5555-4555-8555-555555555555",
+            "revision": 1,
+            "activeAccountRef": "wallet-1",
+            "accountScope": "current",
+            "activeNetwork": "ton"
+          }
+        }
+      ]
+    },
+    {
+      "schema": "AgentToolResultRequestV2",
+      "valid": [
+        {
+          "protocolVersion": 4,
+          "runId": "54545454-5454-4454-8454-545454545454",
+          "threadId": "55555555-5555-4555-8555-555555555555",
+          "toolCallId": "51515151-5151-4151-8151-515151515151",
+          "clientToolResultId": "56565656-5656-4656-8656-565656565656",
+          "toolName": "wallet.directory.query",
+          "status": "success",
+          "completedAt": "2026-08-20T00:00:01.000Z",
+          "directorySession": {
+            "sessionId": "52525252-5252-4252-8252-525252525252",
+            "revision": 4,
+            "activeAccountRef": "account_current"
+          },
+          "result": {
+            "schemaVersion": 1,
+            "freshness": {
+              "asOf": "2026-08-20T00:00:00.000Z",
+              "source": "store",
+              "isStale": false
+            },
+            "redaction": {
+              "level": "scoped",
+              "omittedFields": [],
+              "maxResultBytes": 32768
+            },
+            "result": {
+              "schemaVersion": 1,
+              "status": "complete",
+              "generatedAt": "2026-08-20T00:00:00.000Z",
+              "coverage": {
+                "accountsRequested": 2,
+                "accountsIncluded": 2,
+                "rowsOmitted": 0
+              },
+              "sessionId": "52525252-5252-4252-8252-525252525252",
+              "revision": 4,
+              "accounts": [
+                {
+                  "accountRef": "account_current",
+                  "label": "Main",
+                  "isCurrent": true,
+                  "state": "active",
+                  "chains": [
+                    "ton"
+                  ]
+                },
+                {
+                  "accountRef": "account_savings",
+                  "label": "Savings",
+                  "isCurrent": false,
+                  "state": "active",
+                  "chains": [
+                    "ton"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "runId": "54545454-5454-4454-8454-545454545454",
+          "threadId": "55555555-5555-4555-8555-555555555555",
+          "toolCallId": "51515151-5151-4151-8151-515151515151",
+          "clientToolResultId": "76767676-7676-4676-8676-767676767676",
+          "toolName": "wallet.data.query",
+          "status": "success",
+          "completedAt": "2026-08-20T00:00:01.000Z",
+          "walletContextSession": {
+            "sessionId": "72727272-7272-4272-8272-727272727272",
+            "revision": 3,
+            "accountScope": "selected",
+            "activeAccountRef": "account_current",
+            "activeNetwork": "ton"
+          },
+          "result": {
+            "schemaVersion": 1,
+            "freshness": {
+              "asOf": "2026-08-20T00:00:00.000Z",
+              "source": "store",
+              "isStale": false
+            },
+            "redaction": {
+              "level": "minimal",
+              "omittedFields": [],
+              "maxResultBytes": 98304
+            },
+            "result": {
+              "operation": "positions.list",
+              "status": "scope_resolution_required",
+              "reason": "ambiguous"
+            }
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "runId": "54545454-5454-4454-8454-545454545454",
+          "threadId": "55555555-5555-4555-8555-555555555555",
+          "toolCallId": "51515151-5151-4151-8151-515151515151",
+          "clientToolResultId": "57575757-5757-4757-8757-575757575757",
+          "toolName": "wallet.directory.query",
+          "status": "error",
+          "completedAt": "2026-08-20T00:00:01.000Z",
+          "directorySession": {
+            "sessionId": "52525252-5252-4252-8252-525252525252",
+            "revision": 4,
+            "activeAccountRef": "account_current"
+          },
+          "error": {
+            "code": "tool_failed",
+            "retryable": true
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "runId": "54545454-5454-4454-8454-545454545454",
+          "threadId": "55555555-5555-4555-8555-555555555555",
+          "toolCallId": "51515151-5151-4151-8151-515151515151",
+          "clientToolResultId": "58585858-5858-4858-8858-585858585858",
+          "toolName": "wallet.directory.query",
+          "status": "rejected",
+          "completedAt": "2026-08-20T00:00:01.000Z",
+          "directorySession": {
+            "sessionId": "52525252-5252-4252-8252-525252525252",
+            "revision": 4,
+            "activeAccountRef": "account_current"
+          },
+          "error": {
+            "code": "tool_scope_mismatch",
+            "retryable": false
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "runId": "54545454-5454-4454-8454-545454545454",
+          "threadId": "55555555-5555-4555-8555-555555555555",
+          "toolCallId": "51515151-5151-4151-8151-515151515151",
+          "clientToolResultId": "59595959-5959-4959-8959-595959595959",
+          "toolName": "wallet.directory.query",
+          "status": "cancelled",
+          "completedAt": "2026-08-20T00:00:01.000Z",
+          "directorySession": {
+            "sessionId": "52525252-5252-4252-8252-525252525252",
+            "revision": 4,
+            "activeAccountRef": "account_current"
+          },
+          "error": {
+            "code": "tool_scope_mismatch",
+            "retryable": false
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "runId": "54545454-5454-4454-8454-545454545454",
+          "threadId": "55555555-5555-4555-8555-555555555555",
+          "toolCallId": "51515151-5151-4151-8151-515151515151",
+          "clientToolResultId": "56565656-5656-4656-8656-565656565656",
+          "toolName": "wallet.data.query",
+          "status": "success",
+          "completedAt": "2026-08-20T00:00:01.000Z",
+          "walletContextSession": {
+            "sessionId": "52525252-5252-4252-8252-525252525252",
+            "revision": 4,
+            "activeAccountRef": "account_current",
+            "accountScope": "current",
+            "activeNetwork": "ton"
+          },
+          "result": {
+            "schemaVersion": 1,
+            "freshness": {
+              "asOf": "2026-08-20T00:00:00.000Z",
+              "source": "store",
+              "isStale": false
+            },
+            "redaction": {
+              "level": "scoped",
+              "omittedFields": [
+                "rawAccountId",
+                "fullTransactionHash"
+              ],
+              "maxResultBytes": 98304
+            },
+            "result": {
+              "operation": "value.series",
+              "status": "resolved",
+              "resolvedScope": {
+                "kind": "current",
+                "accounts": [
+                  {
+                    "accountRef": "account_current",
+                    "accountLabel": "Main"
+                  }
+                ]
+              },
+              "generatedAt": "2026-08-20T00:00:00.000Z",
+              "freshness": {
+                "asOf": "2026-08-20T00:00:00.000Z",
+                "source": "cache",
+                "isStale": false
+              },
+              "coverage": {
+                "status": "complete",
+                "accountsRequested": 1,
+                "accountsIncluded": 1,
+                "rowsOmitted": 0,
+                "limitations": [],
+                "sourceOutcomes": [
+                  {
+                    "domain": "value_series",
+                    "status": "complete",
+                    "attempts": 1
+                  }
+                ]
+              },
+              "baseCurrency": "USD",
+              "historyAccounts": [
+                {
+                  "accountRef": "account_current",
+                  "wallets": [
+                    "ton:EQ-public-wallet"
+                  ]
+                }
+              ],
+              "series": []
+            }
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "runId": "54545454-5454-4454-8454-545454545454",
+          "threadId": "55555555-5555-4555-8555-555555555555",
+          "toolCallId": "51515151-5151-4151-8151-515151515151",
+          "clientToolResultId": "56565656-5656-4656-8656-565656565656",
+          "toolName": "wallet.future.query",
+          "status": "rejected",
+          "completedAt": "2026-08-20T00:00:01.000Z",
+          "error": {
+            "code": "tool_unsupported",
+            "retryable": false
+          }
+        }
+      ],
+      "invalid": [
+        {
+          "protocolVersion": 4,
+          "runId": "54545454-5454-4454-8454-545454545454",
+          "threadId": "55555555-5555-4555-8555-555555555555",
+          "toolCallId": "51515151-5151-4151-8151-515151515151",
+          "clientToolResultId": "56565656-5656-4656-8656-565656565656",
+          "toolName": "wallet.future.query",
+          "status": "rejected",
+          "completedAt": "2026-08-20T00:00:01.000Z",
+          "error": {
+            "code": "tool_failed",
+            "retryable": true
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "runId": "54545454-5454-4454-8454-545454545454",
+          "threadId": "55555555-5555-4555-8555-555555555555",
+          "toolCallId": "51515151-5151-4151-8151-515151515151",
+          "clientToolResultId": "56565656-5656-4656-8656-565656565656",
+          "toolName": "wallet.directory.query",
+          "status": "error",
+          "completedAt": "2026-08-20T00:00:01.000Z",
+          "walletContextSession": {
+            "sessionId": "52525252-5252-4252-8252-525252525252",
+            "revision": 4,
+            "accountScope": "current",
+            "activeAccountRef": "account_current",
+            "activeNetwork": "ton"
+          },
+          "error": {
+            "code": "tool_scope_mismatch",
+            "retryable": false
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "runId": "64646464-6464-4464-8464-646464646464",
+          "threadId": "65656565-6565-4565-8565-656565656565",
+          "toolCallId": "61616161-6161-4161-8161-616161616161",
+          "clientToolResultId": "66666666-6666-4666-8666-666666666666",
+          "toolName": "staking.offer.read",
+          "status": "success",
+          "completedAt": "2026-08-20T00:00:01.000Z",
+          "walletContextSession": {
+            "sessionId": "62626262-6262-4262-8262-626262626262",
+            "revision": 3,
+            "accountScope": "current",
+            "activeAccountRef": "account_current",
+            "activeNetwork": "ton"
+          },
+          "result": {
+            "schemaVersion": 1,
+            "freshness": {
+              "asOf": "2026-08-20T00:00:01.000Z",
+              "source": "store",
+              "isStale": false
+            },
+            "redaction": {
+              "level": "minimal",
+              "omittedFields": [],
+              "maxResultBytes": 16384
+            },
+            "result": {
+              "schemaVersion": 1,
+              "status": "available",
+              "productId": "stakee-gram",
+              "asset": {
+                "tokenId": "ton:native",
+                "chain": "ton",
+                "symbol": "GRAM"
+              },
+              "yieldType": "APY",
+              "depositAvailability": "available",
+              "annualYield": "14.09",
+              "readAt": "2026-08-20T00:00:01.000Z"
+            }
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "runId": "64646464-6464-4464-8464-646464646464",
+          "threadId": "65656565-6565-4565-8565-656565656565",
+          "toolCallId": "61616161-6161-4161-8161-616161616161",
+          "clientToolResultId": "67676767-6767-4767-8767-676767676767",
+          "toolName": "staking.offer.read",
+          "status": "success",
+          "completedAt": "2026-08-20T00:00:02.000Z",
+          "walletContextSession": {
+            "sessionId": "62626262-6262-4262-8262-626262626262",
+            "revision": 3,
+            "accountScope": "current",
+            "activeAccountRef": "account_current",
+            "activeNetwork": "ton"
+          },
+          "result": {
+            "schemaVersion": 1,
+            "freshness": {
+              "asOf": "2026-08-20T00:00:02.000Z",
+              "source": "store",
+              "isStale": false
+            },
+            "redaction": {
+              "level": "minimal",
+              "omittedFields": [],
+              "maxResultBytes": 16384
+            },
+            "result": {
+              "schemaVersion": 1,
+              "status": "unavailable",
+              "reason": "product_not_found",
+              "readAt": "2026-08-20T00:00:02.000Z"
+            }
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "runId": "64646464-6464-4464-8464-646464646464",
+          "threadId": "65656565-6565-4565-8565-656565656565",
+          "toolCallId": "61616161-6161-4161-8161-616161616161",
+          "clientToolResultId": "68686868-6868-4868-8868-686868686868",
+          "toolName": "staking.offer.read",
+          "status": "error",
+          "completedAt": "2026-08-20T00:00:03.000Z",
+          "walletContextSession": {
+            "sessionId": "62626262-6262-4262-8262-626262626262",
+            "revision": 3,
+            "accountScope": "current",
+            "activeAccountRef": "account_current",
+            "activeNetwork": "ton"
+          },
+          "error": {
+            "code": "tool_failed",
+            "retryable": true
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "threadId": "22222222-2222-4222-8222-222222222222",
+          "toolCallId": "44444444-4444-4444-8444-444444444444",
+          "clientToolResultId": "66666666-6666-4666-8666-666666666666",
+          "completedAt": "2026-09-09T12:00:00.000Z",
+          "walletContextSession": {
+            "sessionId": "55555555-5555-4555-8555-555555555555",
+            "revision": 1,
+            "activeAccountRef": "wallet-1",
+            "accountScope": "current",
+            "activeNetwork": "ton"
+          },
+          "toolName": "market.asset.quote",
+          "status": "error",
+          "error": {
+            "code": "tool_failed",
+            "retryable": true
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "threadId": "22222222-2222-4222-8222-222222222222",
+          "toolCallId": "44444444-4444-4444-8444-444444444444",
+          "clientToolResultId": "66666666-6666-4666-8666-666666666666",
+          "completedAt": "2026-09-09T12:00:00.000Z",
+          "walletContextSession": {
+            "sessionId": "55555555-5555-4555-8555-555555555555",
+            "revision": 1,
+            "activeAccountRef": "wallet-1",
+            "accountScope": "current",
+            "activeNetwork": "ton"
+          },
+          "toolName": "market.asset.quote",
+          "status": "rejected",
+          "error": {
+            "code": "tool_failed",
+            "retryable": true
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "threadId": "22222222-2222-4222-8222-222222222222",
+          "toolCallId": "44444444-4444-4444-8444-444444444444",
+          "clientToolResultId": "66666666-6666-4666-8666-666666666666",
+          "completedAt": "2026-09-09T12:00:00.000Z",
+          "walletContextSession": {
+            "sessionId": "55555555-5555-4555-8555-555555555555",
+            "revision": 1,
+            "activeAccountRef": "wallet-1",
+            "accountScope": "current",
+            "activeNetwork": "ton"
+          },
+          "toolName": "market.asset.quote",
+          "status": "cancelled",
+          "error": {
+            "code": "tool_failed",
+            "retryable": true
+          }
+        }
+      ]
+    },
+    {
+      "schema": "AgentWalletSnapshotAckV1",
+      "valid": [
+        {
+          "snapshotRef": {
+            "instanceId": "11111111-1111-4111-8111-111111111111",
+            "sessionId": "22222222-2222-4222-8222-222222222222",
+            "revision": 7,
+            "snapshotRevision": 3
+          }
+        }
+      ],
+      "invalid": [
+        {
+          "snapshotRef": {
+            "instanceId": "11111111-1111-4111-8111-111111111111",
+            "sessionId": "22222222-2222-4222-8222-222222222222",
+            "revision": 7,
+            "snapshotRevision": 0
+          }
+        }
+      ]
+    },
+    {
+      "schema": "AgentEntryPoint",
+      "valid": [
+        {
+          "kind": "pulseNews",
+          "eventId": 1
+        },
+        {
+          "kind": "pulseNews",
+          "eventId": 2147483647
+        },
+        {
+          "kind": "supportRequest",
+          "source": "starterHint"
+        },
+        {
+          "kind": "supportRequest",
+          "source": "header"
+        },
+        {
+          "kind": "supportRequest",
+          "source": "menu"
+        }
+      ],
+      "invalid": [
+        {
+          "kind": "pulseNews"
+        },
+        {
+          "kind": "pulseNews",
+          "eventId": 0
+        },
+        {
+          "kind": "pulseNews",
+          "eventId": 2147483648
+        },
+        {
+          "kind": "pulseNews",
+          "eventId": 1.5
+        },
+        {
+          "kind": "pulseNews",
+          "eventId": "1"
+        },
+        {
+          "kind": "pulseNews",
+          "eventId": 1,
+          "headline": "App-supplied headline"
+        },
+        {
+          "kind": "supportRequest"
+        },
+        {
+          "kind": "supportRequest",
+          "source": "unknown"
+        }
+      ]
+    },
+    {
+      "schema": "AgentRunRequestV2",
+      "valid": [
+        {
+          "protocolVersion": 4,
+          "clientRunId": "00000000-0000-4000-8000-000000000001",
+          "expectedThreadRevision": 0,
+          "context": {
+            "platform": "android",
+            "client": "native",
+            "lang": "en",
+            "baseCurrency": "USD",
+            "appName": "My Wallet",
+            "permissions": {
+              "agentConsentAccepted": true
+            },
+            "activeWalletChains": [
+              "ton",
+              "chain1",
+              "chain2",
+              "chain3",
+              "chain4",
+              "chain5",
+              "chain6",
+              "chain7",
+              "chain8",
+              "chain9",
+              "chain10",
+              "chain11",
+              "chain12",
+              "chain13",
+              "chain14",
+              "chain15",
+              "chain16"
+            ]
+          },
+          "capabilities": {
+            "protocolVersion": 4,
+            "supportedActions": [
+              "receive"
+            ],
+            "features": []
+          },
+          "walletContext": {
+            "mode": "wallet",
+            "sessionId": "22222222-2222-4222-8222-222222222222",
+            "revision": 1,
+            "activeAccount": {
+              "accountRef": "account_current",
+              "state": "active",
+              "isViewOnly": false,
+              "chains": [
+                "ton",
+                "chain1",
+                "chain2",
+                "chain3",
+                "chain4",
+                "chain5",
+                "chain6",
+                "chain7",
+                "chain8",
+                "chain9",
+                "chain10",
+                "chain11",
+                "chain12",
+                "chain13",
+                "chain14",
+                "chain15",
+                "chain16"
+              ],
+              "supportedActions": [
+                "receive"
+              ]
+            },
+            "activeNetwork": "ton"
+          },
+          "input": {
+            "kind": "append",
+            "message": {
+              "id": "00000000-0000-4000-8000-000000000002",
+              "text": "Continue"
+            }
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "clientRunId": "00000000-0000-4000-8000-000000000001",
+          "expectedThreadRevision": 0,
+          "context": {
+            "platform": "android",
+            "client": "native",
+            "lang": "en",
+            "baseCurrency": "USD",
+            "appName": "My Wallet",
+            "permissions": {
+              "agentConsentAccepted": true
+            },
+            "activeWalletChains": [
+              "ton",
+              "chain1",
+              "chain2",
+              "chain3",
+              "chain4",
+              "chain5",
+              "chain6",
+              "chain7",
+              "chain8",
+              "chain9",
+              "chain10",
+              "chain11",
+              "chain12",
+              "chain13",
+              "chain14",
+              "chain15",
+              "chain16",
+              "chain17",
+              "chain18",
+              "chain19",
+              "chain20",
+              "chain21",
+              "chain22",
+              "chain23",
+              "chain24",
+              "chain25",
+              "chain26",
+              "chain27",
+              "chain28",
+              "chain29",
+              "chain30",
+              "chain31",
+              "chain32"
+            ]
+          },
+          "capabilities": {
+            "protocolVersion": 4,
+            "supportedActions": [
+              "receive"
+            ],
+            "features": []
+          },
+          "walletContext": {
+            "mode": "wallet",
+            "sessionId": "22222222-2222-4222-8222-222222222222",
+            "revision": 1,
+            "activeAccount": {
+              "accountRef": "account_current",
+              "state": "active",
+              "isViewOnly": false,
+              "chains": [
+                "ton",
+                "chain1",
+                "chain2",
+                "chain3",
+                "chain4",
+                "chain5",
+                "chain6",
+                "chain7",
+                "chain8",
+                "chain9",
+                "chain10",
+                "chain11",
+                "chain12",
+                "chain13",
+                "chain14",
+                "chain15",
+                "chain16",
+                "chain17",
+                "chain18",
+                "chain19",
+                "chain20",
+                "chain21",
+                "chain22",
+                "chain23",
+                "chain24",
+                "chain25",
+                "chain26",
+                "chain27",
+                "chain28",
+                "chain29",
+                "chain30",
+                "chain31",
+                "chain32"
+              ],
+              "supportedActions": [
+                "receive"
+              ]
+            },
+            "activeNetwork": "ton"
+          },
+          "input": {
+            "kind": "append",
+            "message": {
+              "id": "00000000-0000-4000-8000-000000000002",
+              "text": "Continue"
+            }
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "clientRunId": "00000000-0000-4000-8000-000000000001",
+          "expectedThreadRevision": 0,
+          "context": {
+            "platform": "android",
+            "client": "native",
+            "lang": "en",
+            "baseCurrency": "USD",
+            "appName": "My Wallet",
+            "permissions": {
+              "agentConsentAccepted": true
+            },
+            "activeWalletChains": [
+              "ton",
+              "chain1",
+              "chain2",
+              "chain3",
+              "chain4",
+              "chain5",
+              "chain6",
+              "chain7",
+              "chain8",
+              "chain9",
+              "chain10",
+              "chain11",
+              "chain12",
+              "chain13",
+              "chain14",
+              "chain15",
+              "chain16",
+              "chain17",
+              "chain18",
+              "chain19",
+              "chain20",
+              "chain21",
+              "chain22",
+              "chain23",
+              "chain24",
+              "chain25",
+              "chain26",
+              "chain27",
+              "chain28",
+              "chain29",
+              "chain30",
+              "chain31",
+              "chain32",
+              "chain33",
+              "chain34",
+              "chain35",
+              "chain36",
+              "chain37",
+              "chain38",
+              "chain39",
+              "chain40",
+              "chain41",
+              "chain42",
+              "chain43",
+              "chain44",
+              "chain45",
+              "chain46",
+              "chain47",
+              "chain48",
+              "chain49",
+              "chain50",
+              "chain51",
+              "chain52",
+              "chain53",
+              "chain54",
+              "chain55",
+              "chain56",
+              "chain57",
+              "chain58",
+              "chain59",
+              "chain60",
+              "chain61",
+              "chain62",
+              "chain63",
+              "chain64"
+            ]
+          },
+          "capabilities": {
+            "protocolVersion": 4,
+            "supportedActions": [
+              "receive"
+            ],
+            "features": []
+          },
+          "walletContext": {
+            "mode": "wallet",
+            "sessionId": "22222222-2222-4222-8222-222222222222",
+            "revision": 1,
+            "activeAccount": {
+              "accountRef": "account_current",
+              "state": "active",
+              "isViewOnly": false,
+              "chains": [
+                "ton",
+                "chain1",
+                "chain2",
+                "chain3",
+                "chain4",
+                "chain5",
+                "chain6",
+                "chain7",
+                "chain8",
+                "chain9",
+                "chain10",
+                "chain11",
+                "chain12",
+                "chain13",
+                "chain14",
+                "chain15",
+                "chain16",
+                "chain17",
+                "chain18",
+                "chain19",
+                "chain20",
+                "chain21",
+                "chain22",
+                "chain23",
+                "chain24",
+                "chain25",
+                "chain26",
+                "chain27",
+                "chain28",
+                "chain29",
+                "chain30",
+                "chain31",
+                "chain32",
+                "chain33",
+                "chain34",
+                "chain35",
+                "chain36",
+                "chain37",
+                "chain38",
+                "chain39",
+                "chain40",
+                "chain41",
+                "chain42",
+                "chain43",
+                "chain44",
+                "chain45",
+                "chain46",
+                "chain47",
+                "chain48",
+                "chain49",
+                "chain50",
+                "chain51",
+                "chain52",
+                "chain53",
+                "chain54",
+                "chain55",
+                "chain56",
+                "chain57",
+                "chain58",
+                "chain59",
+                "chain60",
+                "chain61",
+                "chain62",
+                "chain63",
+                "chain64"
+              ],
+              "supportedActions": [
+                "receive"
+              ]
+            },
+            "activeNetwork": "ton"
+          },
+          "input": {
+            "kind": "append",
+            "message": {
+              "id": "00000000-0000-4000-8000-000000000002",
+              "text": "Continue"
+            }
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "clientRunId": "00000000-0000-4000-8000-000000000001",
+          "expectedThreadRevision": 0,
+          "input": {
+            "kind": "append",
+            "message": {
+              "id": "00000000-0000-4000-8000-000000000002",
+              "text": "Please connect me to support."
+            }
+          },
+          "context": {
+            "platform": "classic",
+            "client": "web",
+            "lang": "en",
+            "baseCurrency": "USD",
+            "permissions": {
+              "agentConsentAccepted": false
+            }
+          },
+          "capabilities": {
+            "protocolVersion": 4,
+            "supportedActions": [],
+            "features": [
+              "supportHandoff",
+              "supportTicketOpenElsewhere"
+            ]
+          },
+          "walletContext": {
+            "mode": "none",
+            "reason": "noConsent"
+          },
+          "entryPoint": {
+            "kind": "supportRequest",
+            "source": "header"
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "clientRunId": "00000000-0000-4000-8000-000000000001",
+          "expectedThreadRevision": 0,
+          "input": {
+            "kind": "append",
+            "message": {
+              "id": "00000000-0000-4000-8000-000000000002",
+              "text": "Please connect me to support."
+            }
+          },
+          "context": {
+            "platform": "android",
+            "client": "native",
+            "lang": "en",
+            "baseCurrency": "USD",
+            "permissions": {
+              "agentConsentAccepted": false
+            },
+            "supportContext": {
+              "network": "testnet",
+              "recentErrors": [
+                {
+                  "at": "2026-11-30T19:00:00.000Z",
+                  "message": "Swap failed: insufficient TON for fees"
+                }
+              ]
+            }
+          },
+          "capabilities": {
+            "protocolVersion": 4,
+            "supportedActions": [],
+            "features": [
+              "supportHandoff"
+            ]
+          },
+          "walletContext": {
+            "mode": "none",
+            "reason": "noConsent"
+          },
+          "entryPoint": {
+            "kind": "supportRequest",
+            "source": "menu"
+          }
+        }
+      ],
+      "invalid": [
+        {
+          "protocolVersion": 4,
+          "clientRunId": "00000000-0000-4000-8000-000000000001",
+          "expectedThreadRevision": 0,
+          "input": {
+            "kind": "append",
+            "message": {
+              "id": "00000000-0000-4000-8000-000000000002",
+              "text": "Please connect me to support."
+            }
+          },
+          "context": {
+            "platform": "android",
+            "client": "native",
+            "lang": "en",
+            "baseCurrency": "USD",
+            "permissions": {
+              "agentConsentAccepted": false
+            },
+            "supportContext": {
+              "network": "mainnet",
+              "recentErrors": [
+                {
+                  "at": "2026-11-30T19:00:00.000Z",
+                  "message": "Swap failed: insufficient TON for fees"
+                },
+                {
+                  "at": "2026-11-30T19:00:00.000Z",
+                  "message": "Swap failed: insufficient TON for fees"
+                },
+                {
+                  "at": "2026-11-30T19:00:00.000Z",
+                  "message": "Swap failed: insufficient TON for fees"
+                },
+                {
+                  "at": "2026-11-30T19:00:00.000Z",
+                  "message": "Swap failed: insufficient TON for fees"
+                },
+                {
+                  "at": "2026-11-30T19:00:00.000Z",
+                  "message": "Swap failed: insufficient TON for fees"
+                },
+                {
+                  "at": "2026-11-30T19:00:00.000Z",
+                  "message": "Swap failed: insufficient TON for fees"
+                },
+                {
+                  "at": "2026-11-30T19:00:00.000Z",
+                  "message": "Swap failed: insufficient TON for fees"
+                },
+                {
+                  "at": "2026-11-30T19:00:00.000Z",
+                  "message": "Swap failed: insufficient TON for fees"
+                },
+                {
+                  "at": "2026-11-30T19:00:00.000Z",
+                  "message": "Swap failed: insufficient TON for fees"
+                },
+                {
+                  "at": "2026-11-30T19:00:00.000Z",
+                  "message": "Swap failed: insufficient TON for fees"
+                },
+                {
+                  "at": "2026-11-30T19:00:00.000Z",
+                  "message": "Swap failed: insufficient TON for fees"
+                }
+              ]
+            }
+          },
+          "capabilities": {
+            "protocolVersion": 4,
+            "supportedActions": [],
+            "features": [
+              "supportHandoff"
+            ]
+          },
+          "walletContext": {
+            "mode": "none",
+            "reason": "noConsent"
+          },
+          "entryPoint": {
+            "kind": "supportRequest",
+            "source": "menu"
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "clientRunId": "00000000-0000-4000-8000-000000000001",
+          "expectedThreadRevision": 0,
+          "input": {
+            "kind": "append",
+            "message": {
+              "id": "00000000-0000-4000-8000-000000000002",
+              "text": "Please connect me to support."
+            }
+          },
+          "context": {
+            "platform": "android",
+            "client": "native",
+            "lang": "en",
+            "baseCurrency": "USD",
+            "permissions": {
+              "agentConsentAccepted": false
+            },
+            "supportContext": {
+              "network": "mainnet",
+              "recentErrors": [
+                {
+                  "at": "2026-11-30T19:00:00.000Z",
+                  "message": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+                }
+              ]
+            }
+          },
+          "capabilities": {
+            "protocolVersion": 4,
+            "supportedActions": [],
+            "features": [
+              "supportHandoff"
+            ]
+          },
+          "walletContext": {
+            "mode": "none",
+            "reason": "noConsent"
+          },
+          "entryPoint": {
+            "kind": "supportRequest",
+            "source": "menu"
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "clientRunId": "00000000-0000-4000-8000-000000000001",
+          "expectedThreadRevision": 0,
+          "input": {
+            "kind": "append",
+            "message": {
+              "id": "00000000-0000-4000-8000-000000000002",
+              "text": "Please connect me to support."
+            }
+          },
+          "context": {
+            "platform": "android",
+            "client": "native",
+            "lang": "en",
+            "baseCurrency": "USD",
+            "permissions": {
+              "agentConsentAccepted": false
+            },
+            "supportContext": {
+              "network": "devnet",
+              "recentErrors": []
+            }
+          },
+          "capabilities": {
+            "protocolVersion": 4,
+            "supportedActions": [],
+            "features": [
+              "supportHandoff"
+            ]
+          },
+          "walletContext": {
+            "mode": "none",
+            "reason": "noConsent"
+          },
+          "entryPoint": {
+            "kind": "supportRequest",
+            "source": "menu"
+          }
+        }
+      ]
+    },
+    {
+      "schema": "AgentWalletSnapshotV1",
+      "valid": [
+        {
+          "schemaVersion": 1,
+          "instanceId": "33333333-3333-4333-8333-333333333333",
+          "sessionId": "22222222-2222-4222-8222-222222222222",
+          "revision": 1,
+          "snapshotRevision": 1,
+          "activeAccountRef": "account_current",
+          "activeNetwork": "ton",
+          "baseCurrency": "USD",
+          "capturedAt": "2026-10-05T00:00:00.000Z",
+          "accounts": [
+            {
+              "accountRef": "account_current",
+              "rowId": "account_current",
+              "label": "Main",
+              "state": "active",
+              "chains": [
+                "ton",
+                "chain1",
+                "chain2",
+                "chain3",
+                "chain4",
+                "chain5",
+                "chain6",
+                "chain7",
+                "chain8",
+                "chain9",
+                "chain10",
+                "chain11",
+                "chain12",
+                "chain13",
+                "chain14",
+                "chain15",
+                "chain16"
+              ],
+              "accountType": "regular",
+              "isViewOnly": false,
+              "positions": {
+                "asOf": "2026-10-05T00:00:00.000Z",
+                "status": "complete",
+                "items": []
+              }
+            }
+          ],
+          "contacts": {
+            "asOf": "2026-10-05T00:00:00.000Z",
+            "status": "complete",
+            "items": []
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "instanceId": "33333333-3333-4333-8333-333333333333",
+          "sessionId": "22222222-2222-4222-8222-222222222222",
+          "revision": 1,
+          "snapshotRevision": 1,
+          "activeAccountRef": "account_current",
+          "activeNetwork": "ton",
+          "baseCurrency": "USD",
+          "capturedAt": "2026-10-05T00:00:00.000Z",
+          "accounts": [
+            {
+              "accountRef": "account_current",
+              "rowId": "account_current",
+              "label": "Main",
+              "state": "active",
+              "chains": [
+                "ton",
+                "chain1",
+                "chain2",
+                "chain3",
+                "chain4",
+                "chain5",
+                "chain6",
+                "chain7",
+                "chain8",
+                "chain9",
+                "chain10",
+                "chain11",
+                "chain12",
+                "chain13",
+                "chain14",
+                "chain15",
+                "chain16",
+                "chain17",
+                "chain18",
+                "chain19",
+                "chain20",
+                "chain21",
+                "chain22",
+                "chain23",
+                "chain24",
+                "chain25",
+                "chain26",
+                "chain27",
+                "chain28",
+                "chain29",
+                "chain30",
+                "chain31",
+                "chain32"
+              ],
+              "accountType": "regular",
+              "isViewOnly": false,
+              "positions": {
+                "asOf": "2026-10-05T00:00:00.000Z",
+                "status": "complete",
+                "items": []
+              }
+            }
+          ],
+          "contacts": {
+            "asOf": "2026-10-05T00:00:00.000Z",
+            "status": "complete",
+            "items": []
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "instanceId": "33333333-3333-4333-8333-333333333333",
+          "sessionId": "22222222-2222-4222-8222-222222222222",
+          "revision": 1,
+          "snapshotRevision": 1,
+          "activeAccountRef": "account_current",
+          "activeNetwork": "ton",
+          "baseCurrency": "USD",
+          "capturedAt": "2026-10-05T00:00:00.000Z",
+          "accounts": [
+            {
+              "accountRef": "account_current",
+              "rowId": "account_current",
+              "label": "Main",
+              "state": "active",
+              "chains": [
+                "ton",
+                "chain1",
+                "chain2",
+                "chain3",
+                "chain4",
+                "chain5",
+                "chain6",
+                "chain7",
+                "chain8",
+                "chain9",
+                "chain10",
+                "chain11",
+                "chain12",
+                "chain13",
+                "chain14",
+                "chain15",
+                "chain16",
+                "chain17",
+                "chain18",
+                "chain19",
+                "chain20",
+                "chain21",
+                "chain22",
+                "chain23",
+                "chain24",
+                "chain25",
+                "chain26",
+                "chain27",
+                "chain28",
+                "chain29",
+                "chain30",
+                "chain31",
+                "chain32",
+                "chain33",
+                "chain34",
+                "chain35",
+                "chain36",
+                "chain37",
+                "chain38",
+                "chain39",
+                "chain40",
+                "chain41",
+                "chain42",
+                "chain43",
+                "chain44",
+                "chain45",
+                "chain46",
+                "chain47",
+                "chain48",
+                "chain49",
+                "chain50",
+                "chain51",
+                "chain52",
+                "chain53",
+                "chain54",
+                "chain55",
+                "chain56",
+                "chain57",
+                "chain58",
+                "chain59",
+                "chain60",
+                "chain61",
+                "chain62",
+                "chain63",
+                "chain64"
+              ],
+              "accountType": "regular",
+              "isViewOnly": false,
+              "positions": {
+                "asOf": "2026-10-05T00:00:00.000Z",
+                "status": "complete",
+                "items": []
+              }
+            }
+          ],
+          "contacts": {
+            "asOf": "2026-10-05T00:00:00.000Z",
+            "status": "complete",
+            "items": []
+          }
+        }
+      ],
+      "invalid": []
+    },
+    {
+      "schema": "AgentThreadCreateResponseV2",
+      "valid": [
+        {
+          "protocolVersion": 4,
+          "thread": {
+            "id": "33333333-3333-4333-8333-333333333333",
+            "revision": 2,
+            "createdAt": "2026-10-19T09:00:00.000Z",
+            "updatedAt": "2026-10-19T09:00:00.000Z",
+            "lastActivityAt": "2026-10-19T09:00:00.000Z",
+            "messageCount": 1,
+            "title": "TON network update",
+            "news": {
+              "eventId": 42,
+              "headline": "TON network update",
+              "excerpt": "The update improves network performance.",
+              "body": "The latest **network update** is available.\n\nRead the release notes for details.",
+              "sources": [
+                {
+                  "name": "TON Blog",
+                  "url": "https://blog.ton.org/network-update"
+                },
+                {
+                  "url": "https://mytonwallet.io/news/network-update"
+                }
+              ],
+              "imageUrl": "https://pulse.mytonwallet.org/images/42.jpg",
+              "publishedAt": "2026-10-19T09:00:00.000Z",
+              "source": "MyPulse News"
+            }
+          },
+          "created": true
+        }
+      ],
+      "invalid": []
+    },
+    {
+      "schema": "AgentPersistedMessageV2",
+      "valid": [
+        {
+          "id": "38383838-3838-4838-8838-383838383838",
+          "threadId": "33333333-3333-4333-8333-333333333333",
+          "role": "assistant",
+          "status": "complete",
+          "content": {
+            "kind": "markdown",
+            "text": "**TON network update**\n\nThe latest **network update** is available.\n\nRead the release notes for details."
+          },
+          "createdAt": "2026-10-19T09:00:00.000Z",
+          "newsPost": true
+        },
+        {
+          "id": "44444444-4444-4444-8444-000000000001",
+          "threadId": "33333333-3333-4333-8333-333333333333",
+          "role": "event",
+          "status": "complete",
+          "createdAt": "2026-10-28T09:00:00.000Z",
+          "code": "support_requested"
+        },
+        {
+          "id": "44444444-4444-4444-8444-000000000002",
+          "threadId": "33333333-3333-4333-8333-333333333333",
+          "role": "event",
+          "status": "complete",
+          "createdAt": "2026-10-28T09:00:00.000Z",
+          "code": "operator_joined",
+          "author": {
+            "operatorId": "support-42",
+            "name": "Alex",
+            "avatarUrl": "/api/v2/support/operators/support-42/avatar?v=abc123"
+          }
+        },
+        {
+          "id": "44444444-4444-4444-8444-000000000003",
+          "threadId": "33333333-3333-4333-8333-333333333333",
+          "role": "operator",
+          "status": "complete",
+          "createdAt": "2026-10-28T09:00:00.000Z",
+          "text": "I can help you check that transfer.",
+          "author": {
+            "operatorId": "support-42",
+            "name": "Alex",
+            "avatarUrl": "/api/v2/support/operators/support-42/avatar?v=abc123"
+          },
+          "feedback": "like"
+        },
+        {
+          "id": "44444444-4444-4444-8444-000000000004",
+          "threadId": "33333333-3333-4333-8333-333333333333",
+          "role": "event",
+          "status": "complete",
+          "createdAt": "2026-10-28T09:00:00.000Z",
+          "code": "support_closed",
+          "reason": "operator"
+        },
+        {
+          "id": "44444444-4444-4444-8444-000000000005",
+          "threadId": "33333333-3333-4333-8333-333333333333",
+          "role": "event",
+          "status": "complete",
+          "createdAt": "2026-10-28T09:00:00.000Z",
+          "code": "support_closed",
+          "reason": "user"
+        }
+      ],
+      "invalid": [
+        {
+          "id": "38383838-3838-4838-8838-383838383838",
+          "threadId": "33333333-3333-4333-8333-333333333333",
+          "role": "assistant",
+          "status": "complete",
+          "content": {
+            "kind": "markdown",
+            "text": "**TON network update**\n\nThe latest **network update** is available.\n\nRead the release notes for details."
+          },
+          "createdAt": "2026-10-19T09:00:00.000Z",
+          "newsPost": false
+        },
+        {
+          "id": "44444444-4444-4444-8444-000000000003",
+          "threadId": "33333333-3333-4333-8333-333333333333",
+          "role": "operator",
+          "status": "complete",
+          "createdAt": "2026-10-28T09:00:00.000Z",
+          "text": "I can help you check that transfer.",
+          "feedback": "like"
+        },
+        {
+          "id": "44444444-4444-4444-8444-000000000001",
+          "threadId": "33333333-3333-4333-8333-333333333333",
+          "role": "event",
+          "status": "complete",
+          "createdAt": "2026-10-28T09:00:00.000Z",
+          "code": "support_requested",
+          "text": "This event has no text."
+        },
+        {
+          "id": "44444444-4444-4444-8444-000000000004",
+          "threadId": "33333333-3333-4333-8333-333333333333",
+          "role": "event",
+          "status": "complete",
+          "createdAt": "2026-10-28T09:00:00.000Z",
+          "code": "support_closed"
+        }
+      ]
+    },
+    {
+      "schema": "AgentThreadMessagesPageV2",
+      "valid": [
+        {
+          "protocolVersion": 4,
+          "thread": {
+            "id": "33333333-3333-4333-8333-333333333333",
+            "revision": 2,
+            "createdAt": "2026-10-19T09:00:00.000Z",
+            "updatedAt": "2026-10-19T09:00:00.000Z",
+            "lastActivityAt": "2026-10-19T09:00:00.000Z",
+            "messageCount": 1,
+            "title": "TON network update",
+            "news": {
+              "eventId": 42,
+              "headline": "TON network update",
+              "excerpt": "The update improves network performance.",
+              "body": "The latest **network update** is available.\n\nRead the release notes for details.",
+              "sources": [
+                {
+                  "name": "TON Blog",
+                  "url": "https://blog.ton.org/network-update"
+                },
+                {
+                  "url": "https://mytonwallet.io/news/network-update"
+                }
+              ],
+              "imageUrl": "https://pulse.mytonwallet.org/images/42.jpg",
+              "publishedAt": "2026-10-19T09:00:00.000Z",
+              "source": "MyPulse News"
+            }
+          },
+          "messages": [
+            {
+              "id": "38383838-3838-4838-8838-383838383838",
+              "threadId": "33333333-3333-4333-8333-333333333333",
+              "role": "assistant",
+              "status": "complete",
+              "content": {
+                "kind": "markdown",
+                "text": "**TON network update**\n\nThe latest **network update** is available.\n\nRead the release notes for details."
+              },
+              "createdAt": "2026-10-19T09:00:00.000Z",
+              "newsPost": true
+            }
+          ]
+        },
+        {
+          "protocolVersion": 4,
+          "thread": {
+            "id": "33333333-3333-4333-8333-333333333333",
+            "revision": 5,
+            "createdAt": "2026-07-12T00:00:00.000Z",
+            "updatedAt": "2026-07-12T00:00:00.000Z",
+            "lastActivityAt": "2026-07-12T00:00:00.000Z",
+            "messageCount": 1,
+            "support": {
+              "state": "closed",
+              "lastOperatorMessageAt": "2026-10-28T09:00:00.000Z"
+            }
+          },
+          "messages": [
+            {
+              "id": "44444444-4444-4444-8444-000000000001",
+              "threadId": "33333333-3333-4333-8333-333333333333",
+              "role": "event",
+              "status": "complete",
+              "createdAt": "2026-10-28T09:00:00.000Z",
+              "code": "support_requested"
+            },
+            {
+              "id": "44444444-4444-4444-8444-000000000002",
+              "threadId": "33333333-3333-4333-8333-333333333333",
+              "role": "event",
+              "status": "complete",
+              "createdAt": "2026-10-28T09:00:00.000Z",
+              "code": "operator_joined",
+              "author": {
+                "operatorId": "support-42",
+                "name": "Alex",
+                "avatarUrl": "/api/v2/support/operators/support-42/avatar?v=abc123"
+              }
+            },
+            {
+              "id": "44444444-4444-4444-8444-000000000003",
+              "threadId": "33333333-3333-4333-8333-333333333333",
+              "role": "operator",
+              "status": "complete",
+              "createdAt": "2026-10-28T09:00:00.000Z",
+              "text": "I can help you check that transfer.",
+              "author": {
+                "operatorId": "support-42",
+                "name": "Alex",
+                "avatarUrl": "/api/v2/support/operators/support-42/avatar?v=abc123"
+              },
+              "feedback": "like"
+            },
+            {
+              "id": "44444444-4444-4444-8444-000000000004",
+              "threadId": "33333333-3333-4333-8333-333333333333",
+              "role": "event",
+              "status": "complete",
+              "createdAt": "2026-10-28T09:00:00.000Z",
+              "code": "support_closed",
+              "reason": "operator"
+            }
+          ]
+        }
+      ],
+      "invalid": []
+    },
+    {
+      "schema": "AgentStreamEventV2",
+      "valid": [
+        {
+          "type": "message_end",
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "messageId": "44444444-4444-4444-8444-000000000005",
+          "sequence": 3,
+          "finishReason": "delivered_to_support"
+        }
+      ],
+      "invalid": []
+    }
+  ]
+}

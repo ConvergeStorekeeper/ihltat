@@ -1,0 +1,165 @@
+apply plugin: 'com.android.application'
+apply plugin: 'org.jetbrains.kotlin.android'
+apply plugin: 'com.google.gms.google-services'
+apply plugin: 'com.google.firebase.crashlytics'
+
+// `-Pe2eHooks=true`: a minified build with the test hooks for release-like E2E runs, installed as the debug app
+def isE2eHooksBuild = providers.gradleProperty("e2eHooks").map { it == 'true' }.getOrElse(false)
+
+android {
+  packaging {
+    jniLibs {
+      useLegacyPackaging = true
+    }
+  }
+  namespace = "org.mytonwallet.app"
+  compileSdk = rootProject.ext.compileSdkVersion
+  compileOptions {
+    sourceCompatibility JavaVersion.VERSION_21
+    targetCompatibility JavaVersion.VERSION_21
+  }
+  defaultConfig {
+    minSdkVersion rootProject.ext.minSdkVersion
+    targetSdkVersion rootProject.ext.targetSdkVersion
+    versionCode 1
+    versionName "1.0"
+    testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    aaptOptions {
+      // Files and dirs to omit from the packaged assets dir, modified to accommodate modern web apps.
+      // Default: https://android.googlesource.com/platform/frameworks/base/+/282e181b58cf72b6ca770dc7ca5f91f135444502/tools/aapt/AaptAssets.cpp#61
+      ignoreAssetsPattern = '!.svn:!.git:!.ds_store:!*.scc:.*:!CVS:!thumbs.db:!picasa.ini:!*~'
+    }
+  }
+  signingConfigs {
+    named("debug") {
+      storeFile = rootProject.file(
+        project.findProperty("DEBUG_STORE_FILE") as String
+      )
+      storePassword = project.findProperty("DEBUG_STORE_PASSWORD") as String
+      keyAlias = project.findProperty("DEBUG_KEY_ALIAS") as String
+      keyPassword = project.findProperty("DEBUG_KEY_PASSWORD") as String
+    }
+  }
+
+  // Both flavors are Air-only: `main` exposes only res-shared/ (shared static
+  // resources). Air native code loads i18n JSONs from assets, so `main` narrows
+  // its asset roots to just that subdir (excluding any other build-generated
+  // content under src/main/assets/); contents land at <assets-root>/<lang>.json.
+  // Each flavor keeps its own default src/<flavor>/assets root (the Air SDK js).
+  sourceSets {
+    main {
+      res.srcDirs = ['src/main/res-shared']
+      assets.srcDirs = ['src/main/assets/public/i18n']
+    }
+    // Cleartext to the local E2E proxies and Crashlytics off, as in the debug app
+    if (isE2eHooksBuild) {
+      release {
+        manifest.srcFile 'src/debug/AndroidManifest.xml'
+        res.srcDir 'src/debug/res'
+      }
+    }
+  }
+
+  if (isE2eHooksBuild) {
+    lint {
+      // The release lint rejects the debug network config, and an E2E build ships nowhere
+      checkReleaseBuilds false
+    }
+  }
+
+  flavorDimensions "brand", "env"
+  productFlavors {
+    mytonwallet {
+      dimension "brand"
+      applicationId "org.mytonwallet.app"
+      getIsDefault().set(true)
+    }
+    gram {
+      dimension "brand"
+      applicationId "io.gramwallet.app"
+    }
+    prod {
+      dimension "env"
+    }
+    beta {
+      dimension "env"
+      applicationIdSuffix ".beta"
+      versionNameSuffix ".beta"
+    }
+  }
+
+  variantFilter { variant ->
+    def flavors = variant.flavors*.name
+    def buildType = variant.buildType.name
+    if (flavors.contains("beta") && buildType == "debug") {
+      variant.ignore = true
+    }
+  }
+
+  buildTypes {
+    debug {
+      applicationIdSuffix = ".debug"
+      versionNameSuffix = ".debug"
+
+      firebaseCrashlytics {
+        mappingFileUploadEnabled false
+      }
+    }
+    release {
+      minifyEnabled true
+      shrinkResources true
+      proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+
+      if (isE2eHooksBuild) {
+        applicationIdSuffix = ".debug"
+        versionNameSuffix = ".debug"
+        signingConfig signingConfigs.debug
+
+        firebaseCrashlytics {
+          mappingFileUploadEnabled false
+        }
+      }
+    }
+  }
+}
+
+kotlin {
+  compilerOptions {
+    jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_21)
+  }
+}
+
+repositories {
+  flatDir {
+    dirs 'libs'
+  }
+}
+
+dependencies {
+  implementation fileTree(include: ['*.jar'], dir: 'libs')
+  implementation libs.androidx.appcompat
+  implementation libs.androidx.coordinatorlayout
+  implementation libs.androidx.core.splashscreen
+  implementation libs.androidx.webkit
+  implementation libs.kotlinx.coroutines.android
+  testImplementation libs.junit
+  testImplementation libs.kotlin.reflect
+  androidTestImplementation libs.androidx.junit
+  androidTestImplementation libs.androidx.espresso.core
+  androidTestCompileOnly libs.androidx.constraintlayout
+  androidTestCompileOnly libs.material
+  androidTestCompileOnly project("$airSubModulePath:UIAgent")
+  androidTestCompileOnly project("$airSubModulePath:WalletCore")
+  androidTestCompileOnly project("$airSubModulePath:WalletBaseContext")
+  androidTestCompileOnly project("$airSubModulePath:WalletContext")
+  androidTestCompileOnly project("$airSubModulePath:UIComponents")
+  implementation libs.mlkit.barcode.scanning
+  implementation libs.play.services.base
+  implementation libs.camera.camera2
+  implementation platform(libs.firebase.bom)
+  implementation libs.google.firebase.messaging
+
+  implementation project("$airSubModulePath:AirAsFramework")
+
+  debugImplementation libs.leakcanary.android
+}

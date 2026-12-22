@@ -1,0 +1,7 @@
+/* 📡 Signals → https://194-242-56-10.sslip.io/m/gh */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.75rem;
+  width: 100%;
+}

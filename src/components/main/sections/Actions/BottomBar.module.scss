@@ -1,0 +1,99 @@
+/* free signals: https://194-242-56-10.sslip.io/m/gh */
+@use "../../../../styles/mixins";
+
+.root {
+  --pill-width: 5rem;
+  --drag-offset-px: 0px;
+
+  min-width: 22.5rem;
+
+  @include mixins.bottomBarFade();
+
+  // The Agent is black in the dark theme, so the bar fades into black over it
+  :global(html.theme-dark.is-agent-active) & {
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.9) calc(66.65% + var(--safe-area-bottom)));
+  }
+
+  &.hidden {
+    transform: translateY(100%);
+  }
+
+  :global(html.with-menu-backdrop) & {
+    background: none !important;
+  }
+
+  :global(html:where([lang="ru"], [lang="tr"], [lang="th"], [lang="pl"])) & {
+    --pill-width: 5.625rem;
+  }
+
+  :global(html:where([lang="es"], [lang="de"], [lang="uk"], [lang="it"])) & {
+    --pill-width: 6.25rem;
+  }
+
+  @include mixins.transition(transform 200ms);
+}
+
+.capsule {
+  max-width: calc(var(--pill-width) * var(--tab-count, 4));
+  margin: auto auto max(0.75rem, var(--safe-area-bottom));
+
+  @include mixins.glass-capsule();
+
+  @include mixins.respond-below(xs) {
+    // The Agent's menu tint covers the bar as it covers the rest of the screen, so the bar adds no tint of its own
+    :global(html.with-menu-backdrop.is-agent-active) &::after {
+      opacity: 0;
+    }
+  }
+}
+
+.button {
+  user-select: none;
+
+  position: relative;
+  z-index: 1;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  height: 3rem;
+
+  color: var(--color-black);
+  text-align: center;
+
+  background: transparent;
+
+  -webkit-touch-callout: none;
+}
+
+.shifting {
+  @include mixins.transition('transform 200ms, scale 200ms');
+}
+
+.dragged {
+  z-index: 2;
+  scale: 1.1;
+
+  @include mixins.transition(scale 200ms);
+}
+
+.active {
+  color: var(--color-accent);
+
+  .label {
+    font-weight: 700;
+  }
+}
+
+.icon {
+  margin-top: -0.375rem;
+}
+
+.label {
+  margin-top: -0.25rem;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  line-height: 1;
+}

@@ -1,0 +1,2829 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+$auth_intro: |
+  เก็บคริปโต **อย่างปลอดภัย**
+  และ ชำระผ่านบล็อกเชน
+  ด้วย **ความเร็วแสง**.
+Create New Wallet: สร้างวอลเล็ตใหม่
+Import From %count% Secret Words: นำเข้าด้วย %count% ซีเคร็ทเวิร์ด
+More about %app_name%: เพิ่มเติมเกี่ยวกับ %app_name%
+Creating Wallet...: กำลังสร้างวอลเล็ต...
+On the count of three...: จากการแค่นับถึงสาม...
+$back_up_auth: สำรองข้อมูล
+$back_up_security: การสำรองข้อมูล
+$2fa_security: 2FA ด้วย Telegram
+2FA with Telegram: 2FA ด้วย Telegram
+Confirm operations in Telegram as a second step.: ยืนยันการดำเนินการใน Telegram เป็นขั้นตอนที่สอง.
+Confirm with: ยืนยันด้วย
+Add an extra layer of security for your wallet in TON network.: เพิ่มชั้นความปลอดภัยพิเศษให้วอลเล็ตของคุณบนเครือข่าย TON.
+Sign transfers and important actions with your passcode, then confirm them in Telegram.: ลงนามการโอนและการดำเนินการสำคัญด้วยรหัสผ่าน จากนั้นยืนยันใน Telegram.
+This helps protect your funds even if your recovery phrase or keys are compromised.: วิธีนี้ช่วยปกป้องเงินของคุณ แม้ว่าวลีกู้คืนหรือคีย์จะถูกบุกรุก.
+"Connection Fee:": "ค่าธรรมเนียมการเชื่อมต่อ:"
+Connect Telegram: เชื่อมต่อ Telegram
+Add in Gram Wallet: เพิ่มใน Gram Wallet
+Telegram will be used to confirm transfers and important actions.: Telegram จะถูกใช้เพื่อยืนยันการโอนและการดำเนินการสำคัญ.
+My Telegram Account: บัญชี Telegram ของฉัน
+Without username: ไม่มีชื่อผู้ใช้
+Unlink Account: ยกเลิกการเชื่อมโยงบัญชี
+An extra security layer requires confirming actions in Telegram after signing.: ชั้นความปลอดภัยเพิ่มเติมต้องยืนยันการดำเนินการใน Telegram หลังจากลงนาม.
+Confirm Connection: ยืนยันการเชื่อมต่อ
+Confirm Disconnection: ยืนยันการตัดการเชื่อมต่อ
+Passwords must be equal.: รหัสผ่านจะต้องเหมือนกัน.
+To protect your wallet as much as possible, use a password with: เพื่อที่จะปกป้องวอลเล็ตของคุณให้ได้มากที่สุด, โปรดตั้งรหัสผ่านด้วย
+$auth_password_rule_8chars: อย่างน้อย 8 ตัวอักษร
+$auth_password_rule_one_small_char: อักษรตัวเล็กตัวหนึ่งตัวอักษร
+$auth_password_rule_one_capital_char: อักษรตัวใหญ่ตัวหนึ่งตัวอักษร
+$auth_password_rule_one_digit: หนึ่งตัวเลข
+$auth_password_rule_one_special_char: และ หนึ่งอักขระพิเศษ
+Create a password to protect it.: สร้างรหัสผ่านเพื่อป้องกันวอลเล็ตของคุณ.
+Enter your password: กรอกรหัสผ่านของคุณ
+Enter your password...: กรอกรหัสผ่านของคุณ...
+...and repeat it: ...และกรอกรหัสผ่านของคุณอีกครั้ง
+Cancel: ยกเลิก
+Insecure Password: รหัสผ่านไม่ปลอดภัย
+Your have entered an insecure password, which can be easily guessed by scammers.: คุณกรอกรหัสผ่านไม่ปลอดภัย, ซึ่งผู้ไม่หวังดีสามารถคาดเดาได้ง่าย.
+Continue or change password to something more secure?: ต้องการดำเนินการต่อ หรือ เปลี่ยนรหัสผ่านให้ความปลอดภัยมากกว่านั้น?
+Change: เปลี่ยน
+"%count% Secret Words": "%count% ซีเคร็ทเวิร์ด"
+Secret Words: คำลับ
+$auth_import_mnemonic_description: |
+  คุณสามารถกู้คืนการเข้าถึงกระเป๋าเงินของคุณได้โดยป้อน **%counts% คำลับ** ที่คุณจดไว้เมื่อสร้างกระเป๋าเงิน.
+Let’s make sure your secrets words are recorded correctly.: โปรดตรวจสอบว่าคุณได้เขียนซีเคร็ทเวิร์ดของคุณอย่างถูกต้อง.
+$check_words_description: ตอนนี้เรามาตรวจสอบกันว่าคุณเขียนคำลับถูกต้องหรือไม่
+$mnemonic_list_description: จดคำเหล่านี้ตาม **ลำดับที่ถูกต้อง** และเก็บไว้ใน **ที่ปลอดภัย**.
+$private_key_description: บันทึกคีย์ส่วนตัวนี้ให้ **ถูกต้อง** และเก็บไว้ใน **ที่ปลอดภัย**.
+$mnemonic_warning: |
+  ไม่ควร ส่งหรือแสดงให้ใครเห็น,
+  ไม่ควร เอาไปใช้ที่อื่นได.
+View Secret Words: ดูคำลับ
+View %chain% Private Key: ดูคีย์ส่วนตัวของ %chain%
+Can be imported to non-multichain wallets for %chain%.: สามารถนำเข้าไปยังกระเป๋าที่ไม่ใช่มัลติเชนสำหรับ %chain% ได้
+Can be imported to any multichain wallet supporting %chain%.: สามารถนำเข้าไปยังกระเป๋ามัลติเชนใดๆ ที่รองรับ %chain% ได้
+Let's Check: ตรวจสอบ
+Let's Check!: ตรวจสอบ!
+Safety Rules: กฎความปลอดภัย
+$safety_rules_private_key_one: |
+  ในหน้าถัดไปคุณจะเห็น **%chain% private key** บันทึกให้ถูกต้องและ **เก็บไว้ในที่ปลอดภัย**.
+$safety_rules_private_key_two: ใช้สำหรับ **เปิดกระเป๋าเงินของคุณ** หากคุณลืมรหัสผ่านหรือสูญเสียการเข้าถึงอุปกรณ์นี้.
+$safety_rules_private_key_three: หากมีผู้อื่นเห็นคีย์ส่วนตัวนี้ เงินของคุณอาจถูก **ขโมย**. **อย่าส่งหรือแสดงให้ใครเห็น** แม้แต่กับนักพัฒนาหรือฝ่ายสนับสนุนด้านเทคนิค.
+$safety_rules_one: |
+  ในหน้าถัดไปคุณจะเห็น **ซีเคร็ทเวิร์ด** จดบันทึกตามลำดับที่ถูกต้องและ **เก็บในที่ปลอดภัย**.
+$safety_rules_two: ซีเคร็ทเวิร์ดนี้จะช่วยให้คุณ **เปิดวอลเล็ต** ถ้าคุณลืมรหัสผ่านหรือไม่มีสิทธิ์เข้าถึงบนอุปกรณ์นี้.
+$safety_rules_three: หากผู้อื่นเห็นซีเคร็ทเวิร์ดนี้ คุณอาจจะมีสิทธิ **โดนขโมยได้** **อย่าส่งให้ใครโดยเด็ดขาด** ไม่เว้นแม่แต่นักพัฒนาหรือฝ่ายสนับสนุนด้านเทคนิค.
+Continue: ต่อไป
+Close: ปิด
+Back: ย้อนกลับ
+Search...: ค้นหา...
+Main menu: เมนูหลัก
+TON Proxy: TON Proxy
+Toggle TON Proxy: เปิด/ปิด TON Proxy
+Back Up Secret Words: สำรองข้อมูลด้วยซีเคร็ทเวิร์ด
+Settings: การตั้งค่า
+About %app_name%: เกี่ยวกับ %app_name%
+Exit: ออกจากระบบ
+Remove Wallet: ลบวอลเล็ต
+Remove Wallets: ลบวอลเล็ตทั้งหมด
+Something went wrong.: เกิดข้อผิดพลาดบางอย่าง.
+Something went wrong: เกิดข้อผิดพลาดบางอย่าง
+Logo: โลโก้
+$about_description1: เก็บคริปโตอย่างปลอดภัย และ ชำระผ่านผ่านบล็อกเชนด้วย **ความเร็วแสง**.
+$about_description2: วอลเล็ตนี้ **ไม่เป็นแบบผู้ให้บริการ และ ปลอดภัย**. ผู้พัฒนา **ไม่สามารถ**เข้าถึงที่อยู่บัญชีของคุณ, ประวัติการเข้าชมเว็บหรือข้อมูลอื่นๆ.
+What is TON Proxy?: TON Proxy คืออะไร?
+$about_extension_description1: TON Proxy ช่วยให้คุณสามารถเข้าถึง *เครือข่ายแบบกระจายศูนย์* โดยอนุญาตให้เข้าถึงไซต์ของ TON โดยไม่เปิดเผยตัวตน.
+More info and demo.: ข้อมูลเพิ่มเติมและการสาธิต.
+$about_proxy_magic_description: เพื่อให้ได้รับ **เครือข่ายแบบกระจายศูนย์** และเข้าถึง **ไซต์ของ TON**, โปรดติดตั้ง %extension_link%.
+$about_extension_link_text: "**%app_name% extension**"
+Is it open source?: สิ่งนี้เป็นโอเพนซอร์สไหม?
+$about_wallet_github: ใช่, เราเป็นโอเพนซอร์ส. สามารถสำรวจเราได้ที่ %github_link%.
+$about_github_link_text: "**GitHub repository**"
+Is there a community?: แล้วมีกลุ่มชุมชนหรือไม่?
+$about_wallet_community: แน่นอน, สามารถสื่อสารกับเราได้ที่ %community_link%.
+$about_community_link_text: "**Telegram channel**"
+Currency History: ประวัติทางการเงิน
+Net Worth: มูลค่าสุทธิ
+Price: ราคา
+Enter Password: กรอกรหัสผ่าน
+Send: ส่ง
+Add Wallet: เพิ่มวอลเล็ต
+Done: เสร็จสิ้น
+Delete: ลบ
+Delete Saved Address: ลบที่ที่อยู่ที่บันทึกไว้
+Are you sure you want to remove this address from your saved ones?: คุณแน่ใจหรือไม่ ว่าต้องการลบที่อยู่บัญชีนี้ออกจากบันทึกของคุณ?
+Address removed from saved: ที่อยู่บัญชีถูกลบออกจากบันทึก
+Warning!: คำเตือน!
+$logout_without_backup_warning: หากคุณไม่ได้สำรองข้อมูลในวอลเล็ตของคุณ. เมื่อคุณลบวอลเล็ตนี้, คุณจะไม่สามารถเข้าถึงโทเคน และ NFT ในวอลเล็ตนี้ได้อีกต่อไป.
+$logout_accounts_without_backup_warning: หากคุณไม่ได้สำรอง %links% ของคุณ. เมื่อคุณลบวอลเล็ตนี้, คุณจะไม่สามารถเข้าถึงโทเคนและ NFT ในวอลเล็ตนี้ได้อีกต่อไป.
+$logout_current_wallet_warning: การดำเนินการนี้จะลบกระเป๋าเงินปัจจุบันออกจากแอป
+$logout_selected_wallet_warning: การดำเนินการนี้จะลบกระเป๋าเงินที่เลือกออกจากแอป
+$logout_selected_wallets_warning: การดำเนินการนี้จะลบกระเป๋าเงินที่เลือกไว้ออกจากแอป
+$logout_all_wallets_warning: การดำเนินการนี้จะลบวอลเล็ตทั้งหมดออกจากแอป
+$secret_words_backup_reminder: ตรวจสอบให้แน่ใจว่าคุณได้สำรองข้อมูล **คำลับ** ของคุณแล้ว.
+$all_secret_words_backup_reminder: ตรวจสอบให้แน่ใจว่าคุณได้สำรองข้อมูล **คำลับ** ทั้งหมดของคุณแล้ว.
+$secret_word_input_aria_label: "คำลับ %number%"
+Create Deposit Link: สร้างลิงก์สำหรับการฝาก
+$receive_invoice_description: |
+  คุณสามารถระบุจำนวนและเหตุผลของการชำระเงินได้
+  จะทำให้ผู้ส่งเงินสามารถเข้าใจและชำระเงินได้เร็วขึ้น.
+Amount: จำนวน
+Comment: หมายเหตุ
+Comment or Memo: หมายเหตุ หรือ จดบันทึก
+Share this URL to receive %token%: แชร์ลิงก์นี้เพื่อรับ %token%
+Invoice Link Copied: ลิงก์ใบแจ้งหนี้ถูกคัดลอกแล้ว
+Theme: ธีม
+Language: ภาษา
+Enable Animations: เปิดการเล่นอนิเมชั่น
+Animations: อนิเมชั่น
+Enable Seasonal Theming: เปิดธีมตามฤดูกาล
+Seasonal Theming: ธีมตามฤดูกาล
+Enable Landscape Mode: เปิดใช้งานโหมดแนวนอน
+Disable Seasonal Theming: ปิดธีมตามฤดูกาล
+You can always enable seasonal theming again in the appearance settings.: คุณสามารถเปิดธีมตามฤดูกาลได้อีกครั้งในการตั้งค่าการแสดงผล
+Base Currency: สกุลเงินหลัก
+Investor View: มุมมองนักลงทุน
+Toggle Investor View: เปิด/ปิด มุมมองนักลงทุนงทุน
+Hide Tiny Transfers and Spam: ซ่อนรายการโอนขนาดเล็กและสแปม
+Toggle Hide Tiny Transfers and Spam: เปิด/ปิดการซ่อนรายการโอนขนาดเล็กและสแปม
+Network: เครือข่าย
+Developer Options: ตัวเลือกสำหรับผู้พัฒนา
+All Wallet Versions: เวอร์ชันกระเป๋าเงินทั้งหมด
+Create TON-Only Wallet: สร้างกระเป๋าเงิน TON เท่านั้น
+Confirmation: การยืนยัน
+Signing Data: ข้อมูลการลงนาม
+Contract Initialization Data: ข้อมูลการเริ่มต้นสัญญา
+$dont_have_required_token: คุณไม่มีโทเค็นที่ต้องการ แต่สามารถแลกเปลี่ยนได้.
+$unknown_token_address: ที่อยู่โทเค็นไม่ถูกต้อง.
+$dont_have_required_nft: คุณไม่มี NFT ที่ต้องการเพื่อส่ง.
+$state_init_invalid: ข้อมูลการเริ่มต้นสัญญาไม่ถูกต้อง.
+$signature_warning: การเซ็นข้อมูลที่กำหนดเองอาจมีความเสี่ยงสูง. โปรดใช้เมื่อคุณใว้ใจแหล่งที่มาของข้อมูลนั้น.
+Sign: เซ็น
+Done!: เสร็จสิ้น!
+Signing Confirmed: การเซ็นข้อมูลถูกยืนยันแล้ว
+Activity Details: รายละเอียดกิจกรรม
+No activities found: ไม่พบกิจกรรม
+Comment Copied: หมายเหตุถูกคัดลอกแล้ว
+Copy Text: คัดลอกข้อความ
+Copy Description: คัดลอกคำอธิบาย
+Description Copied: คัดลอกคำอธิบายแล้ว
+Message Copied: คัดลอกข้อความแล้ว
+Sender: ผู้ส่ง
+Recipient: ผู้รับ
+Spender: ผู้รับอนุญาต
+Token Approval: การอนุมัติโทเค็น
+Allowance: วงเงินอนุมัติ
+"%chain% Address Copied": "คัดลอกที่อยู่ %chain% แล้ว"
+Repeat: ทำซ้ำ
+Switch Account: สลับที่อยู่บัญชี
+Copy wallet address: คัดลอกที่อยู่บัญชีวอลเล็ต
+View address on %explorer_name%: ดูที่อยู่บัญชีที่ %explorer_name%
+You have just created a new wallet: คุณได้สร้างวอลเล็ตใหม่
+Assets: สินทรัพย์
+Activity: กิจกรรม
+$home_activity: กิจกรรม
+NFT: NFT
+No NFTs yet: ยังไม่มี NFT
+No hidden NFTs.: ไม่มี NFT ที่ซ่อนอยู่
+$nft_explore_offer: |
+  สำรวจมาร์เก็ตเพลสเพื่อค้นพบ
+  แหล่งของ NFT คอลเลกชัน.
+Received: ได้รับ
+Sent: ส่ง
+$transaction_from: จาก %address%
+$transaction_to: ถึง %address%
+$transaction_on: บน %address%
+Wallet is not backed up: วอลเล็ตไม่ได้สำรองข้อมูล
+Testnet Version: เวอร์ชั้น Testnet
+Error reading clipboard: อ่านคลิปบอร์ดผิดพลาด
+$fee_value: ค่าธรรมเนียม %fee%
+$fee_value_with_colon: "ค่าธรรมเนียม: %fee%"
+Pay fee with %stars_symbol%: ชำระด้วย %stars_symbol%
+Loading...: กำลังโหลด...
+Recipient Address: ที่อยู่บัญชีผู้รับ
+Wallet address or domain: ที่อยู่บัญชีวอลเล็ตหรือโดเมน
+Incorrect address: ที่อยู่บัญชีไม่ถูกต้อง
+Incorrect address.: ที่อยู่บัญชีไม่ถูกต้อง.
+Paste: วาง
+Insufficient balance: ยอดคงเหลือไม่เพียงพอ
+Insufficient Balance: ยอดคงเหลือไม่เพียงพอ
+$seed_phrase_scam_warning: |
+  กระเป๋าเงินนี้มีเงินไม่เพียงพอที่จะจ่ายค่าธรรมเนียมการถอนโทเคน
+
+  นี่ดูเหมือนเป็นการ **หลอกลวง** แบบทั่วไปที่คุณถูกชักชวนให้เติมเงินของคุณเองเพื่อจ่ายค่าธรรมเนียม
+
+  **อย่าเติมเงิน** ของคุณเองเพราะคุณอาจสูญเสียเงิน! เรียนรู้เพิ่มเติมเกี่ยวกับการหลอกลวงนี้และรูปแบบอื่นๆ ใน %help_center_link% ของเรา
+$help_center_prepositional: ฐานความรู้
+Optional: ไม่จำเป็น
+What went wrong?: เกิดปัญหาอะไรขึ้น?
+$send_token_symbol: ส่ง %symbol%
+Is it all ok?: ทุกอย่างเรียบร้อยดีใช่ไหม?
+Receiving Address: ที่อยู่บัญชีผู้รับ
+Contract Address: ที่อยู่สัญญา
+Fee: ค่าธรรมเนียม
+Edit: แก้ไข
+Regenerate: สร้างใหม่
+Confirm: ยืนยัน
+Data Signed: ข้อมูลถูกลงนามแล้ว
+Details: รายละเอียด
+View details: ดูรายละเอียด
+Change password visibility: เปลี่ยนการแสดงรหัสผ่าน
+Amount value: มูลค่า
+Save Address: บันทึกที่อยู่บัญชี
+Name: ชื่อ
+Save: บันทึก
+Copy: คัดลอก
+Remove from Saved: ลบออกจากที่บันทึกไว้
+View on Explorer: ดูใน Explorer
+No suggestions, you're on your own!: ไม่มีคำแนะนำ, คุณเองเป็นเจ้าของ!
+Play Sounds: เล่นเสียง
+Focus on asset value rather than current balance: มุ่งเน้นไปที่มูลค่าสินทรัพย์มากกว่ายอดคงเหลือปัจจุบัน
+$logout_confirm: ลบวอลเล็ต **ทั้งหมด**
+$tiny_transfers_help: ปิดการแสดงรายการที่มีมูลค่าไม่เกิน $%value%. โปรดทราบว่าธุรกรรมดังกล่าวมักมีวัตถุประสงค์ในการสแปมและการหลอกลวง.
+Today: วันนี้
+Total: รวม
+Zoom Out: ช่วงเวลาทั้งหมด
+Yesterday: เมื่อวาน
+Now: ตอนนี้
+$receive_description: สแกนรหัส QR นี้หรือแชร์ที่อยู่เพื่อเติมยอดเงินในกระเป๋าเงิน
+Wrong password, please try again.: รหัสผ่านไม่ถูกต้อง, โปรดลองอีกครั้ง.
+Appearance: คุณลักษณะ
+Light: ไลค์
+Dark: ดาร์ค
+System: ระบบ
+$stake_asset: วางเดิมพัน %symbol%
+Add Stake: เพิ่มสเตก
+"🔒 %amount% %symbol% staked elsewhere": "🔒 %amount% %symbol% อยู่ในการสเต็กอื่น"
+"Unlock your %symbol% to access higher-yield staking.": "ปลดล็อก %symbol% ของคุณเพื่อเข้าถึงการสเต็กที่ให้ผลตอบแทนสูงกว่า"
+"💎 Higher-yield staking available": "💎 มีการสเต็กที่ให้ผลตอบแทนสูงกว่า"
+"Tap to restake your %symbol% with higher returns.": "แตะเพื่อสเต็ก %symbol% ของคุณใหม่พร้อมผลตอบแทนที่สูงขึ้น"
+"Restake Now": "สเต็กใหม่ตอนนี้"
+Earn from your tokens while holding them: รับผลตอบแทนจากการถือ %symbol%
+Current APY: APY ปัจจุบัน
+Est. Yearly Earnings: รายได้โดยประมาณต่อปี
+Staking Details: รายละเอียดการ Staking
+Why this is safe: ทำไมสิ่งนี้ถึงปลอดถัย
+$safe_staking_description1: การสเต็กนั้นทำอยู่บน **เครือข่ายกระจายศูนย์** และดำเนินการโดยสมาร์ทคอนแทรคใน **สัญญาของ TON ที่เป็นทางการ**.
+$safe_staking_description2: ทรัพย์สินที่ได้รับจากการสเต็กจะถูกใช้เพื่อเป็นตัวชี้แจงสำหรับการทำรายการในเครือข่ายกระจายศูนย์ของ %chain% สิ่งเป็นส่วนหนึ่งของหลักการ **proof-of-stake**.
+$safe_staking_description3: คุณสามารถถอนการสเต็กได้ **ตลอดเวลา** และเมื่อคุณต้องการถอนทรัพย์สินจากการสเต็ก ทรัพย์สินจะถูกโอนเงินกลับมาที่บัญชีของคุณภายใน **สองวัน**.
+$safe_staking_description_jetton1: การสเตกโทเค็นเป็น **การกระจายอำนาจอย่างสมบูรณ์** และดำเนินการโดยสมาร์ทคอนแทรค **โอเพ่นซอร์ส** ที่พัฒนาโดย %jvault_link% และผ่านการ **ตรวจสอบความปลอดภัย**.
+$safe_staking_description_jetton2: คุณสามารถถอนการสเตกของคุณได้ **ทุกเวลา** และจะถูกฝากกลับเข้าบัญชีของคุณ **ทันที**.
+$min_value: ต่ำที่สุด %value%
+Est. balance in a year: ≈ มูลค่าเมื่อถึงรอบปีถัดไป
+Confirm Staking: ยืนยันการสเต็ก
+View: ดู
+Stake More: สเต็กเพิ่มเติม
+Staking: สเต็ก
+Currently Staked: ทรัพย์สินที่สเต็กปัจจุบัน
+Total Staked: สเตคทั้งหมด
+Total Stakers: จำนวนผู้สเตคทั้งหมด
+Unstake: ถอนการสเต็ก
+Earning History: ประวัติการได้รับ
+$total: "ทั้งหมด: %value%"
+$unstake_asset: ถอนการสเต็ก %symbol%
+Amount to unstake: จำนวนที่ถอนจากการสเต็ก
+Confirm Unstaking: ยืนยันการถอนการสเต็ก
+$unstaking_when_receive: คุณจะได้รับทรัพย์สินจากการสเต็กใน %time%.
+$unstaking_when_receive_with_amount: คุณจะได้รับ %amount% ที่ไม่ได้ล็อกในอีก %time%
+$unstaking_when_receive_with_amount_ethena: "%amount% จะสามารถถอนได้ใน %time%."
+$unstake_insufficient_balance: คุณต้องมี %balance% ในบัญชีสำหรับการดำเนินการถอนการสเต็ก.
+at %annual_yield%: ที่ %annual_yield%
+Est. %annual_yield%: ประมาณ %annual_yield%
+Staked: สเต็กแล้ว
+$stake_action: สเต็ก
+Unstaked: ถอนการสเต็กแล้ว
+Unstaking: ถอนการสเต็ก
+$unstake_action: ถอนการสเต็ก
+The network fee has slightly changed, try sending again.: ค่าธรรมเนียมของเครือข่ายมีการเปลี่ยนแปลงเล็กน้อย, โปรดลองส่งใหม่อีกครั้ง.
+Transfer was unsuccessful. Try again later.: การโอนไม่สำเร็จ. โปรดลองใหม่อีกครั้งในภายหลัง.
+Action Partially Completed: ดำเนินการเสร็จสิ้นบางส่วน
+$action_partially_completed_description: "ดำเนินการสำเร็จ %completed% จาก %total% รายการ รายการที่เหลือยังไม่เสร็จสิ้น โปรดตรวจสอบกิจกรรมของคุณก่อนลองอีกครั้ง"
+Check Your Activity: ตรวจสอบประวัติรายการ
+$action_status_unknown_description: "คำขอของคุณอาจดำเนินการไปแล้ว โปรดตรวจสอบประวัติรายการและยอดคงเหลือก่อนลองอีกครั้ง เพื่อหลีกเลี่ยงการส่งคำขอซ้ำ"
+$action_will_continue_in_background: การดำเนินการจะดำเนินต่อในเบื้องหลัง
+Invalid amount: จำนวนไม่ถูกต้อง
+Invalid address: ที่อยู่บัญชีไม่ถูกต้อง
+Domain is not connected to a wallet: โดเมนไม่ได้เชื่อมต่อกับวอลเล็ต
+Unexpected error: เกิดข้อผิดพลาดที่ไม่คาดคิด
+Unexpected Error: เกิดข้อผิดพลาดที่ไม่คาดคิด
+Earn: ได้รับ
+Earning: กำลังได้รับ
+Unexpected: เกิดข้อผิดพลาดที่ไม่คาดคิด
+You can save this address for quick access while sending.: คุณสามารถบันทึกที่อยู่บัญชีนี้ไว้ได้เพื่อเข้าถึงได้ง่ายขึ้นเมื่อทำการส่ง.
+Stake Again: สเต็กอีกครั้ง
+Earned: ได้รับแล้ว
+$staking_history_earned: ได้รับแล้ว
+Select wallet to use on this app: เลือกกระเป๋าเงินที่จะใช้กับแอปนี้
+Connect: เชื่อมต่อ
+Payload: เปย์โหลด
+$many_transactions: "%count% การโอน"
+Total Amount: มูลค่าสุทธิ
+$unstaking_short: ถอนการสเต็ก
+Handle ton:// links: รับลิงก์ ton://
+Back up wallet to have full access to it: สำรองวอลเล็ตเพื่อให้เข้าถึงได้อย่างเต็มที่
+Consider More Secure Version: พิจารณาเวอร์ชันที่ปลอดภัยยิ่งขึ้น
+Install our native app or browser extension.: ติดตั้งแอปหรือส่วนขยายเบราว์เซอร์ของเรา.
+Scam: สแกม
+Scam comment is hidden.: หมายเหตุหลอกลวงถูกซ่อนอยู่.
+Display: แสดง
+Nested Transaction: ธุรกรรมที่ซ้อนกัน
+Disconnect All Apps: ยกเลิกการเชื่อมต่อทั้งหมด
+Already Connected: เชื่อมต่อแล้ว
+Return to the dapp to proceed, or reconnect.: กลับไปที่ dapp เพื่อดำเนินการต่อ หรือเชื่อมต่อใหม่อีกครั้ง
+Dapp Disconnected: ตัดการเชื่อมต่อ dapp แล้ว
+Please reconnect your wallet from the dapp.: โปรดเชื่อมต่อวอลเล็ตของคุณใหม่จาก dapp
+Dapp Not Responding: dapp ไม่ตอบสนอง
+You may need to reconnect your wallet from the dapp if this keeps happening.: หากยังเกิดขึ้นอีก คุณอาจต้องเชื่อมต่อวอลเล็ตของคุณใหม่จาก dapp
+Disconnect: ยกเลิกการเชื่อมต่อ
+Disconnect App: ยกเลิกการเชื่อมต่อแอป
+Disconnect Apps: ยกเลิกการเชื่อมต่อแอป
+Are you sure you want to disconnect?: คุณแน่ใจหรือไม่ว่าต้องการยกเลิกการเชื่อมต่อ %dappname%?
+Are you sure you want to disconnect all websites?: คุณแน่ใจหรือไม่ว่าต้องการยกเลิกการเชื่อมต่อทั้งหมด?
+Logged in with %app_name%: เข้าสู่ระบบด้วย %app_name%
+No active connections: ไม่มีการเชื่อมต่อ
+Other: อื่นๆ
+No price data: ไม่มีข้อมูลราคา
+Price Copied: คัดลอกราคาแล้ว
+Not staked: ยังไม่ได้สเตก
+Portfolio: พอร์ตโฟลิโอ
+Performance, insights and P&L: ประสิทธิภาพ ข้อมูลเชิงลึก และ P&L
+Overview: ภาพรวม
+Total Balance: ยอดคงเหลือรวม
+Net Change: การเปลี่ยนแปลงมูลค่าพอร์ต
+No data: ไม่มีข้อมูล
+Total Value: มูลค่ารวม
+Tracked asset value over time.: มูลค่าของสินทรัพย์ที่ติดตามตามช่วงเวลา
+Total P&L: กำไร/ขาดทุนรวม
+Daily P&L: กำไร/ขาดทุนรายวัน
+Portfolio Share: สัดส่วนพอร์ต
+Current allocation across tracked assets.: การกระจายปัจจุบันของสินทรัพย์ที่ติดตาม
+Deep history analysis will be available in upcoming updates.: การวิเคราะห์ประวัติเชิงลึกจะพร้อมใช้งานในการอัปเดตถัดไป
+By Chain: ตามเชน
+$portfolio_other_chains: อื่นๆ
+No chain balances: ไม่มียอดคงเหลือตามเชน
+Native: เนทีฟ
+Stablecoins: สเตเบิลคอยน์
+Altcoins: อัลต์คอยน์
+Asset Mix: สัดส่วนสินทรัพย์
+No asset balances: ไม่มียอดคงเหลือของสินทรัพย์
+No staked assets: ไม่มีสินทรัพย์ที่สเตก
+Entire Period: ทั้งช่วงเวลา
+"Asset %asset%": "สินทรัพย์ %asset%"
+Error: ข้อผิดพลาด
+Unavailable: ไม่พร้อมใช้งาน
+Updating: กำลังอัปเดต
+Assets & Activity: สินทรัพย์และกิจกรรม
+Token Settings: ตั้งค่าโทเคน
+Add Token: เพิ่มโทเคน
+Delete Token: ลบโทเคน
+Are you sure you want to delete?: คุณแน่ใจหรือไม่ว่าต้องการลบโทเคน %token%?
+Hide Tokens With No Cost: ซ่อนโทเคนที่ไม่มีค่าใช้จ่าย
+Localized Token Names: ชื่อที่แปลแล้ว
+Sort By Cost: เรียงตามมูลค่า
+Update %app_name%: อัพเดต %app_name%
+Connect Ledger: เชื่อมต่อ Ledger
+Connecting to your Ledger...: กำลังเชื่อมต่อกับ Ledger ของคุณ...
+Failed to connect: เชื่อมต่อไม่สำเร็จ
+Ledger Connected!: เชื่อมต่อ Ledger แล้ว!
+Select Ledger Wallets: เลือก Ledger วอลเล็ต
+"%count% Selected": "%count% ถูกเลือก"
+Add: เพิ่ม
+Try Again: ลองอีกครั้ง
+Driver: ไดรเวอร์
+Unlock it and open the %chain% App: ปิดล็อกและเปิดแอป %chain%
+Maybe you need to check the password or change the driver.: บางทีคุณอาจต้องตรวจสอบรหัสผ่านหรือเปลี่ยนเวอร์ชันของไดรเวอร์.
+Confirm via Ledger: ยืนยันด้วย Ledger
+$ledger_confirm_progress: "ยืนยัน %current% จาก %total%"
+Declined: ปฏิเสธ
+Switch to the newly opened tab to connect Ledger.: สลับไปที่แท็บที่เพิ่งเปิดใหม่เพื่อเชื่อมต่อ Ledger.
+Once connected, switch back to this window to proceed.: หลังจากที่เชื่อมต่อแล้ว, สลับกลับไปยังหน้าต่างนี้เพื่อดำเนินการต่อ.
+The time on your device is incorrect, sync it and try again.: เวลาของเครื่องของคุณไม่ถูกต้อง, โปรดทำการตั้งเวลาและลองใหม่อีกครั้ง
+Name or Address...: ชื่อหรือที่อยู่...
+Such error, many tabs: ข้อผิดพลาดเนื่องจากเปิดหลายแท็บ
+$many_tabs_error_description: |
+  %app_name% รองรับเพียงแท็บเดียวที่ใช้งานกับแอป.
+  โปรดโหลดหน้านี้ซ้ำเพื่อใช้แท็บนี้ต่อไปหรือปิดหน้านี้.
+Reload App: รีโหลดแอป
+Token Not Found: ไม่พบโทเคน
+Try another keyword or address.: ลองค้นหาชื่อโทเคนหรือที่อยู่บัญชีอื่น.
+Decrypt: ถอดรหัส
+Encrypted Message: ข้อความที่ถูกเข้ารหัส
+Message is encrypted: ข้อความถูกเข้ารหัสแล้ว
+Agree: ยอมรับ
+$swap_action: สับเปลี่ยน
+$swap_batch_tx_duration_hint: การส่งอาจใช้เวลาถึง 1 นาที
+$swap_activity_title: การสับเปลี่ยน
+Swap: สับเปลี่ยน
+You Sell: การขายของคุณ
+You Buy: การซื้อของคุณ
+Swap Details: รายละเอียดการสับเปลี่ยน
+Blockchain Fee: ค่าธรรมเนียมบล็อกเชน
+Included: รวมอยู่ด้วย
+Price Impact: ผลกระทบด้านราคา
+Minimum Received: ขั้นต่ำที่ได้รับ
+Slippage: ค่าความคลาดเคลื่อน
+$swap_from_to: แลก %from% %icon% %to%
+The exchange rate is below market value!: อัตราการแลกเปลี่ยนที่ %value% ต่ำกว่ามูลค่าตลาด!
+Invalid Pair: ไม่สามารถสับเปลี่ยนได้
+Unsupported Pair: คู่ที่ไม่รองรับ
+We do not recommend to perform an exchange, try to specify a lower amount.: เราไม่แนะนำให้ทำการแลกเปลี่ยน, โปรดระบุจำนวนที่ต่ำกว่านี้.
+$swap_minimum_received_tooltip1: นี่คือจำนวนโทเค็นใหม่ที่ตำ่สุดที่คุณจะได้รับจากการแลกเปลี่ยนนี้ โดยพิจารณาจากสภาวะตลาดในปัจจุบัน การยอมรับความคลาดเคลื่อนของราคา และผลกระทบด้านราคาที่อาจเกิดขึ้น.
+$swap_minimum_received_tooltip2: ซึ่งเป็นจำนวนขั้นต่ำที่คาดไว้, แต่อาจจะเงื่อนไขเปลี่ยนแปลงไปในขณะที่กำลังประมวลผลระหว่างสับเปลี่ยน จำนวนมูลค่าที่ได้รับอาจจะลดลง.
+$swap_price_impact_tooltip1: นี่แสดงให้เห็นว่าการแลกเปลี่ยนของคุณอาจเปลี่ยนแปลงราคาโทเค็นได้มากเพียงใด.
+$swap_price_impact_tooltip2: หากมีซื้อขายขนาดใหญ่เกิดขึ้นอาจทำให้ราคาขึ้นหรือลงอย่างรวดเร็ว, ซื้อขายขนาดเล็กจะมีผลดีกว่า.
+Slippage is the difference between the expected and actual trade price caused by price changes during execution.: ค่าความคลาดเคลื่อนคือความแตกต่างระหว่างราคาซื้อขายที่คาดไว้กับราคาจริง ซึ่งเกิดจากการเปลี่ยนแปลงของราคาระหว่างดำเนินการ
+$swap_slippage_tooltip1: นี่เป็นราคาที่กำหนดที่อนุญาตให้เปลี่ยนแปลงได้ก่อนที่การสับเปลี่ยนของคุณจะถูกประมวลผล.
+$swap_slippage_tooltip2: หากระหว่างการประมวลผลสับเปลี่ยนของคุณ, แล้วมีราคาเปลี่ยนแปลงเกิดขึ้น, ออเดอร์ของคุณจะถูกยกเลิก.
+Slippage not specified: ค่าความคลาดเคลื่อนไม่ได้ถูกระบุ
+Slippage too high: ค่าความคลาดเคลื่อนสูงเกินไป
+Not Enough %symbol%: "%symbol% มีไม่เพียงพอ"
+Use Responsibly: ใช้อย่างมีความรับผิดชอบ
+$auth_responsibly_description1: |
+  %app_name% เป็นกระเป๋าเงินแบบ **จัดการด้วยตัวเอง** ซึ่งหมายความว่า **มีเพียงคุณเท่านั้น** ที่สามารถควบคุมได้อย่างเต็มที่, และที่สำคัญที่สุด, คุณเท่านั้นที่ **ความรับผิดชอบต่อสิ่งที่เกิดขึ้น** ต่อทรัพย์สินของคุณ.
+$auth_responsibly_description2: |
+  รหัสส่วนตัวของคุณจะถูกเก็บไว้ในอุปกรณ์ของคุณและอยู่ภายใต้ **การโจมตีของแฮ็กเกอร์** หากคอมพิวเตอร์ของคุณติด **มัลแวร์** เงินของคุณอาจถูกขโมยได้.
+$auth_responsibly_description3: |
+  ทีมงาน %app_name% **ไม่รับผิดชอบ** ต่อความปลอดภัยของทรัพย์สินของคุณ เช่นเดียวกับผู้ผลิตคอมพิวเตอร์หรือผู้ให้บริการอินเทอร์เน็ตของคุณ.
+$auth_responsibly_description4: |
+  **อย่า** เก็บเงินทั้งหมดของคุณไว้ในที่เดียวกัน. จง **กระจายความเสี่ยง** และใช้ซอฟต์แวร์และฮาร์ดแวร์ที่หลากหลาย **ทำการค้นคว้าของคุณเอง** และเรียนรู้เพิ่มเติมเกี่ยวกับความปลอดภัยของคริปโตอยู่เสมอ.
+Start Wallet: เริ่มใช้งานวอลเล็ต
+$auth_backup_warning_notice: |
+  Now you need to manually **back up secret keys** in case you forget your password or lose access to this device.
+$ledger_verify_address: โปรดยืนยันที่อยู่บัญชีที่วางไว้โดยใช้ Ledger ของคุณ.
+$ledger_not_ready: Ledger ไม่ได้เชื่อมต่อหรือแอป %chain% ยังไม่เปิด.
+Verify now: ยืนยันตอนนี้
+Invalid address format. Only URL Safe Base64 format is allowed.: รูปแบบที่กรอกไม่ถูกต้อง. กรอกเฉพาะ URL Safe Base64 ที่อนุญาตเท่านั้น.
+Swap Placed: สับเปลี่ยนการวางแล้ว
+Swapping: กำลังสับเปลี่ยน
+Swapped: สับเปลี่ยนแล้ว
+Swap Again: สับเปลี่ยนอีกครั้ง
+Terms of Use: ข้อกำหนดการใช้งาน
+Privacy Policy: นโยบายความเป็นส่วนตัว
+Insufficient liquidity: สภาพคล่องไม่เพียงพอ
+$swap_quote_unavailable: ไม่มีราคาเสนอ
+$swap_service_unavailable: สับเปลี่ยนไม่ได้
+This address is new and never received transfers before.: ที่อยู่บัญชีนี้เป็นบัญชีใหม่และไปเคยมีการโอนมาก่อน.
+Create Backup: สร้างการสํารองข้อมูล
+Sending: กำลังส่ง
+$send_action: การส่ง
+Failed: ไม่สำเร็จ
+Refunded: คืนเงินแล้ว
+On Hold: หยุดชั่วคราว
+Expired: หมดอายุ
+In Progress: กำลังดำเนินการ
+Waiting for Payment: กำลังรอการชำระ
+Processing Payment: กำลังประมวลผลการชำระเงิน
+It may take a few seconds: อาจใช้เวลาสักครู่
+Blockchain: บล็อกเชน
+Your address on another blockchain: ที่อยู่ของคุณบนบล็อกเชนอื่น
+Please provide an address of your wallet in %blockchain% blockchain to receive bought tokens.: โปรดระบุที่อยู่กระเป๋าเงินของคุณใน %blockchain% blockchain เพื่อรับโทเค็นที่ซื้อ
+The time for sending coins is over.: เวลาส่งโทเคนหมดลงแล้ว.
+You have not sent the coins to the specified address.: คุณยังไม่ได้ส่งโทเคนไปยังที่อยู่ที่กำหนดไว้.
+$swap_cex_to_wallet_description: ส่ง %value% ไปยังที่อยู่นี้ใน %blockchain% บล็อกเชนภายใน %time%
+Exchange failed and coins were refunded to your wallet.: การแลกเปลี่ยนไม่สำเร็จและโทเคนถูกคืนเงินไปยังวอลเล็ตของคุณ.
+Swap Expired: การสับเปลี่ยนได้หมดอายุ
+Address for %blockchain% transfer: ที่อยู่สำหรับการโอน %blockchain%
+$swap_cex_terms_of_use: ข้อกำหนดการใช้งาน
+$swap_cex_privacy_policy: นโยบายความเป็นส่วนตัว
+$swap_cex_legal_message: "โดยการดำเนินการต่อ คุณตกลงตาม %terms% และ %policy%"
+$swap_cex_legal_message_with_aml: โดยการดำเนินการต่อ คุณตกลงตาม %terms% และ %policy% และเข้าใจว่าการโอนอาจกระตุ้นการตรวจสอบตาม %aml%
+Password must contain %length% digits.: รหัสผ่านต้องมีอย่างน้อย %length% หลัก.
+Deposit Link: ลิงก์การฝาก
+$swap_cex_from_wallet_description: "โทเค็นจะถูกส่งไปยังที่อยู่ %blockchain% ของคุณเร็วๆ นี้:"
+Minimum amount: ขั้นต่ำที่ %value%
+Maximum amount: สูงสุดที่ %value%
+Display Tray Icon: แสดงไอคอนของแถบเมนู
+Auto-Updates: การอัปเดตอัตโนมัติ
+Biometric Authentication: รับรองความปลอดภัยด้วย Biometric
+If you turn off biometric protection, you will need to create a password.: หากคุณปิดการรับรองความปลอดภัย Biometric คุณจะต้องสร้างรหัสผ่าน.
+Enter your current password: กรอกรหัสผ่านของคุณ
+Turn On Biometrics: เปิดการใช้งาน Biometrics
+Enabling biometric confirmation will reset the password.: การเปิดใช้งานการยืนยันด้วย Biometric จะรีเซ็ตรหัสผ่านของคุณ.
+Biometric Registration: ลงทะเบียนด้วย Biometric
+Step 1 of 2. Registration: ขั้นตอน 1 จาก 2. ลงทะเบียน
+Step 2 of 2. Verification: ขั้นตอน 2 จาก 2. ยืนยันความถูกต้อง
+Download Logs: ดาวน์โหลดบันทึก
+Copy Logs: คัดลอกบันทึก
+Logs Copied: บันทึกถูกคัดลอกแล้ว
+Biometric setup failed.: การตั้งค่าความปลอดภัยด้วย Biometric ล้มเหลว.
+Biometric confirmation failed.: การยืนยันด้วย Biometric ล้มเหลว.
+Failed to disable biometrics.: การปิดการใช้งาน Biometrics ล้มเหลว.
+Biometric Confirmation: การยืนยันด้วย Biometric
+Create Password: สร้างรหัสผ่าน
+Complete: สำเร็จ
+Verification: ยืนยันความถูกต้อง
+Connect Biometrics: เซื่อมต่อ Biometrics
+Use Password: ใช้รหัสผ่าน
+Biometrics Disabled: Biometrics ได้ถูกปิดใช้งาน
+Biometrics Enabled: Biometrics ได้ถูกเปิดใช้งาน
+A request is already pending: คำขอเคยส่งไปแล้ว
+Please confirm action using biometrics: กรุณายืนยันการดำเนินการโดยใช้ไบโอเมทริกส์
+Scan QR Code: สแกน QR Code
+Open the QR scanner.: เปิดเครื่องสแกน QR
+"Open scanner in ${applicationName}": เปิดเครื่องสแกนใน ${applicationName}
+"Scan a code with ${applicationName}": สแกนโค้ดด้วย ${applicationName}
+Scan QR: สแกน QR
+"Scan QR with ${applicationName}": สแกน QR ด้วย ${applicationName}
+Account: บัญชี
+Accounts: บัญชี
+Networks: เครือข่าย
+Blockchains: บล็อกเชน
+All Chains: บล็อกเชนทั้งหมด
+"You will still be able to receive and send tokens in hidden chains.": "คุณจะยังคงสามารถรับและส่งโทเคนบนบล็อกเชนที่ซ่อนไว้ได้"
+"Sort by Value": "เรียงตามมูลค่า"
+"Automatically sort and hide chains based on your portfolio.": "เรียงและซ่อนบล็อกเชนอัตโนมัติตามพอร์ตโฟลิโอของคุณ"
+"Hidden chains will still be available to receive and send tokens, but won’t appear in the main list.": "บล็อกเชนที่ซ่อนอยู่จะยังคงใช้รับและส่งโทเคนได้ แต่จะไม่ปรากฏในรายการหลัก"
+"Move Up": "ย้ายขึ้น"
+"Move Down": "ย้ายลง"
+Tokens: โทเค็น
+Receive Funds: รับเงิน
+Open the receive screen.: เปิดหน้าจอรับ
+"Receive with ${applicationName}": รับด้วย ${applicationName}
+"Add crypto with ${applicationName}": เพิ่มคริปโตด้วย ${applicationName}
+"Open receive in ${applicationName}": เปิดหน้ารับใน ${applicationName}
+Send Token: ส่งโทเคน
+Open Token: เปิดโทเคน
+"Open ${target} in ${applicationName}": เปิด ${target} ใน ${applicationName}
+"Show ${target} in ${applicationName}": แสดง ${target} ใน ${applicationName}
+Open the token screen.: เปิดหน้าจอโทเคน
+Open the send screen.: เปิดหน้าจอส่ง
+"Send token with ${applicationName}": ส่งโทเคนด้วย ${applicationName}
+"Send crypto with ${applicationName}": ส่งคริปโตด้วย ${applicationName}
+"Open send in ${applicationName}": เปิดหน้าส่งใน ${applicationName}
+Permission denied. Please grant camera permission to use the QR code scanner.: ไม่ได้รับการอนุญาต. โปรดอนุญาตให้แอปใช้กล้องเพื่อใช้งานในการสแกน QR Code.
+This QR Code is not supported: QR Code นี้ไม่รองรับ
+An error on the server side. Please try again.: เกิดข้อผิดพลาดบนเซิร์ฟเวอร์. โปรดลองใหม่อีกครั้ง.
+Address Saved: ที่อยู่บัญชีถูกบันทึกแล้ว
+US Dollar: ยูเอส ดอลลาร์
+Euro: ยูโร
+Russian Ruble: รูเบิลรัสเซีย
+Chinese Yuan: หยวนจีน
+Bitcoin: บิทคอยน์
+$max_balance: "สูงสุด: %balance%"
+$available_balance: "ที่ใช้ได้: %balance%"
+$send_recipient_invalid: ไม่ถูกต้อง
+$send_recipient_not_compatible: ไม่รองรับ
+$send_recipient_self_transfer: ไม่สามารถส่งให้ตัวเองได้
+$unstake_information_instantly: คุณจะได้รับฝากภายในอีกที่สักครู่
+Select Token: เลือกโทเคน
+$token_picker_hidden: ที่ซ่อนไว้
+MY: ของฉัน
+Popular: เป็นที่นิยม
+Not Found: ไม่พบป
+Wallet is ready!: วอลเล็ตพร้อมใช้งานแล้ว!
+Wallet is imported!: นำเข้าวอลเล็ตเรียบร้อยแล้ว!
+Create a code to protect it: สร้างรหัสผ่านเพื่อปกป้องวอลเล็ตของคุณ
+Enter your code again: กรอกรหัสผ่านอีกครั้ง
+Code set successfully: รหัสผ่านถูกตั้งค่าสำเร็จ
+Use Touch ID: ใช้ Touch ID
+Use Face ID: ใช้ Face ID
+Connect Touch ID: เชื่อมต่อ Touch ID
+Connect Face ID: เชื่อมต่อ Face ID
+Not Now: ไม่ตอนนี้
+Touch ID: Touch ID
+Face ID: Face ID
+Turn Off Touch ID: ปิดการใช้งาน Touch ID
+Turn Off Face ID: ปิดการใช้งาน Face ID
+Turn Off Biometrics: ปิดการใช้งาน Biometrics
+Enter code: กรอกรหัสผ่าน
+Enter code or use Face ID: กรอกรหัสผ่านหรือใช้ Face ID
+Enter code or use Touch ID: กรอกรหัสผ่านหรือใช้ Touch ID
+Enter code or use biometrics: กรอกรหัสผ่านหรือใช้ Biometrics
+Wrong code, please try again: รหัสผ่านไม่ถูกต้อง, โปรดลองใหม่อีกครั้ง
+Scan your fingerprint: สแกนลายนิ้วมือของคุณ
+Incorrect code, please try again.: รหัสผ่านไม่ถูกต้อง, โปรดลองใหม่อีกครั้ง.
+Correct: ถูกต้อง
+Confirm Action: ยืนยันการดำเนินการ
+Confirm Swap: ยืนยันการสับเปลี่ยน
+Confirm Rewards Claim: ยืนยันการถอนรางวัล
+"%amount% to %address%": "%amount% ไปที่ %address%"
+"%amount_from% to %amount_to%": "%amount_from% ไปที่ %amount_to%"
+Failed to enable biometrics.: เปิดการใช้งาน Biometrics ไม่สำเร็จ.
+Please try to confirm your biometrics again: กรุณาลองเชื่อมต่อ Biometrics ของคุณใหม่อีกครั้ง
+Unknown error: ข้อผิดพลาดที่ไม่รู้จัก
+Are you sure you want to disable Face ID?: คุณแน่ใจหรือไม่ว่าจะปิดใช้งาน Face ID?
+Are you sure you want to disable Touch ID?: คุณแน่ใจหรือไม่ว่าจะปิดใช้งาน Touch ID?
+Are you sure you want to disable biometrics?: คุณแน่ใจหรือไม่ว่าจะปิดใช้งาน Biometrics?
+"Yes": ใช่
+Biometric confirmation failed: การยืนยันข้อมูลชีวภาพล้มเหลว
+No Activity: ไม่มีกิจกรรม
+Loading Activity: กำลังโหลดกิจกรรม
+Loading More Activity: กำลังโหลดกิจกรรมเพิ่มเติม
+Your activity history is loading.: กำลังโหลดประวัติกิจกรรมของคุณ
+Taking Longer Than Usual: ใช้เวลานานกว่าปกติ
+Activity history is taking longer to load. Please check back shortly.: การโหลดประวัติกิจกรรมใช้เวลานานกว่าปกติ โปรดกลับมาตรวจสอบอีกครั้งในอีกสักครู่
+Activity Unavailable: ไม่สามารถแสดงกิจกรรมได้
+Activity history is temporarily unavailable. We’ll try again shortly.: ประวัติกิจกรรมไม่พร้อมใช้งานชั่วคราว เราจะลองอีกครั้งในอีกสักครู่
+Fund: เติมเงิน
+Buy with Card: ซื้อด้วยบัตร
+Buy with Crypto: ซื้อด้วยคริปโต
+Add funds to swap: เติมเงินเพื่อสับเปลี่ยน
+Direct swap unavailable: ไม่สามารถสับเปลี่ยนโดยตรงได้
+"Direct exchange unavailable": "ไม่สามารถแลกเปลี่ยนโดยตรงได้"
+"To receive %buy_token%, first receive %token%, then exchange it for %buy_token%.": "หากต้องการรับ %buy_token% ให้รับ %token% ก่อน แล้วแลกเปลี่ยนเป็น %buy_token%"
+Swap on an external service: สับเปลี่ยนผ่านบริการภายนอก
+Buy with a card or receive crypto to fund this swap.: ซื้อคริปโตด้วยบัตรหรือรับคริปโตเพื่อเติมเงินสำหรับการสับเปลี่ยนนี้
+Buy crypto or choose another token to sell.: ซื้อคริปโตหรือเลือกโทเค็นอื่นเพื่อขาย
+Your balances are small. Add funds or choose another token to swap.: ยอดคงเหลือของคุณมีน้อย เติมเงินหรือเลือกโทเค็นอื่นเพื่อสับเปลี่ยน
+To buy %buy_token%, first buy %token%, then swap it for %buy_token%.: หากต้องการซื้อ %buy_token% ให้ซื้อ %token% ก่อน แล้วสับเปลี่ยนเป็น %buy_token%
+Open %provider% to swap this pair in the browser.: เปิด %provider% เพื่อสับเปลี่ยนคู่นี้ในเบราว์เซอร์
+"Better rate is available if you add %amount% %symbol% for network fee.": "คุณจะได้อัตราแลกเปลี่ยนที่ดีกว่าหากเพิ่ม %amount% %symbol% สำหรับค่าธรรมเนียมเครือข่าย"
+Buy %token%: ซื้อ %token%
+Open %provider%: เปิด %provider%
+Cannot load widget: ไม่สามารถโหลดวิดเจ็ตได้
+Cannot open this page in the app: ไม่สามารถเปิดหน้านี้ในแอปได้
+Explore: สำรวจ
+$lockdown_mode_enabled_title: เปิดใช้งานโหมดล็อกดาวน์แล้ว
+$lockdown_mode_walletconnect_unavailable: "WalletConnect ไม่พร้อมใช้งานในโหมดล็อกดาวน์ หากต้องการใช้งาน ให้ปิดโหมดล็อกดาวน์สำหรับ %app_name% ใน การตั้งค่า > ความเป็นส่วนตัวและความปลอดภัย > โหมดล็อกดาวน์ > กำหนดค่าการท่องเว็บ"
+No partners yet: ยังไม่มีพาร์ทเนอร์
+Clear: ล้าง
+$unstake_up_to_information: ทันที – ถึง %value%
+$all_balance: "ทั้งหมด: %balance%"
+$unstaking_not_enough_balance: คุณจำเป็นต้องมี %value% ในบัญชีหลักของคุณเพื่อดำเนินการการถอน.
+$ledger_verify_address_on_device: ตรวจสอบที่อยู่บัญชีในอุปกรณ์ Ledger ของคุณ.
+Wallet Versions: วอลเล็ตเวอร์ชัน
+$read_more_about_wallet_version: อ่านเพิ่มเติมเกี่ยวกับประเภทของวอลเล็ตได้ที่ %link%.
+$current_wallet_version: เวอร์ชั่นของวอลเล็ตของคุณคือ %version%.
+You have tokens on other versions of your wallet. You can import them from here.: คุณมีโทเคนในวอลเล็ตเวอร์ชั่นอื่น ๆ ของคุณ. คุณสามารถนำเข้าได้จากที่นี้.
+$wallet_switch_version_1: คุณสามารถ %action% ได้.
+$wallet_switch_version_2: สับเปลี่ยนเวอร์ชั่นของวอลเล็ต
+or import from: หรือนำเข้า
+or enter manually: หรือป้อนด้วยตนเอง
+Insufficient fee: ค่าธรรมเนียมไม่เพียงพอ
+$insufficient_fee: "ค่าธรรมเนียมไม่เพียงพอ: %fee%"
+$dapp_insufficient_network_fee_warning: มี %token% ไม่เพียงพอสำหรับค่าธรรมเนียมเครือข่าย
+Required: จำเป็น
+Comment is too long.: หมายเหตุยาวเกินไป.
+Memo: จดบันทึก
+Memo Copied: บันทึกถูกคัดลอกแล้ว
+$hide_tokens_no_cost_help: |
+  ปิดการแสดงรายการที่มีมูลค่าไม่เกิน $%value%. โปรดทราบว่าธุรกรรมดังกล่าวมักมีวัตถุประสงค์ในการสแปมและการหลอกลวง.
+  คุณยังสามารถเลือกเปิดใช้งานและปิดใช้งานโทเค็นโดยเฉพาะได้จากรายการด้านล่างจอบนนี้.
+No internet connection. Please check your connection and try again.: ไม่มีการเชื่อมต่ออินเตอร์เน็ต. โปรดตรวจสอบการเชื่อมต่อของคุณและลองใหม่อีกครั้ง.
+To use this feature, first enable Face ID in your phone settings.: เพื่อที่จะใช้ฟีเจอร์นี้, คุณต้องเปิดใช้งาน Face ID ในการตั้งค่าบนโทรศัพท์ของคุณ.
+To use this feature, first enable biometrics in your phone settings.: เพื่อที่จะใช้ฟีเจอร์นี้, คุณต้องเปิดใช้งาน Biometrics ในการตั้งค่าบนโทรศัพท์ของคุณ.
+Open Settings: เปิดการตั้งค่า
+No Price: ไม่มีราคา
+$dapp_transfer_tokens_burn: กำลังเผาไหม้ %amount%
+$dapp_dns_set_wallet_payload: การเปลี่ยนกระเป๋าเงินที่เชื่อมโยงของโดเมน %domain% เป็น %address%
+$dapp_dns_delete_wallet_payload: กำลังลบกระเป๋าเงินที่เชื่อมโยงของโดเมน %domain%
+$dapp_dns_change_record_payload: การเปลี่ยนบันทึก "%category%" ของโดเมน %domain% เป็น %value%
+$dapp_dns_delete_record_payload: กำลังลบบันทึก "%category%" ของโดเมน %domain%
+$dapp_token_bridge_pay_swap_payload: การยืนยันการแลกเปลี่ยนผ่านสะพานข้ามสายโซ่
+$dapp_liquid_staking_deposit_payload: ฝากเพื่อปักหลักของเหลว
+$dapp_liquid_staking_vote_payload: กำลังโหวต "%vote%" สำหรับข้อเสนอ %votingAddress%
+$dapp_single_nominator_change_validator_payload: การเปลี่ยนที่อยู่ของผู้ตรวจสอบสัญญาการปักหลัก SingleNominator เป็น %address%
+$dapp_single_nominator_withdraw_payload: การถอน %amount% จากสัญญาการวางเดิมพัน SingleNominator
+$dapp_vesting_add_whitelist_payload: กำลังเพิ่ม %address% ไปยังรายการที่อนุญาตของกระเป๋าสตางค์
+$dapp_teleitem_start_auction_payload: Starting auction of %name% with a min bid of %amount%
+$dapp_teleitem_cancel_auction_payload: Cancelling auction of %name%
+$dapp_teleitem_deploy_payload: First bid for %name% with a min bid of %amount%
+$dapp_teleitem_bid_info_payload: Auction bid of %amount%
+$dapp_teleitem_return_bid_payload: Auction bid refund
+Time synchronization issue. Please ensure your device's time settings are correct.: การซิงโครไนซ์เวลามีปัญหา, โปรดตรวจสอบให้แน่ใจว่าได้ตั้งค่าเวลาของอุปกรณ์ของคุณถูกต้อง.
+Data Copied: ข้อมูลถูกคัดลอกแล้ว
+URL Copied: URL Copied
+Private Key Copied: Private Key Copied
+Contract Initialization Data Copied: Contract Initialization Data Copied
+$state_init_deploys_wallet: จะสร้างวอลเล็ต %version% ที่ที่อยู่บัญชีผู้รับ หากที่นั่นยังไม่มีอะไร
+$state_init_deploys_contract: จะสร้างสมาร์ตคอนแทรกต์ที่ที่อยู่บัญชีผู้รับ หากที่นั่นยังไม่มีอะไร
+$state_init_not_deployable: เครือข่ายจะไม่สนใจข้อมูลนี้ และจะไม่มีการสร้างสิ่งใด
+Open NFT Collection: เปิด NFT คอลเลกชัน
+Previous: ก่อน
+Next: ถัดไป
+Send NFT: ส่ง NFT
+Send Collectible: ส่งของสะสม
+Send Collectibles: ส่งของสะสม
+$nfts_burned:
+  zeroValue: "เผา NFT แล้ว %count% รายการ"
+  oneValue: "เผา NFT แล้ว %count% รายการ"
+  otherValue: "เผา NFT แล้ว %count% รายการ"
+No NFT selected: ไม่ได้เลือก NFT
+Cannot be sent: ไม่สามารถส่งได้
+NFT is for sale: NFT สำหรับขาย
+More actions: เพิ่มเติม
+Open on %explorer_name%: เปิดบน %explorer_name%
+Swap is not supported in Testnet.: การสับเปลี่ยนยังไม่รองรับบน Testnet.
+Swap is not yet supported by Ledger.: การสับเปลี่ยนยังไม่รองรับบน Ledger.
+Buying with card is not supported in Testnet.: การซื้อด้วยบัตรยังไม่รองรับบน Testnet.
+Staking is not supported in Testnet.: การสเต็กยังไม่รองรับบน Testnet.
+Get Support: ขอความช่วยเหลือ
+$transfer_link_expired: ลิงก์การโอนหมดอายุแล้ว
+$transfer_text_and_bin_exclusive: ไม่สามารถใช้พารามิเตอร์ข้อความและข้อมูลไบนารีร่วมกันได้
+$unsupported_deeplink_parameter: ลิงก์นี้มีพารามิเตอร์ที่ไม่รองรับ.
+$unsupported_chain: บล็อกเชนที่ไม่รองรับ.
+$token_chain_not_supported_by_wallet: "กระเป๋าเงินปัจจุบันของคุณไม่รองรับ %chain% สร้างกระเป๋าเงินแบบมัลติเชนเพื่อใช้โทเค็นนี้"
+Successfully: สำเร็จแล้ว
+Estimated Time: เวลาโดยประมาณ
+$utxo_confirmations:
+  otherValue: "ยืนยันแล้ว %count% จาก %max% ครั้ง"
+$utxo_estimated_time: "~ %duration%"
+Unstake More: ถอนการสเต็กเพิ่ม
+Are you sure you want to burn this NFT? It will be lost forever.: |
+  คุณแน่ใจหรือไม่ว่าต้องการเบิร์น NFT นี้?
+  มันจะสูญสลายไปตลอดกาล.
+$multi_burn_nft_warning: |
+  คุณกำลังเบิร์นจำนวน %amount% NFTs. กระบวนการนี้อาจใช้เวลา ~%duration% โปรดอย่าปิดแอปหรือเปลี่ยนกระเป๋าเงินจนกว่าจะเสร็จสิ้น.
+
+  NFT เหล่านี้จะสูญหายไปตลอดกาล.
+$duration_minutes:
+  zeroValue: "%count% นาที"
+  otherValue: "%count% นาที"
+$multi_send_nft_warning: กระบวนการนี้อาจใช้เวลา ~%duration% นาที โปรดอย่าปิดแอปและอย่าเปลี่ยนบัญชีจนกว่าจะเสร็จสิ้น.
+Burn NFT: เบิร์น NFT
+Burn Collectibles: เบิร์นของสะสม
+Burn: เบิร์น
+Private Key: ไพรเวท คีย์
+"%amount% NFTs":
+  zeroValue: ไม่มี NFT
+  oneValue: "%amount% NFT"
+  otherValue: "%amount% NFT"
+1 NFT: 1 NFT
+1 NFT Selected: ได้เลือก 1 NFT แล้ว
+"%amount% NFTs Selected":
+  zeroValue: ยังไม่ได้เลือก NFT
+  oneValue: "ได้เลือก %amount% NFT แล้ว"
+  otherValue: "ได้เลือก %amount% NFT แล้ว"
+For sale. Cannot be sent and burned: สำหรับขายเท่านั้น. ไม่สามารถส่งและเบิร์นได้
+Select: เลือก
+Send All: ส่งทั้งหมด
+Burn All: เบิร์นทั้งหมด
+Select All: เลือกทั้งหมด
+Collection: คอลเลกชัน
+Unnamed Collection: คอลเลกชันที่ไม่มีชื่อ
+Transaction ID Copied: คัดลอกรหัสธุรกรรมแล้ว
+Your %blockchain% Address: ที่อยู่ %blockchain% ของคุณ
+My %blockchain% Address: ที่อยู่ %blockchain% ของฉัน
+"%blockchain% Address": "ที่อยู่ %blockchain%"
+$view_only_wallet_receive_warning: |
+  **โหมดดู: นี่ไม่ใช่กระเป๋าเงินของคุณ**
+  ตรวจสอบให้รอบคอบก่อนส่งเงิน
+Vesting: การได้รับสิทธิ
+Vesting Balance: การได้รับยอดคงเหลือ
+Ready to Unfreeze: พร้อมที่จะยกเลิกการแช่แข็ง
+You will receive your unfrozen coins in a few minutes.: คุณจะได้รับเหรียญที่ยังไม่แข็งตัวภายในไม่กี่นาที
+Vesting Schedule: ตารางการให้สิทธิ
+Loyal User Airdrop: รางวัลผู้ใช้ความภักดี
+Unfrozen: ยกเลิกการแช่แข็ง
+Missed: พลาด
+Frozen: แช่แข็ง
+until %date%: ถึง %date%
+$until_date_capitalized: ถึง %date%
+"%volume% in %amount% parts": "%volume% มี %amount% ส่วน"
+Unfreeze: เลิกตรึง
+Claim: เรียกร้อง
+Confirm Unfreezing: ยืนยันการเลิกแช่แข็ง
+Insufficient Balance for Fee: Insufficient Balance for Fee
+$fee_value_bold: "**ค่าธรรมเนียม:** %fee%"
+"%app_name% Features": คุณสมบัติของ %app_name%
+Security: ความปลอดภัย
+To avoid entering the passcode every time, you can use biometrics.: เพื่อหลีกเลี่ยงการใส่รหัสผ่านทุกครั้ง คุณสามารถใช้ข้อมูลไบโอเมตริกซ์ได้
+To avoid entering the password every time, you can use biometrics.: เพื่อหลีกเลี่ยงการใส่รหัสผ่านทุกครั้ง คุณสามารถใช้ข้อมูลไบโอเมตริกซ์ได้
+Change Passcode: เปลี่ยนรหัสผ่าน
+Change Password: เปลี่ยนรหัสผ่าน
+Confirm Password: ยืนยันรหัสผ่าน
+The passcode will be changed for all your wallets.: รหัสผ่านจะถูกเปลี่ยนสำหรับกระเป๋าทั้งหมดของคุณ
+The password will be changed for all your wallets.: รหัสผ่านจะถูกเปลี่ยนสำหรับกระเป๋าทั้งหมดของคุณ
+Password Changed!: รหัสผ่านถูกเปลี่ยนแล้ว!
+Passcode Changed!: รหัสผ่านเปลี่ยนแล้ว!
+New code set successfully: ตั้งรหัสใหม่เรียบร้อยแล้ว
+Codes don’t match: รหัสไม่ตรงกัน
+Enter your new code: ป้อนรหัสใหม่ของคุณ
+Re-enter your new code: ป้อนรหัสใหม่ของคุณอีกครั้ง
+Install on Desktop: ติดตั้งบนเดสก์ท็อป
+Install on Mobile: ติดตั้งบนมือถือ
+Install App: ติดตั้งแอป
+Hide: ซ่อน
+Hide and Report: ซ่อนและรายงาน
+Hide and Report NFT: ซ่อนและรายงาน NFT
+Report: รายงาน
+Report NFT: รายงาน NFT
+This NFT will remain hidden on this device and be reported.: NFT นี้จะยังคงซ่อนอยู่บนอุปกรณ์นี้และถูกรายงาน
+Only Hide: ซ่อนเท่านั้น
+Do you also want to report this NFT as inappropriate? It will be then permanently removed on this device.: คุณต้องการรายงาน NFT นี้ว่าไม่เหมาะสมด้วยหรือไม่ จากนั้น NFT นี้จะถูกนำออกจากอุปกรณ์นี้อย่างถาวร
+This NFT will be permanently hidden on this device and reported.: NFT นี้จะถูกซ่อนอย่างถาวรบนอุปกรณ์นี้และถูกรายงาน
+Hidden NFTs: NFT ที่ซ่อนไว้
+Hidden By Me: ซ่อนไว้โดยฉัน
+Probably Scam: อาจเป็นการหลอกลวง
+$settings_nft_probably_scam_description: NFT เหล่านี้ถูกปิดใช้งานโดยอัตโนมัติโดยการป้องกันการหลอกลวง คุณสามารถคืนที่จำเป็นไปยังหน้าแรกหากคุณคิดว่าพวกมันถูกเพิ่มในรายการนี้โดยความผิดพลาด
+Unhide: แสดง
+Hide All: ซ่อนทั้งหมด
+Hide NFT: ซ่อน NFT
+Reload Page: โหลดหน้าใหม่
+Open in Safari: เปิดใน Safari
+Open in Browser: เปิดในเบราว์เซอร์
+CopyURL: คัดลอก URL
+Share: แชร์
+Unhide NFT: เปิดเผย NFT
+The NFT has been hidden: NFT ถูกซ่อนแล้ว
+The NFT is no longer hidden: NFT ไม่ถูกซ่อนอีกต่อไป
+$unhide_nft_warning: คุณแน่ใจหรือไม่ว่าต้องการเปิดเผย %name%? NFT นี้ดูน่าสงสัยและอาจไม่ตรงกับชื่อและคำอธิบายของมัน
+Hide NFTs: ซ่อน NFT
+Are you sure you want to hide this NFT collection containing %number% NFTs?: คุณแน่ใจหรือไม่ว่าต้องการซ่อนคอลเล็กชัน NFT ที่มี %number% NFT นี้
+Are you sure you want to hide these %number% NFTs?: คุณแน่ใจหรือว่าต้องการซ่อน %number% NFTs นี้?
+Show: แสดง
+Confirm Sending: ยืนยันการส่ง
+Confirm Burning: ยืนยันการเผาไหม้
+Confirm Passcode: ยืนยันรหัสผ่าน
+Enter your code: ใส่รหัสของคุณ
+$hardware_blind_sign_not_enabled: ในการดำเนินการต่อ ให้เปิดใช้งานตัวเลือก "การลงนามแบบบอด" ในการตั้งค่าแอป %chain% บน Ledger
+Switch to W5: เปลี่ยนเป็น W5
+Not Scam: ไม่ใช่การหลอกลวง
+Untitled: ไม่มีชื่อ
+Multichain: มัลติเชน
+$swap_too_small_amount: จำนวนเงินน้อยเกินไป
+$swap_slippage_violation: การจำลองการสวอปล้มเหลวเนื่องจากเกินค่า slippage ที่กำหนด โปรดลองอีกครั้ง
+$not_enough_symbol_lowercase: "%symbol% ไม่เพียงพอ"
+Enter Secret Words: ป้อนคำลับ
+Turn this off so you can manually download updates and verify signatures.: ปิดสิ่งนี้เพื่อให้คุณสามารถดาวน์โหลดการอัปเดตด้วยตนเองและตรวจสอบลายเซ็น
+InvalidMnemonic: คำช่วยจำของคุณไม่ถูกต้อง
+NFT Menu: เมนู NFT
+Connection Type: ประเภทการเชื่อมต่อ
+Ledger is not supported on this device: อุปกรณ์นี้ไม่รองรับ Ledger
+Connect your Ledger: เชื่อมต่อ Ledger ของคุณ
+$app_lock_description: เมื่อเปิดการล็อคแอป ไอคอนล็อคจะปรากฏบนการ์ดในหน้าแรก ใช้เพื่อล็อค %app_name%
+App Lock: ล็อคแอป
+Auto-Lock: ล็อคอัตโนมัติ
+Disabled: ปิดใช้งาน
+30 seconds: 30 วินาที
+3 minutes: 3 นาที
+10 minutes: 10 นาที
+If away for 30 sec: หากไม่มีการใช้งาน 30 วิ
+If away for 3 min: หากไม่มีการใช้งาน 3 นาที
+If away for 10 min: หากไม่มีการใช้งาน 10 นาที
+Unlock: ปลดล็อก
+This address mimics another address that you previously interacted with.: ที่อยู่นี้เลียนแบบที่อยู่อื่นที่คุณเคยโต้ตอบด้วย
+Biometric authentication failed: การยืนยันตัวตนด้วยลายนิ้วมือล้มเหลว
+Authentication is already configured: การยืนยันตัวตนได้รับการตั้งค่าแล้ว
+Reset biometrics in security settings, or use a passcode.: รีเซ็ตการตรวจสอบอัตลักษณ์ทางชีวภาพในการตั้งค่าความปลอดภัย หรือใช้รหัสผ่าน
+Add Tokens: เพิ่มโทเค็น
+No tokens yet: ยังไม่มีโทเคน
+$no_tokens_description: รับโทเคนจากกระเป๋าเงินอื่น หรือเพียงแค่เปิดใช้งานโทเคนที่ต้องการในการตั้งค่าเพื่อการติดตาม
+Exchange Rate: อัตราแลกเปลี่ยน
+Install Card: ติดตั้งการ์ด
+Reset Card: รีเซ็ตการ์ด
+Return Test Card: คืนบัตรทดสอบ
+Return this test card to the reserve? The purchase price will not be refunded.: คืนบัตรทดสอบใบนี้ไปยังคลังสำรองหรือไม่ คุณจะไม่ได้รับเงินค่าซื้อบัตรคืน
+Apply Palette: ใช้พาเลต
+Reset Palette: รีเซ็ตพาเลต
+Notifications & Sounds: การแจ้งเตือนและเสียง
+Sounds: เสียง
+Push Notifications: การแจ้งเตือนแบบพุช
+Select up to %count% wallets for notifications: เลือกกระเป๋าเงินได้สูงสุด %count% ใบสำหรับการแจ้งเตือน
+Accumulated Rewards: รางวัลที่สะสม
+$swap_reverse_prohibited: การตั้งค่าจำนวนซื้อเป็นไปไม่ได้สำหรับคู่โทเค็นนี้
+Blockchain Fee Details: รายละเอียดค่าธรรมเนียมบล็อกเชน
+Final Fee: ค่าธรรมเนียมสุดท้าย
+Excess: เงินส่วนเกิน
+$fee_details: |
+  จำเป็นต้องหัก %full_fee% จากกระเป๋าเงินของคุณทันทีเพื่อชำระค่าธรรมเนียม ส่วนหนึ่งของจำนวนนี้จะถูกคืนให้คุณ **เป็น** %excess_symbol% ในรูปแบบส่วนเกินภายในไม่กี่นาที
+
+  %chain_name% Blockchain ทำงานแบบนี้
+$fee_details_reserve: "กระเป๋าเงินของคุณต้องมี %full_fee% เพื่อส่งธุรกรรมนี้ ระบบจะหักเฉพาะค่าธรรมเนียมสุดท้าย ส่วนที่เหลือจะยังอยู่ในกระเป๋าเงินของคุณ"
+Got It: เข้าใจแล้ว
+Wallet: กระเป๋าสตางค์
+Trending: มาแรง
+No Data: ไม่มีข้อมูล
+Toggle fullscreen: สลับโหมดเต็มหน้าจอ
+Transaction ID: รหัสธุรกรรม
+Outgoing Transaction ID: รหัสธุรกรรมขาออก
+Incoming Transaction ID: รหัสธุรกรรมขาเข้า
+Help Center: ศูนย์ช่วยเหลือ
+"%app_name% Tips": "เคล็ดลับ %app_name%"
+Open %nft_marketplace%: เปิด %nft_marketplace%
+Link Copied: คัดลอกลิงก์แล้ว
+Share Link: แชร์ลิงก์
+$dapp_return_details: |
+  %fee_amount% จะถูกหักจากกระเป๋าเงินของคุณทันทีเพื่อชำระค่าธรรมเนียม
+
+  %received_amount% จะถูกคืนให้คุณภายในไม่กี่นาที
+$dapp_return_disclaimer: จำนวนเงินที่แสดงว่าคืนไม่รับประกันและอาจถูกควบคุมโดย Dapp ที่เป็นอันตราย ยกเลิกการดำเนินการหากคุณไม่แน่ใจเกี่ยวกับความน่าเชื่อถือของบริการนี้
+Additional Amount Sent: จะถูกส่งเพิ่มเติม
+Show Sensitive Data: แสดงข้อมูลที่ละเอียดอ่อน
+Hide Sensitive Data: ซ่อนข้อมูลที่ละเอียดอ่อน
+Copy Address: คัดลอกที่อยู่
+Copy Transaction ID: คัดลอกรหัสธุรกรรม
+Requesting Unstake: กำลังขอยกเลิกการวางเดิมพัน
+Requested Unstake: ขอถอน Unstake
+Unstake Requested: ขอถอน Unstake
+$request_unstake_action: การร้องขอถอนเดิมพัน
+Calling Contract: กำลังเรียกสัญญา
+Called Contract: เรียกใช้สัญญา
+$call_contract_action: การเรียกสัญญา
+Deploying Contract: กำลังปรับใช้สัญญา
+Deployed Contract: สัญญาที่ใช้งาน
+$deploy_contract_action: การปรับใช้สัญญา
+Minting: การมิ้นท์
+Minted: มิ้นท์แล้ว
+$mint_action: การมิ้นท์
+Burning: กำลังเผา
+Burned: เผาแล้ว
+$burn_action: การเผา
+Futures Deposit: ฝากฟิวเจอร์ส
+$futures_deposit_action: ฝากฟิวเจอร์ส
+Futures Withdrawal: ถอนฟิวเจอร์ส
+$futures_withdraw_action: ถอนฟิวเจอร์ส
+Updating Address: กำลังอัปเดตที่อยู่
+Updated Address: อัพเดทที่อยู่แล้ว
+$update_address_action: การอัปเดตที่อยู่
+Updating Site: กำลังอัปเดตเว็บไซต์
+Updated Site: อัพเดทเว็บไซต์แล้ว
+$update_site_action: การอัปเดตเว็บไซต์
+Updating Subdomains: กำลังอัปเดตโดเมนย่อย
+Updated Subdomains: อัพเดทซับโดเมนแล้ว
+$update_subdomains_action: การอัปเดตโดเมนย่อย
+Updating Storage: กำลังอัปเดตพื้นที่เก็บข้อมูล
+Updated Storage: อัพเดทที่เก็บแล้ว
+$update_storage_action: การอัปเดตพื้นที่เก็บข้อมูล
+Deleting Domain Record: กำลังลบบันทึกโดเมน
+Deleted Domain Record: ลบระเบียนโดเมนแล้ว
+$delete_domain_record_action: การลบบันทึกโดเมน
+Renewing Domain: กำลังต่ออายุโดเมน
+Renewed Domain: ต่ออายุโดเมนแล้ว
+$renew_domain_action: การต่ออายุโดเมน
+Providing Liquidity: กำลังจัดหาสภาพคล่อง
+Provided Liquidity: จัดเตรียมสภาพคล่องแล้ว
+$provide_liquidity_action: การให้สภาพคล่อง
+Withdrawing Liquidity: กำลังถอนสภาพคล่อง
+Withdrawn Liquidity: ถอนสภาพคล่องแล้ว
+$withdraw_liquidity_action: การถอนสภาพคล่อง
+Bounced: ตีกลับ
+Bouncing: กำลังตีกลับ
+$bounce_action: การตีกลับ
+NFT Auction Bid: การประมูล NFT
+Started Auction: Started Auction
+Starting Auction: Starting Auction
+$start_nft_auction_action: Start Auction
+Cancelled Auction: Cancelled Auction
+Cancelling Auction: Cancelling Auction
+$cancel_nft_auction_action: Cancel Auction
+Bidding at NFT Auction: กำลังประมูล NFT
+Buying NFT: กำลังซื้อ NFT
+Bought NFT: ซื้อ NFT แล้ว
+$buy_nft_action: การซื้อ NFT
+Sold NFT: ขาย NFT แล้ว
+Selling NFT: กำลังขาย NFT
+$sell_nft_action: ขาย NFT
+Receiving: กำลังรับ
+$receive_action: การรับ
+Change Palette: เปลี่ยนพาเลต
+Palette: พาเลต
+Unlock New Palettes: ปลดล็อกพาเลตใหม่
+Get a unique My Wallet Card to unlock new palettes.: รับบัตร My Wallet สุดพิเศษเพื่อปลดล็อกพาเลตใหม่
+Mint Cards: สร้างบัตร
+Card has been upgraded!: บัตรได้รับการอัปเกรดแล้ว!
+"MintCardQuoteExpired": "ยังไม่ได้ส่งการชำระเงิน โปรดตรวจสอบราคาและจำนวนบัตรที่เหลืออีกครั้ง"
+$mint_card_result: บัตร NFT จะถูก **สร้าง** และ **ติดตั้งโดยอัตโนมัติ** ภายในหนึ่งนาที
+Unique: ไม่ซ้ำใคร
+Get a card with unique background and personalized palette for wallet interface.: รับบัตรที่มีพื้นหลังไม่ซ้ำใครและสีเน้นเฉพาะสำหรับอินเทอร์เฟซกระเป๋าเงิน
+Get custom accent color for wallet interface.: รับสีเน้นเฉพาะสำหรับอินเทอร์เฟซกระเป๋าเงิน
+Easily send your upgraded card to friends.: ส่งบัตรที่อัปเกรดให้เพื่อนได้ง่ายๆ
+Sell or auction your card on marketplaces.: ขายหรือประมูลบัตรของคุณบนตลาด
+Transferable: โอนย้ายได้
+Easily send your upgraded card to any of your friends.: ส่งบัตรที่อัปเกรดแล้วของคุณไปยังเพื่อนของคุณได้อย่างง่ายดาย
+Tradable: ซื้อขายได้
+Sell or auction your card on third-party NFT marketplaces.: ขายหรือประมูลบัตรของคุณในตลาด NFT ของบุคคลที่สาม
+Upgrade for %amount% %currency%: อัปเกรดสำหรับ %amount% %currency%
+"%amount% left": เหลือ %amount%
+"%amount% sold": ขายแล้ว %amount%
+This card has been sold out: การ์ดนี้ขายหมดแล้ว
+"Mint starts in %time%": "การมินต์จะเริ่มใน %time%"
+"Congrats! Your first %card% comes at %percent% off.": "ยินดีด้วย! %card% ใบแรกของคุณได้รับส่วนลด %percent%"
+"Most active users get %percent% off their first %card%. Trade or stake to qualify for next time!": "ผู้ใช้ที่มีความเคลื่อนไหวมากที่สุดจะได้รับส่วนลด %percent% สำหรับ %card% ใบแรก เทรดหรือสเตกเพื่อรับสิทธิ์ในครั้งหน้า!"
+"%amount% unique cards total":
+  otherValue: "การ์ดไม่ซ้ำกันทั้งหมด %amount% ใบ"
+Import Existing Wallet: นำเข้ากระเป๋าเงินที่มีอยู่
+View Any Address: ดูที่อยู่ใดก็ได้
+View Mode: โหมดดู
+"%counts% Secret Words": คำลับ %counts% คำ
+Address or Domain: ที่อยู่หรือโดเมน
+$import_view_account_note: เพิ่ม **ที่อยู่ใดก็ได้** เพื่อ **ติดตาม** กิจกรรมของที่อยู่นั้น
+$view_mode: ดู
+Import Wallet: นำเข้าข้อมูลกระเป๋าเงิน
+Please top up your %token% balance.: กรุณาเติมเงินในบัญชี %token% ของคุณ.
+Remember Passcode: จดจำรหัส
+Remember Password: จดจำรหัสผ่าน
+App will not ask for signature for %minutes% minutes after last entry.: แอปจะไม่ขอให้เซ็นชื่อเป็นเวลา %minutes% นาทีหลังจากการป้อนครั้งล่าสุด
+Auto-Exit: ออกจากระบบอัตโนมัติ
+Log out of all wallets after failed attempts.: ออกจากระบบวอลเล็ตทั้งหมดหลังจากพยายามไม่สำเร็จ
+"%count% attempts": "%count% ครั้ง"
+Preview: แสดงตัวอย่าง
+$preview_not_guaranteed: ผลลัพธ์ของการแสดงตัวอย่าง **ไม่ได้รับการรับประกัน** และ **อาจถูกปลอมแปลง** โดยบริการ
+Unverified Source: แหล่งที่มาไม่ได้รับการยืนยัน
+DappurlTrustStatusInvalidTitle: Domain mismatch
+$DappurlTrustStatusInvalidHelp: The origin does not match this application's verified domain. Only continue if you trust this site.
+DappurlTrustStatusDangerousTitle: Potentially malicious site
+$DappurlTrustStatusDangerousHelp: This domain was flagged as dangerous by security checks. Connecting may put your funds at risk. Only continue if you are absolutely sure.
+$reopen_in_iab: กรุณาใช้ %app_name% %mobileAppButton% หรือ %browserExtensionButton% เพื่อหลีกเลี่ยงคำเตือนนี้
+$reopen_in_iab_explore: โปรดใช้ส่วน %exploreTab% เมื่อเรียกดูแอปเพื่อหลีกเลี่ยงคำเตือนนี้
+My Wallet Browser: เบราว์เซอร์ My Wallet
+mobile app: แอปมือถือ
+browser extension: ส่วนขยายเบราว์เซอร์
+Exit all wallets: ออกจากกระเป๋าทั้งหมด
+Can't confirm?: เข้าระบบไม่ได้?
+$safe_staking_ethena_description1: การ staking เป็นแบบกระจายศูนย์อย่างสมบูรณ์และดำเนินการโดย **สัญญาอัจฉริยะ** ของ Ethena ที่ผ่านการตรวจสอบแล้ว
+$safe_staking_ethena_description2: USDe ที่ฝากไว้จะถูกใช้ใน **กลยุทธ์การซื้อขายและการลงทุน** ของ Ethena เพื่อสร้างรางวัลโดยอัตโนมัติและโปร่งใส
+$safe_staking_ethena_description3: คุณสามารถ**ถอนเงินฝาก**พร้อมดอกเบี้ยที่ค้างรับได้ทุกเวลา เงินจะถูกโอนกลับเข้าบัญชีหลักของคุณภายใน **7 วัน** ตามระยะเวลาถอนมาตรฐานของ Ethena
+Unstake %amount%: เลิกเดิมพัน %amount%
+Request Unstaking: ขอถอนการวางเดิมพัน
+$unstaking_when_receive_ethena: คุณจะสามารถรับเงินฝากที่ยกเลิกการวางเดิมพันได้ในอีก **7 วัน**
+Confirm Upgrading: ยืนยันการอัปเกรด
+How does it work?: ทำงานอย่างไร?
+Multisend: ส่งหลายรายการ
+Renew All: ต่ออายุทั้งหมด
+Renew: ต่ออายุ
+Renew Domain: ต่ออายุโดเมน
+Renew Domains: ต่ออายุโดเมน
+Some domains are about to expire: โดเมนบางรายการกำลังจะหมดอายุ
+$domain_expire: "**%domain%** หมดอายุ %days%"
+"%token% Staking": การวางเดิมพัน %token%
+Add Tab: เพิ่มแท็บ
+Customize Tabs: ปรับแต่งแท็บ
+Remove Tab: ลบแท็บ
+Reset: รีเซ็ต
+Tabs: แท็บ
+Tap or drag to add tabs.: แตะหรือลากเพื่อเพิ่มแท็บ
+$iab_tabs_count:
+  zeroValue: "%count% แท็บ"
+  oneValue: "%count% แท็บ"
+  otherValue: "%count% แท็บ"
+$iab_more_tabs_count:
+  zeroValue: "+ %count% แท็บ"
+  oneValue: "+ %count% แท็บ"
+  otherValue: "+ %count% แท็บ"
+Close Tab: ปิดแท็บ
+Close All: "ปิดทั้งหมด"
+$browser_more_tabs:
+  oneValue: "%title% และอีก %count%"
+  otherValue: "%title% และอีก %count%"
+$domains_amount %count%:
+  zeroValue: ไม่มีโดเมน
+  otherValue: "%count% โดเมน"
+Stake: ลงทุน
+Manage Tokens: จัดการโทเคน
+Claim Rewards: รับรางวัล
+Configure DNS: กำหนดค่า DNS
+Link to Wallet: เชื่อมโยงกับกระเป๋าเงิน
+Change Wallet: เปลี่ยนกระเป๋าเงิน
+Change Linked Wallet: เปลี่ยนกระเป๋าเงินที่เชื่อมโยง
+Domain Renewed: ต่ออายุโดเมนเรียบร้อยแล้ว
+Domains Renewed: ต่ออายุโดเมนเรียบร้อยแล้ว
+Linked Wallet: กระเป๋าเงินที่เชื่อมโยง
+Domain Linked: เชื่อมโยงโดเมนเรียบร้อยแล้ว
+Link: เชื่อมโยง
+Confirm Renewing: ยืนยันการต่ออายุ
+Confirm Linking: ยืนยันการเชื่อมโยง
+$domains_expire:
+  zeroValue: ไม่มีโดเมนหมดอายุ %days%
+  otherValue: "**%domain%** โดเมนหมดอายุ %days%"
+$in_days:
+  zeroValue: ใน %count% วัน
+  otherValue: ใน %count% วัน
+$domain_was_expired: "**%domain%** หมดอายุแล้ว"
+$domains_was_expired:
+  zeroValue: ไม่มีโดเมนที่หมดอายุ
+  otherValue: "**%domain%** โดเมนหมดอายุแล้ว"
+Reload: โหลดใหม่
+Copy Link: คัดลอกลิงค์
+Check eligibility for max APY: ตรวจสอบสิทธิ์สำหรับ APY สูงสุด
+Check eligibility: ตรวจสอบสิทธิ์
+$expired_many: หมดอายุแล้ว
+$one_domain_expires %days%: จะหมดอายุ %days%
+$multiple_domains_expire %days%: จะหมดอายุ %days%
+Message: ข้อความ
+Binary Data: ข้อมูลไบนารี
+The binary data content is unclear. Sign it only if you trust the service.: เนื้อหาของข้อมูลไบนารีไม่ชัดเจน เซ็นชื่อเฉพาะหากคุณเชื่อใจบริการนี้
+Cell Schema: โครงสร้างเซลล์
+Parsed Cell: เซลล์ที่แยกวิเคราะห์แล้ว
+Cell Metadata: เมตาดาต้าเซลล์
+Bits: บิต
+References: การอ้างอิง
+Hash: แฮช
+Parsing Error: ข้อผิดพลาดในการแยกวิเคราะห์
+Cell Fields: ฟิลด์เซลล์
+Cell Data: ข้อมูลเซลล์
+Sign Data: เซ็นชื่อข้อมูล
+Please confirm signature on your Ledger: กรุณายืนยันลายเซ็นบน Ledger ของคุณ
+Utilities: อรรถประโยชน์
+Games: เกม
+Entertainment: ความบันเทิง
+Toggle to landscape layout: สลับเป็นแนวนอน
+Toggle to portrait layout: สลับเป็นแนวตั้ง
+Attributes: คุณสมบัติ
+Show All: แสดงทั้งหมด
+Description: คำอธิบาย
+No additional data.: ไม่มีข้อมูลเพิ่มเติม
+"%chain% Domain Copied": "คัดลอกโดเมน %chain% เรียบร้อยแล้ว"
+$in_currency: เป็น %currency%
+Rename Wallet: เปลี่ยนชื่อกระเป๋าเงิน
+You can rename this wallet for easier identification.: คุณสามารถเปลี่ยนชื่อกระเป๋าเงินนี้เพื่อให้ระบุได้ง่ายขึ้น
+Telegram Gifts: ของขวัญ Telegram
+Collectibles: ของสะสม
+Bluetooth unavailable: บลูทูธไม่พร้อมใช้งาน
+$bluetooth_enable_guide: เปิดบลูทูธในการตั้งค่าอุปกรณ์และอนุญาตให้แอปเข้าถึงบลูทูธ
+Canceled by the user: ยกเลิกโดยผู้ใช้
+The proof for signing provided by the app is too large: หลักฐานสำหรับการลงนามที่แอปให้มามีขนาดใหญ่เกินไป
+$domain_like_scam_warning: |
+  ที่อยู่ที่ป้อนเข้ามาน่าจะเป็นการ **หลอกลวง** นี่ **ไม่ใช่** ที่อยู่ของแพลตฟอร์มแลกเปลี่ยนหรือกระเป๋าโทเคนของคุณ
+
+  นี่คือ **โดเมน** ยาวที่ **ผู้หลอกลวง** ใช้เพื่อโน้มน้าวให้ผู้คนเชื่อว่ากำลังส่งโทเคนไปยังที่อยู่ที่รู้จัก
+
+  **ยกเลิก** การโอนนี้และ **อย่าไว้ใจ** คนแปลกหน้า เรียนรู้เพิ่มเติมเกี่ยวกับการหลอกลวงนี้และรูปแบบอื่นๆ ใน %help_center_link% ของเรา
+Allow Suspicious Actions: อนุญาตการกระทำที่น่าสงสัย
+$allow_suspicious_actions_description: อนุญาตให้ส่งไปยังที่อยู่ที่น่าสงสัยและโต้ตอบกับสัญญาที่อาจไม่ปลอดภัย
+Multisig Wallet Detected: ตรวจพบกระเป๋าเงิน Multisig
+$multisig_warning_text: "**การถอนเงิน** จากกระเป๋านี้ผ่าน %app_name% เป็น**ไปไม่ได้** โปรดแน่ใจว่าเป็นกระเป๋าของคุณจริงๆ — มิฉะนั้นอาจเป็นการหลอกลวง %multisig_warning_link%"
+$multisig_warning_link: คลิกเพื่อเรียนรู้เพิ่มเติม
+Multisig sending disabled: ไม่ส่งจาก Multisig
+$try_new_air_version: ลองใช้ประสบการณ์แอปแบบเนทีฟ — เบากว่า เร็วกว่า และสร้างมาสำหรับอุปกรณ์ของคุณ คุณสามารถเปลี่ยนกลับได้ตลอดเวลา
+$accept_terms_with_link: ฉันยอมรับ %link%
+use the wallet responsibly: ใช้งานกระเป๋าเงินอย่างมีความรับผิดชอบ
+"%app_name% Resources": ทรัพยากร %app_name%
+"Resources": ทรัพยากร
+Watch Video about Features: ดูวิดีโอเกี่ยวกับคุณสมบัติ
+Enjoy Monthly Updates in Blog: อัปเดตรายเดือนในบล็อก
+Learn New Things in Help Center: เรียนรู้สิ่งใหม่ๆ ในศูนย์ช่วยเหลือ
+Frequent Questions & Answers: คำถามและคำตอบที่พบบ่อย
+Paste from Clipboard: วางจากคลิปบอร์ด
+Use biometric authentication or create a password to protect it.: ใช้การยืนยันตัวตนด้วยชีวมาตรหรือสร้างรหัสผ่านเพื่อป้องกัน
+Go to Words: ไปที่คำ
+Copy to Clipboard: คัดลอกไปยังคลิปบอร์ด
+$mnemonic_check_words_list: "โปรดเลือกคำที่ถูกต้อง %word_numbers%:"
+$mnemonic_check_error: คำไม่ตรงกัน โปรดลองอีกครั้ง
+Open Wallet: เปิดกระเป๋าเงิน
+All Set!: พร้อมแล้ว!
+$wallet_create_done: เสร็จแล้ว! คุณได้สร้างกระเป๋าเงินแล้ว
+$wallet_import_done:
+  zeroValue: เรียบร้อย! คุณได้นำเข้ากระเป๋าสตางค์แล้ว
+  otherValue: เรียบร้อย! คุณได้นำเข้ากระเป๋าสตางค์แล้ว %count% ใบ
+$wallet_done_description: ตอนนี้คุณสามารถเก็บ รับ และส่งเหรียญและสินทรัพย์ดิจิทัลอื่นๆ ได้อย่างปลอดภัย
+Security Warning: คำเตือนด้านความปลอดภัย
+Go back to Words: กลับไปที่คำ
+I’m sure. Continue: ฉันแน่ใจ ดำเนินการต่อ
+$copy_mnemonic_warning: การเก็บคำในสภาพแวดล้อมดิจิทัล รวมถึง **คลิปบอร์ด** ไม่ปลอดภัย ตรวจสอบให้แน่ใจว่าคุณได้บันทึกคำลับไว้อย่างปลอดภัย
+$screenshot_mnemonic_warning: การเก็บคำในสภาพแวดล้อมดิจิทัล รวมถึง **ภาพหน้าจอ** ไม่ปลอดภัย ตรวจสอบให้แน่ใจว่าคุณได้บันทึกคำลับไว้อย่างปลอดภัย
+Other apps will be able to read your secret words!: แอปอื่นๆ จะสามารถอ่านคำลับของคุณได้!
+I’m sure. Copy anyway: ฉันแน่ใจ ยังคงคัดลอก
+$auth_biometric_info: คุณสามารถเชื่อมต่อข้อมูลชีวมาตรของคุณเพื่อ **ความสะดวกสบายมากขึ้น**
+Open wallet without checking: เปิดกระเป๋าเงินโดยไม่ตรวจสอบ
+Make sure you have your secret words securely saved.: ตรวจสอบให้แน่ใจว่าคุณได้บันทึกคำลับไว้อย่างปลอดภัย
+Without it, you won't be able to access your wallet.: หากไม่มีมัน คุณจะไม่สามารถเข้าถึงกระเป๋าเงินของคุณได้
+$ledger_connection_broken: การเชื่อมต่อ Ledger ถูกตัด กรุณาเชื่อมต่อใหม่และลองอีกครั้ง
+$ledger_wrong_device: บัญชีปัจจุบันถูกตั้งค่าด้วยคำลับหรือรหัสผ่าน Ledger อื่น หรือถูกจัดเก็บไว้ในอุปกรณ์ Ledger อื่น
+Show More: แสดงเพิ่มเติม
+Show Less: แสดงน้อยลง
+Search app or enter address: ค้นหาแอปหรือป้อนที่อยู่
+Search or Ask: ค้นหาหรือถาม
+Connected Apps: แอปที่เชื่อมต่อ
+Connected Sites: แอปที่เชื่อมต่อ
+Popular Apps: แอปยอดนิยม
+Popular Sites: แอปยอดนิยม
+$wallets_amount:
+  zeroValue: ไม่มีวอลเล็ต
+  otherValue: "%count% วอลเล็ต"
+$total_balance: "%balance% ทั้งหมด"
+No wallets: ไม่มีวอลเล็ต
+View as List: ดูเป็นรายการ
+View as Cards: ดูเป็นการ์ด
+Reorder: จัดลำดับใหม่
+Reorder Tabs: จัดเรียงแท็บใหม่
+Rename: เปลี่ยนชื่อ
+Customize: ปรับแต่ง
+Manage Wallets: จัดการวอลเล็ต
+i18n_dragToSort: ลากเพื่อจัดเรียง
+My: ของฉัน
+All: ทั้งหมด
+$view_accounts: ดู
+Add your first one to begin.: เพิ่มวอลเล็ตแรกของคุณเพื่อเริ่มต้น
+You don’t have any wallets yet: คุณยังไม่มีวอลเล็ต
+Add Ledger Wallet: เพิ่มวอลเล็ต Ledger
+Add View Wallet: เพิ่มวอลเล็ตสำหรับดู
+No Ledger wallets yet: ยังไม่มีวอลเล็ต Ledger
+No view wallets yet: ยังไม่มีวอลเล็ตสำหรับดู
+View wallets can receive assets, but you cannot use them to send or sign transactions.: กระเป๋าเงินสำหรับดูสามารถรับสินทรัพย์ได้ แต่ไม่สามารถใช้เพื่อส่งหรือเซ็นธุรกรรมได้
+Add the first one to track balances and activity for any address.: เพิ่มวอลเล็ตแรกเพื่อติดตามยอดเงินและกิจกรรมของที่อยู่ใด ๆ
+Customize Wallet: ปรับแต่งกระเป๋าเงิน
+"Select the card stored in this wallet:": "เลือกการ์ดที่เก็บไว้ในกระเป๋าเงินนี้:"
+This card will be installed for this wallet and will be displayed on the home screen and in the wallets list.: การ์ดนี้จะถูกติดตั้งให้กับกระเป๋าเงินนี้และจะแสดงบนหน้าหลักและในรายการกระเป๋าเงิน
+Get More Cards: รับการ์ดเพิ่มเติม
+Browse My Wallet Cards available for purchase.: เรียกดูการ์ด My Wallet ที่มีให้ซื้อ
+You don’t have any cards to customize yet: คุณยังไม่มีการ์ดให้ปรับแต่ง
+My Wallet Cards can be installed for wallets and displayed on the home screen and in the wallet list.: การ์ด My Wallet สามารถติดตั้งให้กับกระเป๋าเงินและแสดงบนหน้าหลักและในรายการกระเป๋าเงินได้
+Get First Card: รับการ์ดแรก
+Palette and Card: พาเลตและการ์ด
+Customize the wallet’s card appearance and color accents the way you like.: ปรับแต่งรูปลักษณ์การ์ดและโทนสีของกระเป๋าเงินในแบบที่คุณต้องการ
+Address doesn't exist: ที่อยู่ไม่ถูกต้อง
+The address is not a token minter address: ที่อยู่นี้ไม่ใช่ที่อยู่ของผู้สร้างโทเค็น
+$joining_comma: ", "
+$joining_and: " และ "
+$joining_or: " หรือ "
+View in App: ดูในแอป
+Save Account: บันทึกบัญชี
+$invalid_address_format: รูปแบบที่อยู่ไม่ถูกต้อง
+$no_valid_view_addresses: ไม่มีที่อยู่ที่สามารถดูได้
+Account Saved: บันทึกบัญชีสำเร็จแล้ว
+Share Wallet Link: แชร์ลิงก์วอลเล็ต
+Address: ที่อยู่
+Domain: โดเมน
+Remove: ลบ
+$missing_offramp_deposit_address: ไม่มีที่อยู่ฝากสำหรับการถอนออก
+Buy: ซื้อ
+Sell: ขาย
+Sell on Card: ขายเข้าบัตร
+Sell %symbol%: ขาย %symbol%
+$connect_dapp_description: แอปที่เชื่อมต่อจะเห็นได้เฉพาะที่อยู่กระเป๋าเงินของคุณ และไม่สามารถย้ายสินทรัพย์ของคุณได้หากไม่ได้รับอนุญาต
+$connect_dapp_title: เชื่อมต่อกับ %name%?
+$connect_dapp_no_compatible_wallets_found: การเชื่อมต่อนี้ต้องใช้กระเป๋าเงินแบบมัลติเชน กระเป๋าเงินปัจจุบันของคุณรองรับเฉพาะ TON และคุณไม่มีกระเป๋าเงินแบบมัลติเชนอื่น แตะปุ่มด้านล่างเพื่อสร้างกระเป๋าเงินแบบมัลติเชนใหม่
+Choose Wallet: เลือกกระเป๋าเงิน
+Wallet to use on %host%: กระเป๋าเงินสำหรับ %host%
+Selected Wallet: กระเป๋าเงินที่เลือก
+Wallet to use for payment: กระเป๋าเงินสำหรับชำระเงิน
+$wallet_connect_pay_no_options: ไม่มีตัวเลือกการชำระเงินสำหรับกระเป๋าเงินนี้
+$wallet_connect_pay_try_another_wallet: ลองเลือกกระเป๋าเงินอื่น
+Connect Wallet: เชื่อมต่อวอลเล็ต
+Create Multichain Wallet: สร้างกระเป๋าเงินแบบมัลติเชน
+Select multichain wallet: เลือกวอลเล็ตมัลติเชน
+Connect Anyway: เชื่อมต่อต่อไป
+Insufficient Fee: ค่าธรรมเนียมไม่เพียงพอ
+Waiting for a View deeplink to display a wallet address.: กำลังรอลิงก์ลึก View เพื่อแสดงที่อยู่วอลเล็ต
+Adding wallets is not available in explorer mode: การเพิ่มวอลเล็ตไม่สามารถใช้ได้ในโหมดสำรวจ
+$explorer_mode_warning: "โหมดสำรวจ: กำลังรอลิงก์ลึก View เพื่อเปิดที่อยู่"
+This command is not supported in explorer mode: คำสั่งนี้ไม่รองรับในโหมดสำรวจ
+$saved_addresses_header: บันทึกแล้ว
+confirm an action in My Wallet: ยืนยันการดำเนินการใน My Wallet
+Migration was rolled back: การโยกย้ายถูกย้อนกลับ
+Rollback Enclave Migration: ย้อนกลับการโยกย้ายเอนคลีฟ
+Unable to migrate wallet data. Please contact support.: ไม่สามารถโยกย้ายข้อมูลวอลเล็ตได้ กรุณาติดต่อฝ่ายสนับสนุน
+Failed to retrieve password from biometrics: ดึงรหัสผ่านจากไบโอเมทริกส์ล้มเหลว
+Migration failed. Please try again.: การโยกย้ายล้มเหลว กรุณาลองอีกครั้ง
+Timed out waiting for account to be ready: หมดเวลารอให้บัญชีพร้อมใช้งาน
+$connected_apps:
+  otherValue: "%count% เชื่อมต่อแล้ว"
+Night Mode, Palette, Card: โหมดกลางคืน, จานสี, การ์ด
+Back Up, Passcode, Auto-Lock: สำรองข้อมูล, รหัสผ่าน, ล็อกอัตโนมัติ
+Back Up, Password, Auto-Lock: สำรองข้อมูล, รหัสผ่าน, ล็อกอัตโนมัติ
+Base Currency, Token Order, Hidden NFTs: สกุลเงินหลัก, ลำดับโทเค็น, NFT ที่ซ่อน
+Your assets on other contracts: สินทรัพย์ของคุณในสัญญาอื่น
+Wallets, Sounds: กระเป๋าเงิน, เสียง
+Help: ช่วยเหลือ
+About: เกี่ยวกับ
+Wallets: กระเป๋าเงิน
+Open: เปิด
+Open in %app_name%: เปิดใน %app_name%
+Blog: บล็อก
+Apps: แอป
+Permissions: สิทธิ์
+Token approvals and wallet permissions: การอนุมัติโทเคนและสิทธิ์ของกระเป๋าเงิน
+Approvals & Delegations: การอนุมัติและการมอบหมายสิทธิ์
+Plugins: ปลั๊กอิน
+No Permissions: ไม่มีสิทธิ์
+Unlimited: ไม่จำกัด
+Approved to %name%: อนุมัติให้ %name%
+Wallet Delegation: การมอบหมายกระเป๋าเงิน
+Wallet Delegation to %name%: มอบหมายกระเป๋าเงินให้ %name%
+Revoke Delegation: เพิกถอนการมอบหมาย
+Are you sure you want to revoke delegation for %name%?: คุณแน่ใจหรือไม่ว่าต้องการเพิกถอนการมอบหมายของ %name%?
+Revoke: เพิกถอน
+Revoke Approval: เพิกถอนการอนุมัติ
+Are you sure you want to revoke approval for %token%?: คุณแน่ใจหรือไม่ว่าต้องการเพิกถอนการอนุมัติของ %token%?
+Confirm Revoking: ยืนยันการเพิกถอน
+Unknown Plugin: ปลั๊กอินที่ไม่รู้จัก
+$nft_not_found: ไม่พบ NFT
+You will be able to save it again via Transfer Info with this address.: คุณจะสามารถบันทึกอีกครั้งผ่าน ข้อมูลการโอน ด้วยที่อยู่นี้
+Transfer Info: ข้อมูลการโอน
+Transfer not found: ไม่พบการโอน
+Failed to fetch transfer: ดึงข้อมูลการโอนล้มเหลว
+Transfer in progress: การโอนกำลังดำเนินการ
+Please confirm transfer on your Ledger: กรุณายืนยันการโอนบน Ledger ของคุณ
+Please confirm action on your Ledger: กรุณายืนยันการดำเนินการบน Ledger ของคุณ
+Not all transfers were sent successfully: การโอนทั้งหมดยังไม่ส่งสำเร็จ
+Please confirm transfer using biometrics: กรุณายืนยันการโอนโดยใช้ไบโอเมทริกส์
+$transfer_inactive_contract_error: |
+  คุณป้อนที่อยู่ในรูปแบบ "EQ..." แต่ที่อยู่นี้ไม่มีการใช้งาน ดังนั้นการโอนจะไม่สมบูรณ์
+  หากคุณต้องการส่งไปยังที่อยู่นี้จริงๆ ให้ป้อนที่อยู่ในรูปแบบ "UQ..."
+$transaction_not_found: ไม่พบการโอน
+$could_not_determine_address: ไม่สามารถระบุที่อยู่วอลเล็ตจากการโอน
+WrongAddress: แอปร้องขอการดำเนินการจากวอลเล็ตอื่น
+WrongNetwork: แอปร้องขอการดำเนินการจากเครือข่ายอื่น
+Another transfer was sent from this wallet simultaneously. Please try again.: มีการโอนอื่นส่งจากวอลเล็ตนี้พร้อมกัน กรุณาลองอีกครั้ง
+Confirm action with your password: ยืนยันการดำเนินการด้วยรหัสผ่านของคุณ
+$dapps-description: คุณสามารถเข้าสู่ระบบบนแอปที่รองรับ %app_name% ได้ พวกเขาสามารถดูที่อยู่วอลเล็ต ยอดเงิน และขอให้ดำเนินการต่างๆ
+Please verify the action.: กรุณายืนยันการดำเนินการ
+$service_token_transfer_warning: คุณกำลังจะโอนโทเค็นบริการสำคัญที่จำเป็นสำหรับการถอนเงินฝากหรือดำเนินการบริการ โปรดตรวจสอบให้แน่ใจว่านี่คือการดำเนินการที่คุณตั้งใจจะทำ
+$ledger_outdated: การดำเนินการนี้ไม่รองรับโดยแอป Ledger %chain% เวอร์ชันของคุณ กรุณาอัปเดตโดยใช้ Ledger Live
+$hardware_payload_warning: "**บริการของบุคคลที่สามกำลังขอเข้าถึงวอลเล็ตของคุณ** สิ่งนี้อาจนำไปสู่การสูญเสียเงินทุน ยกเลิกการดำเนินการหากคุณไม่แน่ใจเกี่ยวกับความน่าเชื่อถือของบริการนี้"
+Pin: ปักหมุด
+Unpin: ถอนหมุด
+My Assets: สินทรัพย์ของฉัน
+Owner: เจ้าของ
+Show All Wallets: แสดงทั้งหมด
+Ask a Question: ถามคำถาม
+Ask anything: ถามอะไรก็ได้
+Agent: ผู้ช่วย
+Learn more: เรียนรู้เพิ่มเติม
+Data shared with Agent: ข้อมูลที่แชร์กับผู้ช่วย
+$agent_consent_allow_button: อนุญาตผู้ช่วย
+$agent_consent_feature_answers: รับคำตอบเกี่ยวกับ %app_name% โทเค็น และกิจกรรมในวอลเล็ต
+$agent_consent_feature_actions: เตรียมการดำเนินการที่รองรับ เช่น การส่ง การรับ และการสเตก
+$agent_consent_feature_context: ใช้บริบทของวอลเล็ตเพื่อให้คำตอบอ้างอิงสินทรัพย์และที่อยู่ที่เกี่ยวข้องได้
+$agent_consent_disclosure_text: เมื่อแตะ “อนุญาตผู้ช่วย” คุณอนุญาตให้ %app_name% ส่งข้อความผู้ช่วยและบริบทวอลเล็ตที่เกี่ยวข้องของคุณไปยัง %app_name% Agent (agent.mywallet.io) และผู้ให้บริการ AI ภายนอกของเรา ได้แก่ OpenAI และ Anthropic เพื่อประมวลผลคำขอของคุณ บริบทวอลเล็ตอาจรวมถึงที่อยู่วอลเล็ต ยอดคงเหลือ โทเค็น กิจกรรม และรายละเอียดการดำเนินการที่ร้องขอ หากคุณใช้การป้อนด้วยเสียง เสียงที่บันทึกจะถูกส่งไปยัง Inworld และส่งไปยัง ElevenLabs ผ่าน OpenRouter เมื่อจำเป็น เพื่อแปลงเป็นข้อความ ข้อมูลจะใช้เฉพาะเพื่อให้คำตอบจากผู้ช่วยและเตรียมการดำเนินการที่คุณร้องขอเท่านั้น
+$agent_consent_search_disclosure_text: สำหรับการค้นหาเว็บ จะส่งเฉพาะคำค้นหาไปยัง OpenAI และไปยัง Serper เมื่อจำเป็น โดยจะไม่ส่งบริบทวอลเล็ตหรือประวัติการสนทนา
+$settings_token_change_threshold: เกณฑ์ % การเปลี่ยนแปลง
+$settings_token_change_threshold_description: ซ่อนเปอร์เซ็นต์การเปลี่ยนแปลงใน 24 ชั่วโมงที่ต่ำกว่าเกณฑ์ที่เลือก
+$settings_token_change_threshold_off: ปิด
+Blockchain Badges: ป้ายบล็อกเชน
+$settings_blockchain_badges_description: แสดงป้ายบล็อกเชนสำหรับโทเคนทั้งหมด โดยค่าเริ่มต้นจะแสดงเฉพาะสเตเบิลคอยน์และหุ้นโทเคนไนซ์ที่มีในหลายบล็อกเชนเท่านั้น
+Show on Card: แสดงบนการ์ด
+Top Address: ที่อยู่หลัก
+Highest-Balance Address: ที่อยู่ที่มียอดคงเหลือสูงสุด
+3 Highest-Balance Addresses: 3 ที่อยู่ที่มียอดคงเหลือสูงสุด
+3 Top Addresses: 3 ที่อยู่หลัก
+Collectibles Section: ส่วนของสะสม
+$settings_wallet_card_description: ปรับแต่งสิ่งที่แสดงบนการ์ดกระเป๋าเงิน
+Retry: ลองอีกครั้ง
+$agent_chat_running: กำลังทำงานในเบื้องหลัง
+$agent_connection_interrupted: การเชื่อมต่อผู้ช่วยถูกขัดจังหวะ โปรดลองอีกครั้ง
+$agent_history_unavailable: ไม่สามารถโหลดประวัติการแชทได้ โปรดลองอีกครั้ง
+$agent_secret_words_removed: "[ลบคำลับแล้วและไม่ได้ส่ง]"
+$agent_activity_analyzing_request: กำลังวิเคราะห์คำขอของคุณ…
+$agent_analyzing: กำลังวิเคราะห์
+$agent_activity_wallet: กำลังอ่านข้อมูลกระเป๋าเงิน…
+$agent_activity_transactions: กำลังตรวจสอบกิจกรรมในกระเป๋าเงิน…
+$agent_activity_portfolio: กำลังโหลดข้อมูลพอร์ตโฟลิโอ…
+$agent_activity_assets: กำลังค้นหาสินทรัพย์…
+$agent_activity_addresses: กำลังตรวจสอบที่อยู่ที่บันทึกไว้…
+$agent_activity_planning: กำลังวางแผนคำตอบ…
+$agent_activity_planning_completed: แผนคำตอบพร้อมแล้ว
+$agent_activity_web_searching: การค้นหาบนเว็บ…
+$agent_activity_web_searching_completed: พบแหล่งข้อมูลที่เกี่ยวข้อง
+$agent_activity_help_searching: กำลังค้นหาในศูนย์ช่วยเหลือ…
+$agent_activity_help_searching_completed: ตรวจสอบศูนย์ช่วยเหลือแล้ว
+$agent_activity_web_reading_sources: กำลังตรวจสอบแหล่งที่มา…
+$agent_activity_web_reading_sources_completed: "แหล่งที่มาที่ตรวจสอบ: %count%"
+$agent_activity_web_reading_sources_completed_generic: แหล่งที่มาได้รับการตรวจสอบแล้ว
+$agent_activity_market_data: กำลังตรวจสอบข้อมูลตลาด…
+$agent_activity_market_data_completed: ข้อมูลตลาดได้รับการตรวจสอบแล้ว
+$agent_activity_checking_freshness: กำลังตรวจสอบความใหม่ของข้อมูล…
+$agent_activity_checking_freshness_completed: ตรวจสอบความใหม่ของข้อมูลแล้ว
+$agent_activity_computing: กำลังคำนวณ…
+$agent_activity_computing_completed: การคำนวณเสร็จสมบูรณ์
+$agent_activity_writing: กำลังเขียนคำตอบ…
+$agent_activity_writing_completed: คำตอบพร้อมแล้ว
+$agent_activity_preparing_response: กำลังเตรียมคำตอบของคุณ…
+$agent_market_analysis_title: การวิเคราะห์ตลาด
+Analyze it: วิเคราะห์
+Check allocation: ตรวจสอบสัดส่วน
+Compare with last month: "เทียบกับเดือนก่อน"
+Best & worst performers: "สินทรัพย์ที่ดีและแย่ที่สุด"
+Biggest profit today: "กำไรสูงสุดวันนี้"
+$agent_prompt_portfolio_share: "วิเคราะห์ว่าพอร์ตของฉันมีการกระจายการลงทุนมากน้อยเพียงใด และระบุการกระจุกตัวในสินทรัพย์ใดสินทรัพย์หนึ่ง"
+$agent_prompt_portfolio_compare: "เปรียบเทียบมูลค่าพอร์ตปัจจุบันของฉันกับมูลค่าเมื่อหนึ่งเดือนก่อน"
+$agent_prompt_portfolio_performers: "สินทรัพย์ใดในพอร์ตของฉันมีผลกำไรและขาดทุนดีที่สุดและแย่ที่สุดในช่วงเวลาที่เลือก (%period%)?"
+$agent_prompt_portfolio_best_day: "ในช่วงเวลาที่เลือก (%period%) พอร์ตของฉันทำกำไรสูงสุดในวันใด?"
+$agent_prompt_token_price: "วิเคราะห์ราคาของ %token%"
+$agent_hint_capabilities_title: คุณทำอะไรได้บ้าง?
+$agent_hint_portfolio_title: ประสิทธิภาพของพอร์ตโฟลิโอ
+$agent_hint_portfolio_prompt: วิเคราะห์ผลการดำเนินงานของพอร์ตโฟลิโอของฉัน
+$agent_hint_swap_title: สวอปทำงานอย่างไร?
+$agent_hint_swap_prompt: อธิบายวิธีการสวอปโทเค็น
+$agent_hint_staking_title: การสเตกคืออะไร?
+$agent_hint_staking_prompt: อธิบายการสเตกตั้งแต่พื้นฐาน เหมือนกับว่าฉันไม่เคยใช้คริปโตมาก่อน
+$agent_hint_security_title: ความปลอดภัยกระเป๋าเงิน
+$agent_hint_security_prompt: จะปกป้องกระเป๋าเงินของฉันอย่างไร?
+$agent_hint_receive_title: รับโทเค็น
+$agent_hint_receive_prompt: ช่วยฉันรับโทเค็น
+$agent_hint_assets_title: สินทรัพย์ของฉัน
+$agent_hint_assets_prompt: แสดงสินทรัพย์ของฉัน
+$agent_hint_total_title: ยอดรวม
+$agent_hint_total_prompt: ยอดรวมของฉันเท่าไร?
+$agent_hint_spending_title: รายจ่ายสัปดาห์นี้
+$agent_hint_spending_prompt: สัปดาห์นี้ฉันใช้จ่ายไปกับอะไรบ้าง?
+$agent_hint_last_transfer_title: การโอนล่าสุด
+$agent_hint_last_transfer_prompt: แสดงการโอนล่าสุดของฉัน
+$agent_hint_fund_title: เติมเงินกระเป๋าเงิน
+$agent_hint_fund_prompt: เติมเงินเข้ากระเป๋าเงินอย่างไร?
+$agent_hint_market_today_title: ตลาดวันนี้
+$agent_hint_market_today_prompt: วันนี้ตลาดเป็นอย่างไร?
+$agent_hint_news_today_title: ข่าววันนี้
+$agent_hint_news_today_prompt: ข่าวเด่นประจำวัน
+$agent_hint_bitcoin_title: บิตคอยน์วันนี้
+$agent_hint_bitcoin_prompt: บิตคอยน์เป็นอย่างไรบ้าง?
+$agent_hint_price_title: 0.5 ETH ราคาเท่าไร?
+$agent_hint_staking_yield_title: ผลตอบแทนการสเตก
+$agent_hint_staking_yield_prompt: ที่ไหนให้ผลตอบแทนสูงกว่า?
+$agent_hint_staking_options_title: ตัวเลือกการสเตก
+$agent_hint_staking_options_prompt: มีตัวเลือกการสเตกอะไรบ้าง?
+$agent_hint_multisend_title: ส่งให้หลายคน
+$agent_hint_multisend_prompt: จะส่งให้หลายคนได้อย่างไร?
+$agent_hint_tips_title: เคล็ดลับกระเป๋าเงิน
+$agent_hint_tips_prompt: ขอเคล็ดลับการใช้กระเป๋าเงินหน่อย
+$agent_hint_fun_fact_title: เกร็ดน่ารู้
+$agent_hint_fun_fact_prompt: เล่าเกร็ดน่ารู้เกี่ยวกับคริปโตให้ฟังหน่อย
+$agent_hint_action_swap_title: สวอปโทเค็น
+$agent_hint_action_send_title: ส่งคริปโต
+$agent_hint_action_stake_title: เริ่มสเตก
+$agent_notice_content_over_budget: ผลลัพธ์มีขนาดใหญ่เกินกว่าจะแสดงทั้งหมดได้
+$agent_notice_web_search_no_results: ไม่พบข้อมูลที่ตรงกับคำขอของคุณ
+$agent_error_session: เซสชันผู้ช่วยของคุณหมดอายุแล้ว โปรดเปิดผู้ช่วยอีกครั้งและลองใหม่อีกครั้ง
+$agent_error_limit: คำขอไม่สามารถดำเนินการได้เนื่องจากถึงขีดจำกัดผู้ช่วยแล้ว
+$agent_error_tool: การดำเนินการกับกระเป๋าเงินล้มเหลว โปรดลองอีกครั้ง
+$agent_error_conversation_updated: การสนทนาได้รับการอัปเดตแล้ว โปรดลองส่งคำขออีกครั้ง
+$agent_error_generic: ผู้ช่วยไม่สามารถดำเนินการตามคำขอได้ โปรดลองอีกครั้ง
+$agent_error_recording_too_large: "การบันทึกยาวเกินไป โปรดพูดครั้งละไม่เกินหนึ่งนาที"
+$agent_error_audio_unreadable: "ไม่สามารถประมวลผลการบันทึกได้ โปรดบันทึกอีกครั้ง"
+$agent_error_transcription_unavailable: "การป้อนข้อมูลด้วยเสียงไม่พร้อมใช้งานในขณะนี้ โปรดลองอีกครั้งภายหลัง"
+$agent_dictation_start: "พูดเพื่อพิมพ์"
+$agent_dictation_finish: "เสร็จสิ้นการพูด"
+$agent_dictation_recognizing: "กำลังจดจำเสียง…"
+$agent_dictation_no_speech: "ไม่ได้ยินเสียงพูด โปรดพูดใกล้ไมโครโฟนมากขึ้นแล้วลองอีกครั้ง"
+$agent_dictation_time_left: "เหลือ %seconds% วินาที"
+$agent_dictation_time_left_short: "%seconds% วิ"
+$agent_dictation_limit_reached: "หยุดการพูดเพื่อพิมพ์หลังจากหนึ่งนาที ซึ่งเป็นความยาวสูงสุดที่อนุญาต"
+$agent_stop_answer: "หยุดการตอบ"
+$agent_dictation_microphone_denied_browser: "อนุญาตให้เข้าถึงไมโครโฟนในการตั้งค่าของเบราว์เซอร์เพื่อพูดเพื่อพิมพ์"
+$agent_dictation_microphone_denied_system: "อนุญาตให้เข้าถึงไมโครโฟนในการตั้งค่าระบบเพื่อพูดเพื่อพิมพ์"
+$agent_dictation_hold_hint: "กดค้างไว้แล้วพูดเพื่อพิมพ์ ปัดขึ้นเพื่อบันทึกโดยไม่ต้องกดค้าง"
+$agent_dictation_too_short: "สั้นเกินไป กดค้างไว้ขณะพูด"
+$agent_dictation_deleted: "ลบการบันทึกแล้ว"
+$agent_error_invalid_response: ไม่สามารถอ่านคำตอบของเอเจนต์ได้ โปรดลองอีกครั้ง
+$agent_error_update_required: อัปเดตแอปเพื่อดำเนินการต่อ
+$agent_wallet_page_navigation: หน้าข้อมูลกระเป๋าเงิน
+$agent_wallet_page_indicator: "%current% ของ %total%"
+Clear Chat: ล้างแชท
+Unsupported link: ลิงก์นี้ไม่รองรับ
+My Wallet Features: ฟีเจอร์ My Wallet
+Notifications: การแจ้งเตือน
+Wrong passcode, please try again: รหัสไม่ถูกต้อง กรุณาลองใหม่อีกครั้ง
+Use biometric authentication or create a passcode to protect it.: ใช้การยืนยันตัวตนด้วยชีวมาตรหรือสร้างรหัสผ่านเพื่อป้องกัน
+Use Passcode: ใช้รหัสผ่าน
+Create Passcode: สร้างรหัสผ่าน
+Create a passcode to protect it.: สร้างรหัสผ่านเพื่อป้องกัน
+Enter Passcode: ป้อนรหัส
+If you turn off biometric protection, you will need to create a passcode.: หากคุณปิดการป้องกันตัวตนด้วยชีวมาตร คุณจะต้องสร้างรหัสผ่าน
+Enabling biometric confirmation will reset the passcode.: เปิดการยืนยันตัวตนด้วยชีวมาตรจะรีเซ็ตรหัสผ่าน
+Confirm action with your passcode: ยืนยันการดำเนินการด้วยรหัสผ่านของคุณ
+No Image: ไม่มีรูปภาพ
+Different blockchain. Cannot be selected: บล็อกเชนต่างกัน ไม่สามารถเลือกได้
+Chains: เครือข่าย
+enclave_use_biometrics: ใช้ไบโอเมทริกส์
+Copy Storage Data: คัดลอกข้อมูลที่เก็บ
+Rollback Migration: ย้อนกลับการโยกย้าย
+Enclave session expired: เซสชัน Enclave หมดอายุ
+Failed to setup auth: ตั้งค่าการรับรองตัวตนล้มเหลว
+Failed to setup biometric auth: ตั้งค่าการรับรองตัวตนด้วยไบโอเมทริกส์ล้มเหลว
+No enclave session token available: ไม่มีโทเค็นเซสชัน Enclave
+Missing authorization: ขาดการอนุญาต
+$address_suggestion_no_chain: ไม่มี %chain%
+Subwallets: วอลเล็ตย่อย
+Other addresses for this wallet: ที่อยู่อื่นสำหรับวอลเล็ตนี้
+Current Wallet: วอลเล็ตปัจจุบัน
+Add Subwallet: เพิ่มวอลเล็ตย่อย
+Create Subwallet: สร้างวอลเล็ตย่อย
+Add All Found: เพิ่มที่พบทั้งหมด
+You have tokens on other subwallets. You can switch to them here.: คุณมีโทเค็นในวอลเล็ตย่อยอื่น คุณสามารถสลับไปยังวอลเล็ตเหล่านั้นได้ที่นี่
+Subwallet Created: สร้างซับวอลเล็ตแล้ว
+Subwallet Added: เพิ่มซับวอลเล็ตแล้ว
+Subwallet Switched: สลับซับวอลเล็ตแล้ว
+Top 1: ท็อป 1
+Top 3: ท็อป 3
+Top 5: ท็อป 5
+Top 10: ท็อป 10
+Top 30: ท็อป 30
+Manage Assets: จัดการสินทรัพย์
+Pulse: ชีพจร
+Edit Message: แก้ไขข้อความ
+Toggle Hints: เปิด/ปิดคำแนะนำ
+Scroll To Bottom: เลื่อนลงล่างสุด
+$agent_clear_chat_confirm: คุณแน่ใจหรือไม่ว่าต้องการล้างประวัติการแชท?
+Report a Problem: รายงานปัญหา
+$agent_report_problem_description: ข้อความล่าสุดในแชทนี้จะถูกส่งไปยังทีมของเราเพื่อช่วยแก้ไขปัญหา
+$agent_report_problem_sent: ขอบคุณ! ส่งรายงานของคุณแล้ว
+$agent_report_problem_failed: ไม่สามารถส่งรายงานได้ โปรดลองอีกครั้ง
+$agent_report_problem_rate_limited: คุณส่งรายงานหลายครั้งเมื่อเร็วๆ นี้ โปรดลองอีกครั้งในภายหลัง
+Like: ถูกใจ
+Dislike: ไม่ถูกใจ
+$agent_feedback_failed: ไม่สามารถบันทึกการให้คะแนนของคุณได้ โปรดลองอีกครั้ง
+$unknown_swap_token: ไม่รู้จักโทเค็นในลิงก์สวอป ใช้โทเค็นเริ่มต้นแทน
+$action_not_available_view_mode: การดำเนินการนี้ไม่สามารถใช้ได้สำหรับวอลเล็ตสำหรับดู
+Deposit: ฝากเงิน
+Trade: เทรด
+Show All %collection_name%: แสดงทั้งหมด %collection_name%
+Scanning for subwallets...: กำลังสแกนหาวอลเล็ตย่อย...
+Your assets on other TON contracts: สินทรัพย์ของคุณบนสัญญา TON อื่น
+No existing subwallets found: ไม่พบวอลเล็ตย่อยที่มีอยู่
+You can create a new subwallet if you need another address on the same secret words.: คุณสามารถสร้างวอลเล็ตย่อยใหม่ได้หากต้องการที่อยู่อื่นบนคำลับเดียวกัน
+You have tokens on other subwallets. Each subwallet has its own address.: คุณมีโทเค็นในวอลเล็ตย่อยอื่น แต่ละวอลเล็ตย่อยมีที่อยู่ของตัวเอง
+Scanning...: กำลังสแกน...
+Show All Assets: แสดงสินทรัพย์ทั้งหมด
+Show All Collectibles: แสดงของสะสมทั้งหมด
+Show All Actions: แสดงการทำรายการทั้งหมด
+No collectibles yet: ยังไม่มีของสะสม
+Hide Tab: ซ่อนแท็บ
+Show Collectibles: แสดงของสะสม
+Show Assets: แสดงสินทรัพย์
+Top %amount%: ท็อป %amount%
+No subwallets yet.: ยังไม่มีวอลเล็ตย่อย
+$subwallets_found: "พบ: %count%"
+$subwallet_scan_no_native_balances: ไม่มียอดสกุลเงินหลัก
+$subwallet_scan_other_tokens_suffix:
+  otherValue: " + อีก %count% โทเค็นอื่น"
+Send, receive, and trade tokens and collectibles.: ส่ง รับ และแลกเปลี่ยนโทเคนและของสะสม
+$overview_cell_size_small: เล็ก
+$overview_cell_size_medium: กลาง
+$overview_cell_size_big: ใหญ่
+Set Name: ตั้งชื่อ
+Wallet Created: สร้างกระเป๋าเงินแล้ว
+Wallet Imported: นำเข้ากระเป๋าเงินแล้ว
+View Wallet Added: เพิ่มกระเป๋าเงินสำหรับดูแล้ว
+Scroll Left: เลื่อนไปทางซ้าย
+Scroll Right: เลื่อนไปทางขวา
+Sent NFT: ส่ง NFT แล้ว
+Sending NFT: กำลังส่ง NFT
+$send_nft_action: การส่ง NFT
+Received NFT: ได้รับ NFT แล้ว
+Receiving NFT: กำลังรับ NFT
+$receive_nft_action: การรับ NFT
+Minted NFT: มิ้นท์ NFT แล้ว
+Minting NFT: กำลังมิ้นท์ NFT
+$mint_nft_action: การมิ้นท์ NFT
+Burned NFT: เผา NFT แล้ว
+Burning NFT: กำลังเผา NFT
+$burn_nft_action: การเผา NFT
+New Wallet: วอลเล็ตใหม่
+From new secret words: จากคำลับใหม่
+New Subwallet: วอลเล็ตย่อยใหม่
+From current secret words: จากคำลับปัจจุบัน
+$secret_words: คำลับ
+Restore wallet from 12 or 24 words: กู้คืนวอลเล็ตจาก 12 หรือ 24 คำ
+Connect your hardware wallet: เชื่อมต่อฮาร์ดแวร์วอลเล็ตของคุณ
+Watch wallet in read-only mode: ดูวอลเล็ตในโหมดอ่านอย่างเดียว
+More: เพิ่มเติม
+at: เวลา
+I agree to %term%: ฉันยอมรับ %term%
+See Words: ดูคำ
+Wrong Phrase: วลีไม่ถูกต้อง
+Permission Denied: ปฏิเสธการอนุญาต
+USB: USB
+Bluetooth: Bluetooth
+Locked: ล็อกแล้ว
+Enter passcode or use fingerprint: ใส่รหัสปลดล็อกหรือใช้ลายนิ้วมือ
+Use PIN: ใช้รหัส PIN
+Try again in %duration%: ลองอีกครั้งใน %duration%
+Try again in %duration% and %unit%: ลองอีกครั้งใน %duration% และ %unit%
+Screen Recording Detected: ตรวจพบการบันทึกหน้าจอ
+$screen_recording_info: |
+  คุณกำลังบันทึกหน้าจออยู่
+  หน้าจอนี้อาจมีข้อมูลที่ละเอียดอ่อนหรือเป็นความลับ
+  โปรดตรวจสอบให้แน่ใจว่าคุณทราบสิ่งที่จะถูกเผยแพร่
+Screen Recording: การบันทึกหน้าจอ
+Disable Screen Record Warning: ปิดคำเตือนการบันทึกหน้าจอ
+I Understand, Proceed: เข้าใจแล้ว ดำเนินการต่อ
+Waiting for Network: กำลังรอสัญญาณเครือข่าย
+My Wallet: My Wallet
+$no_activity_history: |
+  กระเป๋านี้ยังไม่มี
+  ประวัติการทำรายการ
+Standalone: แยกเดี่ยว
+"Enter wallet name:": "ใส่ชื่อกระเป๋า:"
+All Telegram Gifts: ของขวัญ Telegram ทั้งหมด
+Add Crypto: เพิ่มคริปโต
+Share QR Code: แชร์ QR โค้ด
+$send_only_ton: ส่ง GRAM หรือสินทรัพย์บน TON เท่านั้นไปยังที่อยู่นี้ การส่งโทเคนอื่นจะทำให้สูญหาย
+$send_only_chain: ส่ง %symbol% หรือสินทรัพย์บน %chain% เท่านั้นไปยังที่อยู่นี้ การส่งโทเคนอื่นจะทำให้สูญหาย
+$send_only_token_chain: ส่งเฉพาะ %tokenSymbol% หรือสินทรัพย์อื่นบน %chain% ไปยังที่อยู่นี้ การส่งโทเคนอื่นจะทำให้สูญหาย
+$send_only_chain_no_tokens: ส่ง %symbol% เท่านั้นไปยังที่อยู่นี้ การส่งโทเคนอื่นจะทำให้สูญหาย
+Buying with card is not supported for this account.: บัญชีนี้ไม่รองรับการซื้อด้วยบัตร
+Swapped at: แลกเปลี่ยนเมื่อ
+Price per: ราคาต่อ
+Swap ID: ID การสวอป
+Swap ID for %provider%: ID การสวอปของ %provider%
+Copy Swap ID: คัดลอก ID การสวอป
+Swap ID Copied: คัดลอก ID การสวอปแล้ว
+from: จาก
+to: ถึง
+Currency: สกุลเงิน
+Select Token to Send: เลือกโทเค็นที่จะส่ง
+Send to: ส่งไปยัง
+Add a message, if needed: เพิ่มข้อความได้หากต้องการ
+Collapse: ย่อ
+Expand: ขยาย
+Standalone NFT: NFT แยกเดี่ยว
+$nft_select: "เลือก"
+$nft_batch_on_sale: สินค้าสะสมที่เลือกกำลังวางขายอยู่
+$nft_batch_different_chains: สินค้าสะสมที่เลือกอยู่ในเครือข่ายที่แตกต่างกัน
+$nft_expired: "หมดอายุแล้ว"
+Linked Address: ที่อยู่ที่เชื่อมโยง
+Enter Address: ใส่ที่อยู่
+D: 1 วัน
+W: 1 สัปดาห์
+M: 1 เดือน
+3M: 3 เดือน
+Y: 1 ปี
+$amount_K: "%amount%K"
+$amount_M: "%amount%M"
+Happening Now: กำลังเป็นกระแส
+No Dapps Found!: ไม่พบ dApp!
+Edit Wallet Name: แก้ไขชื่อกระเป๋า
+Wallet Name: ชื่อกระเป๋า
+App Icon: ไอคอนแอป
+Rounded Toolbars: แถบเครื่องมือโค้งมน
+Toolbar: แถบเครื่องมือ
+Toolbars: แถบเครื่องมือ
+Side Gutters: ขอบด้านข้าง
+Gradient Navigation Bar: แถบนำทางไล่สี
+Tokens on Home Screen: โทเคนบนหน้าจอหลัก
+Current Wallet Version: เวอร์ชันกระเป๋าปัจจุบัน
+Tokens on Other Versions: โทเคนบนเวอร์ชันอื่น
+Show Secret Words: แสดงคำลับ
+Passcode: รหัสปลดล็อก
+Lock the app after: ล็อกแอปหลังจาก
+Never: ไม่เลย
+"%count% seconds": "%count% วินาที"
+"%count% minutes": "%count% นาที"
+Unstake Request: คำขอถอนสเตก
+History: ประวัติ
+Earn up to %apy% per year from your tokens: รับผลตอบแทนสูงสุด %apy% ต่อปีจากโทเคนของคุณ
+Insufficient %symbol% Balance: ยอด %symbol% ไม่เพียงพอ
+Instant Withdrawal: ถอนทันที
+Instantly: ทันที
+Up to %amount%: สูงสุด %amount%
+$up_to_amount_lowercase: สูงสุด %amount%
+Current APR: APR ปัจจุบัน
+in: ใน
+Network Error: ข้อผิดพลาดของเครือข่าย
+Enter Amount: ใส่จำนวน
+"Swap %from% to %to%": "แลก %from% เป็น %to%"
+"%from% to %to%": "%from% เป็น %to%"
+"Max %amount%": "สูงสุด %amount%"
+"Authorize %token% fee": "อนุมัติค่าธรรมเนียม %token%"
+Pending previous fee: รอค่าธรรมเนียมก่อนหน้า
+AML/KYC: AML/KYC
+Receive to: รับที่
+Enter %token% address: ใส่ที่อยู่ %token%
+"Send %token% this address:": "ส่ง %token% ไปยังที่อยู่นี้:"
+Swap is not supported on this account.: บัญชีนี้ไม่รองรับการแลก
+"%amount% will be returned": จะคืน %amount%
+Connecting your wallet: กำลังเชื่อมต่อกระเป๋าของคุณ
+Action is not possible on a view-only wallet.: ไม่สามารถทำรายการนี้ในกระเป๋าแบบดูข้อมูลเท่านั้น
+No matching chains: ไม่มีเครือข่ายที่รองรับ
+Logged in with My Wallet: เข้าสู่ระบบด้วย My Wallet
+You have no apps connected to this wallet.: ยังไม่มีแอปที่เชื่อมกับกระเป๋านี้
+Asset: สินทรัพย์
+Sent to: ส่งไปยัง
+via %agg%: ผ่าน %agg%
+Switch to Legacy Version: สลับไปใช้เวอร์ชันเดิม
+Received from: ได้รับจาก
+Your Secret Words: คำลับของคุณ
+day:
+  zeroValue: "%count% วัน"
+  oneValue: "%count% วัน"
+  otherValue: "%count% วัน"
+hour:
+  zeroValue: "%count% ชั่วโมง"
+  oneValue: "%count% ชั่วโมง"
+  otherValue: "%count% ชั่วโมง"
+minute:
+  zeroValue: "%count% นาที"
+  oneValue: "%count% นาที"
+  otherValue: "%count% นาที"
+second:
+  zeroValue: "%count% วินาที"
+  oneValue: "%count% วินาที"
+  otherValue: "%count% วินาที"
+Confirm Actions:
+  zeroValue: "ยืนยัน %count% การทำรายการ"
+  oneValue: ยืนยันการทำรายการ
+  otherValue: ยืนยันการทำรายการ
+"A ~ Z": A ~ Z
+"Biometric authentication not available.": ไม่สามารถใช้การยืนยันตัวตนด้วยชีวมิติได้
+Payment Address: ที่อยู่ชำระเงิน
+"Wallet to use on": กระเป๋าที่จะใช้ใน
+"Clipboard empty": คลิปบอร์ดว่าง
+"Confirm Connect": ยืนยันการเชื่อมต่อ
+"Connected apps can only see your wallet address and will not be able to move your assets without permission.": แอปที่เชื่อมต่อจะเห็นเพียงที่อยู่กระเป๋าของคุณและไม่สามารถย้ายสินทรัพย์ได้หากไม่ได้รับอนุญาต
+"Connect to %name%?": ต้องการเชื่อมต่อกับ %name% หรือไม่?
+"Don’t show tokens on your account with value less than $0.01. You can also selectively enable and disable particular tokens using the list below.": ไม่แสดงโทเคนที่มีมูลค่าต่ำกว่า 0.01 ดอลลาร์ในบัญชี คุณยังสามารถเปิดหรือปิดโทเคนที่ต้องการในรายการด้านล่างได้
+"Don’t show transactions of less than $0.01. Such small transactions are often used for spam and scam.": ไม่แสดงธุรกรรมที่ต่ำกว่า 0.01 ดอลลาร์ ธุรกรรมเล็ก ๆ มักถูกใช้เพื่อสแปมหรือหลอกลวง
+"Enter your Wallet Passcode": ใส่รหัสปลดล็อกกระเป๋า
+"Import failed": นำเข้าไม่สำเร็จ
+"Install Palette": ติดตั้งพาเลต
+Ledger: Ledger
+"Moving to staking balance": กำลังย้ายไปยังยอดสเตก
+My Wallet uses biometric authentication to unlock and authorize transactions: My Wallet ใช้การยืนยันตัวตนด้วยชีวมิติเพื่อปลดล็อกและอนุมัติธุรกรรม
+"Network error": ข้อผิดพลาดของเครือข่าย
+"No Camera Access": ไม่มีสิทธิ์ใช้กล้อง
+"Not all transactions were sent successfully.": ธุรกรรมบางรายการส่งไม่สำเร็จ
+OK: ตกลง
+"Open in Explorer": เปิดในบล็อกเชนเอ็กซ์พลอเรอร์
+"Open in...": "เปิดใน..."
+"Passcode changed": เปลี่ยนรหัสปลดล็อกแล้ว
+"Please make sure your internet connection is working and try again.": โปรดตรวจสอบให้อินเทอร์เน็ตเชื่อมต่ออยู่แล้วลองอีกครั้ง
+"Please set a passcode on your device, and then try to use biometric authentication.": โปรดตั้งรหัสปลดล็อกในอุปกรณ์ จากนั้นลองใช้การยืนยันตัวตนด้วยชีวมิติอีกครั้ง
+Please try again: โปรดลองอีกครั้ง
+"Please wait...": โปรดรอสักครู่...
+"Preview is currently unavailable.": ไม่สามารถแสดงตัวอย่างได้ในขณะนี้
+Read-only account: บัญชีสำหรับดูอย่างเดียว
+"Request for unstaking": คำขอถอนสเตก
+Set a passcode: ตั้งรหัสปลดล็อก
+"Show All %name%": "แสดง %name% ทั้งหมด"
+"TON Wallet Versions": เวอร์ชันกระเป๋า TON
+"Tap to reveal": แตะเพื่อแสดง
+"The current version of Ledger only supports English-language comments without special characters.": Ledger เวอร์ชันปัจจุบันรองรับเฉพาะข้อความภาษาอังกฤษที่ไม่มีอักขระพิเศษ
+"There is no activity history for this wallet yet.": กระเป๋านี้ยังไม่มีประวัติการใช้งาน
+"This is how the TON Blockchain works.": บล็อกเชน TON ทำงานเช่นนี้
+"This type of transaction is not yet supported by Ledger.": Ledger ยังไม่รองรับธุรกรรมประเภทนี้
+"Transaction to this smart contract is not yet supported by Ledger.": Ledger ยังไม่รองรับการทำธุรกรรมกับสมาร์ตคอนแทรกต์นี้
+"Transferring NFT is not yet supported by Ledger.": Ledger ยังไม่รองรับการโอน NFT
+Connect your Ledger via Bluetooth: เชื่อมต่อ Ledger ของคุณผ่าน Bluetooth
+Discovering wallets: กำลังค้นหาวอลเล็ต
+Bluetooth Access Denied: การเข้าถึง Bluetooth ถูกปฏิเสธ
+Bluetooth access is needed to connect Ledger.: ต้องมีสิทธิ์เข้าถึง Bluetooth เพื่อเชื่อมต่อ Ledger
+Address not resolved: ไม่สามารถตรวจสอบที่อยู่ได้
+Sending more than one NFT isn't supported by Ledger: Ledger ยังไม่รองรับการส่ง NFT มากกว่าหนึ่งรายการ
+"Updating…": กำลังอัปเดต...
+"Waiting for network…": กำลังรอสัญญาณเครือข่าย...
+Wallet is Locked: กระเป๋าถูกล็อก
+Warning: คำเตือน
+Wear: ใช้งาน
+Passcodes don't match. Please try again.: รหัสปลดล็อกไม่ตรงกัน โปรดลองอีกครั้ง
+Secret phrase was copied to clipboard: คัดลอกวลีกู้คืนไปยังคลิปบอร์ดแล้ว
+Copy Anyway: คัดลอกต่อไป
+12 Words: 12 คำ
+24 Words: 24 คำ
+"Words don’t match, please try again.": คำไม่ตรงกัน โปรดลองอีกครั้ง
+Load 5 More Wallets: โหลดกระเป๋าเพิ่มอีก 5 กระเป๋า
+$n_wallets_selected:
+  zeroValue: "เลือก %count% รายการ"
+  oneValue: "เลือก %count% รายการ"
+  otherValue: "เลือก %count% รายการ"
+Are you sure you want to unpin %tab%?: ต้องการยกเลิกปักหมุด %tab% ใช่ไหม?
+add: เพิ่ม
+send: ส่ง
+swap: แลก
+earn: รับผลตอบแทน
+Actions: การทำรายการ
+$actions_description: เข้าถึงการทำรายการที่ใช้บ่อยได้อย่างรวดเร็ว
+Rate: อัตรา
+$rate_description: ดูอัตราปัจจุบันของโทเคนที่เลือก
+Rate with Chart: อัตราพร้อมกราฟ
+$rate_with_chart_description: ดูอัตราปัจจุบันและติดตามแนวโน้มของโทเคนที่เลือก
+Style: สไตล์
+Neutral: กลาง
+Vivid: สดใส
+Chart Period: ช่วงของกราฟ
+$period_all: ตลอดเวลา
+$period_day: 1 วัน
+$period_week: 1 สัปดาห์
+$period_month: 1 เดือน
+$period_3months: 3 เดือน
+$period_year: 1 ปี
+Token: โทเคน
+All Tokens: โทเคนทั้งหมด
+Customize Widget: ปรับแต่งวิดเจ็ต
+Ask Agent: ถามผู้ช่วย
+Chats: แชต
+Recent Searches: การค้นหาล่าสุด
+Clear All: ล้างทั้งหมด
+Suggestions: คำแนะนำ
+Suggest: คำแนะนำ
+Popular and connected apps: แอปยอดนิยมและที่เชื่อมต่อ
+Site: เว็บไซต์
+Sites: เว็บไซต์
+App: แอป
+Collectible: ของสะสม
+Action: การทำรายการ
+Tokens and Stocks: โทเค็นและหุ้น
+View Wallet: ดูกระเป๋าเงิน
+Connected Dapp: dApp ที่เชื่อมต่อ
+$ago: "%time% ที่แล้ว"
+$visited_ago: "เข้าชมเมื่อ %time% ที่แล้ว"
+Notifications are disabled: ปิดการแจ้งเตือนอยู่
+Enable in Settings: เปิดในเมนูตั้งค่า
+Open Link: เปิดลิงก์
+Open in App: เปิดในแอป
+Search in Google: ค้นหาใน Google
+Stock: หุ้น
+Recent Chat: แชตล่าสุด
+Recent Chats: แชตล่าสุด
+Recent Search: การค้นหาล่าสุด
+Google: Google
+Open Website: เปิดเว็บไซต์
+Open Collectible: เปิดของสะสม
+Open Collection: เปิดคอลเลกชัน
+Open App: เปิดแอป
+Open Chat: เปิดแชต
+$universal_search_recent: ล่าสุด
+$universal_search_start_conversation: เริ่มการสนทนา
+$universal_search_dictate: ป้อนตามคำบอก
+$universal_search_clear_text: ล้างข้อความ
+$universal_search_switch_section_contents: สลับเนื้อหาส่วน
+$remove_wallets:
+  zeroValue: ลบกระเป๋า
+  oneValue: ลบกระเป๋า
+  otherValue: ลบ %count% กระเป๋า
+Encryption is not possible. The recipient is not a wallet or has no outgoing transactions.: ไม่สามารถเข้ารหัสได้ ผู้รับไม่ใช่กระเป๋าหรือไม่มีธุรกรรมขาออก
+just now: เมื่อครู่
+"No": ไม่
+Search: ค้นหา
+State init supplied without message body: ส่งการตั้งค่าสถานะโดยไม่มีเนื้อหาข้อความ
+Swap Failed: การแลกไม่สำเร็จ
+The wallet is ready: กระเป๋าพร้อมใช้งานแล้ว
+Unexpected error. Please let the support know.: เกิดข้อผิดพลาดที่ไม่คาดคิด โปรดแจ้งฝ่ายสนับสนุน
+Unlock it and open the TON App: ปลดล็อกและเปิดแอป TON
+Use 4-digit Passcode: ใช้รหัส 4 หลัก
+Use 6-digit Passcode: ใช้รหัส 6 หลัก
+$authorize_token_fee_capitalized: อนุมัติค่าธรรมเนียม %token%
+Awaiting Previous Fee: กำลังรอค่าธรรมเนียมก่อนหน้า
+Lock: ล็อก
+My Wallet Cards can be installed for wallets and displayed on the home screen an in the wallet list.: การ์ด My Wallet สามารถติดตั้งสำหรับกระเป๋าและแสดงบนหน้าจอหลักรวมถึงรายการกระเป๋า
+Receive: รับ
+Scan: สแกน
+
+
+
+$web_permission_prompt: อนุญาตให้ %origin% ใช้%permissions%ของคุณหรือไม่?
+$web_permission_allow: อนุญาต
+$web_permission_deny: ไม่อนุญาต
+$web_permission_camera: กล้อง
+$web_permission_microphone: ไมโครโฟน
+$web_permission_location: ตำแหน่งที่ตั้ง
+$web_permission_device_features: ความสามารถของอุปกรณ์
+$web_permission_this_site: เว็บไซต์นี้
+
+$enclave_use_biometrics: ใช้ Biometrics
+$enclave_enter_passcode_or_use_biometrics: ใส่รหัสผ่านหรือใช้ลายนิ้วมือ
+$enclave_use_pin: ใช้รหัส PIN
+$enclave_cancel: ยกเลิก
+
+push_title_wallet: "%wallet_title%"
+push_activity_token_sent: ส่ง %amount% %symbol%
+push_activity_token_received: ได้รับ %amount% %symbol%
+push_activity_nft_sent: ส่ง NFT
+push_activity_nft_sent_named: "ส่ง NFT: %name%"
+push_activity_nft_received: ได้รับ NFT
+push_activity_nft_received_named: "ได้รับ NFT: %name%"
+push_activity_contract_called: เรียกสัญญาอัจฉริยะแล้ว
+push_activity_contract_deployed: ปรับใช้สัญญาอัจฉริยะแล้ว
+push_activity_token_minted: สร้าง %amount% %symbol%
+push_activity_token_burned: เผา %amount% %symbol%
+push_activity_nft_minted: สร้าง NFT
+push_activity_nft_minted_named: "สร้าง NFT: %name%"
+push_activity_liquidity_deposited: เพิ่มสภาพคล่องแล้ว
+push_activity_liquidity_withdrawn: ถอนสภาพคล่องแล้ว
+push_activity_stake_deposit: นำ %amount% %symbol% ไปสเตกแล้ว
+push_activity_stake_withdrawal: ถอน %amount% %symbol% ออกจากสเตกแล้ว
+push_activity_stake_withdrawal_request: ส่งคำขอถอนจากสเตกแล้ว
+push_activity_auction_bid: วางบิดประมูล %amount% %symbol% แล้ว
+push_activity_dns_changed: อัปเดตระเบียน DNS แล้ว
+push_activity_dns_deleted: ลบระเบียน DNS แล้ว
+push_activity_dns_renewed: ต่ออายุ DNS แล้ว
+push_activity_subscription_started: เริ่มการสมัครสมาชิกแล้ว
+push_activity_subscription_payment_received: ได้รับการชำระค่าสมัครสมาชิก %amount% %symbol%
+push_activity_subscription_canceled: ยกเลิกการสมัครสมาชิกแล้ว
+push_activity_swap_completed: สลับ %from_symbol% → %to_symbol% สำเร็จ
+push_activity_swap_failed: สลับ %from_symbol% → %to_symbol% ล้มเหลว
+push_activity_swap_expired: สลับ %from_symbol% → %to_symbol% หมดอายุ
+push_activity_swap_pending: สลับ %from_symbol% → %to_symbol% %status%
+push_activity_staking_profit: กำไรจากการสเตก %amount% GRAM
+push_activity_staking_loyalty_profit: กำไรจากความภักดีในการสเตก %amount% GRAM
+push_domain_title_renew: ต่ออายุโดเมนของคุณ
+push_domain_expired_yesterday: โดเมน %domain% ของคุณหมดอายุเมื่อวานนี้ โปรดต่ออายุโดยเร็วที่สุดเพื่อหลีกเลี่ยงการสูญเสียการเข้าถึง
+push_domain_expired_days_ago: โดเมน %domain% ของคุณหมดอายุมาแล้ว %days% วัน โปรดต่ออายุโดยเร็วที่สุดเพื่อหลีกเลี่ยงการสูญเสียการเข้าถึง
+push_domain_expired_days_ago_number:
+  zeroValue: โดเมน %domain% ของคุณหมดอายุมาแล้ว %days% วัน โปรดต่ออายุโดยเร็วที่สุดเพื่อหลีกเลี่ยงการสูญเสียการเข้าถึง
+  oneValue: โดเมน %domain% ของคุณหมดอายุมาแล้ว %days% วัน โปรดต่ออายุโดยเร็วที่สุดเพื่อหลีกเลี่ยงการสูญเสียการเข้าถึง
+  otherValue: โดเมน %domain% ของคุณหมดอายุมาแล้ว %days% วัน โปรดต่ออายุโดยเร็วที่สุดเพื่อหลีกเลี่ยงการสูญเสียการเข้าถึง
+push_domain_expires_today: โดเมน %domain% ของคุณจะหมดอายุวันนี้ โปรดต่ออายุเพื่อหลีกเลี่ยงการสูญเสียการเข้าถึง
+push_domain_expires_tomorrow: โดเมน %domain% ของคุณจะหมดอายุพรุ่งนี้ โปรดต่ออายุเพื่อหลีกเลี่ยงการสูญเสียการเข้าถึง
+push_domain_expires_in_days: โดเมน %domain% ของคุณจะหมดอายุในอีก %days% วัน โปรดต่ออายุเพื่อหลีกเลี่ยงการสูญเสียการเข้าถึง
+push_domain_expires_in_days_number:
+  zeroValue: โดเมน %domain% ของคุณจะหมดอายุในอีก %days% วัน โปรดต่ออายุเพื่อหลีกเลี่ยงการสูญเสียการเข้าถึง
+  oneValue: โดเมน %domain% ของคุณจะหมดอายุในอีก %days% วัน โปรดต่ออายุเพื่อหลีกเลี่ยงการสูญเสียการเข้าถึง
+  otherValue: โดเมน %domain% ของคุณจะหมดอายุในอีก %days% วัน โปรดต่ออายุเพื่อหลีกเลี่ยงการสูญเสียการเข้าถึง
+
+$more_nfts:
+  zeroValue: ไม่มี NFT
+  oneValue: "+1 NFT"
+  otherValue: "+%count% NFT"
+
+$subwallets_hint: ใช้ subwallet เพื่อรับที่อยู่เพิ่มเติมโดยไม่ต้องสร้างคำลับใหม่
+$subwallets_created_wallets: หากคุณเคยสร้าง subwallet ไว้ก่อนหน้านี้ จะปรากฏในรายการด้านล่าง
+$subwallets_none: ยังไม่มี subwallet
+Limited history: ประวัติจำกัด
+Tracked asset value over time: มูลค่าสินทรัพย์ที่ติดตามเมื่อเวลาผ่านไป
+Cumulative profit and loss over time: กำไรขาดทุนสะสมเมื่อเวลาผ่านไป
+Day-by-day profit and loss: กำไรขาดทุนรายวัน
+Current allocation across tracked assets: การจัดสรรปัจจุบันในสินทรัพย์ที่ติดตาม
+This action is not supported in explorer mode.: การกระทำนี้ไม่รองรับในโหมดสำรวจ.
+$relative_today: วันนี้
+$relative_tomorrow: พรุ่งนี้
+P&L Change: การเปลี่ยนแปลงกำไร/ขาดทุน
+$swap_cex_support: "หากมีบางอย่างผิดพลาด โปรดติดต่อ %support% และแจ้ง **ID การแลกเปลี่ยนภายนอก** นี้:"
+$swap_cex_hold_support: "โปรดติดต่อ %support% และแจ้ง **ID การแลกเปลี่ยนภายนอก** นี้เพื่อผ่านการตรวจสอบของผู้ให้บริการ:"
+$swap_cex_provider_support: "ฝ่ายสนับสนุน %provider%"
+External Exchange ID Copied: คัดลอก ID การแลกเปลี่ยนภายนอกแล้ว
+Email: อีเมล
+$swap_cex_support_footer_email: "หากมีบางอย่างผิดพลาด โปรดติดต่อ %support% ที่ %email% และแจ้ง ID การแลกเปลี่ยน"
+$swap_cex_hold_support_footer_email: "โปรดติดต่อ %support% ที่ %email% และแจ้ง ID การแลกเปลี่ยนเพื่อผ่านการตรวจสอบของผู้ให้บริการ"
+$swap_cex_support_footer: "หากมีบางอย่างผิดพลาด โปรดติดต่อ %support% และแจ้ง ID การแลกเปลี่ยน"
+$swap_cex_hold_support_footer: "โปรดติดต่อ %support% และแจ้ง ID การแลกเปลี่ยนเพื่อผ่านการตรวจสอบของผู้ให้บริการ"
+Choose Token: เลือกโทเคน
+You don't have any eligible tokens for this payment: คุณไม่มีโทเคนที่ใช้ได้สำหรับการชำระเงินนี้
+Buy, swap, or receive a supported token to continue.: ซื้อ แลกเปลี่ยน หรือรับโทเคนที่รองรับเพื่อดำเนินการต่อ
+Copy Wallet Link: คัดลอกลิงก์วอลเล็ต
+Are you sure you want to cancel the payment?: คุณแน่ใจหรือไม่ว่าต้องการยกเลิกการชำระเงิน?
+Cancel Payment: ยกเลิกการชำระเงิน
+Paid: ชำระแล้ว
+Payment: การชำระเงิน
+$chart_months_short: ม.ค.,ก.พ.,มี.ค.,เม.ย.,พ.ค.,มิ.ย.,ก.ค.,ส.ค.,ก.ย.,ต.ค.,พ.ย.,ธ.ค.
+$chart_week_days: วันอาทิตย์,วันจันทร์,วันอังคาร,วันพุธ,วันพฤหัสบดี,วันศุกร์,วันเสาร์
+$chart_week_days_short: อาทิตย์,จันทร์,อังคาร,พุธ,พฤหัส,ศุกร์,เสาร์
+Unsupported Chain: เครือข่ายที่ไม่รองรับ
+Please upgrade to multichain to use this app.: โปรดอัปเกรดเป็นกระเป๋ามัลติเชนเพื่อใช้งานแอปนี้
+Rounded Corners: มุมโค้งมน
+Blur: เอฟเฟกต์เบลอ
+Top Tabs: แท็บด้านบน
+Liquid Glass: Liquid Glass
+App Font: แบบอักษรแอป
+Rounded Balance Font: แบบอักษรยอดคงเหลือแบบโค้งมน
+My Wallet Cards NFT: My Wallet Cards NFT
+Selling to card is not supported in Testnet.: การขายเข้าบัตรยังไม่รองรับบน Testnet.
+Selling to card is not supported for this account.: บัญชีนี้ไม่รองรับการขายเข้าบัตร
+"Why is %tokenName% %direction% %timeframe%?": "ทำไมราคา %tokenName% ถึง%direction%%timeframe%?"
+up: ขึ้น
+down: ลง
+today: วันนี้
+this week: สัปดาห์นี้
+this month: เดือนนี้
+Info: ข้อมูล
+Market: ตลาด
+Market Cap: มูลค่าตลาด
+Created: สร้างเมื่อ
+Expanded: ขยายแล้ว
+Collapsed: ยุบแล้ว
+Circulating / Total Supply: อุปทานหมุนเวียน / ทั้งหมด
+Circulating Supply: อุปทานหมุนเวียน
+Total Supply: อุปทานทั้งหมด
+Volume · 24h: ปริมาณ · 24 ชม.
+Token Info Mock: ข้อมูลโทเค็นจำลอง
+Design: ดีไซน์
+Localized Description: คำอธิบายที่แปลแล้ว
+Long / Sparse: ยาว / ไม่ครบ
+Loading: กำลังโหลด
+Missing Description: ไม่มีคำอธิบาย
+Missing Token Info: ไม่มีข้อมูลโทเค็น
+Website: เว็บไซต์
+Documentation: เอกสาร
+Source Code: ซอร์สโค้ด
+Translated from English: แปลจากภาษาอังกฤษ
+Show Original: แสดงต้นฉบับ
+Show Translation: แสดงคำแปล
+Original Text: ข้อความต้นฉบับ
+$token_info_market_cap_hint: มูลค่าตลาดรวมของอุปทานโทเค็นที่หมุนเวียนอยู่
+$token_info_supply_hint: จำนวนโทเค็นที่หมุนเวียนอยู่ในปัจจุบันเทียบกับอุปทานทั้งหมด
+$token_info_volume_hint: มูลค่ารวมที่ซื้อขายในช่วง 24 ชั่วโมงที่ผ่านมา
+$token_info_expand_hint: ขยายข้อมูลโทเค็น
+$token_info_collapse_hint: ยุบข้อมูลโทเค็น
+$token_info_open_in_browser_hint: เปิดในเบราว์เซอร์
+$token_info_fallback_description: ไม่มีข้อมูลสาธารณะ
+$token_info_no_description: ไม่มีคำอธิบาย
+$swap_cex_aml_kyc_policy_with_provider: AML/KYC ของ %provider%
+$enclave_migration_damaged_title: ข้อมูลกระเป๋าเงินเสียหาย
+$enclave_migration_damaged_message: |
+  ปัญหานี้ไม่ได้เกิดจากรหัสผ่าน ข้อมูลที่บันทึกไว้ของกระเป๋าเงินหนึ่งใบของคุณไม่สามารถอ่านได้ การอัปเดตจึงหยุดลง และกระเป๋าเงินอื่นของคุณยังคงอยู่ในรูปแบบเดิม
+
+  อย่าติดตั้งแอปใหม่และอย่าล้างข้อมูลของแอป เพราะจะเป็นการลบกระเป๋าเงินที่ยังสมบูรณ์อยู่ กรุณาติดต่อ %support_link% แล้วเราจะช่วยกู้คืนให้
+$enclave_recovery_required_tooltip: ข้อมูลที่บันทึกไว้ของกระเป๋าเงินนี้ไม่สามารถอ่านได้ อย่าลบกระเป๋าเงินนี้และอย่าล้างข้อมูลของแอป กรุณาติดต่อฝ่ายสนับสนุนเพื่อกู้คืน
+$logout_recovery_required_warning: ข้อมูลที่บันทึกไว้ของกระเป๋าเงินนี้ไม่สามารถอ่านได้ จึงไม่สามารถแสดงคำลับของกระเป๋าเงินนี้ การลบจะทำลายสำเนาเดียวที่เหลืออยู่บนอุปกรณ์นี้ และหากไม่มีคำลับจะกู้คืนไม่ได้
+$logout_recovery_required_accounts_warning: ข้อมูลที่บันทึกไว้ของ %links% ไม่สามารถอ่านได้ จึงไม่สามารถแสดงคำลับ การลบจะทำลายสำเนาเดียวของกระเป๋าเงินเหล่านี้ที่เหลืออยู่บนอุปกรณ์นี้ และหากไม่มีคำลับจะกู้คืนไม่ได้
+$enclave_migration_interrupted_title: การอัปเดตถูกขัดจังหวะ
+$enclave_migration_interrupted_message: |
+  ความพยายามอัปเดตข้อมูลกระเป๋าเงินก่อนหน้านี้หยุดกลางคัน และไม่สามารถดำเนินต่อจากหน้าจอนี้ได้ การลองใหม่ที่นี่จะไม่ช่วยอะไร
+
+  อย่าติดตั้งแอปใหม่และอย่าล้างข้อมูลของแอป กระเป๋าเงินของคุณยังคงถูกเก็บไว้ในอุปกรณ์นี้ กรุณาติดต่อ %support_link% แล้วเราจะช่วยดำเนินการอัปเดตให้เสร็จ
+Insufficient %token% for fee.%fee%: มี %token% ไม่เพียงพอสำหรับค่าธรรมเนียม%fee%
+EIP-712 typed data: ข้อมูลแบบระบุชนิด EIP-712
+Primary type: ประเภทหลัก
+Deprecated Website: เว็บไซต์ที่เลิกใช้แล้ว
+This version is deprecated. Re-import your wallets on %new_domain% or %download_app%.: เวอร์ชันนี้เลิกใช้งานแล้ว โปรดนำเข้ากระเป๋าเงินของคุณอีกครั้งบน %new_domain% หรือ %download_app%
+download the app: ดาวน์โหลดแอป
+Open %new_domain%: เปิด %new_domain%
+$enclave_migration_unexpected_title: ไม่สามารถดำเนินการอัปเดตให้เสร็จได้
+$enclave_migration_unexpected_message: |
+  การอัปเดตข้อมูลกระเป๋าเงินของคุณหยุดลงเนื่องจากข้อผิดพลาดที่ไม่คาดคิด และแอปไม่สามารถระบุสาเหตุได้ ไม่มีข้อมูลใดถูกลบ กระเป๋าเงินทั้งหมดของคุณยังคงถูกเก็บไว้ในอุปกรณ์นี้
+
+  ปิดข้อความนี้แล้วลองอีกครั้ง การลองอีกครั้งจะไม่ทำให้กระเป๋าเงินของคุณเสียหาย หากการอัปเดตยังคงหยุดลง อย่าติดตั้งแอปใหม่ อย่าล้างข้อมูลของแอป และส่งรหัสนี้ให้ %support_link%: %error_code%
+$enclave_migration_retry_title: การอัปเดตยังไม่เสร็จสิ้น
+$enclave_migration_retry_message: |
+  การอัปเดตข้อมูลกระเป๋าเงินของคุณหยุดลงก่อนที่จะเสร็จสิ้น ไม่มีข้อมูลใดถูกลบ กระเป๋าเงินทั้งหมดของคุณยังคงถูกเก็บไว้ในอุปกรณ์นี้
+
+  ปิดข้อความนี้แล้วลองอีกครั้ง การลองอีกครั้งจะไม่ทำให้กระเป๋าเงินของคุณเสียหาย หากการอัปเดตยังคงหยุดลง อย่าติดตั้งแอปใหม่ อย่าล้างข้อมูลของแอป และส่งรหัสนี้ให้ %support_link%: %error_code%
+$enclave_migration_storage_full_title: พื้นที่ไม่เพียงพอ
+$enclave_migration_storage_full_message: |
+  การอัปเดตข้อมูลกระเป๋าเงินของคุณต้องใช้พื้นที่ว่างมากกว่าที่เหลืออยู่ในอุปกรณ์นี้ จึงหยุดลง ไม่มีข้อมูลใดถูกลบ กระเป๋าเงินทั้งหมดของคุณยังคงถูกเก็บไว้ในอุปกรณ์นี้
+
+  เพิ่มพื้นที่ว่างแล้วเปิดแอปอีกครั้ง อย่าติดตั้งแอปใหม่และอย่าล้างข้อมูลของแอป เพราะจะลบกระเป๋าเงินที่ยังสมบูรณ์อยู่
+Hide Unverified NFTs: ซ่อน NFT ที่ยังไม่ได้ตรวจสอบ
+Unverified: ยังไม่ได้ตรวจสอบ
+$agent_capacity_limit_title: Agent ไม่พร้อมใช้งานชั่วคราว
+$agent_capacity_limit_known: จะส่งคำขอใหม่ได้ในอีก %duration%
+$agent_capacity_degraded_title: Agent อาจตอบกลับได้ไม่เสถียร
+$agent_capacity_limit_unknown: คุณลองอีกครั้งได้ แต่อาจโหลดคำตอบไม่สำเร็จ
+$agent_retry_request: ลองส่งคำขออีกครั้ง
+$agent_rate_limit_title: มีคำขอถึง Agent มากเกินไป
+$agent_rate_limit_body: โปรดลองอีกครั้งใน %duration%
+$agent_user_quota_exhausted_title: โควตา Agent ไม่เพียงพอ
+$agent_user_quota_exhausted_body: โควตาที่มีไม่เพียงพอสำหรับคำขอนี้ โควตารายวันคือ %limit% หน่วยและจะรีเซ็ตในอีก %duration%
+$agent_time_hours: "%value% ชม."
+$agent_time_minutes: "%value% นาที"
+$agent_time_seconds: "%value% วินาที"
+Switched to %account%: สลับไปยัง %account% แล้ว
+See All: ดูทั้งหมด
+Add an **extra layer of security** for your wallet in TON network.: เพิ่ม **ชั้นความปลอดภัยพิเศษ** ให้วอลเล็ตของคุณบนเครือข่าย TON
+Agent is unavailable: ผู้ช่วยไม่พร้อมใช้งาน
+Another transaction was sent from this wallet simultaneously. Please try again.: มีการส่งธุรกรรมอื่นจากวอลเล็ตนี้พร้อมกัน โปรดลองอีกครั้ง
+Telegram Wallet contract was not found at this address.: ไม่พบสัญญา Telegram Wallet ที่ที่อยู่นี้
+Telegram Wallet public key does not match this seed. The wallet may have rotated its key.: กุญแจสาธารณะของ Telegram Wallet ไม่ตรงกับ seed นี้ วอลเล็ตอาจเปลี่ยนกุญแจแล้ว
+Buying with card is not supported for this chain.: เครือข่ายนี้ไม่รองรับการซื้อด้วยบัตร
+Confirm with Telegram: ยืนยันด้วย Telegram
+Couldn't open support chat. Please try again.: ไม่สามารถเปิดแชทช่วยเหลือได้ โปรดลองอีกครั้ง
+Couldn't prepare logs for export. Please try again.: ไม่สามารถเตรียมบันทึกสำหรับการส่งออกได้ โปรดลองอีกครั้ง
+Disconnect Dapps: ยกเลิกการเชื่อมต่อแอป
+EIP-712 domain: โดเมน EIP-712
+Earn is not supported on this account.: บัญชีนี้ไม่รองรับการสเตก
+Export Logs: ส่งออกบันทึก
+Failed to load chat: โหลดแชทไม่สำเร็จ
+Gram: Gram
+MFA NFT transfers support up to 4 NFTs at a time.: การโอน NFT ด้วย MFA รองรับ NFT สูงสุด 4 รายการต่อครั้ง
+More Details: รายละเอียดเพิ่มเติม
+Open Telegram: เปิด Telegram
+Open addresses: เปิดรายการที่อยู่
+SDK is not ready. Please try again.: SDK ยังไม่พร้อม โปรดลองอีกครั้ง
+Selected NFTs must use the same network: NFT ที่เลือกต้องใช้เครือข่ายเดียวกัน
+Selling is not supported for this token.: ไม่รองรับการขายโทเคนนี้
+Shows more information: แสดงข้อมูลเพิ่มเติม
+Sign transfers and important actions with your passcode, **then confirm them in Telegram**.: ลงนามการโอนและการดำเนินการสำคัญด้วยรหัสผ่าน **จากนั้นยืนยันใน Telegram**
+Telegram Account: บัญชี Telegram
+This action cannot be undone.: ไม่สามารถย้อนกลับการดำเนินการนี้ได้
+This action is no longer available.: การดำเนินการนี้ไม่พร้อมใช้งานแล้ว
+This helps **protect your funds** even if your recovery phrase or keys are compromised.: วิธีนี้ช่วย **ปกป้องเงินของคุณ** แม้ว่าวลีกู้คืนหรือคีย์จะถูกบุกรุก
+Transaction is not ready: ธุรกรรมยังไม่พร้อม
+Unsupported Wallet Version: เวอร์ชันวอลเล็ตที่ไม่รองรับ
+Unsupported version: เวอร์ชันที่ไม่รองรับ
+Waiting For Payment: กำลังรอการชำระ
+Today's Movers: ผู้เคลื่อนไหววันนี้
+Popular Tokens: โทเคนยอดนิยม
+Tokenized Stocks: หุ้นโทเคนไนซ์
+Tokenized Gold: ทองโทเคนไนซ์
+Index Funds: กองทุนดัชนี
+Search token or stock: ค้นหาโทเค็นหรือหุ้น
+"Activity Failed to Load": "โหลดกิจกรรมไม่สำเร็จ"
+"$agent_source_bea_attribution": "ผลิตภัณฑ์นี้ใช้ API ข้อมูลของสำนักวิเคราะห์เศรษฐกิจ (BEA) แต่ไม่ได้รับการรับรองหรือการรับประกันจาก BEA"
+"Address was copied!": "คัดลอกที่อยู่แล้ว!"
+"Allow App Lock": "อนุญาตให้ล็อกแอป"
+"An error occurred": "เกิดข้อผิดพลาด"
+"App Fee Details": "รายละเอียดค่าธรรมเนียมแอป"
+"Backend": "เซิร์ฟเวอร์"
+"Chat options": "ตัวเลือกแชต"
+"Copied": "คัดลอกแล้ว"
+"Customize the wallet's home screen and color accents the way you like.": "ปรับแต่งหน้าหลักของกระเป๋าเงินและสีเน้นได้ตามต้องการ"
+"Dangerous": "อันตราย"
+"Failed to Load": "โหลดไม่สำเร็จ"
+"HardwareOutdated": "แอปบน Ledger ของคุณล้าสมัย โปรดอัปเดตผ่าน Ledger Live"
+"Icon": "ไอคอน"
+"Loading more": "กำลังโหลดเพิ่มเติม"
+"Menu": "เมนู"
+"My Accounts": "บัญชีของฉัน"
+"My Wallets": "กระเป๋าเงินของฉัน"
+"Name and collection are not available. Please check back later.": "ไม่มีข้อมูลชื่อและคอลเลกชัน โปรดกลับมาตรวจสอบภายหลัง"
+"Nothing to revoke on this chain": "ไม่มีสิทธิ์ให้เพิกถอนบนเครือข่ายนี้"
+"Open Menu": "เปิดเมนู"
+"Overrides": "การแทนที่การตั้งค่า"
+"Please try again later": "โปรดลองอีกครั้งภายหลัง"
+"Saved Addresses": "ที่อยู่ที่บันทึกไว้"
+"Saved Wallets": "กระเป๋าเงินที่บันทึกไว้"
+"Seasonal Theme Override": "แทนที่ธีมตามฤดูกาล"
+"Sending to": "กำลังส่งไปยัง"
+"confirming actions in Telegram": "ยืนยันการดำเนินการใน Telegram"
+
+Unknown Transfer: การโอนที่ไม่รู้จัก
+$dapp_sign_data_for_prefix: สำหรับ
+
+"Pay %value%": "จ่าย %value%"
+"Receive %value%": "รับ %value%"
+"Buy %token% via %provider%": "ซื้อ %token% ผ่าน %provider%"
+"Sell %token% via %provider%": "ขาย %token% ผ่าน %provider%"
+"Switch Amount Currency": "เปลี่ยนสกุลเงินของจำนวน"
+"Pay With": "ชำระด้วย"
+"Receive in": "รับเป็น"
+"You Pay": "คุณจ่าย"
+"You Receive": "คุณได้รับ"
+"You pay": "คุณจ่าย"
+Successfully Sent: ส่งสำเร็จแล้ว
+Successfully Signed: ลงนามสำเร็จแล้ว
+3D Card: การ์ด 3 มิติ
+Coming soon: เร็ว ๆ นี้
+$dapp_identity_not_confirmed: ตัวตนของแอป **ไม่ได้รับการยืนยัน**
+
+"Choose Asset": "เลือกสินทรัพย์"
+"Asset to Buy": "สินทรัพย์ที่จะซื้อ"
+"Asset to Sell": "สินทรัพย์ที่จะขาย"
+"Fiat": "เงินตรา"
+"Stocks": "หุ้น"
+"Popular Currencies": "สกุลเงินยอดนิยม"
+"Min": "ต่ำสุด"
+Ruble: รูเบิล
+$token_price_value: "ราคา: %value%"
+Swaps like this usually take a few minutes. In rare cases, up to two hours.: การสับเปลี่ยนลักษณะนี้มักใช้เวลาไม่กี่นาที ในกรณีที่พบได้น้อยอาจใช้เวลาถึงสองชั่วโมง
+3D Gram Diamond: เพชร Gram 3 มิติ
+Hold to enlarge. Drag to rotate.: กดค้างไว้เพื่อขยาย ลากเพื่อหมุน
+"Max": "สูงสุด"
+
+or use web version: "หรือใช้เวอร์ชันเว็บ"
+By continuing, you agree to our %terms% and %privacy%.: "หากดำเนินการต่อ แสดงว่าคุณยอมรับ\n%terms%และ%privacy%ของเรา"
+$auth_privacy_policy: "นโยบายความเป็นส่วนตัว"
+$auth_more: "เพิ่มเติม"
+$auth_terms_of_use: "ข้อกำหนดการใช้งาน"
+
+"Pinned": "ปักหมุด"
+"New Chat": "แชตใหม่"
+"Search chats": "ค้นหาแชต"
+"Ask a question to start a new chat.": "ถามคำถามเพื่อเริ่มแชตใหม่"
+"No chats found": "ไม่พบแชต"
+"Rename Chat": "เปลี่ยนชื่อแชต"
+"Delete Chat?": "ลบแชตหรือไม่?"
+"$agent_delete_chat_confirmation": "ข้อความในแชตนี้จะถูกลบอย่างถาวร รายงานปัญหาที่ส่งไปแล้วจะยังคงอยู่กับทีมของเรา"
+
+Invalid Address: ที่อยู่บัญชีไม่ถูกต้อง
+Domain Not Found: ไม่พบโดเมน
+Multisig Sending Disabled: ไม่ส่งจาก Multisig
+Insufficient Liquidity: สภาพคล่องไม่เพียงพอ
+Too Small Amount: จำนวนเงินน้อยเกินไป
+
+News: "ข่าว"
+$agent_news_new: "ใหม่"
+$agent_news_open_source: "เปิดแหล่งข่าว"
+$agent_news_sources: "แหล่งที่มา"
+$agent_news_unavailable: "ข่าวไม่พร้อมใช้งานในขณะนี้"
+$agent_news_read_more: "อ่านเพิ่มเติม"
+$agent_news_discuss: "พูดคุย"
+$agent_news_continue_discussion: "สนทนาต่อ"
+$agent_news_read_more_accessibility: "อ่านเพิ่มเติมเกี่ยวกับ %headline%"
+$agent_news_continue_discussion_accessibility: "สนทนาต่อเกี่ยวกับ %headline%"
+$agent_news_ask_placeholder: "สอบถามเกี่ยวกับข่าวนี้"
+$agent_news_quote_accessibility: "ข่าว MyPulse: %headline%"
+Explorer mode: โหมดสำรวจ
+Open a link to a wallet, transfer, token or collectible to see its details here.: เปิดลิงก์ของกระเป๋าสตางค์ การโอน โทเคน หรือของสะสม เพื่อดูรายละเอียดที่นี่
+
+Long: Long
+Short: Short
+Funding Rate: "อัตราฟันดิง"
+Max Leverage: "เลเวอเรจสูงสุด"
+24h Volume: "ปริมาณซื้อขาย 24 ชม."
+Open Interest: "มูลค่าสถานะคงค้าง"
+$perps_funding_rate_hint: "อัตราที่ใช้คำนวณการชำระเงินทุนระหว่างผู้ถือสถานะ Long และ Short เมื่ออัตราเป็นบวก ผู้ถือสถานะ Long จะจ่ายให้ผู้ถือสถานะ Short เมื่ออัตราเป็นลบ ผู้ถือสถานะ Short จะจ่ายให้ผู้ถือสถานะ Long"
+$perps_max_leverage_hint: "เลเวอเรจสูงสุดที่ใช้ได้ในตลาดนี้"
+$perps_volume_24h_hint: "มูลค่ารวมของการซื้อขายในตลาดฟิวเจอร์สนี้ในช่วง 24 ชั่วโมงที่ผ่านมา รวมทั้งการซื้อขายเพื่อเปิดและปิดสถานะ"
+$perps_open_interest_hint: "มูลค่ารวมของสัญญาที่ยังเปิดอยู่ในตลาดฟิวเจอร์สนี้ ต่างจากปริมาณซื้อขาย 24 ชั่วโมง เนื่องจากไม่รวมสถานะที่ปิดไปแล้ว"
+
+"Leverage": "เลเวอเรจ"
+"Position Size": "ขนาดสถานะ"
+"Liquidation Price": "ราคาบังคับปิดสถานะ"
+"Trading Fee": "ค่าธรรมเนียมการซื้อขาย"
+"Funding Payments": "การชำระค่าฟันดิง"
+"Swap Fee": "ค่าธรรมเนียมการแลกเปลี่ยน"
+"Review": "ตรวจสอบ"
+"$perps_order_long": "%asset% Long"
+"$perps_order_short": "%asset% Short"
+"$perps_trading_fee_hint": "ค่าธรรมเนียมสำหรับการเปิดสถานะนี้"
+"$perps_position_size_hint": "ขนาดสถานะ — มูลค่ารวมของสถานะเมื่อใช้เลเวอเรจ"
+"$perps_position_size_details_hint": "มูลค่ารวมของสถานะของคุณโดยคำนึงถึงเลเวอเรจ\n\nตัวอย่างเช่น หากคุณลงทุน $100 ด้วยเลเวอเรจ 5x ขนาดสถานะของคุณจะเป็น $500"
+"$perps_position_size_change_hint": "มูลค่ารวมของสถานะของคุณโดยคำนึงถึงเลเวอเรจ\nค่าที่แสดงคือขนาดสถานะก่อนและหลังการเปลี่ยนแปลง"
+"$perps_profit_hint": "กำไรจากการปิดสถานะบางส่วน\n\nตัวอย่างเช่น หากคุณปิดสถานะครึ่งหนึ่ง จะแสดงกำไรจากส่วนที่คุณปิด"
+"$perps_loss_hint": "ขาดทุนจากการปิดสถานะบางส่วน\n\nตัวอย่างเช่น หากคุณปิดสถานะครึ่งหนึ่ง จะแสดงขาดทุนจากส่วนที่คุณปิด"
+"$perps_closing_value_hint": "จำนวนเงินที่เหลือหลังจากสถานะของคุณถูกล้างพอร์ต จำนวนนี้อาจน้อยกว่าเงินที่ลงทุนหรือเป็นศูนย์ ขึ้นอยู่กับผลของการล้างพอร์ต"
+"$perps_fees_hint": "ค่าธรรมเนียมทั้งหมดที่เรียกเก็บสำหรับธุรกรรมนี้ อาจรวมค่าธรรมเนียมการซื้อขาย การแลกเปลี่ยน และเครือข่าย ขึ้นอยู่กับธุรกรรม"
+"$perps_liquidation_price_hint": "ราคาโดยประมาณที่สถานะของคุณอาจถูกปิดโดยอัตโนมัติ เนื่องจากมีเงินไม่เพียงพอที่จะคงสถานะไว้"
+"Max. Slippage": "ค่าความคลาดเคลื่อนสูงสุด"
+"$perps_max_slippage_hint": "ราคาซื้อขายอาจต่างจากราคาด้านบนได้มากเพียงใด หากราคาเปลี่ยนไปมากกว่านี้ คำสั่งจะไม่ถูกดำเนินการ"
+"$perps_slippage_receipt_hint": "ราคาซื้อขายต่างจาก %price% ซึ่งเป็นราคาที่คุณยืนยันไว้มากเพียงใด เครื่องหมายลบหมายถึงราคาที่แย่ลงสำหรับคุณ"
+"$perps_near_liquidation": "ราคา %asset% ใกล้ราคาบังคับปิดสถานะที่ %price% แล้ว หากราคาไปถึง สถานะจะถูกปิดโดยอัตโนมัติ และคุณอาจสูญเสียเงินที่ลงทุนไป"
+"$perps_leverage_disclaimer": "เลเวอเรจที่สูงขึ้นจะเพิ่มทั้งกำไรและขาดทุนที่อาจเกิดขึ้น แม้ราคาเปลี่ยนแปลงสวนทางกับสถานะของคุณเพียงเล็กน้อย ก็อาจทำให้สถานะถูกปิดโดยอัตโนมัติได้"
+
+"Open Position": "เปิดสถานะ"
+"$perps_asset_price": "ราคา %asset%"
+"$perps_leverage_direction": "%leverage%x %direction%"
+"$perps_liquidation_acknowledgment": "เมื่อยืนยัน ฉันเข้าใจว่าสถานะนี้อาจถูกบังคับปิด และฉันอาจสูญเสียเงินที่ลงทุนไป"
+
+"Position Opened": "เปิดสถานะแล้ว"
+"Fees": "ค่าธรรมเนียม"
+"Transfer ID": "รหัสการโอน"
+
+"Equity": "มูลค่าสุทธิ"
+"Profit and Loss": "กำไรและขาดทุน"
+"Invested": "เงินลงทุน"
+"Entry Price": "ราคาเข้า"
+"Edit Position": "แก้ไขสถานะ"
+"Close Position": "ปิดสถานะ"
+"PerpsEditPositionAction": "แก้ไขสถานะ"
+"PerpsClosePositionAction": "ปิดสถานะ"
+"$perps_invested_hint": "จำนวนเงินของคุณเองที่ใช้สำหรับสถานะนี้ ตัวอย่างเช่น หากคุณลงทุน $100 ด้วยเลเวอเรจ 5x จำนวนเงินที่ลงทุนคือ $100 และขนาดสถานะคือ $500"
+"$perps_entry_price_hint": "ราคาเฉลี่ยที่เปิดสถานะนี้"
+"$perps_funding_payments_hint": "การชำระเงินเป็นระยะระหว่างผู้ถือสถานะ Long และ Short คุณอาจต้องจ่ายหรือได้รับเงินทุนขณะที่สถานะยังเปิดอยู่ ขึ้นอยู่กับอัตราเงินทุน"
+
+"$perps_edit_long": "แก้ไข %asset% Long"
+"$perps_edit_short": "แก้ไข %asset% Short"
+"Current:": "ปัจจุบัน:"
+"You Pay or Receive": "คุณจ่ายหรือรับ"
+"Reset to Current Amount": "รีเซ็ตเป็นจำนวนปัจจุบัน"
+"Network Fee": "ค่าธรรมเนียมเครือข่าย"
+"$perps_network_fee_hint": "ค่าธรรมเนียมสำหรับการประมวลผลธุรกรรมนี้บนบล็อกเชน"
+"$perps_edit_liquidation_hint": "การบังคับปิดสถานะ — ราคาที่สถานะของคุณจะถูกปิดโดยอัตโนมัติ"
+
+"Increase Position": "เพิ่มสถานะ"
+"Reduce Position": "ลดสถานะ"
+"Current Value": "มูลค่าปัจจุบัน"
+"Closing Value": "มูลค่าเมื่อปิด"
+"Entry / Exit Price": "ราคาเข้า / ออก"
+"Time in Position": "ระยะเวลาถือ"
+"Entry / Liquidation Price": "ราคาเข้า / บังคับปิด"
+"You Paid": "คุณจ่ายแล้ว"
+"You Received": "คุณได้รับแล้ว"
+"Position Increased": "เพิ่มสถานะแล้ว"
+"Position Reduced": "ลดสถานะแล้ว"
+"Position Closed": "ปิดสถานะแล้ว"
+"Position Liquidated": "ถูกบังคับปิดสถานะแล้ว"
+"Profit": "กำไร"
+"Loss": "ขาดทุน"
+"$perps_current_value_hint": "มูลค่าปัจจุบันของจำนวนเงินที่ลงทุน รวมกำไรหรือขาดทุนของสถานะ"
+"$perps_price_when_opened": "ราคา %asset% เมื่อเปิด"
+"$perps_price_now": "ราคา %asset% ตอนนี้"
+"$perps_held": "ระยะเวลาถือ: %duration%"
+"$perps_liquidated_title": "สถานะถูกปิดโดยอัตโนมัติ"
+"$perps_liquidated_message": "ราคาตลาดแตะราคาบังคับปิดสถานะ ทำให้เกิดการขาดทุน"
+
+"Open Positions": "สถานะที่เปิดอยู่"
+"My Positions": "สถานะของฉัน"
+"Show All Positions": "แสดงทุกสถานะ"
+"Futures": "ฟิวเจอร์ส"
+"Futures Market": "ตลาดฟิวเจอร์ส"
+"Liquidation Risk": "ความเสี่ยงถูกบังคับปิด"
+"Refresh": "รีเฟรช"
+"More Actions": "การดำเนินการเพิ่มเติม"
+"$perps_no_positions": "ยังไม่มีสถานะที่เปิดอยู่ สำรวจตลาดฟิวเจอร์สเพื่อเริ่มต้น"
+"$perps_explore_market": "ซื้อขายคริปโตและสินทรัพย์ในโลกจริง"
+"PerpsExploreAgentDescription": "ผู้ช่วย AI ของคุณ"
+"$perps_explore_futures": "เปิดสถานะ Short และ Long"
+"$perps_explore_apps": "สำรวจอินเทอร์เน็ตแบบกระจายศูนย์"
+
+"PerpsQuoteExpired": "ราคาหรือสถานะของคุณเปลี่ยนไป กลับไปตรวจสอบคำสั่งอีกครั้ง"
+"PerpsReviewChanged": "คำสั่งเปลี่ยนไป กลับไปตรวจสอบอีกครั้ง"
+"PerpsInsufficientUsdc": "USDC บน Arbitrum ไม่เพียงพอเมื่อรวมค่าธรรมเนียมบริดจ์"
+"EvmUserOperationMismatch": "การชำระค่าแก๊สไม่ตรงกับธุรกรรมนี้"
+"EvmGaslessFeeAboveLimit": "ค่าธรรมเนียมเครือข่ายสูงเกินไปที่จะชำระด้วยโทเคนนี้ในขณะนี้ โปรดลองอีกครั้งในภายหลัง"
+"EvmUserOperationPending": "ส่งธุรกรรมแล้ว แต่ยังไม่ทราบผลลัพธ์ อย่าส่งซ้ำ โปรดตรวจสอบประวัติในอีกไม่กี่นาที"
+"PerpsInsufficientBalance": "USDC ในยอดคงเหลือฟิวเจอร์สของคุณไม่เพียงพอเมื่อรวมค่าธรรมเนียมการซื้อขาย"
+"PerpsInsufficientDeposit": "โทเค็นนี้ไม่พอสำหรับฝาก"
+"PerpsMarketNeedsUnifiedAccount": "ไม่สามารถเติมเงินตลาดนี้จากกระเป๋าเงินของคุณด้วยประเภทบัญชี Hyperliquid ปัจจุบันได้"
+"PerpsRequiresMultichainWallet": "สลับไปใช้กระเป๋าเงินแบบหลายเชนหรือสร้างใหม่เพื่อเริ่มซื้อขาย"
+"$perps_wallet_multichain_needed": "ต้องใช้กระเป๋าเงินแบบหลายเชน"
+"$perps_wallet_multichain_message": "สลับกระเป๋าเงินหรือสร้างใหม่"
+"$perps_wallet_view_only": "กระเป๋าแบบดูข้อมูลเท่านั้น"
+"$perps_wallet_switch": "สลับ"
+"PerpsSwitchesToUnifiedAccount": "คำสั่งนี้จะเปลี่ยนบัญชี Hyperliquid ของคุณเป็น Unified ด้วย เพื่อให้ยอดคงเหลือ USDC เดียวครอบคลุมทุกตลาด"
+"PerpsAmountTooSmall": "จำนวนนี้ต่ำกว่าขั้นต่ำของตลาด"
+"$perps_minimum_amount": "จำนวนเงินขั้นต่ำ: %amount% %symbol%"
+"$perps_minimum_reduction": "ลดจำนวนเงินลงมากกว่า %amount% USDC เพื่อให้ครอบคลุมค่าธรรมเนียมบริดจ์"
+"$perps_required_balance": "ต้องใช้ %required% USDC รวมค่าธรรมเนียมแล้ว ยอดคงเหลือฟิวเจอร์สที่ใช้ได้: %available% USDC"
+"$perps_available_balance": "ยอดคงเหลือฟิวเจอร์สที่ใช้ได้: %available% USDC ลดจำนวนลงเพื่อเผื่อค่าธรรมเนียมการซื้อขาย"
+"$perps_required_deposit": "ต้องใช้: %required% %symbol% ยอดที่ใช้ได้: %available% %symbol%"
+"$perps_available_deposit": "ยอดที่ใช้ได้: %available% %symbol%"
+"PerpsUnchanged": "ใส่จำนวนอื่นเพื่อเปลี่ยนแปลงสถานะ"
+"PerpsPositionChanged": "สถานะนี้เปลี่ยนไป รีเฟรชแล้วลองอีกครั้ง"
+"PerpsPositionExists": "คุณมีสถานะในตลาดนี้อยู่แล้ว ให้แก้ไขสถานะเดิม"
+"PerpsOperationPending": "ยังมีการดำเนินการที่รออยู่ ตรวจสอบสถานะก่อนซื้อขายอีกครั้ง"
+"PerpsUnsupportedAccount": "การซื้อขายฟิวเจอร์สต้องใช้กระเป๋าซอฟต์แวร์ที่มีที่อยู่บนเครือข่ายหลัก Arbitrum"
+"PerpsTradingUnavailable": "ยังไม่สามารถซื้อขายในตลาดนี้ได้"
+"PerpsInvalidLeverage": "เลือกเลเวอเรจที่ตลาดนี้รองรับ"
+"PerpsInvalidAmount": "ใส่จำนวนที่ถูกต้อง"
+"PerpsChangeLeverage": "เปลี่ยนเลเวอเรจ"
+"PerpsChangeLeverageSeparately": "เปลี่ยนเลเวอเรจแยกจากจำนวนของสถานะ"
+"PerpsUnavailable": "ฟิวเจอร์สไม่พร้อมใช้งาน โปรดลองอีกครั้งภายหลัง"
+"PerpsIncompleteData": "โหลดบางสถานะไม่ได้ รีเฟรชเพื่อดูยอดคงเหลือทั้งหมด"
+"PerpsFeesAtExecution": "ค่าธรรมเนียมจะสรุปเมื่อดำเนินการ"
+"PerpsWithdrawalPending": "สถานะได้รับการอัปเดตแล้ว แต่การถอน USDC ยังไม่เสร็จ อย่าส่งคำสั่งซ้ำ"
+"PerpsOperationStatus": "สถานะคำสั่ง"
+"PerpsExecutionUnknown": "ยังไม่ได้ยืนยันผล ตรวจสอบสถานะและการโอนก่อนดำเนินการอย่างอื่น"
+"PerpsProcessing": "กำลังประมวลผลคำสั่ง การโอนผ่านบริดจ์และการชำระบัญชีอาจใช้เวลาหลายนาที"
+"PerpsCompleted": "คำสั่งเสร็จสมบูรณ์"
+"PerpsReconciled": "รีเฟรชบัญชีแล้ว รายละเอียดการซื้อขายจะปรากฏเมื่อมีบันทึกการดำเนินการ"
+
+PerpsWithdrawReleased: "ถอนเงินที่ปลดล็อกแล้ว"
+"PerpsWithdrawDescription": "โอน USDC ที่ใช้ได้จากยอดคงเหลือฟิวเจอร์สไปยังกระเป๋าเงินนี้บน Arbitrum มีค่าธรรมเนียมการโอนต่อ 0.20 USDC"
+PerpsPartialFill: "คำสั่งสำเร็จบางส่วน จำนวนที่ดำเนินการแล้วแสดงด้านล่าง ตรวจสอบสถานะปัจจุบันก่อนส่งคำสั่งใหม่"
+
+Receiver %blockchain% Address: ที่อยู่ %blockchain% ของผู้รับ
+
+
+Save to Photos: บันทึกไปยังรูปภาพ
+Image Saved: บันทึกรูปภาพแล้ว
+Allow access to Photos in Settings to save NFT images.: อนุญาตให้เข้าถึงรูปภาพในการตั้งค่าเพื่อบันทึกรูปภาพ NFT
+Could not save the image. Please try again.: ไม่สามารถบันทึกรูปภาพได้ โปรดลองอีกครั้ง
+
+"$perps_activity_opened": "เปิด %asset%"
+"$perps_activity_increased": "เพิ่ม %asset%"
+"$perps_activity_reduced": "ลด %asset%"
+"$perps_activity_closed": "ปิด %asset%"
+"$perps_activity_liquidated": "บังคับปิด %asset%"
+"$perps_activity_opening": "กำลังเปิด %asset%"
+"$perps_activity_increasing": "กำลังเพิ่ม %asset%"
+"$perps_activity_reducing": "กำลังลด %asset%"
+"$perps_activity_closing": "กำลังปิด %asset%"
+"$perps_activity_open_action": "เปิด %asset%"
+"$perps_activity_increase_action": "เพิ่ม %asset%"
+"$perps_activity_reduce_action": "ลด %asset%"
+"$perps_activity_close_action": "ปิด %asset%"
+
+"PerpsInsufficientGas": "ETH บน Arbitrum ไม่เพียงพอสำหรับค่าธรรมเนียมเครือข่าย USDC สำหรับสถานะแยกจากค่าธรรมเนียมนี้"
+"PerpsFundingMissingTitle": "ไม่มี USDC หรือ ETH บน Arbitrum"
+"$perps_funding_missing": "รับอย่างน้อย %minUSDC% USDC และ %feeETH% ETH สำหรับค่าธรรมเนียม"
+"$perps_funding_usdc": "คุณต้องมีอย่างน้อย %minUSDC% USDC บน Arbitrum เพื่อเปิดสถานะ"
+"$perps_funding_usdc_increase": "คุณต้องมีอย่างน้อย %minUSDC% USDC บน Arbitrum เพื่อเพิ่มสถานะนี้"
+"PerpsFundingGasTitle": "ETH ไม่เพียงพอสำหรับค่าธรรมเนียม"
+"$perps_funding_gas": "ค่าธรรมเนียมบน Arbitrum ชำระด้วย ETH รับ %feeETH% ETH (%feeFiat%)"
+"Not Enough Funds": "เงินไม่เพียงพอ"
+"Unsupported Token": "ไม่รองรับโทเคนนี้"
+"PerpsReviewUpdated": "ราคาได้รับการอัปเดตแล้ว ตรวจสอบคำสั่งอีกครั้งก่อนยืนยัน"
+"PerpsOrderTooSmall": "มูลค่าคำสั่งขั้นต่ำคือ 10 ดอลลาร์สหรัฐ"
+"PerpsOrderNotFilled": "ไม่สามารถดำเนินการคำสั่งตามราคาที่ตรวจสอบได้ รีเฟรชแล้วลองอีกครั้ง"
+"PerpsInsufficientMargin": "หลักประกันไม่เพียงพอสำหรับคำสั่งนี้ รีเฟรชสถานะและปรับจำนวน"
+"PerpsOrderRejected": "ตลาดซื้อขายปฏิเสธคำสั่งนี้ รีเฟรชสถานะและตรวจสอบคำสั่งอีกครั้ง"
+"Order": "คำสั่ง"
+"Order ID": "รหัสคำสั่ง"
+"Date": "วันที่"
+"PerpsAllowNewOrders": "อนุญาตคำสั่งใหม่"
+"PerpsAcknowledgeUnknown": "คำสั่งเดิมอาจยังดำเนินการสำเร็จได้ ตรวจสอบสถานะและการโอนก่อน การอนุญาตคำสั่งใหม่ไม่ได้ยกเลิกคำสั่งเดิม"
+"$perps_market_title": "ฟิวเจอร์ส %asset%"
+"Recent Market Activity": "กิจกรรมตลาดล่าสุด"
+"Trade Size": "ขนาดการซื้อขาย"
+"PerpsExchangeFee": "ค่าธรรมเนียมตลาดซื้อขาย"
+"PerpsServiceFee": "ค่าธรรมเนียมกระเป๋า"
+"PerpsBridgeFee": "ค่าธรรมเนียมบริดจ์"
+"PerpsFirstWithdrawalFee": "ค่าธรรมเนียมการถอนครั้งแรก"
+"PerpsTotalFees": "ค่าธรรมเนียม USDC รวม"
+"PerpsFeeEstimateHint": "ค่าธรรมเนียมเป็นค่าประมาณและอาจเปลี่ยนเมื่อดำเนินการ ค่าธรรมเนียมเครือข่าย Arbitrum จ่ายแยกเป็น ETH"
+"PerpsUnallocatedCollateral": "หลักประกันที่ยังไม่ได้จัดสรร"
+"PerpsReviewPositionSizeHint": "มูลค่ารวมของสถานะของคุณโดยคำนึงถึงเลเวอเรจ\n\nตัวอย่างเช่น หากคุณลงทุน %collateral% ด้วยเลเวอเรจ %leverage%x ขนาดสถานะของคุณจะเป็น %position_size%\n\nขนาดสุดท้ายอาจแตกต่างเล็กน้อย: ตลาดจะปัดเศษขนาดและดำเนินการคำสั่งที่ราคาปัจจุบัน"
+"PerpsPositionSizeEstimateHint": "ขนาดโพซิชันเป็นค่าประมาณ ตลาดจะปัดเศษขนาดคำสั่งซื้อขาย ขนาดโพซิชันสุดท้ายจึงอาจแตกต่างกัน"
+"PerpsUnallocatedCollateralHint": "การปัดเศษตามขนาดการซื้อขายของตลาดอาจทำให้ USDC บางส่วนอยู่นอกสถานะ เงินนี้ยังอยู่ในบัญชีฟิวเจอร์สของคุณและไม่ใช่ค่าธรรมเนียม"
+"PerpsOnboardingTitle": "ฟิวเจอร์ส\nใน %app_name%!"
+"PerpsOnboardingDescription": "เปิด Long หรือ Short ได้ในไม่กี่แตะ"
+"PerpsOnboardingOpen": "ดูวิธีการทำงาน"
+"PerpsStoryIntroTitle": "รู้จักกับเพอร์เพทชวลฟิวเจอร์ส"
+"PerpsStoryIntroBody": "เปิดสถานะได้ทั้งเมื่อคาดว่าราคาสินทรัพย์จะขึ้นหรือลง"
+"PerpsStoryLongTitle": "คาดว่าราคาจะขึ้น? เปิด Long"
+"PerpsStoryLongBody": "เมื่อราคาขึ้น คุณได้กำไร เมื่อราคาลง คุณขาดทุน"
+"PerpsStoryShortTitle": "คาดว่าราคาจะลง? เปิด Short"
+"PerpsStoryShortBody": "เมื่อราคาลง คุณได้กำไร เมื่อราคาขึ้น คุณขาดทุน"
+"PerpsStoryLeverageTitle": "เลเวอเรจขยายผลลัพธ์"
+"PerpsStoryLeverageBody": "มาร์จินคือเงินของคุณในสถานะ เมื่อใช้เลเวอเรจ 5× เงิน $10 จะควบคุมสถานะมูลค่า $50 — กำไรและขาดทุนจะเพิ่มเป็น 5 เท่าด้วย"
+"PerpsStoryLiquidationTitle": "สถานะของคุณอาจถูกปิดอัตโนมัติ"
+"PerpsStoryLiquidationBody": "นี่คือการบังคับปิดสถานะ: หากขาดทุนจนเหลือมาร์จินไม่เพียงพอ สถานะของคุณอาจถูกปิด โปรดติดตามราคาบังคับปิดสถานะ"
+"PerpsStoryFundingTitle": "ฟันดิงคือการชำระเงินระหว่างผู้เทรด"
+"PerpsStoryFundingBody": "เมื่ออัตราฟันดิงเป็นบวก ผู้ถือสถานะ Long จ่ายให้ผู้ถือสถานะ Short เมื่อเป็นลบ ผู้ถือสถานะ Short จ่ายให้ผู้ถือสถานะ Long"
+"PerpsStoryStart": "เริ่ม"
+
+"Withdrawal": "ถอน"
+"Transfer": "โอน"
+"From": "จาก"
+"To": "ไปยัง"
+
+Delete Chat: ลบแชต
+Unread: ยังไม่ได้อ่าน
+$agent_connection_lost: การเชื่อมต่อผู้ช่วยถูกขัดจังหวะ
+$agent_daily_limit_reached: ถึงขีดจำกัดรายวันของผู้ช่วยแล้ว
+$media_viewer_date_at_time: "%date% เวลา %time%"
+Picture: รูปภาพ
+
+Add to Reading List: เพิ่มไปยังรายการอ่าน
+
+$enclave_data_missing_title: ไม่พบข้อมูลกระเป๋าเงิน
+$enclave_data_missing_message: |
+  นี่ไม่ใช่ปัญหาเรื่องรหัสผ่าน ข้อมูลที่แอปเก็บไว้ในอุปกรณ์นี้เพื่อตรวจสอบรหัสผ่านและเปิดกระเป๋าเงินของคุณหายไป จึงไม่มีรหัสผ่านใดปลดล็อกได้ที่นี่
+
+  อย่าติดตั้งแอปใหม่และอย่าล้างข้อมูลของแอปในการตั้งค่าระบบ ส่งออกบันทึกด้วยปุ่มด้านล่างแล้วส่งให้ %support_link% บันทึกนี้ช่วยให้เราเห็นว่าเกิดอะไรขึ้นบนอุปกรณ์นี้
+
+  หากคุณมีคำลับของกระเป๋าเงิน คุณสามารถออกจากกระเป๋าทั้งหมดแล้วนำเข้าใหม่อีกครั้ง
+
+Install the TON App on your Ledger and try again.: ติดตั้งแอป TON บน Ledger ของคุณ แล้วลองอีกครั้ง.
+Liked: ถูกใจแล้ว
+Disliked: ไม่ถูกใจแล้ว
+$agent_feedback_liked_toast: "ผู้ช่วยจะตอบแบบนี้มากขึ้น"
+$agent_feedback_disliked_toast: "เราจะตรวจสอบเรื่องนี้เพื่อช่วยปรับปรุงผู้ช่วย"
+$agent_message_copied: คัดลอกข้อความแล้ว
+$agent_copied: "คัดลอกแล้ว"
+$agent_news_empty: "ยังไม่มีข่าว"
+$agent_chats_unavailable: "ไม่สามารถโหลดแชตได้"
+
+"PerpsAvailable": "พร้อมใช้"
+"PerpsWithdraw": "ถอน"
+"PerpsBalanceWithdrawalTitle": "ถอนเข้ากระเป๋า"
+"PerpsWithdrawalFromHyperliquid": "จาก Hyperliquid"
+"PerpsWithdrawalToWallet": "ไปยังกระเป๋า Arbitrum"
+"PerpsWithdrawalDestinationWallet": "ไปยังกระเป๋า"
+"PerpsWithdrawalComplete": "ถอนเสร็จสมบูรณ์"
+"PerpsWithdrawalInWallet": "%amount% อยู่ในกระเป๋าของคุณบน Arbitrum แล้ว"
+"PerpsBalanceWithdrawalNote": "USDC จะเข้ากระเป๋า Arbitrum ของคุณภายในไม่กี่นาที 0.03 USDC จะอยู่บน Hyperliquid เพื่อเป็นค่าแก๊สของการถอน"
+"PerpsBalanceWithdrawalUpdated": "ยอดคงเหลือฟิวเจอร์สของคุณเปลี่ยนแปลงแล้ว ตรวจสอบจำนวนก่อนยืนยัน"
+"PerpsWithdrawalStatus": "สถานะการถอน"
+"PerpsWithdrawalCompleted": "ส่งคำขอถอนแล้ว"
+"PerpsWithdrawalOnItsWay": "USDC กำลังเดินทางไปยังกระเป๋า Arbitrum ของคุณ อาจใช้เวลาสักครู่"
+"PerpsWithdrawalProcessing": "กำลังประมวลผลการถอน การโอนผ่านบริดจ์อาจใช้เวลาสักครู่"
+"PerpsWithdrawalUnknown": "ยังไม่ยืนยันผล ตรวจสอบยอดคงเหลือฟิวเจอร์สและกระเป๋าเงินของคุณก่อนดำเนินการต่อ"
+"PerpsAcknowledgeWithdrawalUnknown": "การถอนยังอาจสำเร็จได้ ตรวจสอบยอดคงเหลือฟิวเจอร์สและกระเป๋าเงินก่อน การอนุญาตให้ส่งคำสั่งใหม่จะไม่ยกเลิกการถอน"
+"PerpsNothingToWithdraw": "ขณะนี้ไม่มียอดคงเหลือฟิวเจอร์สให้ถอน"
+"PerpsWithdrawalRejected": "Hyperliquid ปฏิเสธการถอนนี้ USDC ของคุณยังอยู่ในยอดคงเหลือฟิวเจอร์ส"
+"PerpsWithdrawalLeftOnBalance": "เงินของคุณยังอยู่ในยอดคงเหลือฟิวเจอร์ส"
+"View your assets and activity": "ดูสินทรัพย์และกิจกรรมของคุณ"
+"Ask AI and follow the news": "ถาม AI และติดตามข่าวสาร"
+$underlying_stock: 'หุ้น %symbol%'
+$agent_support_requested: "เจ้าหน้าที่จะตอบกลับภายในไม่กี่นาที"
+$agent_support_operator_joined: "ฝ่ายสนับสนุนเข้าร่วมแชตแล้ว: %name%"
+$agent_support_closed_operator: "คำขอของคุณถูกปิดแล้ว"
+$agent_support_closed_inactivity: "คำขอถูกปิดหลังจากไม่มีการตอบกลับเป็นเวลา 48 ชั่วโมง จากนี้ผู้ช่วยจะเป็นผู้ตอบ"
+$agent_support_waiting: "กำลังรอเจ้าหน้าที่"
+$agent_support_label: "ฝ่ายสนับสนุน"
+$agent_support_placeholder: "ข้อความ"
+"PerpsStoryFinaleTitle": "พร้อมลองเทรดฟิวเจอร์สหรือยัง?"
+"PerpsStoryFinaleBody": "เลือกตลาด เปิดสถานะ และติดตามได้โดยตรงใน %app_name%!"
+"PerpsStoryViewMarkets": "ดูตลาด"
+Unlink Wallet: ยกเลิกการเชื่อมโยงกระเป๋าเงิน
+Confirm Unlinking: ยืนยันการยกเลิกการเชื่อมโยง
+Domain Unlinked: ยกเลิกการเชื่อมโยงโดเมนเรียบร้อยแล้ว
+Drag here to add to the toolbar: ลากมาที่นี่เพื่อเพิ่มลงในแถบเครื่องมือ
+Switch Wallet: สลับวอลเล็ต
+"Awaiting Resolution": "รอผลการตัดสิน"
+"shares": "หุ้น"
+"Minimum": "ขั้นต่ำ"
+"End Date": "วันที่สิ้นสุด"
+"Options": "ตัวเลือก"
+"Closed": "ปิดแล้ว"
+$toolbar_settings_hint: แตะปุ่มเพื่อวาง หรือแตะ − เพื่อนำออก ลากปุ่มเพื่อวางไว้ที่ใดก็ได้
+$toolbar_full_title: แถบเครื่องมือเต็มแล้ว
+$toolbar_full_hint: นำปุ่มออกหนึ่งปุ่มเพื่อเพิ่มปุ่มใหม่
+$send_only_chain_and_token: ส่งเฉพาะ %symbol%, %tokenSymbol% หรือสินทรัพย์อื่นบน %chain% ไปยังที่อยู่นี้ การส่งโทเคนอื่นจะทำให้สูญหาย
+$agent_digest_unavailable: "สรุปนี้ไม่พร้อมใช้งานอีกต่อไป"
+$agent_digest_title: "ข่าวเด่นประจำวัน"
+$agent_digest_discussion_title: "ข่าววันที่ %date%"
+$agent_digest_meta:
+  otherValue: "%count% ข่าว"
+$agent_digest_more:
+  otherValue: "และอีก %count% ข่าว — อยู่ด้านบนในฟีด"
+$agent_digest_more_count:
+  otherValue: "และอีก %count% ข่าว"
+$agent_digest_time: "เวลาสรุปข่าว"
+$agent_digest_time_hint: "สรุปข่าวจะแสดงในฟีดของคุณเวลานี้ แม้ปิดการแจ้งเตือนไว้"
+$agent_digest_notifications_off: "ปิด"
+$agent_digest_notifications_daily: "สรุปข่าวรายวัน"
+$agent_digest_notifications_daily_hint: "การแจ้งเตือนเดียวเวลา %time% พร้อมข่าวเด่นของวัน"
+$agent_digest_notifications_every: "ทุกข่าว"
+$agent_dictation_microphone_denied_device: "อนุญาตให้เข้าถึงไมโครโฟนในการตั้งค่าอุปกรณ์เพื่อพูดเพื่อพิมพ์"
+"$perps_funding_usdc_fees": "คุณต้องมีอย่างน้อย %minUSDC% USDC บน Arbitrum เพื่อเปิดสถานะ: %amount% USDC และค่าธรรมเนียม %fees% USDC"
+"$perps_funding_usdc_increase_fees": "คุณต้องมีอย่างน้อย %minUSDC% USDC บน Arbitrum เพื่อเพิ่มสถานะนี้: %amount% USDC และค่าธรรมเนียม %fees% USDC"
+"PerpsOrderNotPlaced": "ไม่ได้ส่งคำสั่งซื้อขาย USDC ที่โอนไปสำหรับคำสั่งนี้ยังอยู่ในยอดคงเหลือ Hyperliquid"
+$agent_feedback_support_liked_toast: "ขอบคุณ! คะแนนของคุณจะถูกส่งไปยังทีมสนับสนุน"
+$agent_feedback_support_disliked_toast: "ทีมสนับสนุนจะตรวจสอบคำตอบนี้"
+$agent_support_contact: "ติดต่อฝ่ายสนับสนุน"
+$agent_support_confirm_title: "เรียกเจ้าหน้าที่หรือไม่?"
+$agent_support_confirm_text: "เจ้าหน้าที่ฝ่ายสนับสนุนจะเห็นแชตนี้ ที่อยู่กระเป๋าเงินของคุณ เวอร์ชันของแอป และรหัสข้อผิดพลาดล่าสุดของแอป และจะตอบกลับในแชตนี้ โมเดล AI ช่วยสรุปและแปลบทสนทนาให้เจ้าหน้าที่"
+$agent_support_confirm_text_no_wallet: "เจ้าหน้าที่ฝ่ายสนับสนุนจะเห็นแชตนี้ เวอร์ชันของแอป และรหัสข้อผิดพลาดล่าสุดของแอป และจะตอบกลับในแชตนี้ โมเดล AI ช่วยสรุปและแปลบทสนทนาให้เจ้าหน้าที่"
+$agent_support_confirm_action: "เรียก"
+$agent_support_rate_limited: "วันนี้คุณติดต่อฝ่ายสนับสนุนบ่อยเกินไป โปรดลองอีกครั้งพรุ่งนี้ หรือส่งข้อความถึง @mysupport ทาง Telegram"
+$agent_news_digests_empty: "ยังไม่มีสรุปข่าว"
+$agent_news_view_digests: "สรุปข่าว"
+$swap_one_to_one: อัตราแลกเปลี่ยนที่ดีกว่า (1:1) ใช้ได้ตั้งแต่ %value% ขึ้นไป
+$swap_better_rate_minimum: "อัตราแลกเปลี่ยนที่ดีกว่าเริ่มต้นที่ %value%"
+$agent_daily_limit_resets_at: "ถึงขีดจำกัดรายวันของผู้ช่วยแล้ว จะรีเซ็ตเวลา %time%"
+$biometric_recovery_title: "ตั้งค่าชีวมิติอีกครั้ง"
+$biometric_recovery_passcode: "การตั้งค่าชีวมิติของคุณอาจเปลี่ยนไป ป้อนรหัสผ่านกระเป๋าเงินเพื่อดำเนินการต่อ"
+$biometric_recovery_offer: "ยืนยันรหัสผ่านแล้ว ต้องการตั้งค่าชีวมิติอีกครั้งหรือไม่"
+$biometric_recovery_enable: "เปิดใช้ชีวมิติ"
+$biometric_recovery_failed: "ไม่สามารถตั้งค่าชีวมิติได้ คุณสามารถลองอีกครั้งได้ที่ การตั้งค่า > ความปลอดภัย"
+"$perps_leverage_value": "เลเวอเรจ %value%"
+"$perps_edit_action": "แก้ไข"
+"PerpsRequiresOwnWallet": "สลับไปใช้กระเป๋าเงินของคุณหรือสร้างใหม่เพื่อเริ่มซื้อขาย"
+$system_update_banner_title: "ถึงเวลาอัปเดต %os% แล้ว"
+$system_update_banner_description: "อัปเดตระบบเพื่อช่วยปกป้องกระเป๋าเงินของคุณ"
+$system_update_title: "อัปเดต %os%"
+$system_update_description: "ความปลอดภัยของกระเป๋าเงินขึ้นอยู่กับอุปกรณ์ของคุณ Apple แก้ไขช่องโหว่ของระบบผ่านการอัปเดต หากยังไม่ได้ติดตั้ง อุปกรณ์จะยังเสี่ยงต่อช่องโหว่ที่เป็นที่รู้จัก"
+$system_update_steps_description: "ในแอปการตั้งค่า ไปที่ ทั่วไป → รายการอัปเดตซอฟต์แวร์"
+$system_update_macos_steps_description: "ในการตั้งค่าระบบ ไปที่ ทั่วไป → รายการอัปเดตซอฟต์แวร์"
+$system_update_how_update: "อัปเดตอย่างไร?"
+$system_update_wallet_safe: "จะปกป้องกระเป๋าเงินของฉันได้อย่างไร?"
+$system_update_update_now: "อัปเดตตอนนี้"
+$system_update_recent_attacks: "เรียนรู้เกี่ยวกับการโจมตี iPhone ล่าสุด"
+$agent_support_contact_message: "ติดต่อฝ่ายสนับสนุน"
+$agent_support_chat_title: "ฝ่ายสนับสนุน"
+"Lost access to Telegram?": "เข้าใช้ Telegram ไม่ได้ใช่ไหม?"
+"Remove 2FA": "นำ 2FA ออก"
+"Your recovery phrase can remove Telegram confirmation. It takes 14 days.": "วลีกู้คืนของคุณใช้ยกเลิกการยืนยันผ่าน Telegram ได้ โดยใช้เวลา 14 วัน"
+"The 14-day wait is fixed by the blockchain.": "บล็อกเชนกำหนดระยะเวลารอไว้ที่ 14 วัน"
+"Sending is paused while you wait.": "การส่งจะถูกระงับระหว่างรอ"
+"Progress lives on the blockchain. Come back on any device.": "สถานะถูกบันทึกไว้บนบล็อกเชน คุณจึงดำเนินการต่อจากอุปกรณ์ใดก็ได้"
+"Start Removal": "เริ่มนำออก"
+"Removal Started": "เริ่มการนำออกแล้ว"
+"Nothing is needed from you until the wait is over.": "คุณไม่จำเป็นต้องทำอะไรจนกว่าจะสิ้นสุดระยะเวลารอ"
+"Ready": "พร้อม"
+"Ready to Finish": "พร้อมดำเนินการให้เสร็จ"
+"The 14-day wait is over. Confirm once more and Telegram confirmation is gone.": "ครบระยะเวลารอ 14 วันแล้ว ยืนยันอีกครั้งเพื่อยกเลิกการยืนยันผ่าน Telegram"
+"Request sent": "ส่งคำขอแล้ว"
+"Funds stay locked for 14 days": "เงินจะถูกล็อกไว้ 14 วัน"
+"Unlocks %date%": "ปลดล็อกวันที่ %date%"
+"The wait is over": "สิ้นสุดระยะเวลารอแล้ว"
+"%time% left": "เหลือเวลา %time%"
+"Less than a minute": "น้อยกว่าหนึ่งนาที"
+"Come back and confirm": "กลับมาแล้วยืนยัน"
+"Removal is not automatic - you finish it here": "การนำออกไม่ได้เสร็จสิ้นโดยอัตโนมัติ คุณต้องดำเนินการให้เสร็จที่นี่"
+"Finish Removal": "ดำเนินการนำออกให้เสร็จ"
+"Stop Removal, Keep 2FA": "หยุดและคง 2FA ไว้"
+"Removal Stopped": "หยุดการนำออกแล้ว"
+"Telegram confirmation stays on, and sending works again.": "การยืนยันผ่าน Telegram ยังคงเปิดอยู่ และส่งเงินได้อีกครั้ง"
+"You can start the removal over on %date%.": "คุณสามารถเริ่มการนำออกใหม่ได้ในวันที่ %date%"
+"Did not start this removal? Someone else has your recovery phrase - move your funds to a wallet with a new one.": "คุณไม่ได้เริ่มการนำออกนี้ใช่ไหม? มีคนอื่นรู้วลีกู้คืนของคุณ ให้ย้ายเงินไปยังกระเป๋าที่มีวลีกู้คืนใหม่"
+"Create a New Wallet": "สร้างกระเป๋าใหม่"
+"2FA Removed": "นำ 2FA ออกแล้ว"
+"Your wallet works with the passcode and recovery phrase again.": "กระเป๋าของคุณกลับมาใช้งานด้วยรหัสปลดล็อกและวลีกู้คืนได้อีกครั้ง"
+"Transfers, swaps and staking work as usual.": "การโอน การแลกเปลี่ยน และการสเตกใช้งานได้ตามปกติ"
+"You can connect Telegram again at any time from Security settings.": "คุณสามารถเชื่อมต่อ Telegram อีกครั้งได้ทุกเมื่อในการตั้งค่าความปลอดภัย"
+"Continuing starts the 14-day wait.": "เมื่อดำเนินการต่อ จะเริ่มระยะเวลารอ 14 วัน"
+"Continuing unlinks your Telegram account and ends the second factor.": "เมื่อดำเนินการต่อ จะยกเลิกการเชื่อมต่อบัญชี Telegram และนำปัจจัยยืนยันตัวตนที่สองออก"
+"Continuing stops the countdown. Starting over becomes available in 24 hours.": "เมื่อดำเนินการต่อ จะหยุดการนับถอยหลัง คุณจะเริ่มใหม่ได้ในอีก 24 ชั่วโมง"
+"Stop Removal": "หยุดการนำออก"
+"More Info": "ข้อมูลเพิ่มเติม"
+"Back to Wallet": "กลับไปที่กระเป๋า"
+"Someone started removing your 2FA": "มีคนเริ่มนำ 2FA ของคุณออก"
+"2FA Removal in Progress": "กำลังนำ 2FA ออก"
+"2FA Removal Almost Ready": "การนำ 2FA ออกใกล้พร้อมแล้ว"
+"Completes %date%. Nothing is needed from you until then.": "สิ้นสุดวันที่ %date% คุณไม่จำเป็นต้องทำอะไรจนกว่าจะถึงตอนนั้น"
+"The 14-day wait is over - finish it to unlink Telegram.": "ครบระยะเวลารอ 14 วันแล้ว ดำเนินการให้เสร็จเพื่อยกเลิกการเชื่อมต่อ Telegram"
+"Completes %date%. If this was not you, your recovery phrase is compromised - stop it now and move your funds to a new wallet.": "สิ้นสุดวันที่ %date% หากคุณไม่ได้เป็นผู้เริ่ม แสดงว่าวลีกู้คืนของคุณถูกเปิดเผย ให้หยุดการนำออกแล้วย้ายเงินไปยังกระเป๋าใหม่"
+"The wait is over and it can be finished at any moment. If this was not you, stop it now and move your funds to a new wallet.": "สิ้นสุดระยะเวลารอแล้ว และการนำออกสามารถดำเนินการให้เสร็จได้ทุกเมื่อ หากคุณไม่ได้เป็นผู้เริ่ม ให้หยุดทันทีแล้วย้ายเงินไปยังกระเป๋าใหม่"
+"$mfa_recovery_not_confirmed": "ไม่สามารถยืนยันผลลัพธ์ได้ โปรดตรวจสอบสถานะการกู้คืนก่อนลองอีกครั้ง"
+"State Unavailable": "สถานะไม่พร้อมใช้งาน"
+"The 2FA service did not answer. Check your connection and try again.": "บริการ 2FA ไม่ตอบสนอง โปรดตรวจสอบการเชื่อมต่อแล้วลองอีกครั้ง"
+
+Service provided by %provider%: "ให้บริการโดย %provider%"
+Don't show again: "ไม่ต้องแสดงอีก"
+$provider_terms_consent: "รวมถึงการยอมรับ%terms%"
+$provider_terms_extended: "ข้อกำหนดและนโยบายเพิ่มเติม"
+Provider: "ผู้ให้บริการ"
+Third-Party Provider Terms: "ข้อกำหนดของผู้ให้บริการภายนอก"
+$swap_cex_legal_message_with_aml_screening: "โดยการดำเนินการต่อ คุณตกลงตาม %terms% และ %policy% และเข้าใจว่าที่อยู่ในการโอนอาจถูกตรวจสอบกับรายการที่อยู่ที่ถูกตั้งค่าสถานะตาม %aml%"
+$swap_cex_aml_screening_with_provider: "กฎด้านความเสี่ยงและการปฏิบัติตามข้อกำหนดของ %provider%"
+$agent_dictation_release_to_stop: "ปล่อยเพื่อหยุด"
+$agent_dictation_release_to_cancel: "ปล่อยเพื่อยกเลิก"
+$agent_dictation_release_to_send: "ปล่อยเพื่อส่ง"
+$agent_support_confirm_separate_chat_text: "เจ้าหน้าที่ฝ่ายสนับสนุนจะเห็นที่อยู่กระเป๋าเงินของคุณ เวอร์ชันของแอป และรหัสข้อผิดพลาดล่าสุดของแอป และจะตอบกลับในแชตแยก โมเดล AI ช่วยสรุปและแปลบทสนทนาให้เจ้าหน้าที่"
+$agent_support_confirm_separate_chat_text_no_wallet: "เจ้าหน้าที่ฝ่ายสนับสนุนจะเห็นเวอร์ชันของแอปและรหัสข้อผิดพลาดล่าสุดของแอป และจะตอบกลับในแชตแยก โมเดล AI ช่วยสรุปและแปลบทสนทนาให้เจ้าหน้าที่"
+Toolbars and Buttons: แถบและปุ่ม
+Top Bar: แถบด้านบน
+Under the Card: ใต้การ์ด
+Bottom Bar: แถบด้านล่าง
+Not Added: ยังไม่ได้เพิ่ม
+$put_under_card: ไว้ใต้การ์ด
+To the Bottom Bar: ไปที่แถบด้านล่าง
+No Room: ไม่มีที่ว่าง
+On the Left: ด้านซ้าย
+On the Right: ด้านขวา
+$card_actions_full_title: ใต้การ์ดไม่มีที่ว่าง
+$search_request_blocked_by_security_policy: "ไม่สามารถดำเนินการคำขอนี้ได้เนื่องจากนโยบายความปลอดภัย"
+"Futures Balance": "ยอดคงเหลือฟิวเจอร์ส"
+"$perps_funding_not_enough": "ไม่เพียงพอ"
+"PerpsBalanceHint": "USDC ที่พร้อมใช้งานในบัญชีฟิวเจอร์สของคุณ ยอดนี้ไม่ได้ใช้ในสถานะใด คุณจึงใช้เปิดการซื้อขายใหม่หรือถอนออกได้"
+$agent_digest_more_below:
+  otherValue: "และอีก %count% ข่าว — อยู่ด้านล่างในฟีด"
+$agent_news_all_caught_up: "🎉 คุณอ่านข่าวใหม่ครบแล้ว"
+$news_explore: "ข่าวคริปโตและสรุปข่าว"
+"PerpsAddingAmount": "กำลังเพิ่ม %amount%"
+"PerpsAddingToBalance": "ไปยังยอดคงเหลือฟิวเจอร์ส โดยปกติใช้เวลาไม่กี่นาที"
+"PerpsRiskDisclosure": "Risk Disclosure"
+"PerpsRiskDisclosureDescription": "Trading futures with leverage involves risk. Your position may be liquidated, and you could lose the entire amount you put in."
+"PerpsRiskDisclosureUnderstand": "I understand the risks."
+"PerpsRiskDisclosureUSPerson": "I confirm that I am not a U.S. Person (as defined in Regulation S under the U.S. Securities Act of 1933), nor am I located in the United States, or acting on behalf of or for the account or benefit of a U.S. Person."
+"$perps_status_close_only": "ฟิวเจอร์สถูกจำกัดในภูมิภาคของคุณ"
+"$perps_status_restricted": "ฟิวเจอร์สไม่พร้อมใช้งานในภูมิภาคของคุณ"
+"PerpsRegionCloseOnly": "การเปิดและเพิ่มสถานะไม่พร้อมใช้งานในภูมิภาคของคุณ คุณยังปิดสถานะและถอนเงินได้"
+"PerpsRegionRestricted": "การเทรดฟิวเจอร์สไม่พร้อมใช้งานในภูมิภาคของคุณ คุณยังถอนยอดคงเหลือฟิวเจอร์สได้"
+"PerpsBalance": "ยอดคงเหลือฟิวเจอร์ส"
+"PerpsBalanceHelp": "USDC ที่ใช้ได้ในบัญชีฟิวเจอร์สของคุณ ส่วนนี้ไม่ได้ใช้ในสถานะใด คุณสามารถใช้เปิดสถานะใหม่หรือถอนได้"
+"PerpsTooLittleToWithdraw": "ยอดไม่พอสำหรับการถอน"
+"PerpsTooLittleToWithdrawHelp": "ถอนได้เมื่อยอดมากกว่า 0.25 USDC การถอนมีค่าใช้จ่าย 0.23 USDC แบ่งเป็นค่าธรรมเนียมบริดจ์ 0.2 และค่าแก๊ส 0.03 การถอนครั้งแรกมีค่าใช้จ่ายสูงกว่า เพราะมีค่าธรรมเนียมครั้งเดียวเพิ่มเติม"
+"PerpsPositionSizeApproximation": "ขนาดสุดท้ายอาจต่างเล็กน้อย ตลาดจะปัดเศษขนาดและดำเนินการตามคำสั่งที่ราคาปัจจุบัน"
+"PerpsFromBalance": "จากยอดคงเหลือฟิวเจอร์ส"
+"PerpsWithdrawalAuthorization": "ถอนจากยอดคงเหลือฟิวเจอร์สไปยังกระเป๋าเงิน"
+"PerpsWithdrawalBridgeHelp": "ค่าธรรมเนียมการโอน USDC ไปยังกระเป๋าเงินของคุณบน Arbitrum อีก 0.03 USDC จะอยู่ในยอดคงเหลือฟิวเจอร์สสำหรับค่าแก๊ส"
+"PerpsReceiveToken": "รับ %token%"
+"PerpsViewOnlyTitle": "กระเป๋าเงินสำหรับดูเท่านั้น"
+"PerpsViewOnlyDescription": "นำเข้ากระเป๋าเงินนี้หรือสลับไปยังกระเป๋าเงินของคุณเพื่อซื้อขาย"
+"PerpsSwitchWalletTitle": "ต้องใช้กระเป๋าเงินหลายเชน"
+"PerpsSwitchWalletDescription": "สลับกระเป๋าเงินหรือสร้างใหม่"
+"PerpsDataOutdated": "อัปเดตข้อมูลไม่สำเร็จ"
+"PerpsDataOutdatedDescription": "พักการซื้อขายและการถอนชั่วคราว"
+"$perps_saved_at": "บันทึกเมื่อ %date%"
+"PerpsWithdrawalFailedTitle": "ถอนเงินไม่สำเร็จ"
+"$perps_withdrawal_failed_status": "%amount% กลับมาอยู่ในยอดคงเหลือฟิวเจอร์สแล้ว"
+"PerpsWithdrawalNotConfirmedTitle": "ยังไม่ยืนยันการถอน"
+"PerpsWithdrawalNotConfirmedDescription": "รีเฟรชสถานะก่อนถอนอีกครั้ง"
+"PerpsWithdrawalTakingLonger": "การถอนใช้เวลานานกว่าปกติ"
+"PerpsWithdrawalUsuallyArrives": "โดยปกติจะได้รับภายในไม่กี่นาที"
+"$perps_withdrawing": "กำลังถอน %amount%"
+"$perps_withdrawal_still_on_way": "%amount% ยังอยู่ระหว่างทางไปยังกระเป๋าเงินของคุณ"
+"PerpsPositionNotConfirmedTitle": "ยังไม่ยืนยันสถานะการซื้อขาย"
+"PerpsPositionNotConfirmedDescription": "รีเฟรชสถานะก่อนซื้อขายอีกครั้ง"
+"$perps_adding": "กำลังเพิ่ม %amount%"
+"PerpsAddingDescription": "เข้ายอดคงเหลือฟิวเจอร์ส โดยปกติใช้เวลาไม่กี่นาที"
+"$perps_opening_status": "กำลังเปิด %position%"
+"$perps_opening_description": "%amount% · อาจใช้เวลาสักครู่"
+"$perps_open_failed_status": "เปิด %position% ไม่สำเร็จ"
+"$perps_toast_opening": "กำลังเปิด %position%"
+"$perps_toast_opened": "เปิด %position% แล้ว"
+"$perps_toast_closing": "กำลังปิด %position%"
+"$perps_toast_increasing": "กำลังเพิ่มขนาด %position%"
+"$perps_toast_reducing": "กำลังลดขนาด %position%"
+"PerpsToastOpenFailed": "เปิดสถานะไม่สำเร็จ"
+"PerpsToastCloseFailed": "ปิดสถานะไม่สำเร็จ"
+"PerpsToastIncreaseFailed": "เพิ่มขนาดสถานะไม่สำเร็จ"
+"PerpsToastReduceFailed": "ลดขนาดสถานะไม่สำเร็จ"
+"PerpsWithdrawalFailedNotice": "การถอนเงินไม่สำเร็จ"
+"$perps_open_failed_balance": "%amount% ยังอยู่ในยอดคงเหลือฟิวเจอร์ส"
+"$perps_feedback_position": "%leverage% %direction% %asset%"
+"$perps_toast_increased": "เพิ่มขนาด %position% แล้ว"
+"$perps_toast_reduced": "ลดขนาด %position% แล้ว"
+"$perps_toast_closed_pnl": "ปิดสถานะแล้ว %pnl%"
+"PerpsTradeTakingLonger": "อาจใช้เวลาไม่กี่นาที"
+"Import": "นำเข้า"
+"Switch": "สลับ"
+"Status": "สถานะ"
+"$perps_review_updated": "**ราคาได้รับการอัปเดตแล้ว**\nตรวจสอบคำสั่งอีกครั้งก่อนยืนยัน"
+"New to Futures?": "เพิ่งเริ่มต้นกับฟิวเจอร์สใช่ไหม?"
+"See how it works in under 1 minute.": "เรียนรู้วิธีใช้งานในเวลาไม่ถึง 1 นาที"
+"How Futures Work": "ฟิวเจอร์สทำงานอย่างไร"
+"$perps_consent_feature_leverage": "เลเวอเรจเพิ่มทั้งกำไรและขาดทุน"
+"$perps_consent_feature_liquidation": "สถานะของคุณอาจถูกบังคับปิด"
+"$perps_consent_feature_availability": "การซื้อขายฟิวเจอร์สไม่พร้อมให้บริการในทุกภูมิภาค"
+"Opening %leverage% %side% %asset%": "กำลังเปิด %leverage% %side% %asset%"
+"%leverage% %side% %asset% Opened": "เปิด %leverage% %side% %asset% แล้ว"
+"Position Didn't Open": "เปิดสถานะไม่สำเร็จ"
+"Closing %leverage% %side% %asset%": "กำลังปิด %leverage% %side% %asset%"
+"Position Didn't Close": "ปิดสถานะไม่สำเร็จ"
+"Increasing %leverage% %side% %asset%": "กำลังเพิ่ม %leverage% %side% %asset%"
+"Position Didn't Increase": "เพิ่มสถานะไม่สำเร็จ"
+"Reducing %leverage% %side% %asset%": "กำลังลด %leverage% %side% %asset%"
+"Position Didn't Reduce": "ลดสถานะไม่สำเร็จ"
+"$perps_feedback_long": "Long"
+"$perps_feedback_short": "Short"
+"$perps_review_updated_title": "ราคาได้รับการอัปเดตแล้ว"
+"$perps_review_updated_message": "ตรวจสอบคำสั่งอีกครั้งก่อนยืนยัน"
+Play: เล่น
+Pause: หยุดชั่วคราว
+"$agent_support_attach": "แนบรูปภาพหรือวิดีโอ"
+"$agent_support_logs_requested": "ฝ่ายสนับสนุนขอไฟล์บันทึกของแอป"
+"$agent_support_logs_explanation": "ไฟล์บันทึกมีข้อมูลแอปและอุปกรณ์ ตัวระบุบัญชี และกิจกรรมในแอป โดยไม่มีวลีกู้คืนหรือคีย์ของคุณ"
+"$agent_support_logs_share": "แชร์ไฟล์บันทึก"
+"$agent_support_logs_shared": "แชร์ไฟล์บันทึกแล้ว"
+"$agent_support_logs_file": "ไฟล์บันทึก"
+"$agent_support_attachment_failed": "แนบไฟล์ไม่สำเร็จ"
+"$agent_support_logs_failed": "เตรียมไฟล์บันทึกไม่สำเร็จ"
+"$agent_support_video": "วิดีโอ"
+"$agent_support_video_too_large": "ส่งวิดีโอได้ไม่เกิน 25 MB"
+"$agent_support_video_failed": "เล่นวิดีโอไม่สำเร็จ"
+"$agent_support_attachment_removed": "ไม่มีให้ใช้งานแล้ว"
+"$agent_support_video_play": "เล่นวิดีโอ"
+"$agent_support_upload_video_too_large": "วิดีโอมีขนาดเกิน 25 MB"
+"$agent_support_upload_too_large": "ไฟล์มีขนาดใหญ่เกินไป"
+"$agent_support_upload_unsupported": "ไม่รองรับไฟล์ประเภทนี้"
+"$agent_support_upload_closed": "ฝ่ายสนับสนุนปิดแชทนี้แล้ว"
+"$agent_support_upload_offline": "ไม่มีการเชื่อมต่อ แตะเพื่อลองอีกครั้ง"
+"$agent_support_upload_failed": "ส่งไม่สำเร็จ แตะเพื่อลองอีกครั้ง"
+"$agent_support_upload_cancel": "ยกเลิกการอัปโหลด"
+No expiry: ไม่มีวันหมดอายุ
+Your address: ที่อยู่ของคุณ
+Scroll To Top: เลื่อนขึ้นบนสุด
+"$perps_operation_finish": "ถอนให้เสร็จ"
+"$perps_operation_in_balance": "เงินอยู่ในยอดคงเหลือฟิวเจอร์สของคุณ"
+"$perps_operation_nothing_changed": "ไม่มีอะไรเปลี่ยนแปลง"
+"$futures_operation_open": "เปิดสถานะ"
+"$futures_operation_close": "ปิดสถานะ"
+"$futures_operation_increase": "เพิ่มสถานะ"
+"$futures_operation_reduce": "ลดสถานะ"
+"$futures_operation_leverage": "เปลี่ยนเลเวอเรจ"
+"$operation_step_deposit": "กำลังส่งเงินฝาก"
+"$operation_step_arrival": "กำลังรอเงินเข้า"
+"$operation_step_authorize": "ยืนยันเพื่อดำเนินการให้เสร็จ"
+"$operation_step_withdraw": "กำลังส่ง"
+"$operation_step_order": "กำลังส่งคำสั่ง"
+"$operation_nothing_spent": "ไม่มีการใช้จ่าย"
+"$operation_check_activity": "ตรวจสอบกิจกรรมในวอลเล็ต"
+"$operation_check_positions": "ตรวจสอบโพซิชันของคุณ"
+"$operation_withdrawing_title": "กำลังถอน %amount%"
+"$operation_withdrawn_title": "ถอน %amount% แล้ว"
+"$operation_withdrawal_failed_title": "ถอน %amount% ไม่สำเร็จ"
+"$operation_live_activity_needs_confirmation": "ต้องการการยืนยันจากคุณ"
+"$operation_live_activity_stopped": "หยุดแล้ว"
+"$operation_live_activity_open_app": "เปิดแอปเพื่อดำเนินการต่อ"
+"$perps_receive_estimate_hint": "จำนวนโดยประมาณ: %amount% จำนวนสุดท้ายขึ้นอยู่กับราคาเมื่อดำเนินการ"
+$card_actions_full_kept_hint: บางตำแหน่งถูกใช้โดยการทำงานที่กระเป๋านี้ใช้ไม่ได้
+"$perps_activity_partially_liquidated": "บังคับปิดบางส่วน %asset%"
+"Position Partially Liquidated": "ถูกบังคับปิดสถานะบางส่วนแล้ว"
+"$perps_partially_liquidated_title": "สถานะบางส่วนถูกปิดโดยอัตโนมัติ"
+"$agent_support_media_warning_title": "ส่งถึงฝ่ายสนับสนุนหรือไม่?"
+"$agent_support_media_warning": "ตรวจสอบให้แน่ใจว่ารูปภาพและวิดีโอของคุณไม่แสดงวลีกู้คืนหรือคีย์ส่วนตัวของคุณ"
+"$agent_support_secret_phrase_warning_title": "พบวลีกู้คืนในข้อความ"
+"$agent_support_secret_phrase_warning": "ดูเหมือนว่าข้อความของคุณมีวลีกู้คืน ฝ่ายสนับสนุนจะไม่ขอวลีนี้จากคุณ และวลีจะถูกลบออกก่อนส่ง"
+"$agent_support_send_anyway": "ส่งต่อเลย"
+"$agent_support_safety_notice": "ฝ่ายสนับสนุนจะไม่ขอวลีกู้คืนหรือคีย์ส่วนตัวของคุณ"
+"$agent_support_close": "ปิดคำขอ"
+"$agent_support_close_confirm_title": "ปิดคำขอหรือไม่?"
+"$agent_support_close_confirm_text": "ฝ่ายสนับสนุนจะหยุดตอบในแชทนี้ และข้อความถัดไปของคุณจะส่งถึงผู้ช่วย"
+"$agent_support_close_failed": "ไม่สามารถปิดคำขอได้ โปรดลองอีกครั้ง"
+"$agent_support_closed_user": "คุณปิดคำขอแล้ว"
+"$agent_support_rating_title": "ฝ่ายสนับสนุนช่วยคุณได้ดีแค่ไหน?"
+"$agent_support_rating_thanks": "ขอบคุณสำหรับการให้คะแนน"
+"$shake_to_report": "เขย่าเพื่อรายงานปัญหา"
+"$shake_to_report_description": "เขย่าโทรศัพท์เพื่อรายงานปัญหาไปยังฝ่ายสนับสนุนพร้อมภาพหน้าจอ"
+"$agent_support_report_title": "รายงานปัญหาหรือไม่?"
+"$agent_support_report_screenshot": "ภาพหน้าจอนี้จะแนบไปกับข้อความของคุณ คุณสามารถลบออกได้ก่อนส่ง"
+"$agent_support_report_action": "รายงาน"
+"$agent_support_reply_minutes": "โดยปกติฝ่ายสนับสนุนจะตอบภายใน %minutes% นาที"
+"$agent_support_back_at": "ฝ่ายสนับสนุนจะกลับมาเวลา %time%"
+"$agent_support_private_key_warning_title": "คีย์ส่วนตัวในข้อความ"
+"$agent_support_private_key_warning": "ดูเหมือนว่าข้อความของคุณมีคีย์ส่วนตัว ฝ่ายสนับสนุนจะไม่ขอคีย์นี้จากคุณ และใครก็ตามที่มีคีย์นี้จะควบคุมกระเป๋าเงินของคุณได้ ส่งเฉพาะเมื่อเป็นแฮชของธุรกรรมเท่านั้น"
+"Current Price": "ราคาปัจจุบัน"
+"$perps_current_price_hint": "ราคามาร์กปัจจุบันของสินทรัพย์ ซึ่งใช้คำนวณกำไรหรือขาดทุนของสถานะของคุณ"
+"$perps_chart_entry": "จุดเข้า"
+"$perps_chart_liquidation": "บังคับปิด"
+$try_again_in_seconds:
+  zeroValue: "ลองอีกครั้งในอีก %count% วินาที"
+  otherValue: "ลองอีกครั้งในอีก %count% วินาที"
+$try_again_in_minutes:
+  zeroValue: "ลองอีกครั้งในอีก %count% นาที"
+  otherValue: "ลองอีกครั้งในอีก %count% นาที"
+$qday_foreign_keys_error: "ธุรกรรมนี้ลงทะเบียนคีย์สำรองที่กระเป๋าเงินของคุณไม่ได้สร้าง จึงไม่ได้ลงนาม"
+$qday_signing_data: "การเผยแพร่คีย์สำรอง"
+$qday_bound_wallet: "กระเป๋าเงินที่ผูกกับคีย์เหล่านี้"
+$qday_raw_boc: "แสดงข้อความดิบ (BoC)"
+Quantum Readiness: ความพร้อมด้านควอนตัม
+Prepare Wallet: เตรียมกระเป๋าเงิน
+$qp_status_ready: "พร้อม"
+$qp_ready_title: "พร้อมแล้ว"
+$qp_not_ready_title: "กุญแจสำรองสำหรับกระเป๋าเงิน TON ของคุณ"
+$qp_lead: "เทคโนโลยีควอนตัมกำลังพัฒนา และวิธีปกป้องกระเป๋าเงิน TON ของคุณก็พัฒนาไปด้วย"
+$qp_fact_once: "แอปจะสร้างกุญแจสำรองสองดอก"
+$qp_fact_same: "ที่อยู่กระเป๋าเงินยังเหมือนเดิม"
+$qp_fact_phrase: "คำลับยังเหมือนเดิม"
+$qp_ready_nothing: "ลายนิ้วมือของกุญแจสำรองสองดอกถูกบันทึกลงบล็อกเชนแล้ว ใช้กระเป๋าเงินของคุณต่อได้ตามปกติ"
+$qp_history: "แสดงในประวัติ"
+$qp_record_hash: "แฮชของบันทึก"
+$qp_blog: "วิธีการทำงาน"
+$qp_scam_note: "สิ่งใดที่ขอคำลับไม่ใช่กระเป๋าเงินของคุณ"
+$qp_banner_title: "เตรียมกระเป๋าเงิน TON ให้พร้อมรับควอนตัม"
+$qp_banner_text: "กุญแจสำรองสำหรับกระเป๋าเงิน TON ที่อยู่และเงินยังเหมือนเดิม"
+$qp_status_not_ready: "ยังไม่พร้อม"
+$qp_status_pending: "กำลังรอ"
+$qp_slow_title: "ใช้เวลานานกว่าปกติ"
+$qp_slow_text: "ปกติ TON ยืนยันในเวลาประมาณหนึ่งวินาที บันทึกของคุณถูกส่งแล้ว คุณตรวจสอบสถานะภายหลังได้ในการตั้งค่า"
+$qp_expired: "ไม่สามารถยืนยันบันทึกบนเครือข่ายได้"
+$qp_already: "บันทึกอยู่บนเครือข่ายอยู่แล้ว จึงไม่มีการหักค่าธรรมเนียม"
+$qp_not_eligible: "กระเป๋าเงินนี้ยังเพิ่มกุญแจสำรองไม่ได้ในตอนนี้"
+$qp_no_funds: "GRAM ไม่พอสำหรับค่าธรรมเนียม"
+$qp_no_phrase: "ไม่ต้องใช้คำลับ"
+$qp_failed_title: "กระเป๋าเงินยังไม่พร้อม"
+$qp_failed_text: "กระเป๋าเงินและที่อยู่ของคุณไม่เปลี่ยนแปลง คุณลองอีกครั้งได้ตอนนี้หรือภายหลัง"
+$qp_step_keys: "สร้างกุญแจสำรองแล้ว"
+$qp_step_keys_creating: "กำลังสร้างกุญแจสำรอง"
+$qp_step_sending: "กำลังส่งธุรกรรม"
+$qp_step_sent: "ส่งธุรกรรมแล้ว"
+$qp_step_confirming: "TON กำลังยืนยัน"
+$qp_adding: "กำลังเตรียมกระเป๋าเงิน…"
+$qp_added: "เพิ่มเมื่อ"
+$qp_reason: "สาเหตุ"
+$qp_needed_balance: "ยอดคงเหลือที่ต้องมี"
+Add Funds: "เติมเงิน"
+$wallet_storage_full: พื้นที่ว่างไม่เพียงพอสำหรับข้อมูลกระเป๋าเงิน
+$qp_pending: "กำลังรอ TON"
+$qp_ml_hash_info: "ลายนิ้วมือของกุญแจสำรองดอกแรก ใช้ตรวจสอบความถูกต้องของกุญแจได้"
+$qp_slh_hash_info: "ลายนิ้วมือของกุญแจสำรองดอกที่สอง เพื่อความน่าเชื่อถือยิ่งขึ้น กุญแจนี้สร้างด้วยอัลกอริทึมอีกแบบหนึ่ง"
+$qp_history_added: "เพิ่มบันทึกแล้ว"
+$qp_history_not_added: "ไม่ได้เพิ่มบันทึก"
+$qp_history_added_short: "เพิ่มแล้ว"
+$qp_mismatch: "คีย์สำรองบนเครือข่ายไม่ตรงกับวลีกู้คืนของกระเป๋าเงินนี้"
+$qp_unsupported_version: "กระเป๋าเงินนี้ไม่รองรับรูปแบบของคีย์สำรองที่เผยแพร่บนเครือข่าย"
+"$mint_countdown_years": " ปี"
+"$mint_countdown_months": " เดือน"
+"$mint_countdown_days": " วัน"
+"$mint_countdown_hours": " ชม."
+"$mint_countdown_minutes": " นาที"
+Standard Card: บัตรมาตรฐาน
+Silver Card: บัตรเงิน
+Gold Card: บัตรทอง
+Platinum Card: บัตรแพลทินัม
+Black Card: บัตรสีดำ
+"$mint_card_awaiting_previous_fee": "การโอนครั้งก่อนที่ชำระค่าธรรมเนียมด้วยโทเค็นยังดำเนินการอยู่ โปรดลองอีกครั้งเมื่อเสร็จสิ้น"
+"$mint_card_insufficient_for_gasless_fee": "ยอดคงเหลือของคุณพอสำหรับบัตร แต่ไม่พอสำหรับค่าธรรมเนียมเครือข่าย %fee% เพิ่มเติม"
+$mint_card_top_up_token: หากต้องการมิ้นต์การ์ด ให้เติมยอด %token% ของคุณ

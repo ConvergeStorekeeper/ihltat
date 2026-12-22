@@ -1,0 +1,115 @@
+// 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+import React, { memo, useEffect } from '../../../lib/teact/teact';
+import { getActions, withGlobal } from '../../../global';
+
+import { selectCurrentAccount } from '../../../global/selectors';
+import buildClassName from '../../../util/buildClassName';
+
+import useFlag from '../../../hooks/useFlag';
+import useLang from '../../../hooks/useLang';
+import useLastCallback from '../../../hooks/useLastCallback';
+import useScrolledState from '../../../hooks/useScrolledState';
+
+import Button from '../../ui/Button';
+import InstallMfa from './InstallMfa';
+import ManageMfa from './ManageMfa';
+
+import settingsStyles from '../Settings.module.scss';
+
+interface OwnProps {
+  isActive: boolean;
+  isSlideActive?: boolean;
+  currentAccountId: string;
+
+  onBackClick: () => void;
+  openMfaPassword: () => void;
+  openMfaRecovery: NoneToVoidFunction;
+}
+
+interface StateProps {
+  installMfa?: {
+    requestId: string;
+    user?: {
+      id: string;
+    };
+  };
+  mfa?: {
+    address: string;
+    user?: {
+      name: string;
+      avatar?: string;
+    };
+  };
+}
+
+function Mfa(
+  {
+    onBackClick,
+    isSlideActive,
+    isActive,
+    openMfaPassword,
+    openMfaRecovery,
+    mfa,
+    installMfa,
+  }: OwnProps & StateProps,
+) {
+  const [isPasswordRequested, setPasswordRequested] = useFlag(false);
+  const { clearMfaRequests } = getActions();
+
+  const lang = useLang();
+
+  const { handleScroll: handleContentScroll } = useScrolledState();
+
+  const isInstalled = !!mfa;
+
+  const onBack = useLastCallback(() => {
+    clearMfaRequests();
+    onBackClick();
+  });
+
+  // note: since the current state in security settings is not stored in the global state, we have to resort to hacks.
+  // Installing MFA always asks for the passcode, even while the Remember Passcode window is open.
+  useEffect(() => {
+    if (installMfa?.user && !isPasswordRequested) {
+      openMfaPassword();
+      setPasswordRequested();
+    }
+  }, [installMfa, openMfaPassword, onBackClick, isPasswordRequested]);
+
+  return (
+    <div className={settingsStyles.slide}>
+      <div className={settingsStyles.header}>
+        <Button isSimple isText onClick={onBack} className={settingsStyles.headerBack}>
+          <i className={buildClassName(settingsStyles.iconChevron, 'icon-chevron-left')} aria-hidden />
+          <span>{lang('Back')}</span>
+        </Button>
+      </div>
+
+      <div
+        className={buildClassName(settingsStyles.content, 'custom-scroll')}
+        onScroll={handleContentScroll}
+      >
+        {isInstalled
+          ? (
+            <ManageMfa
+              isSlideActive={isSlideActive}
+              openMfaPassword={openMfaPassword}
+              openMfaRecovery={openMfaRecovery}
+            />
+          )
+          : <InstallMfa isActive={isActive} isSlideActive={isSlideActive} />}
+      </div>
+    </div>
+
+  );
+}
+
+export default memo(withGlobal<OwnProps>((global): StateProps => {
+  const { installMfa } = global.settings;
+  const account = selectCurrentAccount(global);
+
+  return {
+    installMfa,
+    mfa: account?.byChain.ton?.mfa,
+  };
+})(Mfa));

@@ -1,0 +1,51 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding-top: 1rem;
+}
+
+.formSheet {
+  gap: 0.75rem;
+  padding-bottom: 0.5rem;
+  padding-inline: 1rem;
+
+  @supports (padding-bottom: var(--safe-area-bottom)) {
+    padding-bottom: max(var(--safe-area-bottom), 0.5rem);
+  }
+}
+
+.valueCard {
+  flex: 0 0 auto;
+  width: 5.75rem;
+  margin: 0;
+}
+
+.valueInputWrapper {
+  height: 3.5rem;
+  padding: 0 !important;
+  border-radius: 1rem;
+  background-color: var(--color-background-first);
+}
+
+.valueInput {
+  --input-font-size: 1.25rem !important;
+  --input-fraction-color: var(--color-gray-2);
+
+  height: 3.5rem;
+  padding: 0 !important;
+
+  font-weight: 800;
+  line-height: 3.5rem;
+  text-align: center;
+}
+
+.doneButton {
+  width: 100%;
+  max-width: 100% !important;
+  margin-top: 1.5rem;
+}
+
+.doneButtonSheet {
+  margin-top: 1.25rem;
+}

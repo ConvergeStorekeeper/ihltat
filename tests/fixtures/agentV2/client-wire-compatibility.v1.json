@@ -1,0 +1,4210 @@
+{
+  "schemaVersion": 1,
+  "fixtures": [
+    {
+      "schema": "AgentStreamEventV2",
+      "values": [
+        {
+          "type": "text_delta",
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "messageId": "22222222-2222-4222-8222-222222222222",
+          "sequence": 2,
+          "delta": "The requested result is ready to review."
+        },
+        {
+          "type": "action",
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "messageId": "22222222-2222-4222-8222-222222222222",
+          "sequence": 3,
+          "action": {
+            "id": "48484848-4848-4848-8848-484848484848",
+            "schemaVersion": 1,
+            "kind": "openDapp",
+            "labelCode": "open_external_link",
+            "url": "https://app.ston.fi/",
+            "requiresConfirmation": true,
+            "title": "Review prepared action"
+          }
+        },
+        {
+          "type": "message_content_end",
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "messageId": "22222222-2222-4222-8222-222222222222",
+          "sequence": 4,
+          "createdAt": "2026-08-13T12:00:00.000Z"
+        },
+        {
+          "type": "message_end",
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "messageId": "22222222-2222-4222-8222-222222222222",
+          "sequence": 5,
+          "finishReason": "complete"
+        },
+        {
+          "type": "semantic_content",
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "messageId": "22222222-2222-4222-8222-222222222222",
+          "sequence": 2,
+          "content": {
+            "kind": "notice",
+            "schemaVersion": 1,
+            "code": "agent_unavailable"
+          }
+        },
+        {
+          "type": "semantic_content",
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "messageId": "22222222-2222-4222-8222-222222222222",
+          "sequence": 2,
+          "content": {
+            "kind": "notice",
+            "schemaVersion": 1,
+            "code": "content_over_budget"
+          }
+        },
+        {
+          "type": "run_start",
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "clientRunId": "44444444-4444-4444-8444-444444444444",
+          "threadId": "33333333-3333-4333-8333-333333333333",
+          "threadRevision": 1,
+          "sequence": 1
+        },
+        {
+          "type": "thread",
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "sequence": 6,
+          "thread": {
+            "id": "33333333-3333-4333-8333-333333333333",
+            "revision": 3,
+            "createdAt": "2026-08-13T12:00:00.000Z",
+            "updatedAt": "2026-08-13T12:00:02.000Z",
+            "lastActivityAt": "2026-08-13T12:00:02.000Z",
+            "messageCount": 2,
+            "icon": "🌱",
+            "title": "Staking rewards"
+          }
+        },
+        {
+          "type": "thread",
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "sequence": 6,
+          "thread": {
+            "id": "33333333-3333-4333-8333-333333333333",
+            "revision": 3,
+            "createdAt": "2026-08-13T12:00:00.000Z",
+            "updatedAt": "2026-08-13T12:00:02.000Z",
+            "lastActivityAt": "2026-08-13T12:00:02.000Z",
+            "messageCount": 2,
+            "icon": "🌱",
+            "title": "Staking rewards",
+            "news": {
+              "eventId": 42,
+              "headline": "TON network update",
+              "excerpt": "The update improves network performance.",
+              "imageUrl": "https://pulse.mytonwallet.org/images/42.jpg",
+              "publishedAt": "2026-10-19T09:00:00.000Z",
+              "source": "MyPulse News"
+            }
+          }
+        },
+        {
+          "type": "tool_call",
+          "protocolVersion": 4,
+          "runId": "71717171-7171-4171-8171-717171717171",
+          "sequence": 3,
+          "toolCall": {
+            "id": "72727272-7272-4272-8272-727272727272",
+            "name": "wallet.data.query",
+            "scopes": [
+              "wallet.data.read"
+            ],
+            "timeoutMs": 30000,
+            "maxResultBytes": 98304,
+            "intentSource": {
+              "kind": "userMessage",
+              "messageId": "73737373-7373-4373-8373-737373737373"
+            },
+            "walletContextSession": {
+              "sessionId": "74747474-7474-4474-8474-747474747474",
+              "revision": 1,
+              "accountScope": "current",
+              "activeAccountRef": "account_current",
+              "activeNetwork": "ton"
+            },
+            "arguments": {
+              "operation": "value.series",
+              "accountSelector": {
+                "kind": "current"
+              },
+              "chains": [],
+              "metric": "portfolio_value",
+              "assetSelectors": [],
+              "range": "1m",
+              "maxPoints": 64
+            }
+          }
+        },
+        {
+          "type": "semantic_content",
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "messageId": "22222222-2222-4222-8222-222222222222",
+          "sequence": 2,
+          "content": {
+            "kind": "notice",
+            "schemaVersion": 1,
+            "code": "web_search_no_results"
+          }
+        },
+        {
+          "type": "text_draft",
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "messageId": "22222222-2222-4222-8222-222222222222",
+          "sequence": 2,
+          "delta": "The requested result is ready to review.",
+          "offset": 0
+        },
+        {
+          "type": "text_delta",
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "messageId": "22222222-2222-4222-8222-222222222222",
+          "sequence": 3,
+          "delta": "The requested result is ready to review.",
+          "offset": 0
+        }
+      ]
+    },
+    {
+      "schema": "AgentStreamEventV2",
+      "values": [
+        {
+          "type": "text_delta",
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "messageId": "22222222-2222-4222-8222-222222222222",
+          "sequence": 2,
+          "delta": "The requested result is ready to review."
+        },
+        {
+          "type": "action",
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "messageId": "22222222-2222-4222-8222-222222222222",
+          "sequence": 3,
+          "action": {
+            "id": "49494949-4949-4949-8949-494949494949",
+            "schemaVersion": 1,
+            "kind": "openDapp",
+            "labelCode": "open_external_link",
+            "url": "mtw://buy-with-card?chain=solana&provider=moonpay",
+            "requiresConfirmation": true,
+            "title": "Review prepared action"
+          }
+        },
+        {
+          "type": "message_content_end",
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "messageId": "22222222-2222-4222-8222-222222222222",
+          "sequence": 4,
+          "createdAt": "2026-08-13T12:00:00.000Z"
+        },
+        {
+          "type": "message_end",
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "messageId": "22222222-2222-4222-8222-222222222222",
+          "sequence": 5,
+          "finishReason": "complete"
+        }
+      ]
+    },
+    {
+      "schema": "AgentStreamEventV2",
+      "values": [
+        {
+          "type": "run_activity",
+          "ephemeral": true,
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "sequence": 2,
+          "code": "web.searching",
+          "status": "active"
+        },
+        {
+          "type": "run_activity",
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "sequence": 3,
+          "code": "web.reading_sources",
+          "status": "completed"
+        },
+        {
+          "type": "tool_call",
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "sequence": 3,
+          "toolCall": {
+            "id": "44444444-4444-4444-8444-444444444444",
+            "name": "wallet.data.query",
+            "scopes": [
+              "wallet.data.read"
+            ],
+            "timeoutMs": 30000,
+            "maxResultBytes": 98304,
+            "intentSource": {
+              "kind": "userMessage",
+              "messageId": "22222222-2222-4222-8222-222222222222"
+            },
+            "walletContextSession": {
+              "sessionId": "55555555-5555-4555-8555-555555555555",
+              "revision": 1,
+              "accountScope": "current",
+              "activeAccountRef": "account_current",
+              "activeNetwork": "ton"
+            },
+            "arguments": {
+              "operation": "positions.list",
+              "accountSelector": {
+                "kind": "current"
+              },
+              "chains": [],
+              "assetSelectors": [],
+              "positionKinds": [
+                "fungible"
+              ],
+              "riskMode": "exclude",
+              "visibilityMode": "visible",
+              "includeZero": false,
+              "sort": "wallet_order",
+              "pageSize": 100
+            }
+          }
+        },
+        {
+          "type": "text_delta",
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "sequence": 4,
+          "messageId": "22222222-2222-4222-8222-222222222222",
+          "delta": "The requested result is ready to review."
+        },
+        {
+          "type": "text_delta",
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "sequence": 4,
+          "messageId": "22222222-2222-4222-8222-222222222222",
+          "delta": "Рыночные данные сейчас недоступны."
+        },
+        {
+          "type": "text_delta",
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "sequence": 5,
+          "messageId": "22222222-2222-4222-8222-222222222222",
+          "delta": "The requested result is ready to review."
+        },
+        {
+          "type": "action",
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "sequence": 6,
+          "messageId": "22222222-2222-4222-8222-222222222222",
+          "action": {
+            "id": "47474747-4747-4747-8747-474747474747",
+            "schemaVersion": 1,
+            "kind": "openDapp",
+            "labelCode": "open_external_link",
+            "url": "https://fragment.com/",
+            "requiresConfirmation": true,
+            "title": "Review prepared action"
+          }
+        },
+        {
+          "type": "message_content_end",
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "sequence": 5,
+          "messageId": "22222222-2222-4222-8222-222222222222",
+          "createdAt": "2026-08-13T12:00:00.000Z"
+        },
+        {
+          "type": "message_end",
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "sequence": 6,
+          "messageId": "22222222-2222-4222-8222-222222222222",
+          "finishReason": "complete"
+        }
+      ]
+    },
+    {
+      "schema": "AgentStreamEventV2",
+      "values": [
+        {
+          "type": "tool_status",
+          "protocolVersion": 4,
+          "runId": "c1c1c1c1-c1c1-41c1-81c1-c1c1c1c1c1c1",
+          "sequence": 4,
+          "toolCallId": "c3c3c3c3-c3c3-43c3-83c3-c3c3c3c3c3c3",
+          "status": "complete"
+        },
+        {
+          "type": "action",
+          "protocolVersion": 4,
+          "runId": "c1c1c1c1-c1c1-41c1-81c1-c1c1c1c1c1c1",
+          "sequence": 6,
+          "messageId": "c2c2c2c2-c2c2-42c2-82c2-c2c2c2c2c2c2",
+          "action": {
+            "id": "c4c4c4c4-c4c4-44c4-84c4-c4c4c4c4c4c4",
+            "schemaVersion": 2,
+            "kind": "swap",
+            "labelCode": "open_swap",
+            "effect": "open_swap",
+            "contextBinding": {
+              "sessionId": "c5c5c5c5-c5c5-45c5-85c5-c5c5c5c5c5c5",
+              "revision": 8,
+              "activeAccountRef": "account_current"
+            },
+            "sourceAsset": {
+              "tokenId": "ton:native",
+              "chain": "ton",
+              "symbol": "TON",
+              "name": "Toncoin"
+            },
+            "destinationAsset": {
+              "tokenId": "ton:EQCxE6mUtQJKFnGfaROTKOt1lZbDiiX1kCixRv7Nw2Id_sDs",
+              "chain": "ton",
+              "symbol": "USDT",
+              "name": "Tether USD"
+            },
+            "amount": {
+              "value": "10",
+              "valueType": "decimal",
+              "side": "source"
+            },
+            "localDraftRequired": false,
+            "requiresConfirmation": false,
+            "url": "https://my.tt/swap?in=toncoin&out=usdton&amount=10",
+            "title": "Review prepared action"
+          }
+        },
+        {
+          "type": "message_end",
+          "protocolVersion": 4,
+          "runId": "c1c1c1c1-c1c1-41c1-81c1-c1c1c1c1c1c1",
+          "sequence": 7,
+          "messageId": "c2c2c2c2-c2c2-42c2-82c2-c2c2c2c2c2c2",
+          "finishReason": "complete"
+        }
+      ]
+    },
+    {
+      "schema": "AgentStreamEventV2",
+      "values": [
+        {
+          "type": "tool_status",
+          "protocolVersion": 4,
+          "runId": "d1d1d1d1-d1d1-41d1-81d1-d1d1d1d1d1d1",
+          "sequence": 4,
+          "toolCallId": "d3d3d3d3-d3d3-43d3-83d3-d3d3d3d3d3d3",
+          "status": "complete"
+        },
+        {
+          "type": "action",
+          "protocolVersion": 4,
+          "runId": "d1d1d1d1-d1d1-41d1-81d1-d1d1d1d1d1d1",
+          "sequence": 6,
+          "messageId": "d2d2d2d2-d2d2-42d2-82d2-d2d2d2d2d2d2",
+          "action": {
+            "id": "d4d4d4d4-d4d4-44d4-84d4-d4d4d4d4d4d4",
+            "schemaVersion": 2,
+            "kind": "swap",
+            "labelCode": "open_swap",
+            "effect": "open_swap",
+            "contextBinding": {
+              "sessionId": "d5d5d5d5-d5d5-45d5-85d5-d5d5d5d5d5d5",
+              "revision": 9,
+              "activeAccountRef": "account_current"
+            },
+            "sourceAsset": {
+              "tokenId": "ton:EQCxE6mUtQJKFnGfaROTKOt1lZbDiiX1kCixRv7Nw2Id_sDs",
+              "chain": "ton",
+              "symbol": "USDT",
+              "name": "Tether USD"
+            },
+            "destinationAsset": {
+              "tokenId": "ton:native",
+              "chain": "ton",
+              "symbol": "TON",
+              "name": "Toncoin"
+            },
+            "amount": {
+              "value": "10",
+              "valueType": "decimal",
+              "side": "destination"
+            },
+            "localDraftRequired": false,
+            "requiresConfirmation": false,
+            "url": "https://my.tt/swap?in=usdton&out=toncoin&amountOut=10",
+            "title": "Review prepared action"
+          }
+        },
+        {
+          "type": "message_end",
+          "protocolVersion": 4,
+          "runId": "d1d1d1d1-d1d1-41d1-81d1-d1d1d1d1d1d1",
+          "sequence": 7,
+          "messageId": "d2d2d2d2-d2d2-42d2-82d2-d2d2d2d2d2d2",
+          "finishReason": "complete"
+        }
+      ]
+    },
+    {
+      "schema": "AgentStreamEventV2",
+      "values": [
+        {
+          "type": "followups",
+          "protocolVersion": 4,
+          "runId": "71717171-7171-4171-8171-717171717171",
+          "sequence": 4,
+          "messageId": "72727272-7272-4272-8272-727272727272",
+          "items": [
+            {
+              "id": "73737373-7373-4373-8373-737373737373",
+              "kind": "suggested_prompt",
+              "text": "Help me receive tokens."
+            },
+            {
+              "id": "74747474-7474-4474-8474-747474747474",
+              "kind": "suggested_prompt",
+              "text": "Help me stake TON."
+            },
+            {
+              "id": "75757575-7575-4575-8575-757575757575",
+              "kind": "suggested_prompt",
+              "text": "Help me swap tokens."
+            }
+          ]
+        },
+        {
+          "type": "followups",
+          "protocolVersion": 4,
+          "runId": "76767676-7676-4676-8676-767676767676",
+          "sequence": 4,
+          "messageId": "77777777-7777-4777-8777-777777777777",
+          "items": [
+            {
+              "id": "78787878-7878-4878-8878-787878787878",
+              "kind": "suggested_prompt",
+              "text": "Help me send tokens."
+            },
+            {
+              "id": "79797979-7979-4979-8979-797979797979",
+              "kind": "suggested_prompt",
+              "text": "Explain BTC market analysis."
+            },
+            {
+              "id": "7a7a7a7a-7a7a-4a7a-8a7a-7a7a7a7a7a7a",
+              "kind": "suggested_prompt",
+              "text": "Explore staking risks."
+            }
+          ]
+        },
+        {
+          "type": "followups",
+          "protocolVersion": 4,
+          "runId": "7b7b7b7b-7b7b-4b7b-8b7b-7b7b7b7b7b7b",
+          "sequence": 4,
+          "messageId": "7c7c7c7c-7c7c-4c7c-8c7c-7c7c7c7c7c7c",
+          "items": [
+            {
+              "id": "7d7d7d7d-7d7d-4d7d-8d7d-7d7d7d7d7d7d",
+              "kind": "suggested_prompt",
+              "text": "Tell me more about dApp safety."
+            }
+          ]
+        },
+        {
+          "type": "followups",
+          "protocolVersion": 4,
+          "runId": "80808080-8080-4080-8080-808080808080",
+          "sequence": 4,
+          "messageId": "81818181-8181-4181-8181-818181818181",
+          "items": [
+            {
+              "id": "82828282-8282-4282-8282-828282828282",
+              "kind": "suggested_prompt",
+              "text": "Secure a compromised wallet."
+            },
+            {
+              "id": "83838383-8383-4383-8383-838383838383",
+              "kind": "suggested_prompt",
+              "text": "How can I verify an NFT?"
+            },
+            {
+              "id": "84848484-8484-4484-8484-848484848484",
+              "kind": "suggested_prompt",
+              "text": "Explain swap price impact."
+            }
+          ]
+        },
+        {
+          "type": "followups",
+          "protocolVersion": 4,
+          "runId": "85858585-8585-4585-8585-858585858585",
+          "sequence": 4,
+          "messageId": "86868686-8686-4686-8686-868686868686",
+          "items": [
+            {
+              "id": "87878787-8787-4787-8787-878787878787",
+              "kind": "suggested_prompt",
+              "text": "Check a transfer status."
+            },
+            {
+              "id": "88888888-8888-4888-8888-888888888888",
+              "kind": "suggested_prompt",
+              "text": "Recover my account safely."
+            },
+            {
+              "id": "89898989-8989-4989-8989-898989898989",
+              "kind": "suggested_prompt",
+              "text": "Wallet fees and finality."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schema": "AgentThreadMessagesPageV2",
+      "values": [
+        {
+          "protocolVersion": 4,
+          "thread": {
+            "id": "56565656-5656-4656-8656-565656565656",
+            "revision": 1,
+            "createdAt": "2026-07-12T00:00:00.000Z",
+            "updatedAt": "2026-07-12T00:00:00.000Z",
+            "lastActivityAt": "2026-07-12T00:00:00.000Z",
+            "messageCount": 1
+          },
+          "messages": [
+            {
+              "id": "57575757-5757-4757-8757-575757575757",
+              "threadId": "56565656-5656-4656-8656-565656565656",
+              "role": "assistant",
+              "status": "complete",
+              "content": {
+                "kind": "markdown",
+                "text": "The requested result is ready to review."
+              },
+              "createdAt": "2026-08-13T12:00:00.000Z",
+              "actions": [
+                {
+                  "id": "58585858-5858-4858-8858-585858585858",
+                  "schemaVersion": 3,
+                  "kind": "receive",
+                  "labelCode": "open_receive",
+                  "effect": "open_receive",
+                  "targetNetwork": "tron",
+                  "localDraftRequired": false,
+                  "requiresConfirmation": false,
+                  "title": "Review prepared action"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "protocolVersion": 4,
+          "thread": {
+            "id": "56565656-5656-4656-8656-565656565656",
+            "revision": 1,
+            "createdAt": "2026-07-12T00:00:00.000Z",
+            "updatedAt": "2026-07-12T00:00:00.000Z",
+            "lastActivityAt": "2026-07-12T00:00:00.000Z",
+            "messageCount": 2
+          },
+          "messages": [
+            {
+              "id": "59595959-5959-4959-8959-595959595959",
+              "threadId": "56565656-5656-4656-8656-565656565656",
+              "role": "assistant",
+              "status": "complete",
+              "content": {
+                "kind": "markdown",
+                "text": "Brief market analysis."
+              },
+              "createdAt": "2026-08-13T12:01:00.000Z",
+              "followups": [
+                {
+                  "id": "79797979-7979-4979-8979-797979797979",
+                  "kind": "suggested_prompt",
+                  "text": "Explain BTC market analysis."
+                },
+                {
+                  "id": "7a7a7a7a-7a7a-4a7a-8a7a-7a7a7a7a7a7a",
+                  "kind": "suggested_prompt",
+                  "text": "Explore staking risks."
+                },
+                {
+                  "id": "7b7b7b7b-7b7b-4b7b-8b7b-7b7b7b7b7b7b",
+                  "kind": "suggested_prompt",
+                  "text": "Tell me more about dApp safety."
+                }
+              ]
+            },
+            {
+              "id": "8a8a8a8a-8a8a-4a8a-8a8a-8a8a8a8a8a8a",
+              "threadId": "56565656-5656-4656-8656-565656565656",
+              "role": "assistant",
+              "status": "complete",
+              "content": {
+                "kind": "markdown",
+                "text": "Additional content topics."
+              },
+              "createdAt": "2026-08-13T12:02:00.000Z",
+              "followups": [
+                {
+                  "id": "8b8b8b8b-8b8b-4b8b-8b8b-8b8b8b8b8b8b",
+                  "kind": "suggested_prompt",
+                  "text": "Check a transfer status."
+                },
+                {
+                  "id": "8c8c8c8c-8c8c-4c8c-8c8c-8c8c8c8c8c8c",
+                  "kind": "suggested_prompt",
+                  "text": "Recover my account safely."
+                },
+                {
+                  "id": "8d8d8d8d-8d8d-4d8d-8d8d-8d8d8d8d8d8d",
+                  "kind": "suggested_prompt",
+                  "text": "Wallet fees and finality."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schema": "AgentStreamEventV2",
+      "values": [
+        {
+          "type": "text_delta",
+          "protocolVersion": 4,
+          "runId": "41414141-4141-4141-8141-414141414141",
+          "sequence": 4,
+          "messageId": "45454545-4545-4545-8545-454545454545",
+          "delta": "Gram (TON) is currently worth 2.5 USD. 24-hour change: -1.25%."
+        },
+        {
+          "type": "message_end",
+          "protocolVersion": 4,
+          "runId": "41414141-4141-4141-8141-414141414141",
+          "sequence": 6,
+          "messageId": "45454545-4545-4545-8545-454545454545",
+          "finishReason": "complete"
+        }
+      ]
+    },
+    {
+      "schema": "AgentStreamEventV2",
+      "values": [
+        {
+          "type": "tool_call",
+          "protocolVersion": 4,
+          "runId": "31313131-3131-4131-8131-313131313131",
+          "sequence": 3,
+          "toolCall": {
+            "id": "32323232-3232-4232-8232-323232323232",
+            "name": "wallet.data.query",
+            "scopes": [
+              "wallet.data.read"
+            ],
+            "timeoutMs": 30000,
+            "maxResultBytes": 98304,
+            "intentSource": {
+              "kind": "userMessage",
+              "messageId": "33333333-3333-4333-8333-333333333333"
+            },
+            "scopeIntent": {
+              "messageId": "33333333-3333-4333-8333-333333333333",
+              "reason": "explicit_all_wallet_query"
+            },
+            "walletContextSession": {
+              "sessionId": "34343434-3434-4434-8434-343434343434",
+              "revision": 1,
+              "accountScope": "explicitAll",
+              "activeAccountRef": "account_current",
+              "activeNetwork": "ton"
+            },
+            "arguments": {
+              "operation": "account.inventory",
+              "accountSelector": {
+                "kind": "explicitAll"
+              },
+              "chains": [],
+              "includePortfolioTotals": true
+            }
+          }
+        },
+        {
+          "type": "tool_call",
+          "protocolVersion": 4,
+          "runId": "71717171-7171-4171-8171-717171717171",
+          "sequence": 3,
+          "toolCall": {
+            "id": "72727272-7272-4272-8272-727272727272",
+            "name": "wallet.data.query",
+            "scopes": [
+              "wallet.data.read"
+            ],
+            "timeoutMs": 30000,
+            "maxResultBytes": 98304,
+            "intentSource": {
+              "kind": "userMessage",
+              "messageId": "73737373-7373-4373-8373-737373737373"
+            },
+            "walletContextSession": {
+              "sessionId": "74747474-7474-4474-8474-747474747474",
+              "revision": 1,
+              "accountScope": "current",
+              "activeAccountRef": "account_current",
+              "activeNetwork": "ton"
+            },
+            "arguments": {
+              "operation": "assets.search",
+              "query": "TON",
+              "chains": [
+                "ton"
+              ],
+              "pageSize": 10
+            }
+          }
+        },
+        {
+          "type": "tool_call",
+          "protocolVersion": 4,
+          "runId": "75757575-7575-4575-8575-757575757575",
+          "sequence": 3,
+          "toolCall": {
+            "id": "76767676-7676-4676-8676-767676767676",
+            "name": "wallet.data.query",
+            "scopes": [
+              "wallet.data.read"
+            ],
+            "timeoutMs": 30000,
+            "maxResultBytes": 98304,
+            "intentSource": {
+              "kind": "userMessage",
+              "messageId": "77777777-7777-4777-8777-777777777777"
+            },
+            "scopeIntent": {
+              "messageId": "77777777-7777-4777-8777-777777777777",
+              "reason": "explicit_all_wallet_query"
+            },
+            "walletContextSession": {
+              "sessionId": "78787878-7878-4878-8878-787878787878",
+              "revision": 1,
+              "accountScope": "explicitAll",
+              "activeAccountRef": "account_current",
+              "activeNetwork": "ton"
+            },
+            "arguments": {
+              "operation": "positions.list",
+              "accountSelector": {
+                "kind": "explicitAll"
+              },
+              "chains": [],
+              "assetSelectors": [
+                {
+                  "tokenId": "ton:native",
+                  "chain": "ton"
+                }
+              ],
+              "positionKinds": [
+                "fungible"
+              ],
+              "riskMode": "all",
+              "visibilityMode": "all",
+              "includeZero": false,
+              "sort": "wallet_order",
+              "pageSize": 100
+            }
+          }
+        },
+        {
+          "type": "text_delta",
+          "protocolVersion": 4,
+          "runId": "31313131-3131-4131-8131-313131313131",
+          "sequence": 4,
+          "messageId": "35353535-3535-4535-8535-353535353535",
+          "delta": "The requested result is ready to review."
+        },
+        {
+          "type": "message_end",
+          "protocolVersion": 4,
+          "runId": "31313131-3131-4131-8131-313131313131",
+          "sequence": 5,
+          "messageId": "35353535-3535-4535-8535-353535353535",
+          "finishReason": "complete"
+        }
+      ]
+    },
+    {
+      "schema": "AgentStreamEventV2",
+      "values": [
+        {
+          "type": "action",
+          "protocolVersion": 4,
+          "runId": "51515151-5151-4151-8151-515151515151",
+          "sequence": 3,
+          "messageId": "52525252-5252-4252-8252-525252525252",
+          "action": {
+            "id": "53535353-5353-4353-8353-535353535353",
+            "schemaVersion": 3,
+            "kind": "receive",
+            "labelCode": "open_receive",
+            "effect": "open_receive",
+            "contextBinding": {
+              "sessionId": "54545454-5454-4454-8454-545454545454",
+              "revision": 9,
+              "activeAccountRef": "account_current",
+              "activeNetwork": "tron"
+            },
+            "targetNetwork": "ton",
+            "localDraftRequired": false,
+            "requiresConfirmation": false,
+            "title": "Review prepared action"
+          }
+        },
+        {
+          "type": "text_delta",
+          "protocolVersion": 4,
+          "runId": "51515151-5151-4151-8151-515151515151",
+          "sequence": 4,
+          "messageId": "52525252-5252-4252-8252-525252525252",
+          "delta": "The requested result is ready to review."
+        },
+        {
+          "type": "message_end",
+          "protocolVersion": 4,
+          "runId": "51515151-5151-4151-8151-515151515151",
+          "sequence": 5,
+          "messageId": "52525252-5252-4252-8252-525252525252",
+          "finishReason": "complete"
+        }
+      ]
+    },
+    {
+      "schema": "AgentStreamEventV2",
+      "values": [
+        {
+          "type": "text_delta",
+          "protocolVersion": 4,
+          "runId": "14141414-1414-4414-8414-141414141414",
+          "sequence": 3,
+          "messageId": "15151515-1515-4515-8515-151515151515",
+          "delta": "The requested result is ready to review."
+        },
+        {
+          "type": "text_delta",
+          "protocolVersion": 4,
+          "runId": "41414141-4141-4141-8141-414141414141",
+          "sequence": 3,
+          "messageId": "42424242-4242-4242-8242-424242424242",
+          "delta": "The requested result is ready to review."
+        },
+        {
+          "type": "message_end",
+          "protocolVersion": 4,
+          "runId": "41414141-4141-4141-8141-414141414141",
+          "sequence": 4,
+          "messageId": "42424242-4242-4242-8242-424242424242",
+          "finishReason": "complete"
+        }
+      ]
+    },
+    {
+      "schema": "AgentStreamEventV2",
+      "values": [
+        {
+          "type": "text_delta",
+          "protocolVersion": 4,
+          "runId": "22222222-2222-4222-8222-222222222222",
+          "sequence": 3,
+          "messageId": "23232323-2323-4323-8323-232323232323",
+          "delta": "The requested result is ready to review."
+        },
+        {
+          "type": "message_end",
+          "protocolVersion": 4,
+          "runId": "22222222-2222-4222-8222-222222222222",
+          "sequence": 4,
+          "messageId": "23232323-2323-4323-8323-232323232323",
+          "finishReason": "complete"
+        }
+      ]
+    },
+    {
+      "schema": "AgentStreamEventV2",
+      "values": [
+        {
+          "type": "text_delta",
+          "protocolVersion": 4,
+          "runId": "66666666-6666-4666-8666-666666666666",
+          "sequence": 2,
+          "messageId": "77777777-7777-4777-8777-777777777777",
+          "delta": "The requested result is ready to review."
+        }
+      ]
+    },
+    {
+      "schema": "AgentStreamEventV2",
+      "values": [
+        {
+          "type": "tool_call",
+          "protocolVersion": 4,
+          "runId": "88888888-8888-4888-8888-888888888888",
+          "sequence": 3,
+          "toolCall": {
+            "id": "99999999-9999-4999-8999-999999999999",
+            "name": "wallet.data.query",
+            "scopes": [
+              "wallet.data.read"
+            ],
+            "timeoutMs": 30000,
+            "intentSource": {
+              "kind": "userMessage",
+              "messageId": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa"
+            },
+            "walletContextSession": {
+              "sessionId": "bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb",
+              "revision": 7,
+              "accountScope": "current",
+              "activeAccountRef": "account_current",
+              "activeNetwork": "ton"
+            },
+            "arguments": {
+              "operation": "contacts.list",
+              "accountSelector": {
+                "kind": "current"
+              },
+              "query": "маме",
+              "chains": [
+                "ton"
+              ],
+              "ownWalletChains": [
+                "ton"
+              ],
+              "pageSize": 100
+            }
+          }
+        },
+        {
+          "type": "text_delta",
+          "protocolVersion": 4,
+          "runId": "88888888-8888-4888-8888-888888888888",
+          "sequence": 4,
+          "messageId": "cccccccc-cccc-4ccc-8ccc-cccccccccccc",
+          "delta": "The requested result is ready to review."
+        },
+        {
+          "type": "message_end",
+          "protocolVersion": 4,
+          "runId": "88888888-8888-4888-8888-888888888888",
+          "sequence": 5,
+          "messageId": "cccccccc-cccc-4ccc-8ccc-cccccccccccc",
+          "finishReason": "tool_unavailable"
+        }
+      ]
+    },
+    {
+      "schema": "AgentStreamEventV2",
+      "values": [
+        {
+          "type": "text_delta",
+          "protocolVersion": 4,
+          "runId": "dddddddd-dddd-4ddd-8ddd-dddddddddddd",
+          "sequence": 4,
+          "messageId": "eeeeeeee-eeee-4eee-8eee-eeeeeeeeeeee",
+          "delta": "**Market analysis**\n\nThe available evidence is limited."
+        },
+        {
+          "type": "message_end",
+          "protocolVersion": 4,
+          "runId": "dddddddd-dddd-4ddd-8ddd-dddddddddddd",
+          "sequence": 5,
+          "messageId": "eeeeeeee-eeee-4eee-8eee-eeeeeeeeeeee",
+          "finishReason": "complete"
+        }
+      ]
+    },
+    {
+      "schema": "AgentStreamEventV2",
+      "values": [
+        {
+          "type": "action",
+          "protocolVersion": 4,
+          "runId": "12121212-1212-4212-8212-121212121212",
+          "sequence": 3,
+          "messageId": "13131313-1313-4313-8313-131313131313",
+          "action": {
+            "id": "14141414-1414-4414-8414-141414141414",
+            "kind": "send",
+            "labelCode": "open_send",
+            "effect": "open_send",
+            "contextBinding": {
+              "sessionId": "15151515-1515-4515-8515-151515151515",
+              "revision": 7,
+              "activeAccountRef": "account-current",
+              "activeNetwork": "ton"
+            },
+            "asset": {
+              "tokenId": "ton:native",
+              "chain": "ton"
+            },
+            "localDraftRequired": false,
+            "requiresConfirmation": false,
+            "title": "Review prepared action",
+            "amount": "7.25",
+            "comment": "Invoice & delivery"
+          }
+        },
+        {
+          "type": "text_delta",
+          "protocolVersion": 4,
+          "runId": "12121212-1212-4212-8212-121212121212",
+          "sequence": 4,
+          "messageId": "13131313-1313-4313-8313-131313131313",
+          "delta": "The requested result is ready to review."
+        },
+        {
+          "type": "message_end",
+          "protocolVersion": 4,
+          "runId": "12121212-1212-4212-8212-121212121212",
+          "sequence": 5,
+          "messageId": "13131313-1313-4313-8313-131313131313",
+          "finishReason": "complete"
+        }
+      ]
+    },
+    {
+      "schema": "AgentStreamEventV2",
+      "values": [
+        {
+          "type": "text_delta",
+          "protocolVersion": 4,
+          "runId": "16161616-1616-4616-8616-161616161616",
+          "sequence": 3,
+          "messageId": "17171717-1717-4717-8717-171717171717",
+          "delta": "The requested result is ready to review."
+        },
+        {
+          "type": "text_delta",
+          "protocolVersion": 4,
+          "runId": "18181818-1818-4818-8818-181818181818",
+          "sequence": 3,
+          "messageId": "19191919-1919-4919-8919-191919191919",
+          "delta": "The requested result is ready to review."
+        },
+        {
+          "type": "text_delta",
+          "protocolVersion": 4,
+          "runId": "20202020-2020-4020-8020-202020202020",
+          "sequence": 3,
+          "messageId": "21212121-2121-4121-8121-212121212121",
+          "delta": "The requested result is ready to review."
+        },
+        {
+          "type": "text_delta",
+          "protocolVersion": 4,
+          "runId": "24242424-2424-4424-8424-242424242424",
+          "sequence": 3,
+          "messageId": "25252525-2525-4525-8525-252525252525",
+          "delta": "The requested result is ready to review."
+        },
+        {
+          "type": "text_delta",
+          "protocolVersion": 4,
+          "runId": "28282828-2828-4828-8828-282828282828",
+          "sequence": 3,
+          "messageId": "29292929-2929-4929-8929-292929292929",
+          "delta": "The requested result is ready to review."
+        },
+        {
+          "type": "text_delta",
+          "protocolVersion": 4,
+          "runId": "26262626-2626-4626-8626-262626262626",
+          "sequence": 3,
+          "messageId": "27272727-2727-4727-8727-272727272727",
+          "delta": "The requested result is ready to review."
+        }
+      ]
+    },
+    {
+      "schema": "AgentStreamEventV2",
+      "values": [
+        {
+          "type": "text_delta",
+          "protocolVersion": 4,
+          "runId": "22222222-2222-4222-8222-222222222222",
+          "sequence": 3,
+          "messageId": "23232323-2323-4323-8323-232323232323",
+          "delta": "Рыночные данные сейчас недоступны."
+        },
+        {
+          "type": "message_end",
+          "protocolVersion": 4,
+          "runId": "22222222-2222-4222-8222-222222222222",
+          "sequence": 4,
+          "messageId": "23232323-2323-4323-8323-232323232323",
+          "finishReason": "complete"
+        },
+        {
+          "type": "text_delta",
+          "protocolVersion": 4,
+          "runId": "24242424-2424-4424-8424-242424242424",
+          "sequence": 3,
+          "messageId": "25252525-2525-4525-8525-252525252525",
+          "delta": "Рыночные данные сейчас недоступны."
+        },
+        {
+          "type": "text_delta",
+          "protocolVersion": 4,
+          "runId": "26262626-2626-4626-8626-262626262626",
+          "sequence": 3,
+          "messageId": "27272727-2727-4727-8727-272727272727",
+          "delta": "Рыночные данные сейчас недоступны."
+        },
+        {
+          "type": "text_delta",
+          "protocolVersion": 4,
+          "runId": "28282828-2828-4828-8828-282828282828",
+          "sequence": 3,
+          "messageId": "29292929-2929-4929-8929-292929292929",
+          "delta": "Рыночные данные сейчас недоступны."
+        },
+        {
+          "type": "text_delta",
+          "protocolVersion": 4,
+          "runId": "30303030-3030-4030-8030-303030303030",
+          "sequence": 3,
+          "messageId": "31313131-3131-4131-8131-313131313131",
+          "delta": "Рыночные данные сейчас недоступны."
+        },
+        {
+          "type": "text_delta",
+          "protocolVersion": 4,
+          "runId": "32323232-3232-4232-8232-323232323232",
+          "sequence": 3,
+          "messageId": "33333333-3333-4333-8333-333333333333",
+          "delta": "The requested result is ready to review."
+        }
+      ]
+    },
+    {
+      "schema": "AgentStreamEventV2",
+      "values": [
+        {
+          "type": "message_start",
+          "protocolVersion": 4,
+          "runId": "abababab-abab-4bab-8bab-abababababab",
+          "sequence": 3,
+          "messageId": "acacacac-acac-4cac-8cac-acacacacacac",
+          "role": "assistant",
+          "contentKind": "markdown",
+          "responseLanguage": "en"
+        },
+        {
+          "type": "text_delta",
+          "protocolVersion": 4,
+          "runId": "abababab-abab-4bab-8bab-abababababab",
+          "sequence": 4,
+          "messageId": "acacacac-acac-4cac-8cac-acacacacacac",
+          "delta": "**Bitcoin (BTC):** `100 USDT`"
+        },
+        {
+          "type": "text_delta",
+          "protocolVersion": 4,
+          "runId": "abababab-abab-4bab-8bab-abababababab",
+          "sequence": 5,
+          "messageId": "acacacac-acac-4cac-8cac-acacacacacac",
+          "delta": "\n\nThe market is balanced and has no confirmed directional move. A break from the current range is the main condition to watch."
+        },
+        {
+          "type": "message_end",
+          "protocolVersion": 4,
+          "runId": "abababab-abab-4bab-8bab-abababababab",
+          "sequence": 6,
+          "messageId": "acacacac-acac-4cac-8cac-acacacacacac",
+          "finishReason": "complete"
+        }
+      ]
+    },
+    {
+      "schema": "AgentThreadMessagesPageV2",
+      "values": [
+        {
+          "protocolVersion": 4,
+          "thread": {
+            "id": "aeaeaeae-aeae-4eae-8eae-aeaeaeaeaeae",
+            "revision": 1,
+            "createdAt": "2026-07-12T00:00:00.000Z",
+            "updatedAt": "2026-07-12T00:00:00.000Z",
+            "lastActivityAt": "2026-07-12T00:00:00.000Z",
+            "messageCount": 1
+          },
+          "messages": [
+            {
+              "id": "acacacac-acac-4cac-8cac-acacacacacac",
+              "threadId": "aeaeaeae-aeae-4eae-8eae-aeaeaeaeaeae",
+              "role": "assistant",
+              "status": "complete",
+              "responseLanguage": "en",
+              "content": {
+                "kind": "markdown",
+                "text": "**Bitcoin (BTC):** `100 USDT`\n\nThe market is balanced and has no confirmed directional move. A break from the current range is the main condition to watch."
+              },
+              "createdAt": "2026-08-15T12:00:00.000Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schema": "AgentStreamEventV2",
+      "values": [
+        {
+          "type": "text_delta",
+          "protocolVersion": 4,
+          "runId": "b1b1b1b1-b1b1-41b1-81b1-b1b1b1b1b1b1",
+          "sequence": 2,
+          "messageId": "b2b2b2b2-b2b2-42b2-82b2-b2b2b2b2b2b2",
+          "delta": "The requested result is ready to review."
+        },
+        {
+          "type": "action",
+          "protocolVersion": 4,
+          "runId": "b1b1b1b1-b1b1-41b1-81b1-b1b1b1b1b1b1",
+          "sequence": 3,
+          "messageId": "b2b2b2b2-b2b2-42b2-82b2-b2b2b2b2b2b2",
+          "action": {
+            "id": "b3b3b3b3-b3b3-43b3-83b3-b3b3b3b3b3b3",
+            "schemaVersion": 2,
+            "kind": "stake",
+            "labelCode": "open_staking",
+            "effect": "open_staking",
+            "contextBinding": {
+              "sessionId": "b4b4b4b4-b4b4-44b4-84b4-b4b4b4b4b4b4",
+              "revision": 3,
+              "activeAccountRef": "account_current"
+            },
+            "productId": "liquid",
+            "asset": {
+              "tokenId": "ton:native",
+              "chain": "ton",
+              "symbol": "TON",
+              "name": "Toncoin",
+              "decimals": 9
+            },
+            "amount": {
+              "kind": "exact",
+              "value": "10"
+            },
+            "localDraftRequired": false,
+            "requiresConfirmation": false,
+            "title": "Review prepared action"
+          }
+        },
+        {
+          "type": "message_end",
+          "protocolVersion": 4,
+          "runId": "b1b1b1b1-b1b1-41b1-81b1-b1b1b1b1b1b1",
+          "sequence": 4,
+          "messageId": "b2b2b2b2-b2b2-42b2-82b2-b2b2b2b2b2b2",
+          "finishReason": "complete"
+        }
+      ]
+    },
+    {
+      "schema": "AgentThreadMessagesPageV2",
+      "values": [
+        {
+          "protocolVersion": 4,
+          "thread": {
+            "id": "b5b5b5b5-b5b5-45b5-85b5-b5b5b5b5b5b5",
+            "revision": 1,
+            "createdAt": "2026-07-12T00:00:00.000Z",
+            "updatedAt": "2026-07-12T00:00:00.000Z",
+            "lastActivityAt": "2026-07-12T00:00:00.000Z",
+            "messageCount": 1
+          },
+          "messages": [
+            {
+              "id": "b2b2b2b2-b2b2-42b2-82b2-b2b2b2b2b2b2",
+              "threadId": "b5b5b5b5-b5b5-45b5-85b5-b5b5b5b5b5b5",
+              "role": "assistant",
+              "status": "complete",
+              "content": {
+                "kind": "markdown",
+                "text": "The requested result is ready to review."
+              },
+              "createdAt": "2026-08-18T12:00:00.000Z",
+              "actions": [
+                {
+                  "id": "b3b3b3b3-b3b3-43b3-83b3-b3b3b3b3b3b3",
+                  "schemaVersion": 2,
+                  "kind": "stake",
+                  "labelCode": "open_staking",
+                  "effect": "open_staking",
+                  "productId": "liquid",
+                  "asset": {
+                    "tokenId": "ton:native",
+                    "chain": "ton",
+                    "symbol": "TON",
+                    "name": "Toncoin",
+                    "decimals": 9
+                  },
+                  "amount": {
+                    "kind": "exact",
+                    "value": "10"
+                  },
+                  "localDraftRequired": false,
+                  "requiresConfirmation": false,
+                  "title": "Review prepared action"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schema": "AgentStreamEventV2",
+      "values": [
+        {
+          "type": "text_delta",
+          "protocolVersion": 4,
+          "runId": "dddddddd-dddd-4ddd-8ddd-dddddddddddd",
+          "sequence": 4,
+          "messageId": "eeeeeeee-eeee-4eee-8eee-eeeeeeeeeeee",
+          "delta": "**Market analysis**\n\nThe available evidence is limited."
+        }
+      ]
+    },
+    {
+      "schema": "AgentStreamEventV2",
+      "values": [
+        {
+          "type": "tool_call",
+          "protocolVersion": 4,
+          "runId": "61616161-6161-4161-8161-616161616161",
+          "sequence": 3,
+          "toolCall": {
+            "id": "62626262-6262-4262-8262-626262626262",
+            "name": "wallet.directory.query",
+            "maxResultBytes": 32768,
+            "arguments": {
+              "schemaVersion": 1,
+              "purpose": "send_wallet_resolution"
+            },
+            "scopes": [
+              "wallet.directory.read"
+            ],
+            "timeoutMs": 30000,
+            "directorySession": {
+              "sessionId": "63636363-6363-4363-8363-636363636363",
+              "revision": 5,
+              "activeAccountRef": "account_current"
+            },
+            "directoryGrant": {
+              "schemaVersion": 1,
+              "kind": "send_wallet_resolution",
+              "sourceCapabilityId": "wallet.send-prepare",
+              "messageId": "64646464-6464-4464-8464-646464646464",
+              "sessionId": "63636363-6363-4363-8363-636363636363",
+              "revision": 5
+            },
+            "intentSource": {
+              "kind": "userMessage",
+              "messageId": "64646464-6464-4464-8464-646464646464"
+            }
+          }
+        },
+        {
+          "type": "tool_status",
+          "protocolVersion": 4,
+          "runId": "61616161-6161-4161-8161-616161616161",
+          "sequence": 4,
+          "toolCallId": "62626262-6262-4262-8262-626262626262",
+          "status": "complete"
+        },
+        {
+          "type": "tool_status",
+          "protocolVersion": 4,
+          "runId": "61616161-6161-4161-8161-616161616161",
+          "sequence": 4,
+          "toolCallId": "62626262-6262-4262-8262-626262626262",
+          "status": "failed"
+        },
+        {
+          "type": "tool_status",
+          "protocolVersion": 4,
+          "runId": "61616161-6161-4161-8161-616161616161",
+          "sequence": 4,
+          "toolCallId": "62626262-6262-4262-8262-626262626262",
+          "status": "rejected"
+        },
+        {
+          "type": "tool_status",
+          "protocolVersion": 4,
+          "runId": "61616161-6161-4161-8161-616161616161",
+          "sequence": 4,
+          "toolCallId": "62626262-6262-4262-8262-626262626262",
+          "status": "cancelled"
+        },
+        {
+          "type": "message_end",
+          "protocolVersion": 4,
+          "runId": "61616161-6161-4161-8161-616161616161",
+          "sequence": 5,
+          "messageId": "64646464-6464-4464-8464-646464646464",
+          "finishReason": "complete"
+        }
+      ]
+    },
+    {
+      "schema": "AgentStreamEventV2",
+      "values": [
+        {
+          "type": "message_start",
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "sequence": 2,
+          "messageId": "22222222-2222-4222-8222-222222222222",
+          "role": "assistant",
+          "contentKind": "markdown"
+        },
+        {
+          "type": "text_delta",
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "sequence": 3,
+          "messageId": "22222222-2222-4222-8222-222222222222",
+          "delta": "Inflation background from the published PCE observations."
+        },
+        {
+          "type": "message_content_end",
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "sequence": 4,
+          "messageId": "22222222-2222-4222-8222-222222222222",
+          "createdAt": "2026-08-13T12:00:00.000Z"
+        },
+        {
+          "type": "message_end",
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "sequence": 5,
+          "messageId": "22222222-2222-4222-8222-222222222222",
+          "finishReason": "complete"
+        }
+      ]
+    },
+    {
+      "schema": "AgentThreadMessagesPageV2",
+      "values": [
+        {
+          "protocolVersion": 4,
+          "thread": {
+            "id": "33333333-3333-4333-8333-333333333333",
+            "revision": 1,
+            "createdAt": "2026-07-12T00:00:00.000Z",
+            "updatedAt": "2026-07-12T00:00:00.000Z",
+            "lastActivityAt": "2026-07-12T00:00:00.000Z",
+            "messageCount": 1
+          },
+          "messages": [
+            {
+              "id": "22222222-2222-4222-8222-222222222222",
+              "threadId": "33333333-3333-4333-8333-333333333333",
+              "role": "assistant",
+              "status": "complete",
+              "content": {
+                "kind": "markdown",
+                "text": "Inflation background."
+              },
+              "createdAt": "2026-09-06T12:00:00.000Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schema": "AgentStreamEventV2",
+      "values": [
+        {
+          "type": "text_delta",
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "messageId": "22222222-2222-4222-8222-222222222222",
+          "sequence": 2,
+          "delta": "The requested result is ready to review."
+        },
+        {
+          "type": "action",
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "messageId": "22222222-2222-4222-8222-222222222222",
+          "sequence": 3,
+          "action": {
+            "id": "48484848-4848-4848-8848-484848484848",
+            "schemaVersion": 1,
+            "kind": "openDapp",
+            "labelCode": "open_external_link",
+            "url": "https://app.ston.fi/",
+            "requiresConfirmation": true,
+            "title": "Review prepared action"
+          }
+        },
+        {
+          "type": "message_content_end",
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "messageId": "22222222-2222-4222-8222-222222222222",
+          "sequence": 4,
+          "createdAt": "2026-08-13T12:00:00.000Z"
+        },
+        {
+          "type": "message_end",
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "messageId": "22222222-2222-4222-8222-222222222222",
+          "sequence": 5,
+          "finishReason": "complete"
+        }
+      ]
+    },
+    {
+      "schema": "AgentStreamEventV2",
+      "values": [
+        {
+          "type": "text_delta",
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "messageId": "22222222-2222-4222-8222-222222222222",
+          "sequence": 2,
+          "delta": "The button opens the selected application."
+        },
+        {
+          "type": "action",
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "messageId": "22222222-2222-4222-8222-222222222222",
+          "sequence": 3,
+          "action": {
+            "id": "48484848-4848-4848-8848-484848484848",
+            "schemaVersion": 1,
+            "kind": "openDapp",
+            "labelCode": "open_external_link",
+            "url": "https://app.ston.fi/",
+            "requiresConfirmation": true,
+            "title": "Review prepared action"
+          }
+        },
+        {
+          "type": "message_content_end",
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "messageId": "22222222-2222-4222-8222-222222222222",
+          "sequence": 4,
+          "createdAt": "2026-08-13T12:00:00.000Z"
+        },
+        {
+          "type": "message_end",
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "messageId": "22222222-2222-4222-8222-222222222222",
+          "sequence": 5,
+          "finishReason": "complete"
+        }
+      ]
+    },
+    {
+      "schema": "AgentStreamEventV2",
+      "values": [
+        {
+          "type": "tool_call",
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "sequence": 2,
+          "toolCall": {
+            "id": "44444444-4444-4444-8444-444444444444",
+            "name": "wallet.data.query",
+            "scopes": [
+              "wallet.data.read"
+            ],
+            "timeoutMs": 30000,
+            "maxResultBytes": 98304,
+            "intentSource": {
+              "kind": "userMessage",
+              "messageId": "22222222-2222-4222-8222-222222222222"
+            },
+            "walletContextSession": {
+              "sessionId": "55555555-5555-4555-8555-555555555555",
+              "revision": 1,
+              "accountScope": "current",
+              "activeAccountRef": "account_current",
+              "activeNetwork": "ton"
+            },
+            "arguments": {
+              "operation": "positions.list",
+              "accountSelector": {
+                "kind": "current"
+              },
+              "chains": [],
+              "assetSelectors": [],
+              "positionKinds": [
+                "fungible"
+              ],
+              "riskMode": "exclude",
+              "visibilityMode": "visible",
+              "includeZero": false,
+              "sort": "wallet_order",
+              "pageSize": 100
+            }
+          }
+        },
+        {
+          "type": "text_delta",
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "messageId": "22222222-2222-4222-8222-222222222222",
+          "sequence": 3,
+          "delta": "The requested result is ready to review."
+        },
+        {
+          "type": "message_content_end",
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "messageId": "22222222-2222-4222-8222-222222222222",
+          "sequence": 4,
+          "createdAt": "2026-08-13T12:00:00.000Z"
+        },
+        {
+          "type": "message_end",
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "messageId": "22222222-2222-4222-8222-222222222222",
+          "sequence": 5,
+          "finishReason": "complete"
+        }
+      ]
+    },
+    {
+      "schema": "AgentStreamEventV2",
+      "values": [
+        {
+          "type": "tool_call",
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "sequence": 2,
+          "toolCall": {
+            "id": "44444444-4444-4444-8444-444444444444",
+            "name": "wallet.data.query",
+            "scopes": [
+              "wallet.data.read"
+            ],
+            "timeoutMs": 30000,
+            "maxResultBytes": 98304,
+            "intentSource": {
+              "kind": "userMessage",
+              "messageId": "22222222-2222-4222-8222-222222222222"
+            },
+            "walletContextSession": {
+              "sessionId": "55555555-5555-4555-8555-555555555555",
+              "revision": 1,
+              "accountScope": "current",
+              "activeAccountRef": "account_current",
+              "activeNetwork": "ton"
+            },
+            "arguments": {
+              "operation": "positions.list",
+              "accountSelector": {
+                "kind": "current"
+              },
+              "chains": [],
+              "assetSelectors": [],
+              "positionKinds": [
+                "fungible"
+              ],
+              "riskMode": "exclude",
+              "visibilityMode": "visible",
+              "includeZero": false,
+              "sort": "wallet_order",
+              "pageSize": 100
+            }
+          }
+        },
+        {
+          "type": "text_delta",
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "messageId": "22222222-2222-4222-8222-222222222222",
+          "sequence": 3,
+          "delta": "The requested result is ready to review."
+        },
+        {
+          "type": "message_content_end",
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "messageId": "22222222-2222-4222-8222-222222222222",
+          "sequence": 4,
+          "createdAt": "2026-08-13T12:00:00.000Z"
+        },
+        {
+          "type": "message_end",
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "messageId": "22222222-2222-4222-8222-222222222222",
+          "sequence": 5,
+          "finishReason": "complete"
+        }
+      ]
+    },
+    {
+      "schema": "AgentStreamEventV2",
+      "values": [
+        {
+          "type": "tool_call",
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "sequence": 2,
+          "toolCall": {
+            "id": "44444444-4444-4444-8444-444444444444",
+            "name": "wallet.data.query",
+            "scopes": [
+              "wallet.data.read"
+            ],
+            "timeoutMs": 30000,
+            "maxResultBytes": 98304,
+            "intentSource": {
+              "kind": "userMessage",
+              "messageId": "22222222-2222-4222-8222-222222222222"
+            },
+            "walletContextSession": {
+              "sessionId": "55555555-5555-4555-8555-555555555555",
+              "revision": 1,
+              "accountScope": "current",
+              "activeAccountRef": "account_current",
+              "activeNetwork": "ton"
+            },
+            "arguments": {
+              "operation": "positions.list",
+              "accountSelector": {
+                "kind": "current"
+              },
+              "chains": [],
+              "assetSelectors": [],
+              "positionKinds": [
+                "fungible"
+              ],
+              "riskMode": "exclude",
+              "visibilityMode": "visible",
+              "includeZero": false,
+              "sort": "wallet_order",
+              "pageSize": 100
+            }
+          }
+        },
+        {
+          "type": "text_delta",
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "messageId": "22222222-2222-4222-8222-222222222222",
+          "sequence": 3,
+          "delta": "The requested result is ready to review."
+        },
+        {
+          "type": "message_content_end",
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "messageId": "22222222-2222-4222-8222-222222222222",
+          "sequence": 4,
+          "createdAt": "2026-08-13T12:00:00.000Z"
+        },
+        {
+          "type": "message_end",
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "messageId": "22222222-2222-4222-8222-222222222222",
+          "sequence": 5,
+          "finishReason": "complete"
+        }
+      ]
+    },
+    {
+      "schema": "AgentStreamEventV2",
+      "values": [
+        {
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "messageId": "22222222-2222-4222-8222-222222222222",
+          "createdAt": "2026-09-08T12:00:00.000Z",
+          "type": "message_start",
+          "sequence": 2,
+          "role": "assistant",
+          "contentKind": "markdown"
+        },
+        {
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "messageId": "22222222-2222-4222-8222-222222222222",
+          "createdAt": "2026-09-08T12:00:00.000Z",
+          "type": "table_data",
+          "sequence": 3,
+          "table": {
+            "id": "t1",
+            "content": {
+              "kind": "display",
+              "headers": [
+                "timestamp",
+                "chain",
+                "status",
+                "quantity"
+              ],
+              "rows": [
+                [
+                  "2026-08-29T12:00:00.000Z",
+                  "ton",
+                  "completed",
+                  "12.500000001"
+                ]
+              ],
+              "notes": []
+            }
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "messageId": "22222222-2222-4222-8222-222222222222",
+          "createdAt": "2026-09-08T12:00:00.000Z",
+          "type": "text_delta",
+          "sequence": 4,
+          "delta": "Before\n\n"
+        },
+        {
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "messageId": "22222222-2222-4222-8222-222222222222",
+          "createdAt": "2026-09-08T12:00:00.000Z",
+          "type": "table_reference",
+          "sequence": 5,
+          "reference": {
+            "tableId": "t1",
+            "textOffset": 8
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "messageId": "22222222-2222-4222-8222-222222222222",
+          "createdAt": "2026-09-08T12:00:00.000Z",
+          "type": "text_delta",
+          "sequence": 6,
+          "delta": "\n\nAfter"
+        },
+        {
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "messageId": "22222222-2222-4222-8222-222222222222",
+          "createdAt": "2026-09-08T12:00:00.000Z",
+          "type": "message_content_end",
+          "sequence": 7
+        },
+        {
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "messageId": "22222222-2222-4222-8222-222222222222",
+          "createdAt": "2026-09-08T12:00:00.000Z",
+          "type": "message_end",
+          "sequence": 8,
+          "finishReason": "complete"
+        }
+      ]
+    },
+    {
+      "schema": "AgentThreadMessagesPageV2",
+      "values": [
+        {
+          "protocolVersion": 4,
+          "thread": {
+            "id": "56565656-5656-4656-8656-565656565656",
+            "revision": 1,
+            "createdAt": "2026-07-12T00:00:00.000Z",
+            "updatedAt": "2026-07-12T00:00:00.000Z",
+            "lastActivityAt": "2026-07-12T00:00:00.000Z",
+            "messageCount": 1
+          },
+          "messages": [
+            {
+              "id": "22222222-2222-4222-8222-222222222222",
+              "threadId": "33333333-3333-4333-8333-333333333333",
+              "role": "assistant",
+              "status": "complete",
+              "createdAt": "2026-09-08T12:00:00.000Z",
+              "content": {
+                "kind": "markdown",
+                "text": "Before\n\n\n\nAfter",
+                "tables": [
+                  {
+                    "id": "t1",
+                    "content": {
+                      "kind": "display",
+                      "headers": [
+                        "timestamp",
+                        "chain",
+                        "status",
+                        "quantity"
+                      ],
+                      "rows": [
+                        [
+                          "2026-08-29T12:00:00.000Z",
+                          "ton",
+                          "completed",
+                          "12.500000001"
+                        ]
+                      ],
+                      "notes": []
+                    }
+                  }
+                ],
+                "tableReferences": [
+                  {
+                    "tableId": "t1",
+                    "textOffset": 8
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schema": "AgentStreamEventV2",
+      "values": [
+        {
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "messageId": "22222222-2222-4222-8222-222222222222",
+          "createdAt": "2026-09-08T12:00:00.000Z",
+          "type": "message_start",
+          "sequence": 2,
+          "role": "assistant",
+          "contentKind": "markdown"
+        },
+        {
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "messageId": "22222222-2222-4222-8222-222222222222",
+          "createdAt": "2026-09-08T12:00:00.000Z",
+          "type": "table_data",
+          "sequence": 3,
+          "table": {
+            "id": "t1",
+            "content": {
+              "kind": "display",
+              "headers": [
+                "Время (UTC)",
+                "Сеть",
+                "Статус",
+                "Количество"
+              ],
+              "rows": [
+                [
+                  "2026-08-29T12:00:00.000Z",
+                  "ton",
+                  "Завершено",
+                  "12.500000001 TON"
+                ]
+              ],
+              "notes": []
+            }
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "messageId": "22222222-2222-4222-8222-222222222222",
+          "createdAt": "2026-09-08T12:00:00.000Z",
+          "type": "text_delta",
+          "sequence": 4,
+          "delta": "Before\n\n"
+        },
+        {
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "messageId": "22222222-2222-4222-8222-222222222222",
+          "createdAt": "2026-09-08T12:00:00.000Z",
+          "type": "table_reference",
+          "sequence": 5,
+          "reference": {
+            "tableId": "t1",
+            "textOffset": 8
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "messageId": "22222222-2222-4222-8222-222222222222",
+          "createdAt": "2026-09-08T12:00:00.000Z",
+          "type": "text_delta",
+          "sequence": 6,
+          "delta": "\n\nAfter"
+        },
+        {
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "messageId": "22222222-2222-4222-8222-222222222222",
+          "createdAt": "2026-09-08T12:00:00.000Z",
+          "type": "message_content_end",
+          "sequence": 7
+        },
+        {
+          "type": "action",
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "messageId": "22222222-2222-4222-8222-222222222222",
+          "sequence": 8,
+          "action": {
+            "id": "48484848-4848-4848-8848-484848484848",
+            "schemaVersion": 1,
+            "kind": "openDapp",
+            "labelCode": "open_external_link",
+            "title": "Открыть STON.fi",
+            "url": "https://app.ston.fi/",
+            "requiresConfirmation": true
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "messageId": "22222222-2222-4222-8222-222222222222",
+          "createdAt": "2026-09-08T12:00:00.000Z",
+          "type": "message_end",
+          "sequence": 9,
+          "finishReason": "complete"
+        }
+      ]
+    },
+    {
+      "schema": "AgentThreadMessagesPageV2",
+      "values": [
+        {
+          "protocolVersion": 4,
+          "thread": {
+            "id": "56565656-5656-4656-8656-565656565656",
+            "revision": 1,
+            "createdAt": "2026-07-12T00:00:00.000Z",
+            "updatedAt": "2026-07-12T00:00:00.000Z",
+            "lastActivityAt": "2026-07-12T00:00:00.000Z",
+            "messageCount": 1
+          },
+          "messages": [
+            {
+              "id": "57575757-5757-4757-8757-575757575757",
+              "threadId": "56565656-5656-4656-8656-565656565656",
+              "role": "assistant",
+              "status": "complete",
+              "content": {
+                "kind": "markdown",
+                "text": "Before\n\n\n\nAfter",
+                "tables": [
+                  {
+                    "id": "t1",
+                    "content": {
+                      "kind": "display",
+                      "headers": [
+                        "Время (UTC)",
+                        "Сеть",
+                        "Статус",
+                        "Количество"
+                      ],
+                      "rows": [
+                        [
+                          "2026-08-29T12:00:00.000Z",
+                          "ton",
+                          "Завершено",
+                          "12.500000001 TON"
+                        ]
+                      ],
+                      "notes": []
+                    }
+                  }
+                ],
+                "tableReferences": [
+                  {
+                    "tableId": "t1",
+                    "textOffset": 8
+                  }
+                ]
+              },
+              "createdAt": "2026-08-13T12:00:00.000Z",
+              "actions": [
+                {
+                  "id": "48484848-4848-4848-8848-484848484848",
+                  "schemaVersion": 3,
+                  "kind": "openDapp",
+                  "labelCode": "open_external_link",
+                  "title": "Открыть STON.fi",
+                  "url": "https://app.ston.fi/",
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schema": "AgentStreamEventV2",
+      "values": [
+        {
+          "type": "text_delta",
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "messageId": "22222222-2222-4222-8222-222222222222",
+          "sequence": 2,
+          "delta": "The requested result is ready to review."
+        },
+        {
+          "type": "message_content_end",
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "messageId": "22222222-2222-4222-8222-222222222222",
+          "sequence": 3,
+          "createdAt": "2026-09-09T12:00:00.000Z"
+        },
+        {
+          "type": "message_end",
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "messageId": "22222222-2222-4222-8222-222222222222",
+          "sequence": 4,
+          "finishReason": "complete"
+        }
+      ]
+    },
+    {
+      "schema": "AgentStreamEventV2",
+      "values": [
+        {
+          "type": "text_delta",
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "messageId": "22222222-2222-4222-8222-222222222222",
+          "sequence": 2,
+          "delta": "The requested result is ready to review."
+        },
+        {
+          "type": "message_content_end",
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "messageId": "22222222-2222-4222-8222-222222222222",
+          "sequence": 3,
+          "createdAt": "2026-09-09T12:00:00.000Z"
+        },
+        {
+          "type": "message_end",
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "messageId": "22222222-2222-4222-8222-222222222222",
+          "sequence": 4,
+          "finishReason": "complete"
+        }
+      ]
+    },
+    {
+      "schema": "AgentStreamEventV2",
+      "values": [
+        {
+          "type": "text_delta",
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "messageId": "22222222-2222-4222-8222-222222222222",
+          "sequence": 2,
+          "delta": "The requested result is ready to review."
+        }
+      ]
+    },
+    {
+      "schema": "AgentStreamEventV2",
+      "values": [
+        {
+          "type": "tool_call",
+          "protocolVersion": 4,
+          "runId": "88888888-8888-4888-8888-888888888888",
+          "sequence": 3,
+          "toolCall": {
+            "id": "99999999-9999-4999-8999-999999999999",
+            "name": "wallet.data.query",
+            "scopes": [
+              "wallet.data.read"
+            ],
+            "timeoutMs": 30000,
+            "intentSource": {
+              "kind": "userMessage",
+              "messageId": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa"
+            },
+            "walletContextSession": {
+              "sessionId": "bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb",
+              "revision": 7,
+              "accountScope": "current",
+              "activeAccountRef": "account_current",
+              "activeNetwork": "ton"
+            },
+            "arguments": {
+              "operation": "contacts.list",
+              "accountSelector": {
+                "kind": "current"
+              },
+              "query": null,
+              "chains": [],
+              "ownWalletChains": [],
+              "pageSize": 300,
+              "purpose": "send_recipient_resolution"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "schema": "AgentStreamEventV2",
+      "values": [
+        {
+          "type": "tool_call",
+          "protocolVersion": 4,
+          "runId": "89898989-8989-4989-8989-898989898989",
+          "sequence": 3,
+          "toolCall": {
+            "id": "90909090-9090-4090-9090-909090909090",
+            "name": "wallet.data.query",
+            "maxResultBytes": 614400,
+            "scopes": [
+              "wallet.data.read"
+            ],
+            "timeoutMs": 30000,
+            "intentSource": {
+              "kind": "userMessage",
+              "messageId": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa"
+            },
+            "walletContextSession": {
+              "sessionId": "bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb",
+              "revision": 7,
+              "accountScope": "current",
+              "activeAccountRef": "account_current",
+              "activeNetwork": "ton"
+            },
+            "arguments": {
+              "operation": "contacts.list",
+              "accountSelector": {
+                "kind": "current"
+              },
+              "query": null,
+              "chains": [],
+              "ownWalletChains": [
+                "ton"
+              ],
+              "pageSize": 300,
+              "purpose": "send_recipient_resolution"
+            }
+          }
+        },
+        {
+          "type": "tool_call",
+          "protocolVersion": 4,
+          "runId": "91919191-9191-4191-8191-919191919191",
+          "sequence": 3,
+          "toolCall": {
+            "id": "92929292-9292-4292-8292-929292929292",
+            "name": "wallet.directory.query",
+            "maxResultBytes": 614400,
+            "arguments": {
+              "schemaVersion": 1,
+              "purpose": "send_wallet_resolution"
+            },
+            "scopes": [
+              "wallet.directory.read"
+            ],
+            "timeoutMs": 30000,
+            "directorySession": {
+              "sessionId": "63636363-6363-4363-8363-636363636363",
+              "revision": 5,
+              "activeAccountRef": "account_current"
+            },
+            "directoryGrant": {
+              "schemaVersion": 1,
+              "kind": "send_wallet_resolution",
+              "sourceCapabilityId": "wallet.send-prepare",
+              "messageId": "64646464-6464-4464-8464-646464646464",
+              "sessionId": "63636363-6363-4363-8363-636363636363",
+              "revision": 5
+            },
+            "intentSource": {
+              "kind": "userMessage",
+              "messageId": "64646464-6464-4464-8464-646464646464"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "schema": "AgentStreamEventV2",
+      "values": [
+        {
+          "type": "action",
+          "protocolVersion": 4,
+          "runId": "12121212-1212-4212-8212-121212121212",
+          "sequence": 3,
+          "messageId": "13131313-1313-4313-8313-131313131313",
+          "action": {
+            "id": "14141414-1414-4414-8414-141414141414",
+            "kind": "send",
+            "labelCode": "open_send",
+            "effect": "open_send",
+            "contextBinding": {
+              "sessionId": "15151515-1515-4515-8515-151515151515",
+              "revision": 7,
+              "activeAccountRef": "account-current",
+              "activeNetwork": "ton"
+            },
+            "localDraftRequired": false,
+            "requiresConfirmation": false,
+            "title": "Open Send"
+          }
+        }
+      ]
+    },
+    {
+      "schema": "AgentStreamEventV2",
+      "requiresFeatures": [
+        "sendRecipientWithoutAsset"
+      ],
+      "values": [
+        {
+          "type": "action",
+          "protocolVersion": 4,
+          "runId": "12121212-1212-4212-8212-121212121212",
+          "sequence": 4,
+          "messageId": "13131313-1313-4313-8313-131313131313",
+          "action": {
+            "id": "16161616-1616-4616-8616-161616161616",
+            "kind": "send",
+            "labelCode": "open_send",
+            "effect": "open_send",
+            "contextBinding": {
+              "sessionId": "15151515-1515-4515-8515-151515151515",
+              "revision": 7,
+              "activeAccountRef": "account-current",
+              "activeNetwork": "ton"
+            },
+            "localDraftRequired": false,
+            "requiresConfirmation": false,
+            "title": "Open Send",
+            "recipient": {
+              "kind": "savedAddress",
+              "addressRef": "address-current-contact"
+            },
+            "comment": "Coffee"
+          }
+        }
+      ]
+    },
+    {
+      "schema": "AgentStreamEventV2",
+      "values": [
+        {
+          "protocolVersion": 4,
+          "runId": "71717171-7171-4171-8171-717171717171",
+          "messageId": "72727272-7272-4272-8272-727272727272",
+          "createdAt": "2026-10-01T12:00:00.000Z",
+          "type": "message_start",
+          "sequence": 2,
+          "role": "assistant",
+          "contentKind": "markdown"
+        },
+        {
+          "protocolVersion": 4,
+          "runId": "71717171-7171-4171-8171-717171717171",
+          "messageId": "72727272-7272-4272-8272-727272727272",
+          "createdAt": "2026-10-01T12:00:00.000Z",
+          "type": "text_draft",
+          "sequence": 2,
+          "offset": 0,
+          "delta": "See "
+        },
+        {
+          "protocolVersion": 4,
+          "runId": "71717171-7171-4171-8171-717171717171",
+          "messageId": "72727272-7272-4272-8272-727272727272",
+          "createdAt": "2026-10-01T12:00:00.000Z",
+          "type": "text_link",
+          "sequence": 3,
+          "link": {
+            "textOffset": 4,
+            "textLength": 11,
+            "url": "https://help.mywallet.io/ru/backup"
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "runId": "71717171-7171-4171-8171-717171717171",
+          "messageId": "72727272-7272-4272-8272-727272727272",
+          "createdAt": "2026-10-01T12:00:00.000Z",
+          "type": "text_draft",
+          "sequence": 2,
+          "offset": 4,
+          "delta": "Help Center for details."
+        },
+        {
+          "protocolVersion": 4,
+          "runId": "71717171-7171-4171-8171-717171717171",
+          "messageId": "72727272-7272-4272-8272-727272727272",
+          "createdAt": "2026-10-01T12:00:00.000Z",
+          "type": "text_delta",
+          "sequence": 4,
+          "offset": 0,
+          "delta": "See Help Center for details."
+        },
+        {
+          "protocolVersion": 4,
+          "runId": "71717171-7171-4171-8171-717171717171",
+          "messageId": "72727272-7272-4272-8272-727272727272",
+          "createdAt": "2026-10-01T12:00:00.000Z",
+          "type": "message_content_end",
+          "sequence": 5
+        },
+        {
+          "protocolVersion": 4,
+          "runId": "71717171-7171-4171-8171-717171717171",
+          "messageId": "72727272-7272-4272-8272-727272727272",
+          "createdAt": "2026-10-01T12:00:00.000Z",
+          "type": "message_end",
+          "sequence": 6,
+          "finishReason": "complete"
+        }
+      ]
+    },
+    {
+      "schema": "AgentThreadMessagesPageV2",
+      "values": [
+        {
+          "protocolVersion": 4,
+          "thread": {
+            "id": "73737373-7373-4373-8373-737373737373",
+            "revision": 1,
+            "createdAt": "2026-10-01T12:00:00.000Z",
+            "updatedAt": "2026-10-01T12:00:00.000Z",
+            "lastActivityAt": "2026-10-01T12:00:00.000Z",
+            "messageCount": 1
+          },
+          "messages": [
+            {
+              "id": "72727272-7272-4272-8272-727272727272",
+              "threadId": "73737373-7373-4373-8373-737373737373",
+              "role": "assistant",
+              "status": "complete",
+              "createdAt": "2026-10-01T12:00:00.000Z",
+              "runId": "71717171-7171-4171-8171-717171717171",
+              "content": {
+                "kind": "markdown",
+                "text": "See Help Center for details.",
+                "links": [
+                  {
+                    "textOffset": 4,
+                    "textLength": 11,
+                    "url": "https://help.mywallet.io/ru/backup"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schema": "AgentStreamEventV2",
+      "values": [
+        {
+          "protocolVersion": 4,
+          "runId": "71717171-7171-4171-8171-717171717171",
+          "messageId": "72727272-7272-4272-8272-727272727272",
+          "createdAt": "2026-10-01T12:00:00.000Z",
+          "type": "text_link",
+          "sequence": 3,
+          "link": {
+            "textOffset": 4,
+            "textLength": 10,
+            "url": "mtw://settings/appearance"
+          }
+        }
+      ]
+    },
+    {
+      "schema": "AgentStreamEventV2",
+      "values": [
+        {
+          "protocolVersion": 4,
+          "runId": "71717171-7171-4171-8171-717171717171",
+          "messageId": "72727272-7272-4272-8272-727272727272",
+          "createdAt": "2026-10-01T12:00:00.000Z",
+          "type": "text_link",
+          "sequence": 3,
+          "link": {
+            "textOffset": 4,
+            "textLength": 10,
+            "url": "mtw://futures/open/hyperliquid%3Ahl%3AETH?side=short&session=71717171-7171-4171-8171-717171717171&account=account_72727272-7272-4272-8272-727272727272&collateralUsdc=42.75&leverage=3"
+          }
+        }
+      ],
+      "requiresFeatures": [
+        "futuresOpenLink"
+      ]
+    },
+    {
+      "schema": "AgentStreamEventV2",
+      "values": [
+        {
+          "protocolVersion": 4,
+          "runId": "71717171-7171-4171-8171-717171717171",
+          "messageId": "72727272-7272-4272-8272-727272727272",
+          "createdAt": "2026-10-01T12:00:00.000Z",
+          "type": "text_link",
+          "sequence": 3,
+          "link": {
+            "textOffset": 4,
+            "textLength": 10,
+            "url": "mtw://futures/close/hyperliquid%3Ahl%3AETH?session=71717171-7171-4171-8171-717171717171&account=account_72727272-7272-4272-8272-727272727272&side=short"
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "runId": "71717171-7171-4171-8171-717171717171",
+          "messageId": "72727272-7272-4272-8272-727272727272",
+          "createdAt": "2026-10-01T12:00:00.000Z",
+          "type": "text_link",
+          "sequence": 3,
+          "link": {
+            "textOffset": 4,
+            "textLength": 10,
+            "url": "mtw://futures/edit/hyperliquid%3Ahl%3AETH?session=71717171-7171-4171-8171-717171717171&account=account_72727272-7272-4272-8272-727272727272"
+          }
+        }
+      ],
+      "requiresFeatures": [
+        "futuresPositionLink"
+      ]
+    },
+    {
+      "schema": "AgentThreadMessagesPageV2",
+      "values": [
+        {
+          "protocolVersion": 4,
+          "thread": {
+            "id": "73737373-7373-4373-8373-737373737373",
+            "revision": 1,
+            "createdAt": "2026-10-01T12:00:00.000Z",
+            "updatedAt": "2026-10-01T12:00:00.000Z",
+            "lastActivityAt": "2026-10-01T12:00:00.000Z",
+            "messageCount": 1
+          },
+          "messages": [
+            {
+              "id": "72727272-7272-4272-8272-727272727272",
+              "threadId": "73737373-7373-4373-8373-737373737373",
+              "role": "assistant",
+              "status": "complete",
+              "createdAt": "2026-10-01T12:00:00.000Z",
+              "runId": "71717171-7171-4171-8171-717171717171",
+              "content": {
+                "kind": "markdown",
+                "text": "Open Appearance to change the theme.",
+                "links": [
+                  {
+                    "textOffset": 5,
+                    "textLength": 10,
+                    "url": "mtw://settings/appearance"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schema": "AgentStreamEventV2",
+      "values": [
+        {
+          "type": "tool_call",
+          "protocolVersion": 4,
+          "runId": "71717171-7171-4171-8171-717171717171",
+          "sequence": 3,
+          "toolCall": {
+            "id": "72727272-7272-4272-8272-727272727272",
+            "name": "wallet.data.query",
+            "scopes": [
+              "wallet.data.read"
+            ],
+            "timeoutMs": 30000,
+            "maxResultBytes": 98304,
+            "intentSource": {
+              "kind": "userMessage",
+              "messageId": "73737373-7373-4373-8373-737373737373"
+            },
+            "walletContextSession": {
+              "sessionId": "74747474-7474-4474-8474-747474747474",
+              "revision": 1,
+              "accountScope": "current",
+              "activeAccountRef": "account_current",
+              "activeNetwork": "ton"
+            },
+            "arguments": {
+              "operation": "portfolio.aggregate",
+              "accountSelector": {
+                "kind": "current"
+              },
+              "chains": [],
+              "range": "1m",
+              "groupBy": [
+                "account",
+                "asset",
+                "network"
+              ],
+              "riskMode": "all",
+              "visibilityMode": "all",
+              "historySource": "backend"
+            }
+          }
+        },
+        {
+          "type": "message_content_end",
+          "protocolVersion": 4,
+          "runId": "71717171-7171-4171-8171-717171717171",
+          "messageId": "22222222-2222-4222-8222-222222222222",
+          "sequence": 5,
+          "createdAt": "2026-08-13T12:00:00.000Z"
+        },
+        {
+          "type": "message_end",
+          "protocolVersion": 4,
+          "runId": "71717171-7171-4171-8171-717171717171",
+          "messageId": "22222222-2222-4222-8222-222222222222",
+          "sequence": 6,
+          "finishReason": "complete"
+        }
+      ]
+    },
+    {
+      "schema": "AgentFeatureCapabilitiesResponseV2",
+      "values": [
+        {
+          "protocolVersion": 4,
+          "walletQuery": {
+            "status": "disabled"
+          },
+          "problemReport": {
+            "status": "available"
+          },
+          "supportHandoff": {
+            "status": "disabled"
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "walletQuery": {
+            "status": "disabled"
+          },
+          "problemReport": {
+            "status": "disabled"
+          },
+          "supportHandoff": {
+            "status": "available"
+          },
+          "supportAttachments": {
+            "status": "available"
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "walletQuery": {
+            "status": "disabled"
+          },
+          "problemReport": {
+            "status": "available"
+          },
+          "supportHandoff": {
+            "status": "available",
+            "replyTime": {
+              "isOnShift": false,
+              "typicalFirstReplySeconds": 540,
+              "nextShiftStartsAt": "2026-12-01T06:00:00.000Z"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "schema": "AgentHintsResponseV2",
+      "values": [
+        {
+          "protocolVersion": 4,
+          "catalogVersion": "agent-starter-hints-v1",
+          "items": [
+            {
+              "id": "agent.capabilities"
+            },
+            {
+              "id": "learn.swap"
+            },
+            {
+              "id": "learn.staking"
+            },
+            {
+              "id": "learn.security"
+            },
+            {
+              "id": "receive.tokens",
+              "requiredCapabilities": [
+                "receive_action"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schema": "AgentHintPoolResponseV2",
+      "values": [
+        {
+          "protocolVersion": 4,
+          "catalogVersion": "agent-starter-hints-v2",
+          "items": [
+            {
+              "id": "wallet.assets",
+              "group": "wallet",
+              "walletState": "funded"
+            },
+            {
+              "id": "wallet.total",
+              "group": "wallet",
+              "walletState": "funded"
+            },
+            {
+              "id": "wallet.spending",
+              "group": "wallet",
+              "walletState": "funded"
+            },
+            {
+              "id": "wallet.last_transfer",
+              "group": "wallet",
+              "walletState": "funded"
+            },
+            {
+              "id": "wallet.fund",
+              "group": "wallet",
+              "walletState": "empty"
+            },
+            {
+              "id": "market.today",
+              "group": "market"
+            },
+            {
+              "id": "news.today",
+              "group": "market"
+            },
+            {
+              "id": "market.bitcoin",
+              "group": "market"
+            },
+            {
+              "id": "market.price",
+              "group": "market"
+            },
+            {
+              "id": "staking.yield",
+              "group": "learn"
+            },
+            {
+              "id": "staking.options",
+              "group": "learn"
+            },
+            {
+              "id": "learn.security",
+              "group": "learn"
+            },
+            {
+              "id": "learn.multisend",
+              "group": "learn"
+            },
+            {
+              "id": "learn.tips",
+              "group": "learn"
+            },
+            {
+              "id": "learn.fun_fact",
+              "group": "learn"
+            },
+            {
+              "id": "action.swap",
+              "group": "action",
+              "requiredActions": [
+                "swap"
+              ]
+            },
+            {
+              "id": "action.send",
+              "group": "action",
+              "requiredActions": [
+                "send"
+              ]
+            },
+            {
+              "id": "action.stake",
+              "group": "action",
+              "requiredActions": [
+                "stake"
+              ]
+            },
+            {
+              "id": "receive.tokens",
+              "group": "action",
+              "requiredActions": [
+                "receive"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schema": "AgentWalletSnapshotAckV1",
+      "values": [
+        {
+          "snapshotRef": {
+            "instanceId": "11111111-1111-4111-8111-111111111111",
+            "sessionId": "22222222-2222-4222-8222-222222222222",
+            "revision": 7,
+            "snapshotRevision": 3
+          }
+        }
+      ]
+    },
+    {
+      "schema": "AgentStreamEventV2",
+      "values": [
+        {
+          "type": "tool_call",
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "sequence": 3,
+          "toolCall": {
+            "id": "44444444-4444-4444-8444-444444444444",
+            "name": "wallet.data.query",
+            "scopes": [
+              "wallet.data.read"
+            ],
+            "timeoutMs": 30000,
+            "maxResultBytes": 98304,
+            "intentSource": {
+              "kind": "userMessage",
+              "messageId": "22222222-2222-4222-8222-222222222222"
+            },
+            "walletContextSession": {
+              "sessionId": "55555555-5555-4555-8555-555555555555",
+              "revision": 1,
+              "accountScope": "current",
+              "activeAccountRef": "account_current",
+              "activeNetwork": "ton"
+            },
+            "arguments": {
+              "operation": "positions.list",
+              "accountSelector": {
+                "kind": "current"
+              },
+              "chains": [
+                "ton",
+                "chain1",
+                "chain2",
+                "chain3",
+                "chain4",
+                "chain5",
+                "chain6",
+                "chain7",
+                "chain8",
+                "chain9",
+                "chain10",
+                "chain11",
+                "chain12",
+                "chain13",
+                "chain14",
+                "chain15",
+                "chain16"
+              ],
+              "assetSelectors": [],
+              "positionKinds": [
+                "fungible"
+              ],
+              "riskMode": "exclude",
+              "visibilityMode": "visible",
+              "includeZero": false,
+              "sort": "wallet_order",
+              "pageSize": 100
+            }
+          }
+        },
+        {
+          "type": "tool_call",
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "sequence": 3,
+          "toolCall": {
+            "id": "44444444-4444-4444-8444-444444444444",
+            "name": "wallet.data.query",
+            "scopes": [
+              "wallet.data.read"
+            ],
+            "timeoutMs": 30000,
+            "maxResultBytes": 98304,
+            "intentSource": {
+              "kind": "userMessage",
+              "messageId": "22222222-2222-4222-8222-222222222222"
+            },
+            "walletContextSession": {
+              "sessionId": "55555555-5555-4555-8555-555555555555",
+              "revision": 1,
+              "accountScope": "current",
+              "activeAccountRef": "account_current",
+              "activeNetwork": "ton"
+            },
+            "arguments": {
+              "operation": "positions.list",
+              "accountSelector": {
+                "kind": "current"
+              },
+              "chains": [
+                "ton",
+                "chain1",
+                "chain2",
+                "chain3",
+                "chain4",
+                "chain5",
+                "chain6",
+                "chain7",
+                "chain8",
+                "chain9",
+                "chain10",
+                "chain11",
+                "chain12",
+                "chain13",
+                "chain14",
+                "chain15",
+                "chain16",
+                "chain17",
+                "chain18",
+                "chain19",
+                "chain20",
+                "chain21",
+                "chain22",
+                "chain23",
+                "chain24",
+                "chain25",
+                "chain26",
+                "chain27",
+                "chain28",
+                "chain29",
+                "chain30",
+                "chain31",
+                "chain32"
+              ],
+              "assetSelectors": [],
+              "positionKinds": [
+                "fungible"
+              ],
+              "riskMode": "exclude",
+              "visibilityMode": "visible",
+              "includeZero": false,
+              "sort": "wallet_order",
+              "pageSize": 100
+            }
+          }
+        },
+        {
+          "type": "tool_call",
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "sequence": 3,
+          "toolCall": {
+            "id": "44444444-4444-4444-8444-444444444444",
+            "name": "wallet.data.query",
+            "scopes": [
+              "wallet.data.read"
+            ],
+            "timeoutMs": 30000,
+            "maxResultBytes": 98304,
+            "intentSource": {
+              "kind": "userMessage",
+              "messageId": "22222222-2222-4222-8222-222222222222"
+            },
+            "walletContextSession": {
+              "sessionId": "55555555-5555-4555-8555-555555555555",
+              "revision": 1,
+              "accountScope": "current",
+              "activeAccountRef": "account_current",
+              "activeNetwork": "ton"
+            },
+            "arguments": {
+              "operation": "positions.list",
+              "accountSelector": {
+                "kind": "current"
+              },
+              "chains": [
+                "ton",
+                "chain1",
+                "chain2",
+                "chain3",
+                "chain4",
+                "chain5",
+                "chain6",
+                "chain7",
+                "chain8",
+                "chain9",
+                "chain10",
+                "chain11",
+                "chain12",
+                "chain13",
+                "chain14",
+                "chain15",
+                "chain16",
+                "chain17",
+                "chain18",
+                "chain19",
+                "chain20",
+                "chain21",
+                "chain22",
+                "chain23",
+                "chain24",
+                "chain25",
+                "chain26",
+                "chain27",
+                "chain28",
+                "chain29",
+                "chain30",
+                "chain31",
+                "chain32",
+                "chain33",
+                "chain34",
+                "chain35",
+                "chain36",
+                "chain37",
+                "chain38",
+                "chain39",
+                "chain40",
+                "chain41",
+                "chain42",
+                "chain43",
+                "chain44",
+                "chain45",
+                "chain46",
+                "chain47",
+                "chain48",
+                "chain49",
+                "chain50",
+                "chain51",
+                "chain52",
+                "chain53",
+                "chain54",
+                "chain55",
+                "chain56",
+                "chain57",
+                "chain58",
+                "chain59",
+                "chain60",
+                "chain61",
+                "chain62",
+                "chain63",
+                "chain64"
+              ],
+              "assetSelectors": [],
+              "positionKinds": [
+                "fungible"
+              ],
+              "riskMode": "exclude",
+              "visibilityMode": "visible",
+              "includeZero": false,
+              "sort": "wallet_order",
+              "pageSize": 100
+            }
+          }
+        },
+        {
+          "type": "tool_call",
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "sequence": 3,
+          "toolCall": {
+            "id": "44444444-4444-4444-8444-444444444444",
+            "name": "wallet.data.query",
+            "scopes": [
+              "wallet.data.read"
+            ],
+            "timeoutMs": 30000,
+            "maxResultBytes": 98304,
+            "intentSource": {
+              "kind": "userMessage",
+              "messageId": "22222222-2222-4222-8222-222222222222"
+            },
+            "walletContextSession": {
+              "sessionId": "55555555-5555-4555-8555-555555555555",
+              "revision": 1,
+              "accountScope": "current",
+              "activeAccountRef": "account_current",
+              "activeNetwork": "ton"
+            },
+            "arguments": {
+              "operation": "transactions.list",
+              "accountSelector": {
+                "kind": "current"
+              },
+              "chains": [],
+              "filters": {
+                "schemaVersion": 1,
+                "catalogDigest": "cbb752f15d98c9b9928dcd1c7db5a3b0b89b61387a308d8b0394680862021168",
+                "clauses": [
+                  {
+                    "field": "transaction.chain",
+                    "operator": "in",
+                    "values": [
+                      "ton",
+                      "chain1",
+                      "chain2",
+                      "chain3",
+                      "chain4",
+                      "chain5",
+                      "chain6",
+                      "chain7",
+                      "chain8",
+                      "chain9",
+                      "chain10",
+                      "chain11",
+                      "chain12",
+                      "chain13",
+                      "chain14",
+                      "chain15",
+                      "chain16",
+                      "chain17",
+                      "chain18",
+                      "chain19",
+                      "chain20",
+                      "chain21",
+                      "chain22",
+                      "chain23",
+                      "chain24",
+                      "chain25",
+                      "chain26",
+                      "chain27",
+                      "chain28",
+                      "chain29",
+                      "chain30",
+                      "chain31",
+                      "chain32",
+                      "chain33",
+                      "chain34",
+                      "chain35",
+                      "chain36",
+                      "chain37",
+                      "chain38",
+                      "chain39",
+                      "chain40",
+                      "chain41",
+                      "chain42",
+                      "chain43",
+                      "chain44",
+                      "chain45",
+                      "chain46",
+                      "chain47",
+                      "chain48",
+                      "chain49",
+                      "chain50",
+                      "chain51",
+                      "chain52",
+                      "chain53",
+                      "chain54",
+                      "chain55",
+                      "chain56",
+                      "chain57",
+                      "chain58",
+                      "chain59",
+                      "chain60",
+                      "chain61",
+                      "chain62",
+                      "chain63",
+                      "chain64"
+                    ]
+                  }
+                ]
+              },
+              "riskMode": "exclude",
+              "pageSize": 10
+            }
+          }
+        }
+      ]
+    },
+    {
+      "schema": "AgentStreamEventV2",
+      "values": [
+        {
+          "protocolVersion": 4,
+          "runId": "c1c1c1c1-c1c1-41c1-81c1-c1c1c1c1c1c1",
+          "messageId": "c2c2c2c2-c2c2-42c2-82c2-c2c2c2c2c2c2",
+          "type": "message_start",
+          "sequence": 2,
+          "role": "assistant",
+          "contentKind": "markdown"
+        },
+        {
+          "protocolVersion": 4,
+          "runId": "c1c1c1c1-c1c1-41c1-81c1-c1c1c1c1c1c1",
+          "messageId": "c2c2c2c2-c2c2-42c2-82c2-c2c2c2c2c2c2",
+          "type": "text_delta",
+          "sequence": 3,
+          "delta": "Use the button to choose the payment asset and amount."
+        },
+        {
+          "protocolVersion": 4,
+          "runId": "c1c1c1c1-c1c1-41c1-81c1-c1c1c1c1c1c1",
+          "messageId": "c2c2c2c2-c2c2-42c2-82c2-c2c2c2c2c2c2",
+          "type": "action",
+          "sequence": 4,
+          "action": {
+            "id": "93939393-9393-4393-8393-939393939393",
+            "schemaVersion": 2,
+            "kind": "swap",
+            "labelCode": "open_swap",
+            "effect": "open_swap",
+            "contextBinding": {
+              "sessionId": "95959595-9595-4595-8595-959595959595",
+              "revision": 5,
+              "activeAccountRef": "account_current"
+            },
+            "destinationAsset": {
+              "tokenId": "tron:native",
+              "chain": "tron",
+              "symbol": "TRX",
+              "name": "Tron",
+              "decimals": 6
+            },
+            "localDraftRequired": false,
+            "requiresConfirmation": false,
+            "url": "https://my.tt/swap?out=trx",
+            "title": "Buy TRX"
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "runId": "c1c1c1c1-c1c1-41c1-81c1-c1c1c1c1c1c1",
+          "messageId": "c2c2c2c2-c2c2-42c2-82c2-c2c2c2c2c2c2",
+          "type": "message_content_end",
+          "sequence": 5,
+          "createdAt": "2026-10-07T07:48:53.000Z"
+        },
+        {
+          "protocolVersion": 4,
+          "runId": "c1c1c1c1-c1c1-41c1-81c1-c1c1c1c1c1c1",
+          "messageId": "c2c2c2c2-c2c2-42c2-82c2-c2c2c2c2c2c2",
+          "type": "message_end",
+          "sequence": 6,
+          "finishReason": "complete"
+        }
+      ]
+    },
+    {
+      "schema": "AgentThreadMessagesPageV2",
+      "values": [
+        {
+          "protocolVersion": 4,
+          "thread": {
+            "id": "56565656-5656-4656-8656-565656565656",
+            "revision": 1,
+            "createdAt": "2026-07-12T00:00:00.000Z",
+            "updatedAt": "2026-07-12T00:00:00.000Z",
+            "lastActivityAt": "2026-07-12T00:00:00.000Z",
+            "messageCount": 1
+          },
+          "messages": [
+            {
+              "id": "57575757-5757-4757-8757-575757575757",
+              "threadId": "56565656-5656-4656-8656-565656565656",
+              "role": "assistant",
+              "status": "complete",
+              "content": {
+                "kind": "markdown",
+                "text": "The requested result is ready to review."
+              },
+              "createdAt": "2026-08-13T12:00:00.000Z",
+              "actions": [
+                {
+                  "id": "93939393-9393-4393-8393-939393939393",
+                  "schemaVersion": 2,
+                  "kind": "swap",
+                  "labelCode": "open_swap",
+                  "effect": "open_swap",
+                  "destinationAsset": {
+                    "tokenId": "tron:native",
+                    "chain": "tron",
+                    "symbol": "TRX",
+                    "name": "Tron",
+                    "decimals": 6
+                  },
+                  "localDraftRequired": false,
+                  "requiresConfirmation": false,
+                  "url": "https://my.tt/swap?out=trx",
+                  "title": "Buy TRX"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schema": "AgentThreadMessagesPageV2",
+      "values": [
+        {
+          "protocolVersion": 4,
+          "thread": {
+            "id": "33333333-3333-4333-8333-333333333333",
+            "revision": 4,
+            "createdAt": "2026-07-12T00:00:00.000Z",
+            "updatedAt": "2026-07-12T00:00:00.000Z",
+            "lastActivityAt": "2026-07-12T00:00:00.000Z",
+            "messageCount": 2,
+            "title": "Taxes 2026",
+            "hasCustomTitle": true,
+            "isPinned": true
+          },
+          "messages": []
+        }
+      ]
+    },
+    {
+      "schema": "AgentThreadMessagesPageV2",
+      "values": [
+        {
+          "protocolVersion": 4,
+          "thread": {
+            "id": "34343434-3434-4434-8434-343434343434",
+            "revision": 2,
+            "createdAt": "2026-07-12T00:00:00.000Z",
+            "updatedAt": "2026-07-12T00:00:00.000Z",
+            "lastActivityAt": "2026-07-12T00:00:00.000Z",
+            "messageCount": 2
+          },
+          "messages": [
+            {
+              "id": "35353535-3535-4535-8535-353535353535",
+              "threadId": "34343434-3434-4434-8434-343434343434",
+              "role": "user",
+              "status": "complete",
+              "content": {
+                "kind": "markdown",
+                "text": "What is staking?"
+              },
+              "createdAt": "2026-07-12T00:00:00.000Z"
+            },
+            {
+              "id": "36363636-3636-4636-8636-363636363636",
+              "threadId": "34343434-3434-4434-8434-343434343434",
+              "role": "assistant",
+              "status": "complete",
+              "content": {
+                "kind": "markdown",
+                "text": "Staking locks coins to earn a reward."
+              },
+              "createdAt": "2026-07-12T00:00:01.000Z",
+              "runId": "37373737-3737-4737-8737-373737373737",
+              "feedback": "dislike"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schema": "AgentStreamEventV2",
+      "values": [
+        {
+          "type": "action",
+          "protocolVersion": 4,
+          "runId": "12121212-1212-4212-8212-121212121212",
+          "sequence": 4,
+          "messageId": "13131313-1313-4313-8313-131313131313",
+          "action": {
+            "id": "5b5b5b5b-5b5b-4b5b-8b5b-5b5b5b5b5b5b",
+            "kind": "send",
+            "labelCode": "open_send",
+            "effect": "open_send",
+            "contextBinding": {
+              "sessionId": "15151515-1515-4515-8515-151515151515",
+              "revision": 7,
+              "activeAccountRef": "account-current",
+              "activeNetwork": "ton"
+            },
+            "localDraftRequired": false,
+            "requiresConfirmation": false,
+            "title": "Open Send",
+            "recipient": {
+              "kind": "savedAddress",
+              "addressRef": "address-current-contact"
+            },
+            "asset": {
+              "tokenId": "ton:native",
+              "chain": "ton"
+            },
+            "isMaxAmount": true
+          }
+        }
+      ]
+    },
+    {
+      "schema": "AgentStreamEventV2",
+      "requiresFeatures": [
+        "walletChainLookup"
+      ],
+      "values": [
+        {
+          "type": "tool_call",
+          "protocolVersion": 4,
+          "runId": "91919191-9191-4919-9191-919191919191",
+          "sequence": 3,
+          "toolCall": {
+            "id": "92929292-9292-4929-9292-929292929292",
+            "name": "wallet.data.query",
+            "scopes": [
+              "wallet.data.read"
+            ],
+            "timeoutMs": 30000,
+            "intentSource": {
+              "kind": "userMessage",
+              "messageId": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa"
+            },
+            "walletContextSession": {
+              "sessionId": "bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb",
+              "revision": 7,
+              "accountScope": "current",
+              "activeAccountRef": "account_current",
+              "activeNetwork": "ton"
+            },
+            "arguments": {
+              "operation": "account.inventory",
+              "accountSelector": {
+                "kind": "current"
+              },
+              "chains": [],
+              "includePublicAddressReason": "chain_lookup"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "schema": "AgentStreamEventV2",
+      "requiresFeatures": [
+        "supportHandoff"
+      ],
+      "values": [
+        {
+          "type": "tool_call",
+          "protocolVersion": 4,
+          "runId": "91919191-9191-4919-9191-919191919191",
+          "sequence": 3,
+          "toolCall": {
+            "id": "92929292-9292-4929-9292-929292929292",
+            "name": "wallet.data.query",
+            "scopes": [
+              "wallet.data.read"
+            ],
+            "timeoutMs": 30000,
+            "intentSource": {
+              "kind": "userMessage",
+              "messageId": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa"
+            },
+            "walletContextSession": {
+              "sessionId": "bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb",
+              "revision": 7,
+              "accountScope": "current",
+              "activeAccountRef": "account_current",
+              "activeNetwork": "ton"
+            },
+            "arguments": {
+              "operation": "account.inventory",
+              "accountSelector": {
+                "kind": "current"
+              },
+              "chains": [],
+              "includePublicAddressReason": "support_handoff"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "schema": "AgentThreadMessagesPageV2",
+      "values": [
+        {
+          "protocolVersion": 4,
+          "thread": {
+            "id": "33333333-3333-4333-8333-333333333333",
+            "revision": 2,
+            "createdAt": "2026-10-19T09:00:00.000Z",
+            "updatedAt": "2026-10-19T09:00:00.000Z",
+            "lastActivityAt": "2026-10-19T09:00:00.000Z",
+            "messageCount": 1,
+            "title": "TON network update",
+            "news": {
+              "eventId": 42,
+              "headline": "TON network update",
+              "excerpt": "The update improves network performance.",
+              "body": "The latest **network update** is available.\n\nRead the release notes for details.",
+              "sources": [
+                {
+                  "name": "TON Blog",
+                  "url": "https://blog.ton.org/network-update"
+                },
+                {
+                  "url": "https://mytonwallet.io/news/network-update"
+                }
+              ],
+              "imageUrl": "https://pulse.mytonwallet.org/images/42.jpg",
+              "publishedAt": "2026-10-19T09:00:00.000Z",
+              "source": "MyPulse News"
+            }
+          },
+          "messages": [
+            {
+              "id": "38383838-3838-4838-8838-383838383838",
+              "threadId": "33333333-3333-4333-8333-333333333333",
+              "role": "assistant",
+              "status": "complete",
+              "content": {
+                "kind": "markdown",
+                "text": "**TON network update**\n\nThe latest **network update** is available.\n\nRead the release notes for details."
+              },
+              "createdAt": "2026-10-19T09:00:00.000Z",
+              "newsPost": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schema": "AgentThreadMessagesPageV2",
+      "values": [
+        {
+          "protocolVersion": 4,
+          "thread": {
+            "id": "39393939-3939-4939-8939-393939393939",
+            "revision": 2,
+            "createdAt": "2026-11-04T09:00:00.000Z",
+            "updatedAt": "2026-11-04T09:00:00.000Z",
+            "lastActivityAt": "2026-11-04T09:00:00.000Z",
+            "messageCount": 1,
+            "digest": {
+              "id": "ru:2026-11-04T08:00:00.000Z",
+              "windowEnd": "2026-11-04T08:00:00.000Z",
+              "total": 24,
+              "top": [
+                {
+                  "eventId": 42,
+                  "headline": "TON network update",
+                  "imageUrl": "https://pulse.mytonwallet.org/images/42.jpg"
+                },
+                {
+                  "eventId": 43,
+                  "headline": "Bitcoin reaches a new high"
+                }
+              ]
+            }
+          },
+          "messages": [
+            {
+              "id": "3a3a3a3a-3a3a-4a3a-8a3a-3a3a3a3a3a3a",
+              "threadId": "39393939-3939-4939-8939-393939393939",
+              "role": "assistant",
+              "status": "complete",
+              "content": {
+                "kind": "markdown",
+                "text": "- TON network update\n- Bitcoin reaches a new high"
+              },
+              "createdAt": "2026-11-04T09:00:00.000Z",
+              "newsPost": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schema": "AgentThreadMessagesPageV2",
+      "requiresFeatures": [
+        "supportHandoff"
+      ],
+      "values": [
+        {
+          "protocolVersion": 4,
+          "thread": {
+            "id": "33333333-3333-4333-8333-333333333333",
+            "revision": 5,
+            "createdAt": "2026-07-12T00:00:00.000Z",
+            "updatedAt": "2026-07-12T00:00:00.000Z",
+            "lastActivityAt": "2026-07-12T00:00:00.000Z",
+            "messageCount": 1,
+            "support": {
+              "state": "closed",
+              "lastOperatorMessageAt": "2026-10-28T09:00:00.000Z"
+            }
+          },
+          "messages": [
+            {
+              "id": "44444444-4444-4444-8444-000000000001",
+              "threadId": "33333333-3333-4333-8333-333333333333",
+              "role": "event",
+              "status": "complete",
+              "createdAt": "2026-10-28T09:00:00.000Z",
+              "code": "support_requested"
+            },
+            {
+              "id": "44444444-4444-4444-8444-000000000002",
+              "threadId": "33333333-3333-4333-8333-333333333333",
+              "role": "event",
+              "status": "complete",
+              "createdAt": "2026-10-28T09:00:00.000Z",
+              "code": "operator_joined",
+              "author": {
+                "operatorId": "support-42",
+                "name": "Alex",
+                "avatarUrl": "/api/v2/support/operators/support-42/avatar?v=abc123"
+              }
+            },
+            {
+              "id": "44444444-4444-4444-8444-000000000003",
+              "threadId": "33333333-3333-4333-8333-333333333333",
+              "role": "operator",
+              "status": "complete",
+              "createdAt": "2026-10-28T09:00:00.000Z",
+              "text": "I can help you check that transfer.",
+              "author": {
+                "operatorId": "support-42",
+                "name": "Alex",
+                "avatarUrl": "/api/v2/support/operators/support-42/avatar?v=abc123"
+              },
+              "feedback": "like"
+            },
+            {
+              "id": "44444444-4444-4444-8444-000000000004",
+              "threadId": "33333333-3333-4333-8333-333333333333",
+              "role": "event",
+              "status": "complete",
+              "createdAt": "2026-10-28T09:00:00.000Z",
+              "code": "support_closed",
+              "reason": "operator"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schema": "AgentStreamEventV2",
+      "requiresFeatures": [
+        "supportHandoff"
+      ],
+      "values": [
+        {
+          "type": "thread",
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "sequence": 2,
+          "thread": {
+            "id": "33333333-3333-4333-8333-333333333333",
+            "revision": 2,
+            "createdAt": "2026-07-12T00:00:00.000Z",
+            "updatedAt": "2026-07-12T00:00:00.000Z",
+            "lastActivityAt": "2026-07-12T00:00:00.000Z",
+            "messageCount": 1,
+            "support": {
+              "state": "waiting"
+            }
+          }
+        },
+        {
+          "type": "message_end",
+          "protocolVersion": 4,
+          "runId": "11111111-1111-4111-8111-111111111111",
+          "messageId": "44444444-4444-4444-8444-000000000005",
+          "sequence": 3,
+          "finishReason": "delivered_to_support"
+        }
+      ]
+    },
+    {
+      "schema": "AgentApiErrorV2",
+      "values": [
+        {
+          "protocolVersion": 4,
+          "error": {
+            "code": "client_update_required",
+            "retryable": false
+          }
+        }
+      ]
+    },
+    {
+      "schema": "AgentApiErrorV2",
+      "requiresFeatures": [
+        "supportTicketOpenElsewhere"
+      ],
+      "values": [
+        {
+          "protocolVersion": 4,
+          "error": {
+            "code": "support_ticket_open_elsewhere",
+            "retryable": false,
+            "threadId": "33333333-3333-4333-8333-333333333333"
+          }
+        }
+      ]
+    },
+    {
+      "schema": "AgentThreadMessagesPageV2",
+      "requiresFeatures": [
+        "supportHandoff"
+      ],
+      "values": [
+        {
+          "protocolVersion": 4,
+          "thread": {
+            "id": "33333333-3333-4333-8333-333333333333",
+            "revision": 7,
+            "createdAt": "2026-07-12T00:00:00.000Z",
+            "updatedAt": "2026-07-12T00:00:00.000Z",
+            "lastActivityAt": "2026-07-12T00:00:00.000Z",
+            "messageCount": 2,
+            "support": {
+              "state": "operator",
+              "lastOperatorMessageAt": "2026-11-20T09:05:00.000Z"
+            }
+          },
+          "messages": [
+            {
+              "id": "44444444-4444-4444-8444-000000000011",
+              "threadId": "33333333-3333-4333-8333-333333333333",
+              "role": "user",
+              "status": "complete",
+              "createdAt": "2026-11-20T09:00:00.000Z",
+              "content": {
+                "kind": "markdown",
+                "text": "Photos"
+              }
+            },
+            {
+              "id": "44444444-4444-4444-8444-000000000012",
+              "threadId": "33333333-3333-4333-8333-333333333333",
+              "role": "operator",
+              "status": "complete",
+              "createdAt": "2026-11-20T09:05:00.000Z",
+              "text": "Photo",
+              "author": {
+                "operatorId": "support-42",
+                "name": "Alex",
+                "avatarUrl": "/api/v2/support/operators/support-42/avatar?v=abc123"
+              }
+            },
+            {
+              "id": "44444444-4444-4444-8444-000000000013",
+              "threadId": "33333333-3333-4333-8333-333333333333",
+              "role": "user",
+              "status": "complete",
+              "createdAt": "2026-11-20T09:06:00.000Z",
+              "content": {
+                "kind": "markdown",
+                "text": "Log file"
+              }
+            },
+            {
+              "id": "44444444-4444-4444-8444-000000000015",
+              "threadId": "33333333-3333-4333-8333-333333333333",
+              "role": "user",
+              "status": "complete",
+              "createdAt": "2026-11-20T09:07:00.000Z",
+              "content": {
+                "kind": "markdown",
+                "text": "Videos"
+              }
+            },
+            {
+              "id": "44444444-4444-4444-8444-000000000016",
+              "threadId": "33333333-3333-4333-8333-333333333333",
+              "role": "operator",
+              "status": "complete",
+              "createdAt": "2026-11-20T09:08:00.000Z",
+              "text": "Photo, Video",
+              "author": {
+                "operatorId": "support-42",
+                "name": "Alex",
+                "avatarUrl": "/api/v2/support/operators/support-42/avatar?v=abc123"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schema": "AgentThreadMessagesPageV2",
+      "requiresFeatures": [
+        "supportAttachments"
+      ],
+      "values": [
+        {
+          "protocolVersion": 4,
+          "thread": {
+            "id": "33333333-3333-4333-8333-333333333333",
+            "revision": 7,
+            "createdAt": "2026-07-12T00:00:00.000Z",
+            "updatedAt": "2026-07-12T00:00:00.000Z",
+            "lastActivityAt": "2026-07-12T00:00:00.000Z",
+            "messageCount": 2,
+            "support": {
+              "state": "operator",
+              "lastOperatorMessageAt": "2026-11-20T09:05:00.000Z"
+            }
+          },
+          "messages": [
+            {
+              "id": "44444444-4444-4444-8444-000000000011",
+              "threadId": "33333333-3333-4333-8333-333333333333",
+              "role": "user",
+              "status": "complete",
+              "createdAt": "2026-11-20T09:00:00.000Z",
+              "content": {
+                "kind": "markdown",
+                "text": ""
+              },
+              "attachments": [
+                {
+                  "id": "55555555-5555-4555-8555-000000000001",
+                  "kind": "image",
+                  "mime": "image/jpeg",
+                  "width": 1280,
+                  "height": 960,
+                  "byteSize": 183244,
+                  "url": "/api/v2/attachments/55555555-5555-4555-8555-000000000001?exp=1795683600&sig=abababababababababababababababababababababababababababababababab",
+                  "urlExpiresAt": "2026-11-26T09:00:00.000Z"
+                },
+                {
+                  "id": "55555555-5555-4555-8555-000000000002",
+                  "kind": "image",
+                  "mime": "image/png",
+                  "width": 1080,
+                  "height": 2340,
+                  "byteSize": 90211,
+                  "url": "/api/v2/attachments/55555555-5555-4555-8555-000000000002?exp=1795683600&sig=abababababababababababababababababababababababababababababababab",
+                  "urlExpiresAt": "2026-11-26T09:00:00.000Z"
+                }
+              ]
+            },
+            {
+              "id": "44444444-4444-4444-8444-000000000012",
+              "threadId": "33333333-3333-4333-8333-333333333333",
+              "role": "operator",
+              "status": "complete",
+              "createdAt": "2026-11-20T09:05:00.000Z",
+              "text": "Here is where to find it.",
+              "attachments": [
+                {
+                  "id": "55555555-5555-4555-8555-000000000003",
+                  "kind": "image",
+                  "mime": "image/webp",
+                  "width": 800,
+                  "height": 600,
+                  "byteSize": 40210,
+                  "url": "/api/v2/attachments/55555555-5555-4555-8555-000000000003?exp=1795683600&sig=abababababababababababababababababababababababababababababababab",
+                  "urlExpiresAt": "2026-11-26T09:00:00.000Z"
+                }
+              ],
+              "author": {
+                "operatorId": "support-42",
+                "name": "Alex",
+                "avatarUrl": "/api/v2/support/operators/support-42/avatar?v=abc123"
+              }
+            },
+            {
+              "id": "44444444-4444-4444-8444-000000000014",
+              "threadId": "33333333-3333-4333-8333-333333333333",
+              "role": "event",
+              "status": "complete",
+              "createdAt": "2026-11-20T09:05:30.000Z",
+              "code": "logs_requested",
+              "author": {
+                "operatorId": "support-42",
+                "name": "Alex",
+                "avatarUrl": "/api/v2/support/operators/support-42/avatar?v=abc123"
+              }
+            },
+            {
+              "id": "44444444-4444-4444-8444-000000000013",
+              "threadId": "33333333-3333-4333-8333-333333333333",
+              "role": "user",
+              "status": "complete",
+              "createdAt": "2026-11-20T09:06:00.000Z",
+              "content": {
+                "kind": "markdown",
+                "text": ""
+              },
+              "attachments": [
+                {
+                  "id": "55555555-5555-4555-8555-000000000004",
+                  "kind": "logs",
+                  "mime": "application/zip",
+                  "fileName": "mytonwallet-logs.zip",
+                  "byteSize": 512000,
+                  "url": "/api/v2/attachments/55555555-5555-4555-8555-000000000004?exp=1795683600&sig=abababababababababababababababababababababababababababababababab",
+                  "urlExpiresAt": "2026-11-26T09:00:00.000Z"
+                }
+              ]
+            },
+            {
+              "id": "44444444-4444-4444-8444-000000000015",
+              "threadId": "33333333-3333-4333-8333-333333333333",
+              "role": "user",
+              "status": "complete",
+              "createdAt": "2026-11-20T09:07:00.000Z",
+              "content": {
+                "kind": "markdown",
+                "text": "It freezes here."
+              },
+              "attachments": [
+                {
+                  "id": "55555555-5555-4555-8555-000000000005",
+                  "kind": "video",
+                  "mime": "video/mp4",
+                  "fileName": "screen-recording.mp4",
+                  "width": 1080,
+                  "height": 2340,
+                  "durationMs": 14250,
+                  "byteSize": 18350080,
+                  "url": "/api/v2/attachments/55555555-5555-4555-8555-000000000005?exp=1795683600&sig=abababababababababababababababababababababababababababababababab",
+                  "urlExpiresAt": "2026-11-26T09:00:00.000Z"
+                }
+              ]
+            },
+            {
+              "id": "44444444-4444-4444-8444-000000000016",
+              "threadId": "33333333-3333-4333-8333-333333333333",
+              "role": "operator",
+              "status": "complete",
+              "createdAt": "2026-11-20T09:08:00.000Z",
+              "text": "",
+              "attachments": [
+                {
+                  "id": "55555555-5555-4555-8555-000000000006",
+                  "kind": "video",
+                  "mime": "video/quicktime",
+                  "byteSize": 3145728,
+                  "url": "/api/v2/attachments/55555555-5555-4555-8555-000000000006?exp=1795683600&sig=abababababababababababababababababababababababababababababababab",
+                  "urlExpiresAt": "2026-11-26T09:00:00.000Z"
+                }
+              ],
+              "author": {
+                "operatorId": "support-42",
+                "name": "Alex",
+                "avatarUrl": "/api/v2/support/operators/support-42/avatar?v=abc123"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schema": "AgentApiErrorV2",
+      "requiresFeatures": [
+        "supportAttachments"
+      ],
+      "values": [
+        {
+          "protocolVersion": 4,
+          "error": {
+            "code": "support_ticket_not_open",
+            "retryable": false
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "error": {
+            "code": "attachment_too_large",
+            "retryable": false
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "error": {
+            "code": "attachment_type_unsupported",
+            "retryable": false
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "error": {
+            "code": "attachments_not_allowed",
+            "retryable": false
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "error": {
+            "code": "attachment_invalid",
+            "retryable": false
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "error": {
+            "code": "support_upload_not_found",
+            "retryable": false
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "error": {
+            "code": "support_upload_incomplete",
+            "retryable": false
+          }
+        },
+        {
+          "protocolVersion": 4,
+          "error": {
+            "code": "message_not_found",
+            "retryable": false
+          }
+        }
+      ]
+    },
+    {
+      "schema": "AgentThreadMessagesPageV2",
+      "requiresFeatures": [
+        "supportUserClose"
+      ],
+      "values": [
+        {
+          "protocolVersion": 4,
+          "thread": {
+            "id": "33333333-3333-4333-8333-333333333333",
+            "revision": 8,
+            "createdAt": "2026-07-12T00:00:00.000Z",
+            "updatedAt": "2026-07-12T00:00:00.000Z",
+            "lastActivityAt": "2026-07-12T00:00:00.000Z",
+            "messageCount": 1,
+            "support": {
+              "state": "closed",
+              "lastOperatorMessageAt": "2026-11-20T09:05:00.000Z"
+            }
+          },
+          "messages": [
+            {
+              "id": "44444444-4444-4444-8444-000000000021",
+              "threadId": "33333333-3333-4333-8333-333333333333",
+              "role": "operator",
+              "status": "complete",
+              "createdAt": "2026-11-20T09:05:00.000Z",
+              "text": "Is there anything else?",
+              "author": {
+                "operatorId": "support-42",
+                "name": "Alex"
+              }
+            },
+            {
+              "id": "44444444-4444-4444-8444-000000000022",
+              "threadId": "33333333-3333-4333-8333-333333333333",
+              "role": "event",
+              "status": "complete",
+              "createdAt": "2026-11-20T09:06:00.000Z",
+              "code": "support_closed",
+              "reason": "user"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schema": "AgentThreadMessagesPageV2",
+      "requiresFeatures": [
+        "supportHandoff"
+      ],
+      "values": [
+        {
+          "protocolVersion": 4,
+          "thread": {
+            "id": "33333333-3333-4333-8333-333333333333",
+            "revision": 8,
+            "createdAt": "2026-07-12T00:00:00.000Z",
+            "updatedAt": "2026-07-12T00:00:00.000Z",
+            "lastActivityAt": "2026-07-12T00:00:00.000Z",
+            "messageCount": 1,
+            "support": {
+              "state": "closed",
+              "lastOperatorMessageAt": "2026-11-20T09:05:00.000Z",
+              "rating": "like"
+            }
+          },
+          "messages": [
+            {
+              "id": "44444444-4444-4444-8444-000000000031",
+              "threadId": "33333333-3333-4333-8333-333333333333",
+              "role": "operator",
+              "status": "complete",
+              "createdAt": "2026-11-20T09:05:00.000Z",
+              "text": "Glad it works now.",
+              "author": {
+                "operatorId": "support-42",
+                "name": "Alex"
+              }
+            },
+            {
+              "id": "44444444-4444-4444-8444-000000000032",
+              "threadId": "33333333-3333-4333-8333-333333333333",
+              "role": "event",
+              "status": "complete",
+              "createdAt": "2026-11-20T09:06:00.000Z",
+              "code": "support_closed",
+              "reason": "operator"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

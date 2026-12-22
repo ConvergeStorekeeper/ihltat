@@ -1,0 +1,319 @@
+/* 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh */
+@use "../../styles/mixins";
+
+@use "../agent/agentBubble";
+
+@use "../agent/agentSkeleton";
+
+@use "../agent/agentSurface";
+
+@use "agentNewsRow";
+
+$postMaxWidth: agentBubble.$maxWidth;
+
+// The News mark
+
+.icon {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+
+  // The same 12 px radius as the wallet's stock token avatars at this size
+  border-radius: min(30%, 0.75rem);
+
+  background: radial-gradient(ellipse 104.975% 104.975% at 4.5455% 76.2425%, #00BEFF, #B656FF);
+}
+
+.iconPulse {
+  transform: scale(1.1, 1.3);
+
+  width: 100%;
+  height: 100%;
+
+  fill: none;
+  stroke: #FFFFFF;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2;
+}
+
+// A discussion's news post, as the feed's post, without a bubble, its text at the list's margins as an answer's
+
+.postColumn {
+  width: 100%;
+}
+
+.post {
+  display: flex;
+  flex-direction: column;
+
+  max-width: $postMaxWidth;
+  padding-inline: 0.5rem;
+
+  font-size: 0.9375rem;
+  line-height: 1.25rem;
+  color: var(--color-black);
+  overflow-wrap: anywhere;
+}
+
+// The post lifts on a card of its own while its menu shows
+.postWithMenu {
+  position: relative;
+  z-index: 1;
+  border-radius: var(--border-radius-default);
+  background-color: var(--agent-background);
+}
+
+// The avatar and the time head the post, as Threads opens a post
+.postHeader {
+  user-select: none;
+
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+
+  margin-bottom: 0.625rem;
+}
+
+// A small avatar, as Telegram heads a channel's post, beside the News name, its emoji in the feed's proportion
+.postAvatar {
+  --avatar-size: 1.375rem;
+}
+
+.postAuthor {
+  flex: 1;
+
+  min-width: 0;
+
+  font-size: 0.9375rem;
+  font-weight: 700;
+  line-height: 1.25rem;
+  color: var(--color-accent);
+}
+
+.postTime {
+  font-size: 0.9375rem;
+  line-height: 1.25rem;
+  color: var(--color-gray-2);
+  white-space: nowrap;
+}
+
+// A digest's news, laid out as the feed's posts. In the feed the news' pictures stand in the posts' avatar column, which
+// the post's text column starts 3.125 rem past.
+// The rows stand edge to edge, so no tap between them falls through to the post: each has half the room between them
+// over and under its picture.
+.digestNews {
+  --digest-text-start: 3.125rem;
+  --digest-row-inset: 0.375rem;
+
+  margin-top: var(--digest-row-inset);
+}
+
+// Without a header over it, a digest's first row stands where a post's avatar and headline do, the room over its
+// picture, which its light takes, in the post's padding
+.digestNews:first-child {
+  margin-top: calc(-1 * var(--digest-row-inset));
+}
+
+// A digest's post in its discussion opens as in the feed: the target in the middle of the pictures' column and the
+// title where the headlines' text starts
+.digestPostHeader {
+  display: flex;
+  gap: 0.625rem;
+  align-items: center;
+}
+
+.digestPostTargetColumn {
+  display: flex;
+  flex-shrink: 0;
+  justify-content: center;
+  width: 2.5rem;
+}
+
+// In the feed the rows' pictures stand in the avatar's column
+.digestNewsInStream {
+  margin-inline-start: calc(-1 * var(--digest-text-start));
+}
+
+.digestHeadlines {
+  display: flex;
+  flex-direction: column;
+}
+
+// A row lights whether the pointer or the finger is over its headline or its picture
+.digestHeadlineItem {
+  @include agentNewsRow.light(-0.5rem, 0.875rem);
+}
+
+// In the feed a row's light runs across the feed, as a post's does
+.digestHeadlineItemInStream::before {
+  inset-inline: -100vmax;
+  border-radius: 0;
+}
+
+// A row of the digest: its news item's picture where a post has its avatar, and its headline at the post's text, as
+// large as a post's, centred on the picture while shorter and from the picture's top when taller, as a post's headline
+// starts at its avatar's top
+.digestHeadline {
+  cursor: var(--custom-cursor, pointer);
+  user-select: none;
+
+  display: flex;
+  gap: 0.625rem;
+  align-items: flex-start;
+
+  width: 100%;
+  padding: var(--digest-row-inset) 0;
+  border: none;
+
+  font: inherit;
+  color: var(--color-black);
+  text-align: start;
+
+  background: none;
+  outline: none;
+
+  &:focus-visible {
+    border-radius: 0.625rem;
+    box-shadow: 0 0 0 0.125rem var(--color-accent-10o);
+  }
+}
+
+// The square a picture loads over, as large as an avatar, which shows the News mark on its fill when the news item has
+// no picture or its picture fails
+.digestThumbnailPlace {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 0.625rem;
+
+  background-color: var(--color-separator);
+}
+
+// The square of a picture that is loading, as the feed's skeleton draws a picture's place
+.digestThumbnailPlaceLoading {
+  @include agentSkeleton.band-shimmer;
+}
+
+// The picture lies over its square in the row, so a click on it, once it shows, opens it and not the news item's
+// discussion. It stands where the square does, at the row's top however many lines the headline takes.
+.digestThumbnail {
+  cursor: var(--custom-cursor, pointer);
+  user-select: none;
+
+  position: absolute;
+  inset-block-start: var(--digest-row-inset);
+  inset-inline-start: 0;
+
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 0.625rem;
+
+  object-fit: cover;
+  outline: none;
+
+  &:focus-visible {
+    box-shadow: 0 0 0 0.125rem var(--color-accent-10o);
+  }
+}
+
+.digestHeadlineText {
+  display: flex;
+  flex: 1;
+  align-items: center;
+
+  min-width: 0;
+  min-height: 2.5rem;
+}
+
+// The post's time stands under it, as under a body
+.postIcon {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+// A news item's picture (`AgentNewsPicture`) fades in over 200 ms once it loads, as on mobile; one the browser already
+// has shows at once. While it loads it is hidden, with the flying post's below.
+.pictureAppearing {
+  animation: picture-appear 200ms ease-in-out;
+
+  :global(html.animation-level-0) & {
+    animation: none;
+  }
+}
+
+@keyframes picture-appear {
+  from {
+    opacity: 0;
+  }
+}
+
+// The post flying from the feed into its discussion (`agentNewsCardFlight.ts`)
+
+// Hidden in their places: the post in the feed while its copy flies, the discussion's post until the copy lands on it,
+// and a news item's picture while it loads, so that a click on its place goes on to what lies under it. A picture that
+// shows takes its visibility from its post, hidden with the rest while the post flies.
+.flightSource,
+.flightTarget,
+.pictureLoading {
+  visibility: hidden;
+}
+
+// The flight lies in the page's body, outside the Agent, so it sets the Agent's colors for itself
+.flight {
+  @include agentSurface.variables;
+
+  pointer-events: none;
+
+  position: fixed;
+  z-index: var(--z-media-viewer);
+  inset: 0;
+
+  overflow: hidden;
+}
+
+// A part of the post flying on its own, from its place in the feed to its place in the discussion
+.flightPart {
+  will-change: transform;
+  position: absolute;
+  top: 0;
+  left: 0;
+
+  @include mixins.transition("opacity 250ms ease-in, scale 250ms ease-in");
+
+  // A post that never shows takes the copies away, shrinking
+  .flightDissolving & {
+    scale: 0.92;
+    opacity: 0;
+  }
+}
+
+// Laid out as the part it copies, scaled from its corner to the size of the place it passes. The part's class lifts these
+// over the copied element's own classes, such as the body's margin in `AgentNewsStream.module.scss`, which the bundle
+// may put after this file.
+.flightPart > .flightLayer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  transform-origin: 0 0;
+
+  overflow: hidden;
+
+  margin: 0;
+
+  // A feed post's full-width hover backdrop stays behind
+  &::before,
+  &::after {
+    content: none;
+  }
+}
+
+// The copy's picture stands as the post's does, without fading in again
+.flightLayer .pictureAppearing {
+  animation: none;
+}

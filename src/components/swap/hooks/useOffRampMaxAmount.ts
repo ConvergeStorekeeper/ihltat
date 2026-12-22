@@ -1,0 +1,46 @@
+// 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+import { useEffect, useState } from '../../../lib/teact/teact';
+
+import type { ApiChain } from '../../../api/types';
+
+import { resolveOffRampMaxAmount } from '../../main/modals/helpers/offRamp';
+
+interface OffRampMaxAmountInput {
+  isActive: boolean;
+  accountId?: string;
+  chain?: ApiChain;
+  tokenId?: string;
+  balance?: bigint;
+}
+
+/** The most the account can sell to the card, resolved from the network fee while the fiat mode is on */
+export default function useOffRampMaxAmount({
+  isActive, accountId, chain, tokenId, balance,
+}: OffRampMaxAmountInput) {
+  const [state, setState] = useState<{ amount?: bigint; isLoading: boolean; hasError?: boolean }>({ isLoading: true });
+
+  useEffect(() => {
+    if (!isActive || !accountId || !chain || !tokenId || balance === undefined) return undefined;
+
+    let isCancelled = false;
+    setState({ isLoading: true });
+
+    resolveOffRampMaxAmount({ accountId, chain, tokenId, balance })
+      .then((amount) => {
+        if (isCancelled) return;
+
+        setState({ amount, isLoading: false, hasError: amount === undefined });
+      })
+      .catch(() => {
+        if (isCancelled) return;
+
+        setState({ isLoading: false, hasError: true });
+      });
+
+    return () => {
+      isCancelled = true;
+    };
+  }, [isActive, accountId, chain, tokenId, balance]);
+
+  return state;
+}

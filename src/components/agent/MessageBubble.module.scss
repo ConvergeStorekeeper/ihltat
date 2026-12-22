@@ -1,0 +1,549 @@
+@use "../../styles/mixins";
+
+@use "agentBubble";
+
+@use "agentMenu";
+
+// An answer stands without a bubble, and only the user's questions keep theirs. The answer's text runs
+// between the list's margins, where the questions' bubbles end: its invisible bubble reaches past them by the padding
+// it keeps around its text. A question keeps 56 px clear of the list's side across from it, as in the design, and
+// neither grows wider than a News post.
+$plainAnswerInset: 0.5rem - agentBubble.$paddingInline;
+$incomingBubbleMaxWidth: min(calc(100% - #{2 * $plainAnswerInset}), agentBubble.$maxWidth);
+$incomingWrapperMaxWidth: 100%;
+$outgoingBubbleMaxWidth: min(calc(100% - 4rem), agentBubble.$maxWidth);
+// An operator's messages keep their bubbles, as in a messenger, 27 px clear of the list's side across from them, with
+// the tail column on top of them, and no wider than a News post
+$operatorBubbleMaxWidth: min(calc(100% - 2.1875rem), agentBubble.$maxWidth);
+$operatorWrapperMaxWidth: min(calc(100% - 1.6875rem), agentBubble.$maxWidth + agentBubble.$tailWidth);
+// From the answer's text to the screen's edge: the padding of its invisible bubble and of the list
+$tableSideBleed: agentBubble.$paddingInline + $plainAnswerInset + 0.5rem;
+
+.message {
+  display: flex;
+  margin-top: 0.625rem;
+}
+
+// A failure with no answer over it is its caption alone, which starts 6 px under the message before, as in the design
+.messageEmpty,
+.messageFailureOnly {
+  margin-top: 0;
+}
+
+.messageOutgoing {
+  justify-content: flex-end;
+}
+
+.messageIncoming {
+  justify-content: flex-start;
+}
+
+// A message of a run stands 2 px under the one before, as Telegram merges a sender's messages
+.messageContinuingRun {
+  margin-top: 0.125rem;
+}
+
+// An operator's messages stand past their avatar's column, as Telegram's `avatarInset` in a group: the avatar's 34 px
+// and 4 px more
+.messageWithAvatar {
+  position: relative;
+  padding-inline-start: agentBubble.$runAvatarSize + 0.25rem;
+}
+
+// A question with files stands over the reason they did not upload, if they did not. The column spans the list, so the
+// bubble keeps the width a question has.
+.outgoingWithAttachments {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  width: 100%;
+}
+
+// The answer keeps its place along the leading edge
+.wrapper {
+  position: relative;
+  max-width: $incomingWrapperMaxWidth;
+}
+
+.wrapperOperator {
+  max-width: $operatorWrapperMaxWidth;
+}
+
+.wrapperRich {
+  width: 100%;
+  max-width: 100%;
+
+  .incoming {
+    width: fit-content;
+    max-width: $incomingBubbleMaxWidth;
+  }
+}
+
+// The action buttons stand under the answer as wide as it is, or the answer widens to the widest button
+.wrapperRichActions {
+  width: fit-content;
+  max-width: $incomingWrapperMaxWidth;
+
+  .incoming {
+    max-width: 100%;
+  }
+}
+
+.bubble {
+  --message-appear-offset: 2rem;
+
+  user-select: text;
+
+  position: relative;
+
+  unicode-bidi: plaintext;
+
+  // A bubble whose content pads itself, as a news item, sets `--agent-bubble-padding` to 0
+  padding: var(--agent-bubble-padding, #{agentBubble.$paddingBlock} #{agentBubble.$paddingInline});
+  border-radius: var(--border-radius-content);
+
+  // The wallet's text is a size smaller off a phone; on a phone it is the design's Medium 17/22
+  font-size: 0.9375rem;
+  font-weight: 500;
+  line-height: agentBubble.$lineHeight;
+  overflow-wrap: break-word;
+
+  @include mixins.is-mobile() {
+    font-size: 1.0625rem;
+    line-height: agentBubble.$mobileLineHeight;
+  }
+
+  // The tail follows the bubble's fill frame by frame, as while the bubble grows out of its placeholder
+  &::after {
+    content: "";
+
+    position: absolute;
+    bottom: 0;
+
+    width: agentBubble.$tailWidth;
+    height: agentBubble.$tailHeight;
+
+    background-color: inherit;
+
+    mask-size: 100% 100%;
+  }
+
+  * {
+    unicode-bidi: inherit;
+  }
+}
+
+.outgoing {
+  max-width: $outgoingBubbleMaxWidth;
+  margin-inline-end: 0.5rem;
+  border-end-end-radius: 0;
+
+  color: var(--color-accent-button-text);
+
+  background-color: var(--color-accent);
+
+  &::after {
+    inset-inline-end: -0.5rem;
+
+    mask-image: agentBubble.$outgoingTailMask;
+    mask-repeat: no-repeat;
+
+    // A tail on the other side is the other bubble's tail
+    :global(html[dir="rtl"]) & {
+      mask-image: agentBubble.$incomingTailMask;
+    }
+  }
+}
+
+.incoming {
+  --color-dot: var(--color-gray-1);
+  --agent-reveal-edge-background: var(--agent-messages-background, var(--agent-background));
+  --agent-code-background: color-mix(in srgb, var(--color-accent) 12%, transparent);
+  --agent-table-header-background: rgba(0, 0, 0, 0.05);
+  // The answer takes the place of the activity indicator, so it fades in where it stands instead of sliding up
+  --message-appear-offset: 0;
+  // Paragraphs stand a blank line apart, while the answer streams as well as once it is complete
+  --agent-paragraph-gap: 1.375rem;
+
+  // One line high from the start, as the activity line it replaces, and hidden until its first words show
+  min-height: agentBubble.$incomingMinHeight;
+  margin-inline-start: $plainAnswerInset;
+  color: var(--color-black);
+
+  // Code stands in a well of black, as in Telegram's night theme, and a table's header row is a shade lighter than the
+  // screen
+  :global(html.theme-dark) & {
+    --agent-code-background: rgba(0, 0, 0, 0.75);
+    --agent-table-header-background: rgba(255, 255, 255, 0.05);
+  }
+
+  &:has([data-agent-streaming-text]):not(:has([data-agent-answer-prose] > *, [data-agent-answer-table] > *)) {
+    visibility: hidden;
+  }
+
+  &::after {
+    content: none;
+  }
+
+  // Code is drawn as Telegram draws it, in the accent colour. A code block is a rounded well with a bar along its
+  // start and a strip over the code, which names its language and copies the code.
+  :global(.agent-code-inline),
+  :global(.agent-code-text) {
+    color: var(--color-accent);
+  }
+
+  :global(.agent-code-block) {
+    position: relative;
+
+    overflow: hidden;
+
+    margin: 0.25rem 0;
+    border-radius: 0.3125rem;
+
+    background: var(--agent-code-background);
+
+    &::before {
+      content: "";
+
+      position: absolute;
+      z-index: 1;
+      top: 0;
+      bottom: 0;
+      inset-inline-start: 0;
+
+      width: 0.1875rem;
+
+      opacity: 0.9;
+      background: var(--color-accent);
+    }
+  }
+
+  :global(.agent-code-header) {
+    cursor: var(--custom-cursor, pointer);
+    user-select: none;
+
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+    justify-content: space-between;
+
+    width: 100%;
+    height: 1.25rem;
+    padding-block: 0;
+    padding-inline: 0.8125rem 0.5rem;
+    border: none;
+
+    font-size: 0.875rem;
+    font-weight: 600;
+    line-height: 1.25rem;
+    color: var(--color-accent);
+
+    background: color-mix(in srgb, var(--color-accent) 30%, transparent);
+  }
+
+  :global(.agent-code-language) {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  :global(.agent-code-copy-icon) {
+    flex-shrink: 0;
+    font-size: 1rem;
+    opacity: 0.6;
+  }
+
+  // The code is 2 px smaller than the text, in lines half as tall again. Long lines scroll, while the strip over them
+  // stays.
+  :global(.agent-code-body) {
+    overflow-x: auto;
+
+    margin: 0;
+    padding-block: 0.125rem;
+    padding-inline: 0.8125rem 0.5rem;
+
+    font-size: calc(1em - 0.125rem);
+    line-height: 1.5;
+  }
+
+  :global(.agent-code-text) {
+    font-size: inherit;
+    line-height: inherit;
+  }
+
+  :global(ul),
+  :global(ol) {
+    margin: 0.25rem 0;
+    padding-inline-start: 1.25rem;
+    list-style-position: outside;
+  }
+
+  :global(ul) {
+    list-style-type: disc;
+  }
+
+  :global(ol li) {
+    list-style-type: decimal;
+  }
+
+  :global(li + li) {
+    margin-top: 0.25rem;
+  }
+
+  :global(p) {
+    margin: var(--agent-paragraph-gap) 0;
+
+    &:first-child {
+      margin-top: 0;
+    }
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+
+  // Rounded corners need separate cell borders: collapsed borders ignore `border-radius`,
+  // and the scrolling `display: block` table has no box of its own to round
+  // A table wider than the text scrolls to the screen's edges, and starts and ends lined up with the text
+  :global(table) {
+    overflow-x: auto;
+    display: block;
+    border-spacing: 0;
+    border-collapse: separate;
+
+    width: calc(100% + 2 * #{$tableSideBleed});
+    margin: 0.25rem (-$tableSideBleed);
+    padding-inline: $tableSideBleed;
+  }
+
+  // Tables are grey, as in Telegram's messages: their lines are the app's separators, and the header row is a shade
+  // off the bubble
+  :global(th),
+  :global(td) {
+    padding: 0.5rem 0.625rem;
+    border-bottom: 0.0625rem solid var(--color-separator);
+    border-inline-end: 0.0625rem solid var(--color-separator);
+    text-align: start;
+  }
+
+  :global(th:first-child),
+  :global(td:first-child) {
+    border-inline-start: 0.0625rem solid var(--color-separator);
+  }
+
+  :global(th) {
+    border-top: 0.0625rem solid var(--color-separator);
+    font-weight: 600;
+    background: var(--agent-table-header-background);
+  }
+
+  :global(th:first-child) {
+    border-start-start-radius: 0.25rem;
+  }
+
+  :global(th:last-child) {
+    border-start-end-radius: 0.25rem;
+  }
+
+  :global(tr:last-child td:first-child) {
+    border-end-start-radius: 0.25rem;
+  }
+
+  :global(tr:last-child td:last-child) {
+    border-end-end-radius: 0.25rem;
+  }
+}
+
+// An operator's bubble has its tail at the leading side, which grows back out of its corner as the next message of the
+// run goes
+.incoming.operator {
+  --agent-reveal-edge-background: var(--agent-bubble-background);
+
+  max-width: $operatorBubbleMaxWidth;
+  margin-inline-start: 0.5rem;
+  border-end-start-radius: 0;
+  background-color: var(--agent-bubble-background);
+
+  // The corner under the tail squares again as the tail grows back over it
+
+  @include mixins.transition(border-end-start-radius agentBubble.$tailBackTransition);
+
+  @supports (transition-timing-function: linear(0, 1)) {
+    transition-timing-function: agentBubble.$tailBackEasing;
+  }
+
+  &::after {
+    content: "";
+
+    inset-inline-start: -0.5rem;
+    transform-origin: 100% 100%;
+
+    mask-image: agentBubble.$incomingTailMask;
+    mask-repeat: no-repeat;
+
+    @include mixins.transition("transform #{agentBubble.$tailBackTransition}, opacity #{agentBubble.$tailBackTransition}");
+
+    @supports (transition-timing-function: linear(0, 1)) {
+      transition-timing-function: agentBubble.$tailBackEasing;
+    }
+
+    :global(html[dir="rtl"]) & {
+      transform-origin: 0 100%;
+
+      mask-image: agentBubble.$outgoingTailMask;
+    }
+  }
+}
+
+// Within a run the corners on the sender's side that face its neighbours round less, and only its last message has a
+// tail
+.incoming.operator.continuingRun {
+  border-start-start-radius: agentBubble.$runCornerRadius;
+}
+
+.incoming.operator.continuedInRun {
+  border-end-start-radius: agentBubble.$runCornerRadius;
+
+  @include agentBubble.tail-away(border-end-start-radius);
+}
+
+.outgoing.continuingRun {
+  border-start-end-radius: agentBubble.$runCornerRadius;
+}
+
+// The tail of a message the next one of its run joins goes into its corner, as an answer's does under suggestions
+.outgoing.continuedInRun {
+  border-end-end-radius: agentBubble.$runCornerRadius;
+
+  @include agentBubble.tail-away(border-end-end-radius);
+
+  &::after {
+    transform-origin: 0 100%;
+
+    :global(html[dir="rtl"]) & {
+      transform-origin: 100% 100%;
+    }
+  }
+}
+
+.appearing {
+  @include agentBubble.appearing;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  // The tail of a message the next one of its run joins fades away where it stands, as on iOS
+  .incoming.operator {
+    @include mixins.transition(border-end-start-radius agentBubble.$tailAwayTransition);
+  }
+
+  .incoming.operator::after {
+    @include mixins.transition(opacity agentBubble.$tailAwayTransition);
+  }
+
+  .incoming.operator.continuedInRun::after,
+  .outgoing.continuedInRun::after {
+    transform: none;
+  }
+}
+
+// A failure under an answer, or in its place, is a line centered in the chat
+.wrapperWithFailure {
+  flex-grow: 1;
+  max-width: 100%;
+
+  .incoming {
+    width: fit-content;
+    max-width: $incomingBubbleMaxWidth;
+  }
+}
+
+// A failure's row follows the gap after the last message, as the limit's row does
+.failure {
+  margin-top: 0.625rem;
+}
+
+// The buttons stand under the answer 3 px apart, on their own, rounded all around.
+// A button that sets `--agent-action-text` and `--agent-action-background` takes those colors instead.
+.actionButton {
+  --agent-action-info-text: #2582D8;
+
+  cursor: pointer;
+
+  overflow: hidden;
+  display: block;
+
+  width: 100%;
+  padding: 0.6875rem 0.75rem;
+  border: none;
+  border-radius: 1rem;
+
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.25rem;
+  color: var(--agent-action-text, var(--agent-action-info-text));
+  text-align: center;
+  text-decoration: none !important;
+  word-break: break-all;
+
+  @include mixins.is-mobile() {
+    font-size: 1rem;
+  }
+
+  background: var(--agent-action-background, var(--color-activity-blue-background));
+
+  :global(html.theme-dark) & {
+    --agent-action-info-text: var(--color-activity-blue);
+  }
+
+  &:hover {
+    opacity: 0.85;
+  }
+
+  &:active {
+    opacity: 0.7;
+  }
+
+  @include mixins.transition(opacity 200ms);
+
+  @include mixins.active-transition-optimization();
+}
+
+// The menu lines up with the bubble's side rather than overhanging it.
+// A message's menu has 8 px over its date line and 4 px under its last item, so the date stands 12 px in from the
+// menu's top and start, as in the design.
+.menu {
+  --offset-x-value: 0;
+
+  @include agentMenu.contextMenu;
+
+  padding-block: 0.5rem 0.25rem !important;
+}
+
+// A news post's sources, beside its menu or under their button, run to the menu's edges, as in the app's other menus
+.subMenu,
+.sourcesMenu {
+  @include agentMenu.contextMenu;
+}
+
+.sourcesMenu {
+  --offset-x-value: 0;
+}
+
+// The suggestions under an answer lifted over the menu's tint stay as dim as the rest of the chat
+.wrapperMenuOpen [data-agent-followup-id] {
+  filter: brightness(0.84);
+
+  :global(html.theme-dark) & {
+    filter: brightness(0.68);
+  }
+}
+
+.operatorText {
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+// A question keeps the line breaks typed in the field
+.questionText {
+  white-space: pre-wrap;
+}

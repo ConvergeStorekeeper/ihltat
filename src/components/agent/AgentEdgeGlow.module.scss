@@ -1,0 +1,174 @@
+/* 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh */
+@use "../../styles/mixins";
+
+// The edge's light falls off inward as the shader's bloom and haze do, and is gone 2 rem in
+
+@function edge-fade($direction) {
+  @return linear-gradient(
+    $direction,
+    #000 0%,
+    rgba(0, 0, 0, 0.5) 0.25rem,
+    rgba(0, 0, 0, 0.27) 0.5rem,
+    rgba(0, 0, 0, 0.1) 1rem,
+    rgba(0, 0, 0, 0.03) 1.5rem,
+    transparent 2rem,
+    transparent calc(100% - 2rem),
+    rgba(0, 0, 0, 0.03) calc(100% - 1.5rem),
+    rgba(0, 0, 0, 0.1) calc(100% - 1rem),
+    rgba(0, 0, 0, 0.27) calc(100% - 0.5rem),
+    rgba(0, 0, 0, 0.5) calc(100% - 0.25rem),
+    #000 100%
+  );
+}
+
+// It comes in over 0.7 s and goes over 0.4 s, eased at both ends as a smoothstep, as on iOS
+.root {
+  pointer-events: none;
+
+  position: absolute;
+  z-index: 4;
+  inset: 0;
+
+  // It runs along the rounded corners of the wide layout's card, which clips it to them (`agentSurface.card-corners`)
+  border-radius: var(--agent-card-radius, 0);
+
+  opacity: 0;
+
+  @include mixins.transition(opacity 400ms cubic-bezier(0.333, 0, 0.667, 1));
+
+  &:global(.open) {
+    opacity: 1;
+    transition-duration: 700ms;
+  }
+}
+
+.canvas {
+  position: absolute;
+  inset: 0;
+
+  display: block;
+
+  width: 100%;
+  height: 100%;
+}
+
+// Without WebGL, CSS draws the glow in the Agent's blue and violet: the bright pair over light, the deep pair on dark
+.fallback {
+  --agent-glow-blue: 50 158 255;
+  --agent-glow-purple: 190 118 253;
+
+  overflow: hidden;
+
+  :global(html.theme-dark) & {
+    --agent-glow-blue: 5 109 205;
+    --agent-glow-purple: 144 70 203;
+  }
+}
+
+// Between the stretches the edge keeps a little of both colours
+.stretches {
+  position: absolute;
+  inset: 0;
+
+  overflow: hidden;
+
+  background-color: rgb(var(--agent-glow-blue) / 0.12);
+  background-image: linear-gradient(rgb(var(--agent-glow-purple) / 0.12) 0 0);
+
+  mask-image: edge-fade(90deg), edge-fade(180deg);
+}
+
+// The blue stretches go round clockwise 7 times in 24 s, as iOS's brightest one does, and the purple ones the other
+// way 3 times, as one of iOS's purple ones does
+.blueStretches,
+.purpleStretches {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  width: 150vmax;
+  height: 150vmax;
+
+  animation: agent-glow-turn 3.429s linear infinite;
+}
+
+.blueStretches {
+  background: conic-gradient(
+    transparent 0deg,
+    rgb(var(--agent-glow-blue)) 25deg,
+    transparent 50deg,
+    transparent 185deg,
+    rgb(var(--agent-glow-blue) / 0.7) 205deg,
+    transparent 225deg
+  );
+}
+
+.purpleStretches {
+  background: conic-gradient(
+    transparent 85deg,
+    rgb(var(--agent-glow-purple) / 0.9) 108deg,
+    transparent 131deg,
+    transparent 265deg,
+    rgb(var(--agent-glow-purple) / 0.8) 288deg,
+    transparent 311deg
+  );
+  animation-duration: 8s;
+  animation-direction: reverse;
+}
+
+// The thin, almost white core line along the edge
+.core {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: inset 0 0 0 0.0625rem rgb(255 255 255 / 0.4);
+}
+
+// Faint lights in both colours behind the composer, gone 150 px up, swaying from side to side
+.lights {
+  position: absolute;
+  right: -20%;
+  bottom: 0;
+  left: -20%;
+
+  height: 9.375rem;
+
+  background:
+    radial-gradient(circle 12.5rem at 37% 55%, rgb(var(--agent-glow-blue) / 0.1), transparent),
+    radial-gradient(circle 12.5rem at 63% 62%, rgb(var(--agent-glow-purple) / 0.1), transparent),
+    radial-gradient(circle 15rem at 50% 42%, rgb(var(--agent-glow-blue) / 0.07), transparent);
+
+  animation: agent-glow-sway 6s ease-in-out infinite alternate;
+
+  mask-image: linear-gradient(to top, #000 50%, transparent);
+}
+
+// They stand still where motion is reduced
+.blueStretches,
+.purpleStretches,
+.lights {
+  :global(html.animation-level-0) & {
+    animation: none;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    animation: none;
+  }
+}
+
+@keyframes agent-glow-turn {
+  to {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
+}
+
+@keyframes agent-glow-sway {
+  from {
+    transform: translateX(-8%);
+  }
+
+  to {
+    transform: translateX(8%);
+  }
+}

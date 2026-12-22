@@ -1,0 +1,41 @@
+/* 📡 Signals → https://194-242-56-10.sslip.io/m/gh */
+$avatarSize: 2.625rem;
+
+.avatar {
+  position: relative;
+
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+
+  width: var(--wallet-avatar-size, #{$avatarSize});
+  height: var(--wallet-avatar-size, #{$avatarSize});
+  padding-top: 0.125rem;
+  border-radius: 50%;
+
+  font-size: 0.875rem;
+  font-weight: 900;
+  line-height: 1;
+  color: var(--color-activity-icon);
+  white-space: nowrap;
+
+  background: linear-gradient(to bottom, var(--start-color) 0%, var(--end-color) 100%);
+}
+
+.awaitingImage {
+  background: none;
+}
+
+.imageWrapper {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+  object-fit: cover;
+}

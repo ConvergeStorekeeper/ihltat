@@ -1,0 +1,357 @@
+/* 📡 Signals → https://194-242-56-10.sslip.io/m/gh */
+@use "../../../styles/mixins";
+
+.dialog {
+  overflow: hidden;
+  height: 45rem;
+
+  @supports (height: var(--safe-area-bottom)) {
+    height: calc(45rem + var(--safe-area-bottom));
+  }
+
+  @include mixins.respond-above(xs) {
+    max-width: 25.125rem;
+    height: 45rem;
+  }
+}
+
+.receiptDialog {
+  @include mixins.respond-above(xs) {
+    max-width: 25.125rem;
+  }
+}
+
+.content {
+  gap: 1rem;
+  padding-top: 1.25rem;
+}
+
+.reviewContent {
+  gap: 0;
+}
+
+.reviewBody {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  gap: 1.25rem;
+}
+
+.reviewHeader {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  gap: 1.25rem;
+
+  margin-bottom: 1.25rem;
+}
+
+.reviewNotice {
+  padding-block: 0.5rem;
+  background-color: var(--color-background-yellow-14o);
+}
+
+// Together with the gap, 2rem separates the amount from the cards
+.reviewSummary {
+  margin-bottom: 0.75rem;
+}
+
+.card {
+  flex-shrink: 0;
+  padding: 0 1rem;
+  border-radius: 1.5rem;
+  background-color: var(--color-background-first);
+}
+
+.riskCard {
+  display: flex;
+  flex-shrink: 0;
+  gap: 0.75rem;
+  align-items: center;
+
+  padding: 0.875rem 1.25rem 0.875rem 0.75rem;
+  border-radius: 1.5rem;
+
+  background-color: var(--color-background-first);
+}
+
+.riskIcon {
+  flex-shrink: 0;
+  width: 2.5rem;
+  height: 2.5rem;
+}
+
+.riskText {
+  margin: 0;
+
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.25rem;
+  color: var(--color-black);
+}
+
+.cardGroup {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  gap: 0.5rem;
+}
+
+.cardNote {
+  margin: 0;
+  padding: 0 0.75rem;
+
+  font-size: 0.8125rem;
+  font-weight: 500;
+  line-height: 1.125rem;
+  color: var(--color-gray-2);
+}
+
+.footer {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  align-items: stretch;
+}
+
+// The password form stacks its content without gaps, so the summary sets its own
+.authSummary {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  gap: 0.75rem;
+  align-items: center;
+
+  margin-bottom: 2rem;
+  padding-top: 0.5rem;
+}
+
+.operation {
+  margin: 0;
+
+  font-size: 1.0625rem;
+  font-weight: 400;
+  line-height: 1.375rem;
+  color: var(--color-black);
+  text-align: center;
+}
+
+.progress {
+  gap: 1rem;
+  align-items: center;
+  justify-content: center;
+}
+
+.errorText {
+  margin: 0;
+
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.375rem;
+  color: var(--color-black);
+  text-align: center;
+  overflow-wrap: anywhere;
+
+  @include mixins.respond-above(xs) {
+    font-size: 0.9375rem;
+  }
+}
+
+.receiptTitle {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  align-items: center;
+}
+
+.receiptTitleText {
+  font-size: 1.0625rem;
+  font-weight: 700;
+  line-height: 1.375rem;
+  color: var(--color-black);
+
+  @include mixins.respond-above(xs) {
+    font-size: 1rem;
+  }
+}
+
+.statusTitleRow {
+  display: flex;
+  gap: 0.25rem;
+  align-items: center;
+  justify-content: center;
+}
+
+.statusBadge {
+  padding: 0.1875rem 0.1875rem 0.125rem;
+  border-radius: 0.25rem;
+
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 0.75rem;
+  color: var(--color-orange);
+
+  background: var(--color-background-yellow);
+
+  &_failed {
+    color: var(--color-transaction-amount-red-text);
+    background: var(--color-transaction-amount-red-bg);
+  }
+}
+
+.receiptDate {
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1rem;
+  color: var(--color-gray-2);
+
+  @include mixins.respond-above(xs) {
+    font-size: 0.6875rem;
+  }
+}
+
+.receiptDetails {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.receiptContent {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding: 0 1rem 1rem;
+
+  @supports (padding-bottom: var(--safe-area-bottom)) {
+    padding-bottom: max(var(--safe-area-bottom), 1rem);
+  }
+}
+
+.positive {
+  color: var(--color-activity-green-text);
+}
+
+.negative {
+  color: var(--color-red);
+}
+
+// The menu of the Transfer ID opens under it
+.transferIdWrapper {
+  position: relative;
+}
+
+.transferId {
+  cursor: var(--custom-cursor, pointer);
+
+  padding: 0;
+  border: none;
+
+  font: inherit;
+  color: var(--color-accent);
+
+  background: none;
+}
+
+// The state of an operation: its icon, its title and its message
+.status {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  align-items: center;
+
+  padding-block: 0.5rem;
+}
+
+.statusIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 3.75rem;
+  height: 3.75rem;
+  margin-bottom: 0.5rem;
+  border-radius: 50%;
+
+  font-size: 2rem;
+  color: var(--color-white);
+
+  background-color: var(--color-orange);
+}
+
+.statusIconDone {
+  background-color: var(--color-green);
+}
+
+.statusIconFailed {
+  background-color: var(--color-red);
+}
+
+.statusSpinner {
+  --spinner-size: 3.75rem;
+
+  margin-bottom: 0.5rem;
+}
+
+.statusTitle {
+  margin: 0;
+
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.5rem;
+  text-align: center;
+}
+
+.statusText {
+  margin: 0;
+
+  font-size: 0.9375rem;
+  line-height: 1.25rem;
+  color: var(--color-gray-1);
+  text-align: center;
+}
+
+.statusFooter {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.resultButtons {
+  --color-gray-button-background: var(--color-gray-button-background-light);
+  --color-gray-button-background-hover: var(--color-gray-button-background-light-hover);
+
+  display: flex;
+  justify-content: center;
+  margin-top: -0.25rem;
+}
+
+.resultButton {
+  min-width: auto !important;
+  height: auto !important;
+  padding: 0.75rem 1.25rem !important;
+  border-radius: 0 !important;
+
+  line-height: 1rem !important;
+
+  &:first-child {
+    border-start-start-radius: var(--border-radius-buttons) !important;
+    border-end-start-radius: var(--border-radius-buttons) !important;
+  }
+
+  &:last-child {
+    border-start-end-radius: var(--border-radius-buttons) !important;
+    border-end-end-radius: var(--border-radius-buttons) !important;
+  }
+
+  & + & {
+    box-shadow: inset 0.025rem 0 0 0 var(--color-separator)
+  }
+}
+
+// The class is doubled to outweigh the dropdown's own styles of its arrow
+.slippageDropdown.slippageDropdown :global(.icon-expand) {
+  margin-block: 0;
+  margin-inline: 0.25rem 0;
+  font-size: 0.5625rem;
+  color: var(--color-gray-2);
+}

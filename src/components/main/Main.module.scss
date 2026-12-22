@@ -1,0 +1,174 @@
+/* 📡 Signals → https://194-242-56-10.sslip.io/m/gh */
+@use "sass:color";
+
+@use "../../styles/mixins";
+
+@use "../../styles/scssVariables" as v;
+
+$scrollOffset: 0.1875rem;
+// A 20.5rem card with 1rem of air on each side of it
+$landscapeSidebarWidth: 22.5rem;
+
+.portraitContainer {
+  display: flex;
+  flex-direction: column;
+
+  height: auto;
+  min-height: calc(var(--vh, 1vh) * 100);
+  max-height: none;
+  padding: 0 0.75rem !important;
+
+  @include mixins.adapt-padding-to-scrollbar(0.75rem, !important);
+
+  @supports (padding-bottom: var(--safe-area-bottom)) {
+    @include mixins.respond-above(xs) {
+      padding-bottom: max(var(--safe-area-bottom), 1rem) !important;
+    }
+  }
+
+  @supports (padding-top: var(--safe-area-top)) {
+    min-height: calc(var(--vh, 1vh) * 100 - var(--safe-area-top));
+  }
+
+  .head {
+    width: 100%;
+    max-width: v.$portraitContentMaxWidth;
+    margin: 0 auto;
+  }
+}
+
+.head {
+  position: relative;
+  z-index: 3;
+}
+
+.landscapeContainer {
+  --card-carousel-gutter: 1rem;
+  --app-padding-top: 1rem;
+
+  display: grid;
+  // The main column keeps the width the window leaves it, whatever its screen holds: a wide row in News's feed would
+  // otherwise widen it past the window's edge, and change its width as the feed switches views
+  grid-template-columns: $landscapeSidebarWidth minmax(0, 1fr);
+
+  height: 100%;
+  max-height: calc(var(--vh, 1vh) * 100);
+  margin: auto;
+  padding-inline-start: max(0rem, calc((100vw - #{$landscapeSidebarWidth} - #{v.$landscapeMainContentMaxWidth}) / 2));
+
+  :global(html.is-electron) & {
+    --app-padding-top: 0rem;
+
+    height: calc(100vh - var(--electron-header-height));
+  }
+
+  // Fix for Opera, dead zone of 37 pixels in extension window on Windows
+  :global(html.is-windows.is-opera.is-extension) & {
+    --app-padding-top: 2.3125rem;
+  }
+
+  :global(html.is-ios) & {
+    max-width: none;
+
+    @media (min-width: 1100px) and (min-height: 700px) {
+      grid-template-columns: 25.5rem minmax(0, 1fr);
+    }
+  }
+
+  .sidebar {
+    // The neighbouring cards show in the side padding. A scrollbar would take its width from the right one
+    // and hide the right card, so the sidebar scrolls without a scrollbar.
+    scrollbar-width: none !important;
+    padding: var(--app-padding-top) 1rem max(var(--safe-area-bottom), 1rem);
+
+    &::-webkit-scrollbar { display: none; }
+  }
+}
+
+.main,
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 0;
+
+  @include mixins.respond-below(xs) {
+    padding-bottom: 1rem;
+  }
+}
+
+.main {
+  --home-toolbar-inset: calc(#{v.$homeToolbarHeight} + #{v.$homeToolbarLandscapeBottom} + 1rem);
+
+  position: relative;
+}
+
+// Clips the screens and not the whole column, so the glow of the dictating search field can go past the column's edge.
+// As with the sections, the screens stay opaque while the search results fade in over them and hide only after, and
+// show at once when the results fade out over them.
+.mainContent {
+  // The search row hangs over the screens, so their content scrolls up from under it
+  --safe-area-bottom: var(--home-toolbar-inset);
+
+  overflow: hidden;
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+
+  min-height: 0;
+}
+
+// The screens stay mounted under the search results, keeping their scroll, but do not show around the card.
+// `opacity` also hides descendants that set their own `visibility`, as the animated balances do.
+.mainContentUnderSearch {
+  visibility: hidden;
+  opacity: 0;
+
+  @include mixins.transition(
+    'visibility 0s #{v.$searchTransitionDuration}, opacity 0s #{v.$searchTransitionDuration}'
+  );
+}
+
+.mainContentUnderResumedSearch {
+  transition: none;
+}
+
+.sidebar {
+  overflow-x: hidden;
+  overflow-y: scroll;
+  overscroll-behavior: none;
+
+  // Add some space between scrollbar and content
+  padding-inline-end: #{$scrollOffset};
+}
+
+.accountRegion { display: flow-root; flex-shrink: 0; }
+
+// While the card shows another account, account actions must not run against the previous one.
+// The carousel restores `pointer-events` for itself.
+.isAccountPending { pointer-events: none; }
+
+// The card and its skeleton take one place, so the outgoing one fades over the incoming one
+.cardStack {
+  display: grid;
+  flex-shrink: 0;
+}
+
+.cardLayer {
+  grid-area: 1 / 1;
+  min-width: 0;
+
+  &:global(.closing) {
+    pointer-events: none;
+  }
+}
+
+.portraitContentRegion {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+
+  min-width: 0;
+  // The gap above the content is inside the region, so the outgoing account view covers it too
+  padding-top: 1rem;
+}
